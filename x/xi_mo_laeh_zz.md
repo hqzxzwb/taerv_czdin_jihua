@@ -1,5 +1,6 @@
 # 稀毛瘌子
 xi1 mo2 laeh8 zz
+xh:xi1 mo2 laeh7 zz
 txe:xi1 mo laeh8 zz
 + 瘌子的头发很少，比喻稀少。
   * 如东方言词典

@@ -1,5 +1,6 @@
 # 西山太阳
 xi1 shaen1 tae5 ian
+xh:xi1 shaen1 tae5 ian3
 + 午后从西边照射过来的阳光
   * 兴化方言词典
   - 朝西的房子夏天～一照热煞人。

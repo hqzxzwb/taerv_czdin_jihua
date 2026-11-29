@@ -78,6 +78,7 @@ In principle, systematic local sound differences should be normalized into the r
 
 - If a locality has a structured alternate reading worth preserving, add an extra pronunciation line such as `txe:`, `xh:`, `dt:`, `rg:`, `rd:`, `tz:` directly below the main pronunciation line.
 - Use these prefixed lines for actual alternate pronunciations, not for general commentary.
+- When multiple localities have exactly the same local pronunciation string, combine them on one line with comma-separated locality codes, for example `xh,rg:ji5 hua y2`. Each locality keeps its own converter.
 - If the source uses a special local reading, a special written form, or a form whose sound or character choice should not replace the normalized main line, record that as a note in the body instead of rewriting the main pronunciation line.
 
 Common note styles seen in the repository include:
