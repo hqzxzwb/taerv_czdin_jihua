@@ -870,7 +870,7 @@
 1. 【[豆腐乳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/teu_fv_lv.md#豆腐乳)】`teu6 fv lv3` ① 副食品，用小块的豆腐做坯，经过发藕、腌制而成。也叫酱豆腐。<sup>\[如东\]</sup> ② 腐乳，豆腐切成小块做坯，经过发酵、以盐腌制而成。<sup>\[泰州\]</sup>  
 1. 【[豆腐脑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/teu_fv_no.md#豆腐脑)】`teu6 fv no3` ① 豆浆煮熟后经点卤凝结而成的一种传统小吃。<sup>\[东台\]</sup> ② 一种食品，豆浆煮滚，加入石膏或者盐卤而凝结成的半固体食物，吃的时候配上辣油、虾米、榨菜等佐料。<sup>\[泰州\]</sup>  
 1. 【[豆腐脑<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/teu_fv_no_r.md#豆腐脑<sub>儿</sub>)】`teu6 fv no3 r` <sup>[如东]</sup> 豆浆煮开后加入石膏而凝结成的半固体。  
-1. 【[豆腐皮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/teu_fv_pi.md#豆腐皮)】`teu6 fv pi2` <sup>[如东]</sup> 豆腐浆煮沸后，浆面所凝结之薄膜。  
+1. 【[豆腐皮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/teu_fv_pi.md#豆腐皮)】`teu6 fv pi2` <small>/tʰɤ6 fu pʰi2/<sup>兴化</sup></small> 豆腐浆煮沸后，浆面所凝结之薄膜。<sup>\[如东\]</sup>\[兴化：同“膜儿”。\]  
 1. 【[豆腐烧肉，各人碰局](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/teu_fv_sho_roh.md#豆腐烧肉，各人碰局)】`teu6 fv sho1 roh8 gah7 ren2 pon5 qioh8` <small>/tʰəɪ1 fʋ sɔ1 ɻɔʔ8 kɑʔ7 ɻəŋ2 pɔŋ5 t͡ɕʰiɔʔ8/<sup>泰兴</sup></small> 谓碰运气，碰巧。<sup>\[泰兴\]</sup>  
 1. 【[豆腐辋子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/teu_fv_van_zz.md#豆腐辋子)】`teu6 fv van3 zz` <sup>[如东]</sup> 豆腐店标志。做一只圆圈，下挂三绺稻草，系在竹竿上，高高挂起来，远近住户都能看见。  
 1. 【[豆腐渣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/teu_fv_zha.md#豆腐渣)】`teu6 fv zha1` <sup>[如东]</sup> 制作豆腐时滤去浆汁后剩下的渣滓。  
@@ -1555,6 +1555,7 @@
 1. 【[跳行](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tio_han.md#跳行)】`tio5 han2` <sup>[东台]</sup> ① 读或写时漏行。 ② 改行，转换职业。  
 1. 【[跳加官](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tio_jia_gun.md#跳加官)】`tio5 jia1 gun1` <small>/tʰiɔ5 t͡ɕiɑ1 kʊ̃1/<sup>泰兴</sup></small> ① 旧时一种傩戏。表演者头戴面具，手持吉祥条幅或元宝，在锣鼓声中起舞、祝福。<sup>\[东台\]</sup> ② 旧时戏曲开场或在演出中遇显贵到场时，加演的舞蹈节目，表示庆贺。<sup>\[泰兴\]</sup>  
 1. 【[跳雀<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tio_jiah_r.md#跳雀<sub>儿</sub>)】`tio5 jiah7 r` <sup>[兴化]</sup> ① 形容小孩活泼可爱，像小鸟那样跳来跳去：小孙女又是唱，又是闹，像个～。 ② （喻）热情、好客：我去看孙子，媳妇像个～，又是倒茶又是拿水果，一定要留下来多住几天。  
+1. 【[跳窠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tio_ku.md#跳窠)】`tio5 ku1` <small>/tʰiɔ5 kʰo1/<sup>兴化</sup></small> 狗交配\[兴化：同“起草”。\]  
 1. 【[跳龙门](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tio_lon_men.md#跳龙门)】`tio5 lon2 men2` <sup>[如皋]</sup> 葬俗之一，相木入穴前着“孝子”从墓穴上纵向越过并抛下一把硬币，表示龙鳞片片。  
 1. 【[跳码<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tio_ma_r.md#跳码<sub>儿</sub>)】`tio5 ma3 r` <small>/tʰiɔ5 ma˞3/<sup>如皋</sup>, /tʰiɔ5 ma3 ɚ/<sup>泰县</sup></small> ① 河中立梯，架板至岸边，供洗用的设施。<sup>\[如皋\]</sup> ② 水码头。<sup>\[泰县\]</sup>  
 1. 【[跳马伕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tio_ma_fv.md#跳马伕)】`tio5 ma3 fv` <small>/tʰiɔ5 mɑ3 fʋ/<sup>泰兴</sup></small> 贬语。谓跳动不停歇，令人厌烦。<sup>\[泰兴\]</sup>  

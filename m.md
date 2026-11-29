@@ -494,7 +494,7 @@
 1. 【[膜膜<sub>儿</sub>厚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mah_mah_r_heu.md#膜膜<sub>儿</sub>厚)】`mah8 mah8 r heu6` <sup>[如东]</sup> 形容很薄很薄：这块布～。  
 1. 【[膜膜<sub>儿</sub>𣻏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mah_mah_r_xio.md#膜膜<sub>儿</sub>𣻏)】`mah8 mah8 r xio1` <sup>[如东]</sup> 形容很薄很薄：这张纸～。  
 1. 【[膜𤖭<sub>儿</sub>冻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mah_paen_r_don.md#膜𤖭<sub>儿</sub>冻)】`mah8 paen2 r don5` <sup>[如皋]</sup> 薄冰。  
-1. 【[膜<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mah_r.md#膜<sub>儿</sub>)】`mah8 r` <sup>[兴化]</sup> 熟豆浆表面结的薄膜，用苇杆揭下晾干后供食用。也称“豆腐皮”。  
+1. 【[膜<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mah_r.md#膜<sub>儿</sub>)】`mah8 r` <small>/maʔ8 ɚ/<sup>兴化</sup></small> 熟豆浆表面结的薄膜，用苇杆揭下晾干后供食用。\[兴化：也称“豆腐皮”。同“皮子”。\]  
 1. 【[膜<sub>儿</sub>柴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mah_r_shae.md#膜<sub>儿</sub>柴)】`mah8 r shae2` <sup>[兴化]</sup> 揭豆腐皮用的芦柴，多次使用后叠加而成，似腐竹。  
 1. 【[膜衫子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mah_shaen_zz.md#膜衫子)】`mah8 shaen1 zz` <sup>[兴化]</sup> 汗衫。  
 1. 【[膜纸<sub>儿</sub>𣻏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mah_zhr_r_xio.md#膜纸<sub>儿</sub>𣻏)】`mah8 zhr3 r xio1` <sup>[如皋]</sup> 状厚度很小，像竹膜、仿纸那样薄。  
@@ -998,14 +998,14 @@
 1. 【[闷子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/men_zz.md#闷子)】`men6 zz` <small>/mən6 t͡sɿ/<sup>兴化</sup>, /məŋ1 t͡sɿ/<sup>泰兴</sup></small> ① 性格内向的人<sup>\[兴化\]</sup>：银子性格比较开朗，可男人三宝却是个～，三变淡打不出个闷屁来。（钱国怀：《桃子》）<sup>\[兴化\]</sup> ② 性格内向不愿意与人交流的人<sup>\[泰州\]</sup>：这小伙是个～，同他蹾住块儿，一天都说不到三句话，真没得意思。<sup>\[泰州\]</sup> ③ 一种陶制器皿，有盖，可作锅用。<sup>\[泰兴\]</sup>  
 1. 【[哞<sub>儿</sub>哞<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/meu_r_meu_r.md#哞<sub>儿</sub>哞<sub>儿</sub>)】`meu r meu r` <sup>[如皋]</sup> 牛鸣叫之声。  
 1. 【[咪里马拉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_lii_ma_la.md#咪里马拉)】`mi1 lii ma1 la` <small>/mʝ1 ləɪ mɑ1 lɑ/<sup>泰兴</sup></small> 拖拖拉拉<sup>\[泰兴\]</sup>  
-1. 【[咪马吽](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_ma_hon.md#咪马吽)】`mi1 ma hon1` <sup>[兴化]</sup> 形容人胡涂、马虎或善于应付：这个人一头的～。此语套用佛经的“吗呢吽”。  
+1. 【[咪马吽](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_ma_hon.md#咪马吽)】`mi1 ma hon1` <small>/mi1 ma xoŋ1/<sup>兴化</sup></small> 形容人胡涂、马虎或善于应付\[兴化：此语套用佛经的“吗呢吽”。\]：这个人一头的～。<sup>\[兴化\]</sup>  
 1. 【[咪咪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_mi.md#咪咪)】`mi1 mi` <sup>[如东]</sup> 猫叫唤的声音。  
 1. 【[渳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi.md#渳)】`mi1` <small>/mʝ1/<sup>泰兴</sup></small> ① 用嘴唇轻轻地喝一口。<sup>\[如东\]</sup>：～一口五粮液。<sup>\[如东\]</sup> ② 一次饮少量的酒或者饮料<sup>\[泰州\]</sup>：酒要是喝不惯，就随意～点ㄦ。<sup>\[泰州\]</sup>｜刚刚～啊一口，这个药还不算苦。<sup>\[泰州\]</sup> ③ 小饮。<sup>\[泰兴\]</sup>：他～了一口酒。<sup>\[泰兴\]</sup>｜弄点小酒～～。<sup>\[泰兴\]</sup>  
 1. 【[渳渳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_mi.md#渳渳)】`mi1 mi` <sup>[东台]</sup> 小口慢慢饮酒：他喜欢小～  
 1. 【[眯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi.md#眯)】`mi1` <small>/mi1/<sup>兴化</sup>, /mʝ1/<sup>如皋</sup></small> ① 闭目养神<sup>\[如皋\]</sup>：眼睛～啊下。<sup>\[如皋\]</sup> ② 小睡<sup>\[如皋\]</sup>：吃咖中饭要～刻儿。<sup>\[如皋\]</sup> ③ 眼皮微微合缝，或短时间假寐<sup>\[东台\]</sup>：我在沙发上～下子就好啊。<sup>\[东台\]</sup> ④ 睡着<sup>\[兴化\]</sup>：他在椅子上～着咖。<sup>\[兴化\]</sup> ⑤ 小睡，稍微睡一会儿<sup>\[泰州\]</sup>：大家嫑则声，让他～一刻ㄦ。<sup>\[泰州\]</sup>｜心里有事睡不着，在床上～啊个盹儿就起来啊。<sup>\[泰州\]</sup> ⑥ 药瓶高头的字太小，你把眼睛～起来望吖看，写的是甚的？<sup>\[泰州\]</sup>  
 1. 【[眯咖麻咖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_ga_ma_ga.md#眯咖麻咖)】`mi1 ga ma1 ga` <sup>[泰州]</sup> 行为浑浑噩噩的样子：这吖大的人，成天～的，你怎吖好㖸。  
 1. 【[眯下子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_ha_zz.md#眯下子)】`mi1 ha zz` <small>/mʝ1 xɑ t͡sɿ/<sup>泰兴</sup></small> 小睡<sup>\[泰兴\]</sup>  
-1. 【[眯马](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_ma.md#眯马)】`mi1 ma` <sup>[兴化]</sup> 形容稀里糊涂、马马虎虎。又说“眯眯马马”“眯儿马儿”“眯家马家”。  
+1. 【[眯马](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_ma.md#眯马)】`mi1 ma` <small>/mi1 ma/<sup>兴化</sup></small> 形容稀里糊涂、马马虎虎。\[兴化：又说“眯眯马马”“眯儿马儿”“眯家马家”。\]  
 1. 【[眯马人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_ma_ren.md#眯马人)】`mi1 ma ren2` <sup>[如皋]</sup> 宽厚不争或糊涂的人。  
 1. 【[眯麻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_ma.md#眯麻)】`mi1 ma` <small>/mʝ1 ma/<sup>如皋</sup>, /mʝ1 mɑ/<sup>泰兴</sup></small> ① 宽厚忍让，不计较。<sup>\[如皋\]</sup> ② 马虎胡涂。<sup>\[如皋\]</sup> ③ 头脑浑浑噩噩样子<sup>\[泰州\]</sup>：老王这个人～得很，这件事估计他说不清。<sup>\[泰州\]</sup> ④ 做事马虎的样子<sup>\[泰州\]</sup>：儿子上学的事是大事，你要当个事办，不能～。<sup>\[泰州\]</sup>｜做事不能～。<sup>\[泰州\]</sup> ⑤ 慢腾腾，拖拉<sup>\[泰兴\]</sup>  
 1. 【[眯麻人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_ma_ren.md#眯麻人)】`mi1 ma ren2` <sup>[如皋]</sup> 糊涂人。  
@@ -1027,7 +1027,7 @@
 1. 【[楣气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_qi.md#楣气)】`mi2 qi5` <sup>[如皋]</sup> 倒楣之气：去耍耍，冲冲～。  
 1. 【[楣人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_ren.md#楣人)】`mi2 ren2` <sup>[如皋]</sup> 倒楣的人。  
 1. 【[楣形](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_xien.md#楣形)】`mi2 xien2` <sup>[如皋]</sup> 倒霉的样子。  
-1. 【[渳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi.md#渳)】`mi2` <small>/mi2/<sup>兴化</sup></small> 少量地喝一点<sup>\[兴化\]</sup>：她经不起别人劝，～啊一口甜酒。<sup>\[兴化\]</sup>  
+1. 【[渳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi.md#渳)】`mi2` <small>/mi2/<sup>兴化</sup></small> 少量地喝一点\[兴化：俗作“咪”。\]：她经不起别人劝，～啊一口甜酒。<sup>\[兴化\]</sup>  
 1. 【[煤子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_zz.md#煤子)】`mi2 zz` <sup>[泰州]</sup> 用易于引火的纸搓成的细纸卷，点着以后吹熄，让其自燃，引火之时，吹燃。就是多做点火、燃烧水烟只用。  
 1. 【[猕猴桃](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_heu_to.md#猕猴桃)】`mi2 heu2 to2` <sup>[如东]</sup> 猕猴桃科植物猕猴桃。  
 1. 【[眉花眼笑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_hua_ngaen_xio.md#眉花眼笑)】`mi2 hua1 ngaen3 xio5` <sup>[兴化]</sup> 形容欢乐、嬉笑：老两口看见孙子不禁～。｜那尼姑贪财惹事，见了这两定细丝白银，～道……（《清平山堂话本·戒指儿记》）  
@@ -1068,10 +1068,10 @@
 1. 【[眯细眼<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_xi_ngaen_r.md#眯细眼<sub>儿</sub>)】`mi3 xi5 ngaen3 r` <sup>[如东]</sup> ① 眼皮眯缝。 ② 眼皮眯缝的人。  
 1. 【[米](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi.md#米)】`mi3` <sup>[如东]</sup> ① 稻的种子：大～。 ② 公制长度单位，一米分为一百厘米，合三市尺。旧称公尺。  
 1. 【[米帮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_ban.md#米帮)】`mi3 ban1` <sup>[如皋]</sup> 米字旁。  
-1. 【[米饼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_bien.md#米饼)】`mi3 bien3` <sup>[东台]</sup> 用米䜺做的饼，一种是发酵后用蒸笼蒸熟，还有一种用平底锅烤熟。  
+1. 【[米饼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_bien.md#米饼)】`mi3 bien3` <small>/mi3 piɪ̃3/<sup>兴化</sup></small> ① 用米䜺做的饼，一种是发酵后用蒸笼蒸熟，还有一种用平底锅烤熟。<sup>\[东台\]</sup> ② 米粉糊发酵后烙成的饼，一面焦黄，一面白色，有淡淡的甜酸味\[兴化：同“米饭饼”。\]  
 1. 【[米葱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_con.md#米葱)】`mi3 con1` <small>/mʝ3 t͡sʰɔŋ1/<sup>泰兴</sup></small> 一种形体较小的葱。<sup>\[泰兴\]</sup>  
 1. 【[米打底](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_da_di.md#米打底)】`mi3 da3 di3` <sup>[东台]</sup> 先用少量米煮到八成熟，再汆些䜺儿搅匀烧透：～的玉蜀蜡儿粥，那才叫爽口！  
-1. 【[米饭饼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_faen_bien.md#米饭饼)】`mi3 faen6 bien3` <sup>[兴化]</sup> 米粉糊发酵后烙成的饼，一面焦黄，一面白色，有淡淡的甜酸味：～包油条。也称“米饼”“水酵饼”。汪曾祺小说《鸡鸭名家》中称之“糜饭饼”。  
+1. 【[米饭饼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_faen_bien.md#米饭饼)】`mi3 faen6 bien3` <small>/mi3 fɛ̃6 piɪ̃3/<sup>兴化</sup></small> 米粉糊发酵后烙成的饼，一面焦黄，一面白色，有淡淡的甜酸味\[兴化：也称“米饼”“水酵饼”。汪曾祺小说《鸡鸭名家》中称之“糜饭饼”。\]：～包油条。<sup>\[兴化\]</sup>  
 1. 【[米饭猪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_faen_zhv.md#米饭猪)】`mi3 faen6 zhv1` <sup>[如东]</sup> 形容生猪膘肥肉满。  
 1. 【[米泔水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_gun_shuei.md#米泔水)】`mi3 gun1 shuei3` <sup>[泰州]</sup> 在里面淘过米的水。旧时泰州城郊养猪人家会在河边码头边上设一盛水的大水缸，下河淘米的人，先在水缸水中粗淘以后，再到河里淘清，缸中沉淀的米泔水用于喂猪。  
 1. 【[米行](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_han.md#米行)】`mi3 han2` <small>/mʝ3 xɑŋ2/<sup>泰兴</sup></small> 出售大米的商行。<sup>\[泰兴\]</sup>  
@@ -1091,7 +1091,7 @@
 1. 【[米<sub>儿</sub>豇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_r_gan.md#米<sub>儿</sub>豇)】`mi3 r gan1` <sup>[如皋]</sup> 豇豆的一种，以老熟豆粒供食用。豆科。  
 1. 【[米筛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_shae.md#米筛)】`mi3 shae1` <sup>[如东]</sup> 筛的一种。方孔比较大，米粒能够抖漏下去。  
 1. 【[米渗笿<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_shen_lah_r.md#米渗笿<sub>儿</sub>)】`mi3 shen lah8 r` <sup>[如皋]</sup> 方底圆口浅帮有竹系的小篮。用精制薄竹篾十字交叉翘二编成。稀网眼，可渗米粒。  
-1. 【[米糁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_sun.md#米糁)】`mi3 sun` <small>/mi3 sũ/<sup>兴化</sup>, /mʝ3 sʊ̃/<sup>如皋</sup>, /mʝ3 sʊ̃/<sup>泰兴</sup></small> ① 熟米粒、饭粒。<sup>\[如皋\]</sup> ② 饭、粥中的米粒<sup>\[东台\]</sup>：一个～七斤四两水，劳动成果要珍惜咖！<sup>\[东台\]</sup> ③ 米饭粒儿\[兴化：也称“饭米糁。”\] ④ 熟饭粒。<sup>\[泰兴\]</sup>  
+1. 【[米糁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_sun.md#米糁)】`mi3 sun` <small>/mi3 sũ/<sup>兴化</sup>, /mʝ3 sʊ̃/<sup>如皋</sup>, /mʝ3 sʊ̃/<sup>泰兴</sup></small> ① 熟米粒、饭粒。<sup>\[如皋\]</sup> ② 饭、粥中的米粒<sup>\[东台\]</sup>：一个～七斤四两水，劳动成果要珍惜咖！<sup>\[东台\]</sup> ③ 米饭粒儿\[兴化：也称“饭米糁”。\] ④ 熟饭粒。<sup>\[泰兴\]</sup>  
 1. 【[米糁<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_sun_r.md#米糁<sub>儿</sub>)】`mi3 sun3 r` <sup>[泰州]</sup> 饭粒。  
 1. 【[米汤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_tan.md#米汤)】`mi3 tan1` <sup>[兴化]</sup> （喻）甜言蜜语、用好话取悦于人：灌～。  
 1. 【[米汤盆里洗澡——糊里糊涂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_tan_pen_lii.md#米汤盆里洗澡——糊里糊涂)】`mi3 tan1 pen2 lii xi3 zo3 hv2 lii hv2 tv2` <sup>[东台]</sup>   
@@ -1102,7 +1102,7 @@
 1. 【[米糏饼<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_xih_bien_r.md#米糏饼<sub>儿</sub>)】`mi3 xih7 bien3 r` <sup>[如皋]</sup> 米粉糊发酵烙成的饼。西场所产尤佳。  
 1. 【[米猪<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_zhv_r.md#米猪<sub>儿</sub>)】`mi3 zhv1 r` <small>/mɿ3 t͡su1 ɚ/<sup>泰县</sup></small> ① 膘肥的猪。<sup>\[如东\]</sup> ② 膘肥的猪子。<sup>\[泰县\]</sup> ③ 殷实富户。<sup>\[泰县\]</sup>  
 1. 【[米蛀虫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_zhv_chon.md#米蛀虫)】`mi3 zhv5 chon2` <small>/mʝ3 t͡su5 t͡sʰɔŋ2/<sup>如皋</sup></small> ① 麦蛾的幼虫。<sup>\[如东\]</sup> ② 大谷盗的幼虫。<sup>\[如皋\]</sup>  
-1. 【[米子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_zz.md#米子)】`mi3 zz` <small>/mi3 t͡sɿ/<sup>兴化</sup>, /mʝ3 t͡sɿ/<sup>如皋</sup>, /mʝ3 t͡sɿ/<sup>泰兴</sup></small> ① 钓铒。<sup>\[如东\]</sup>：钓鲫鱼要用河仙做～。<sup>\[如东\]</sup> ② 常指肿块中，小而硬的芯子。<sup>\[如皋\]</sup> ③ 荚或硬壳里的子实<sup>\[兴化\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>：菱～；薏仁～；花生～。<sup>\[兴化\]</sup>｜花生～<sup>\[泰州\]</sup>｜蚕豆～<sup>\[泰州\]</sup>｜黄豆～<sup>\[泰州\]</sup>｜老菱～<sup>\[泰州\]</sup>｜花生～<sup>\[泰兴\]</sup>｜黄豆～<sup>\[泰兴\]</sup>  
+1. 【[米子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_zz.md#米子)】`mi3 zz` <small>/mi3 t͡sɿ/<sup>兴化</sup>, /mʝ3 t͡sɿ/<sup>如皋</sup>, /mʝ3 t͡sɿ/<sup>泰兴</sup></small> ① 钓铒。<sup>\[如东\]</sup>：钓鲫鱼要用河仙做～。<sup>\[如东\]</sup> ② 常指肿块中，小而硬的芯子。<sup>\[如皋\]</sup> ③ 荚或硬壳里的子实<sup>\[兴化\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>：菱～<sup>\[兴化\]</sup>｜苡仁～<sup>\[兴化\]</sup>｜花生～。<sup>\[兴化\]</sup>｜花生～<sup>\[泰州\]</sup>｜蚕豆～<sup>\[泰州\]</sup>｜黄豆～<sup>\[泰州\]</sup>｜老菱～<sup>\[泰州\]</sup>｜花生～<sup>\[泰兴\]</sup>｜黄豆～<sup>\[泰兴\]</sup>  
 1. 【[美儿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_er.md#美儿)】`mi3 er2` <sup>[如皋]</sup> ① 古瓷、古画上的美女：～碗。 ② 贬指以貌取胜而无实才的女人。  
 1. 【[美美香甜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_mi_xian_tin.md#美美香甜)】`mi3 mi3 xian1 tin2` <sup>[泰县]</sup> 又香又甜。  
 1. 【[美人局](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mi_ren_qioh.md#美人局)】`mi3 ren2 qioh8` <sup>[泰州]</sup> 以美女作为诱饵的骗局：他在广东中吖～，身上的钱捱弄吖光吖。  

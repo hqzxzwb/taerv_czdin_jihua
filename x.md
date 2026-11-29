@@ -11,10 +11,11 @@
 1. 【[嬉里入刚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_lii_reh_gan.md#嬉里入刚)】`xi1 lii reh8 gan1` <small>/ɕʝ1 ləɪ ɻəʔ8 kɑŋ1/<sup>泰兴</sup></small> 嬉笑无度，极不认真严肃。<sup>\[泰兴\]</sup>  
 1. 【[嬉皮笑脸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_pi_xio_lin.md#嬉皮笑脸)】`xi1 pi2 xio5 lin3` <small>/ɕʝ1 pʰʝ2 ɕiɔ5 lĩ3/<sup>泰兴</sup></small> 嘻嘻哈哈，极不严肃的样子。<sup>\[泰兴\]</sup>  
 1. 【[曦光曦亮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_guan_xi_lian.md#曦光曦亮)】`xi1 guan1 xi1 lian6` <sup>[如东]</sup> 非常明亮：这把刀磨啊～。  
-1. 【[稀](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi.md#稀)】`xi1` <small>/ɕi1/<sup>兴化</sup>, /ɕʝ1/<sup>如皋</sup></small> ① 糖～，麦芽糖<sup>\[如皋\]</sup>：做炒米糖要用～。<sup>\[如皋\]</sup> ② 形容用钱多<sup>\[如皋\]</sup>：钱不够～、钱～得快。<sup>\[如皋\]</sup> ③ 各个物体之间空隙大。<sup>\[东台\]</sup> ④ 程度副词，相当于“很”，往往含贬义，表说话人的不满情绪<sup>\[兴化\]</sup>：～脏的；～冷的；……执刑的把个板子摆在腿上，来回光啊光的，光的～痒的……（《武松》五）<sup>\[兴化\]</sup> ⑤ 程度副词，很，极其<sup>\[泰州\]</sup>：这个咸菜～咸的，你要多泡个盹ㄦ。<sup>\[泰州\]</sup>｜～醉<sup>\[泰州\]</sup>｜～苦<sup>\[泰州\]</sup>｜～软<sup>\[泰州\]</sup>｜～嫩<sup>\[泰州\]</sup>  
+1. 【[稀](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi.md#稀)】`xi1` <small>/ɕi1/<sup>兴化</sup>, /ɕʝ1/<sup>如皋</sup></small> ① 糖～，麦芽糖<sup>\[如皋\]</sup>：做炒米糖要用～。<sup>\[如皋\]</sup> ② 形容用钱多<sup>\[如皋\]</sup>：钱不够～、钱～得快。<sup>\[如皋\]</sup> ③ 各个物体之间空隙大。<sup>\[东台\]</sup> ④ 程度副词，相当于“很”，往往含贬义，表说话人的不满情绪<sup>\[兴化\]</sup>：～脏的<sup>\[兴化\]</sup>｜～冷的<sup>\[兴化\]</sup>｜……执刑的把个板子摆在腿上，来回光啊光的，光的～痒的……（《武松》五）<sup>\[兴化\]</sup> ⑤ 程度副词，很，极其<sup>\[泰州\]</sup>：这个咸菜～咸的，你要多泡个盹ㄦ。<sup>\[泰州\]</sup>｜～醉<sup>\[泰州\]</sup>｜～苦<sup>\[泰州\]</sup>｜～软<sup>\[泰州\]</sup>｜～嫩<sup>\[泰州\]</sup>  
 1. 【[稀啊稀](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_a_xi.md#稀啊稀)】`xi1 a xi1` <sup>[泰县]</sup> 人群渐渐稀少：今朝会开啊不久，人都～的走掉啊。  
 1. 【[稀臭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_cheu.md#稀臭)】`xi1 cheu5` 很臭<sup>\[泰州\]</sup>：～的球鞋。<sup>\[泰州\]</sup>  
 1. 【[稀𬙙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_fan.md#稀𬙙)】`xi1 fan1` <sup>[如东]</sup> 一种捕鱼网具。圆锥形，口宽约1丈，网身长约2丈。草绳结成，网眼较大故称稀𬙙。作业时，把罗放人海洋里，用竹竿撑开，主要捕捞海蜇。  
+1. 【[稀缝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_fon.md#稀缝)】`xi1 fon6` <small>/ɕi1 foŋ6/<sup>兴化</sup></small> 缝隙<sup>\[兴化\]</sup>：可巧，板壁有几条～，那个乔家运……瞧看得不亦乐乎。（《广陵潮》十三）<sup>\[兴化\]</sup>  
 1. 【[稀罕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_hun.md#稀罕)】`xi1 hun3` <sup>[如东]</sup> 少有：这种东西非常～。  
 1. 【[稀脚丫<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_jiah_nga_r.md#稀脚丫<sub>儿</sub>)】`xi1 jiah7 nga1 r` <sup>[如东]</sup> 表示不干了：他又～啊。  
 1. 【[稀客](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_keh.md#稀客)】`xi1 keh7` <small>/ɕʝ1 kʰəʔ7/<sup>泰兴</sup></small> 不常来的客人。<sup>\[泰兴\]</sup>  
@@ -25,7 +26,7 @@
 1. 【[稀里古怪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_lii_gv_guae.md#稀里古怪)】`xi1 lii gv3 guae5` <sup>[东台]</sup> 稀奇古怪。  
 1. 【[稀里哗啦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_lii_hua_la.md#稀里哗啦)】`xi1 lii hua1 la` <small>/ɕʝ1 ləɪ xuɑ1 lɑ/<sup>泰兴</sup></small> 形容声音很大；破败不堪的样子。<sup>\[泰兴\]</sup>  
 1. 【[稀里糊涂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_lii_hv_tv.md#稀里糊涂)】`xi1 lii hv2 tv2-1` <sup>[东台]</sup> 糊里糊涂。  
-1. 【[稀毛瘌子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_mo_laeh_zz.md#稀毛瘌子)】`xi1 mo2 laeh8 zz` <small>/ɕi1 mɔ2 læʔ8 t͡sɿ/<sup>兴化</sup>, /ɕʝ1 mɔ læʔ8 t͡sɿ/<sup>泰兴</sup>, /sɿ1 mɔ2 næʔ8 t͡se/<sup>泰县</sup></small> ① 瘌子的头发很少，比喻稀少。<sup>\[如东\]</sup>：玉米苗捱地老虎咬断不少，成吖～。<sup>\[如东\]</sup> ② 头发稀少的人。也戏称农作物出苗率低，长势不好。<sup>\[东台\]</sup> ③ 由于脱落了大部分头发，头顶毛发稀少，形似瘌痢头。<sup>\[兴化\]</sup> ④ 稀少，不整齐。<sup>\[泰县\]</sup> ⑤ 头发很少的人。<sup>\[泰兴\]</sup>  
+1. 【[稀毛瘌子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_mo_laeh_zz.md#稀毛瘌子)】`xi1 mo2 laeh8 zz` <small>/ɕi1 mɔ2 læʔ7 t͡sɿ/<sup>兴化</sup>, /ɕʝ1 mɔ læʔ8 t͡sɿ/<sup>泰兴</sup>, /sɿ1 mɔ2 næʔ8 t͡se/<sup>泰县</sup></small> ① 瘌子的头发很少，比喻稀少。<sup>\[如东\]</sup>：玉米苗捱地老虎咬断不少，成吖～。<sup>\[如东\]</sup> ② 头发稀少的人。也戏称农作物出苗率低，长势不好。<sup>\[东台\]</sup> ③ 由于脱落了大部分头发，头顶毛发稀少，形似瘌痢头。<sup>\[兴化\]</sup> ④ 稀少，不整齐。<sup>\[泰县\]</sup> ⑤ 头发很少的人。<sup>\[泰兴\]</sup>  
 1. 【[稀幪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_mon.md#稀幪)】`xi1 mon3` <sup>[如东]</sup> 稀疏稠密：你看看这块田里的棉苗～。  
 1. 【[稀眼<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_ngaen_r.md#稀眼<sub>儿</sub>)】`xi1 ngaen3 r` <sup>[如皋]</sup> 形容用物的孔、网眼大：～笿儿、～网、～管。  
 1. 【[稀眼<sub>儿</sub>𥭚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_ngaen_r_van.md#稀眼<sub>儿</sub>𥭚)】`xi1 ngaen3 r van6` <sup>[如皋]</sup> 眼、孔大的𥭚障。  
@@ -41,36 +42,36 @@
 1. 【[西北风头里](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_boh_fon_teu.md#西北风头里)】`xi1 boh7 fon1 teu2 lii` <sup>[东台]</sup> ［喻］孤苦凄凉的生活环境：你就是哭咖一去，有哪个儿女问你的讯？  
 1. 【[西场](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_chan.md#西场)】`xi1 chan2` 西面邻居  
 1. 【[西风夜歇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_fon_ia_xih.md#西风夜歇)】`xi1 fon1 ia6 xih7` <small>/ɕʝ1 fɔŋ1 iɑ1 ɕiʔ7/<sup>泰兴</sup></small> 秋冬季节，刮西北风或偏西风，晚上一般会明显减小或停止，故云。<sup>\[泰兴\]</sup>  
-1. 【[西风一浪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_fon_ieh_lan.md#西风一浪)】`xi1 fon1 ieh7 lan6` <sup>[兴化]</sup> （喻）所受的冲击：“……便是那枚金表能值得多少……若说拿去嫖姑娘，也不够～……”（《广陵潮》四三）。也作“西湖一浪”。  
+1. 【[西风一浪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_fon_ieh_lan.md#西风一浪)】`xi1 fon1 ieh7 lan6` <small>/ɕi1 foŋ1 iəʔ7 laŋ6/<sup>兴化</sup></small> （喻）所受的冲击\[兴化：也说“西湖一浪”。\]：“……便是那枚金表能值得多少……若说拿去嫖姑娘，也不够～……”（《广陵潮》四三）<sup>\[兴化\]</sup>  
+1. 【[西瓜岔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_gua_cha.md#西瓜岔)】`xi1 gua cha5` <small>/ɕi1 kua t͡sʰa5/<sup>兴化</sup></small> ① 西瓜藤上的岔头。<sup>\[兴化\]</sup> ② （借）岔子<sup>\[兴化\]</sup>：我俫谈正事，你覅打～。<sup>\[兴化\]</sup>｜事情本来蛮顺的，哪晓得一个～，完吖。<sup>\[兴化\]</sup>  
 1. 【[西瓜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_gua.md#西瓜)】`xi1 gua1` <sup>[如东]</sup> 葫芦科植物西瓜，一年生蔓性草本。茎细长，匍匐，略具三棱，卷须2分叉。叶互生，叶片三角状卵形深裂。花单性，同株，黄色。瓠果近圆形或长椭园形表面绿色浅绿色，多具深浅相间的条纹。种子多数。田间种植。  
-1. 【[西瓜岔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_gua_cha.md#西瓜岔)】`xi1 gua1 cha5` <sup>[兴化]</sup> ① 西瓜藤上的岔头。 ② （借）岔子：我俫谈正事，你覅打～。事情本来蛮顺的，哪晓得一个～，完吖。  
 1. 【[西瓜皮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_gua_pi.md#西瓜皮)】`xi1 gua1 pi2` <sup>[如东]</sup> 葫芦科植物西瓜的果皮。  
 1. 【[西瓜皮𢵧屁股——一塌糊涂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_gua_pi_gaen.md#西瓜皮𢵧屁股——一塌糊涂)】`xi1 gua1 pi2 gaen5 pi5 gu ieh7 taeh7 hv2 tv2` <sup>[东台]</sup>   
 1. 【[西瓜皮做鞋掌——不是料子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_gua_pi_zu.md#西瓜皮做鞋掌——不是料子)】`xi1 gua1 pi2 zu5 hae2 zhan3 beh7 shr6 lio6 zz` <sup>[东台]</sup>   
 1. 【[西瓜霜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_gua_shuan.md#西瓜霜)】`xi1 gua1 shuan1` <sup>[如东]</sup> 西瓜皮和皮硝混合制成的白色结晶。  
-1. 【[西湖一浪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_hv_ieh_lan.md#西湖一浪)】`xi1 hv2 ieh7 lan6` <sup>[兴化]</sup> 见“西风一浪”。  
+1. 【[西湖一浪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_hv_ieh_lan.md#西湖一浪)】`xi1 hv2 ieh7 lan6` <small>/ɕi1 xu2 iəʔ7 laŋ6/<sup>兴化</sup></small> （喻）所受的冲击\[兴化：同“西风一浪”。\]  
 1. 【[西医](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_i.md#西医)】`xi1 i1` <sup>[如东]</sup> ① 依照生物学说为基本理论的医学流派，称西医。 ② 从欧美各国传入中国的医学，称西医。 ③ 运用欧美各国医学理论和技术治病的医生，称西医。  
 1. 【[西洋景](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_ian_jien.md#西洋景)】`xi1 ian2 jien3` ① 风景画装在箱子里，用放大镜观看，富有立体感，漂亮。此种方法是从西方传入中国的，故称西洋景。<sup>\[如东\]</sup> ② 热闹而对人们没有好处的地方<sup>\[东台\]</sup>：有甚的～好看的？<sup>\[东台\]</sup>  
 1. 【[西洋镜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_ian_jien.md#西洋镜)】`xi1 ian2 jien5` <sup>[东台]</sup> ［喻］谎言或骗人的花招：戳穿他的～。  
 1. 【[西境](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_jien.md#西境)】`xi1 jien` 泛指西边的地方  
-1. 【[西流𠵹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_lieu_gan.md#西流𠵹)】`xi1 lieu2 gan1` <sup>[兴化]</sup> 形容人轻浮油滑：他一头的～，成天没得个正形。兴化词典写“犀牛𠵹”。  
+1. 【[西流𠵹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_lieu_gan.md#西流𠵹)】`xi1 lieu2 gan1` <small>/ɕi1 liɤ2 kaŋ1/<sup>兴化</sup></small> 形容人轻浮油滑\[兴化：《兴化方言词典》作“犀牛𫩚”。\]：他一头的～，成天没得个正形。<sup>\[兴化\]</sup>  
 1. 【[西路话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_lv_hua.md#西路话)】`xi1 lv6 hua6` <sup>[如东]</sup> 指称本县境内西部的口音。如东的西路话指岔河、双甸、栟茶一带的话。和如皋话接近。  
 1. 【[西路人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_lv_ren.md#西路人)】`xi1 lv6 ren2` <sup>[如东]</sup> 本县境内西部地区的人。  
 1. 【[西溪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_qi.md#西溪)】`xi1 qi1` <sup>[东台]</sup> 位于东台城西、泰东河北岸的古镇。  
-1. 【[西山](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_shaen.md#西山)】`xi1 shaen1` <sup>[兴化]</sup> 朝南房屋的右侧：屋～；～头。  
-1. 【[西山太阳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_shaen_tae_ian.md#西山太阳)】`xi1 shaen1 tae5 ian` <small>/ɕi1 sɛ̃1 tʰɛ5 iaŋ/<sup>兴化</sup>, /ɕʝ1 ɕiɛ̃1 tʰɛ5 iɑŋ/<sup>泰兴</sup></small> ① 午后从西边照射过来的阳光<sup>\[兴化\]</sup>：朝西的房子夏天～一照热煞人。<sup>\[兴化\]</sup> ② 下午三点左右太阳偏西后由西向东斜射过来的阳光，以其照于西侧山墙，故名<sup>\[泰州\]</sup>：这房子旁的都好，就是夏天～吃不消。<sup>\[泰州\]</sup> ③ 中午以后偏西的太阳，为一天中温度最高的时候。<sup>\[泰兴\]</sup>  
+1. 【[西山](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_shaen.md#西山)】`xi1 shaen1` <small>/ɕi1 sɛ̃1/<sup>兴化</sup></small> 朝南房屋的右侧<sup>\[兴化\]</sup>：屋～<sup>\[兴化\]</sup>｜～头。<sup>\[兴化\]</sup>  
+1. 【[西山太阳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_shaen_tae_ian.md#西山太阳)】`xi1 shaen1 tae5 ian` <small>/ɕi1 sɛ̃1 tʰɛ5 iaŋ3/<sup>兴化</sup>, /ɕʝ1 ɕiɛ̃1 tʰɛ5 iɑŋ/<sup>泰兴</sup></small> ① 午后从西边照射过来的阳光<sup>\[兴化\]</sup>：朝西的房子夏天～一照热煞人。<sup>\[兴化\]</sup> ② 下午三点左右太阳偏西后由西向东斜射过来的阳光，以其照于西侧山墙，故名<sup>\[泰州\]</sup>：这房子旁的都好，就是夏天～吃不消。<sup>\[泰州\]</sup> ③ 中午以后偏西的太阳，为一天中温度最高的时候。<sup>\[泰兴\]</sup>  
 1. 【[西山头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_shaen_teu.md#西山头)】`xi1 shaen1 teu2` <small>/ɕʝ1 ɕiɛ̃1 tʰəɪ2/<sup>泰兴</sup></small> 房屋的西山墻外。<sup>\[泰兴\]</sup>  
 1. 【[西乡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xian.md#西乡)】`xi1 xian1` <small>/ɕʝ1 ɕiɑŋ1/<sup>泰兴</sup></small> 乡人习称县域西部及沿江地区。<sup>\[泰兴\]</sup>：～人<sup>\[泰兴\]</sup>  
 1. 【[西装头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_zhuan_teu.md#西装头)】`xi1 zhuan1 teu2` <sup>[如东]</sup> 一种发型，头发向两边分开。也称分头。  
 1. 【[豨莶草](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xin_co.md#豨莶草)】`xi1 xin1 co3` <sup>[如东]</sup> 菊科植物腺梗豨莶，一年生草本。高约100厘米。茎直立，常带紫色，枝上部密被短柔毛。叶对生，阔卵状三角形，边缘具粗锯齿。头状花序顶生或腋生。花黄色。瘦果倒卵形，微弯，黑色。生长在路边  
 1. 【[豨莶果](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xin_gu.md#豨莶果)】`xi1 xin1 gu3` <sup>[如东]</sup> 菊科植物腺梗豨莶果实。  
 1. 【[𬮮/𨵤/𨵎/𠩺](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi.md#𬮮/𨵤/𨵎/𠩺)】`xi1` <small>/ɕʝ1/<sup>如皋</sup>, /ɕʝ1/<sup>泰兴</sup>, /sɿ1/<sup>泰县</sup></small> 露出缝隙；微开。（𬮮）（𠩺，《说文·文部》，许其切）<sup>\[如皋\]</sup><sup>\[东台\]</sup><sup>\[泰县\]</sup><sup>\[泰兴\]</sup>：门～下来啊朆关紧。桌面子因木料收缩～啊缝。<sup>\[如皋\]</sup>｜门～啊一条缝。<sup>\[东台\]</sup>｜～啊一条缝。<sup>\[泰县\]</sup>｜～缝<sup>\[泰兴\]</sup>  
-1. 【[𬮮缝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_fon.md#𬮮缝)】`xi1 fon6` <small>/ɕi1 foŋ6/<sup>兴化</sup>, /ɕʝ1 fɔŋ1/<sup>泰兴</sup></small> 开裂有缝，或接合处分开有缝<sup>\[如东\]</sup><sup>\[泰州\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>\[兴化：或指缝隙\]：桌面～。<sup>\[如东\]</sup>｜这扇后门经过风吹日晒老早就𬮮啊缝。<sup>\[兴化\]</sup>｜这个缸𬮮啊缝。<sup>\[泰州\]</sup>｜这张桌子才用吖两年就～唻。<sup>\[泰州\]</sup>｜墙上～都这吖大唻，要快点儿修。<sup>\[泰州\]</sup>  
+1. 【[𬮮缝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_fon.md#𬮮缝)】`xi1 fon6` <small>/ɕi1 foŋ6/<sup>兴化</sup>, /ɕʝ1 fɔŋ1/<sup>泰兴</sup></small> 开裂有缝，或接合处分开有缝<sup>\[如东\]</sup><sup>\[泰州\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>\[兴化：《兴化方言词典》作“稀缝”。\]：桌面～。<sup>\[如东\]</sup>｜这扇后门经过风吹日晒老早就𬮮啊缝。<sup>\[兴化\]</sup>｜这个缸𬮮啊缝。<sup>\[泰州\]</sup>｜这张桌子才用吖两年就～唻。<sup>\[泰州\]</sup>｜墙上～都这吖大唻，要快点儿修。<sup>\[泰州\]</sup>  
 1. 【[騱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi.md#騱)】`xi2` <sup>[如东]</sup> 液体沿着支柱向上移动：煤油沿吖灯芯向上～动。  
 1. 【[騱动](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_ton.md#騱动)】`xi2 ton` <sup>[如皋]</sup> 纷纷乱动：还不曾散会，人就～起来啊。  
 1. 【[騱动](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_ton.md#騱动)】`xi2 ton6` <sup>[如东]</sup> 小步快走：这个伢儿走得～。  
-1. 【[□蛋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_taen.md#□蛋)】`xi3 taen6` <small>/ɕi3 tʰɛ̃6/<sup>兴化</sup>, /sɿ3 tʰɛ̃1/<sup>泰县</sup></small> 孵化未成而死亡的蛋<sup>\[泰县\]</sup><sup>\[兴化\]</sup>\[东台：又叫“冤蛋”。\]\[泰州：孵化成形但未成雏就死亡的鸡蛋、鸭蛋等禽类的蛋。\]  
-1. 【[史](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi.md#史)】`xi3` <small>/ɕi3/<sup>兴化</sup>, /ɕʝ3/<sup>如皋</sup></small> 史姓避讳改读，避“死”“屎”同音。<sup>\[兴化\]</sup><sup>\[如皋\]</sup>  
+1. 【[□蛋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_taen.md#□蛋)】`xi3 taen6` <small>/ɕi3 tʰɛ̃6/<sup>兴化</sup>, /sɿ3 tʰɛ̃1/<sup>泰县</sup></small> 孵化未成而死亡的蛋<sup>\[泰县\]</sup>\[兴化：《兴化方言词典》作“喜蛋”。\]\[东台：又叫“冤蛋”。\]\[泰州：孵化成形但未成雏就死亡的鸡蛋、鸭蛋等禽类的蛋。\]  
+1. 【[史](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi.md#史)】`xi3` <small>/ɕi3/<sup>兴化</sup>, /ɕʝ3/<sup>如皋</sup></small> 史姓避讳改读，避“死”“屎”同音。<sup>\[如皋\]</sup>\[兴化：清晨或春节期间使用，有的平时也如此读。“历史”的“史”仍读sɿ˨˩˧。\]  
 1. 【[喜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi.md#喜)】`xi3` <small>/ɕʝ3/<sup>如皋</sup></small> ① 怀孕<sup>\[如皋\]</sup>：有啊～、害～（妊娠反应）。<sup>\[如皋\]</sup> ② 除一般释义外，还有可庆贺、妇女怀孕等义。<sup>\[东台\]</sup>  
 1. 【[喜布](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_bv.md#喜布)】`xi3 bv5` <sup>[如东]</sup> 放在死者屁股下面、防止污物排出的一块布，叫做喜布。关殓时，由长子或长女抽出来。  
 1. 【[喜材](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_cae.md#喜材)】`xi3 cae2` <small>/ɕʝ3 t͡sʰɛ2/<sup>如皋</sup></small> ① 人健在时预制的棺材，有冲喜之义。<sup>\[如皋\]</sup> ② 棺材。<sup>\[如皋\]</sup>  
@@ -99,7 +100,7 @@
 1. 【[喜神](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_shen.md#喜神)】`xi3 shen2` 祖先遗像<sup>\[泰州\]</sup>：家里老祖宗的～都在破四旧的时候烧掉啊。<sup>\[泰州\]</sup>  
 1. 【[喜事](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_shr.md#喜事)】`xi3 shr6` <sup>[如东]</sup> 因为结婚、寿诞等举办的庆祝活动，称喜事。  
 1. 【[喜树](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_shv.md#喜树)】`xi3 shv6` <sup>[如东]</sup> 珙桐科植物喜树，落叶乔木。高约30米。树皮浅灰色。叶互生，纸质椭圆状披针形。头状花序。花绿白色，无梗。瘦果窄矩圆形，褐色。路边或庭园种植。木材轻软，易翘裂，可供造纸、板料、火柴杆等用。根及果实含喜树碱。  
-1. 【[喜蛋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_taen.md#喜蛋)】`xi3 taen6` <small>/ɕi3 tʰɛ̃6/<sup>兴化</sup>, /ɕʝ3 tʰɛ̃1/<sup>泰兴</sup></small> ① 妇女生小孩后，把鸡蛋煮熟，染成红色，赠送给亲友，表示喜庆，这种蛋叫做喜蛋。<sup>\[如东\]</sup> ② 煮熟并染红的鸡蛋。民俗，生孩子的人家用来向外婆家报喜，并分送亲友。<sup>\[兴化\]</sup> ③ 女子生孩子后馈送亲友的鸡蛋，外壳染成红色，以示喜庆。<sup>\[泰兴\]</sup>  
+1. 【[喜蛋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_taen.md#喜蛋)】`xi3 taen6` <small>/ɕi3 tʰɛ̃6/<sup>兴化</sup>, /ɕʝ3 tʰɛ̃1/<sup>泰兴</sup></small> ① 妇女生小孩后，把鸡蛋煮熟，染成红色，赠送给亲友，表示喜庆，这种蛋叫做喜蛋。<sup>\[如东\]</sup> ② 煮熟并染红的鸡蛋。民俗：生孩子的人家用来向外婆家报喜，并分送亲友。<sup>\[兴化\]</sup> ③ 女子生孩子后馈送亲友的鸡蛋，外壳染成红色，以示喜庆。<sup>\[泰兴\]</sup>  
 1. 【[喜糖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_tan.md#喜糖)】`xi3 tan2` <small>/ɕʝ3 tʰɑŋ2/<sup>泰兴</sup></small> 结婚时招待宾客或分送亲友的糖果。<sup>\[泰兴\]</sup>  
 1. 【[喜喜<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xi_r.md#喜喜<sub>儿</sub>)】`xi3 xi3 r` <sup>[泰县]</sup> 贴在门楣上的红色刻纸。见“喜签”“喜钱”。  
 1. 【[喜笺](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xin.md#喜笺)】`xi3 xin5` <sup>[如皋]</sup> 逢喜庆事在门楣、堂屋圣柜前过梁上贴挂的镞（coh8）成图案的条形、矩形红纸笺。（丧事则按年用白、绿、黄纸，第四年恢复红纸。）  
@@ -138,7 +139,7 @@
 1. 【[洗澡手巾](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_zo_sheu_jien.md#洗澡手巾)】`xi3 zo3 sheu3 jien1` <sup>[如皋]</sup> 浴巾。  
 1. 【[洗澡堂子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_zo_tan_zz.md#洗澡堂子)】`xi3 zo3 tan2 zz` <small>/ɕʝ3 t͡sɔ3 tʰã2 t͡sɿ/<sup>如皋</sup>, /ɕʝ3 t͡sɔ3 tʰɑŋ2 t͡sɿ/<sup>泰兴</sup></small> 公共浴室。<sup>\[如皋\]</sup><sup>\[泰兴\]</sup>  
 1. 【[蟢蟢](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xi.md#蟢蟢)】`xi3 xi` <small>/ɕʝ3 ɕʝ/<sup>泰兴</sup></small> 一种蜘蛛\[泰兴：一种长脚的小蜘蛛。又称蟢蟢、喜虫。乡人遇其挂在门上、堂中，视为有喜事、亲朋临门。又作“喜喜”。\]\[东台：又叫蟢蟢蛛儿。因“蟢”与“喜”谐音，旧时常当作喜庆的征兆。\]  
-1. 【[蟢蟢蛛<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xi_zhv_r.md#蟢蟢蛛<sub>儿</sub>)】`xi3 xi zhv1 r` <small>/ɕi3 ɕi t͡su1 ɚ/<sup>兴化</sup></small> 蜘蛛<sup>\[东台\]</sup><sup>\[兴化\]</sup>  
+1. 【[蟢蟢蛛<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xi_zhv_r.md#蟢蟢蛛<sub>儿</sub>)】`xi3 xi zhv1 r` <small>/ɕi3 ɕi t͡su1 ɚ/<sup>兴化</sup></small> 蜘蛛。<sup>\[东台\]</sup><sup>\[兴化\]</sup>  
 1. 【[蟢蟢<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xi_r.md#蟢蟢<sub>儿</sub>)】`xi3 xi3 r` <small>/ɕʝ3 ɕʝ˞3/<sup>如皋</sup></small> 蜘蛛<sup>\[如皋\]</sup><sup>\[如东\]</sup>  
 1. 【[蟢蟢<sub>儿</sub>打架——活缠丝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xi_r_da.md#蟢蟢<sub>儿</sub>打架——活缠丝)】`xi3 xi3 r da3 jia5——huh8 chin6 sz1` <sup>[如皋]</sup> 事情前头万绪，纷乱繁杂，越理越乱。  
 1. 【[蟢蟢<sub>儿</sub>网](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xi_r_van.md#蟢蟢<sub>儿</sub>网)】`xi3 xi3 r van3` <small>/ɕʝ3 ɕʝ˞3 ʋã3/<sup>如皋</sup></small> 蜘蛛网。<sup>\[如皋\]</sup><sup>\[如东\]</sup>  
@@ -158,7 +159,6 @@
 1. 【[潟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi.md#潟)】`xi5` <sup>[东台]</sup> ［引］毛细现象的通俗说法。如纸张或毛巾吸水，地下水沿土壤细隙上升，都叫～水。  
 1. 【[潟卤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_lv.md#潟卤)】`xi5 lv3` <sup>[东台]</sup> 咸水浸渍的土地。  
 1. 【[系（繫）](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi.md#系（繫）)】`xi5` <sup>[如皋]</sup> ① 沿着绳子上下移动：他拉着绳子～下去啊，过刻儿又～上来呀。 ② 毛细作用：润滑油～进去呀。  
-1. 【[系子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_zz.md#系子)】`xi5 zz` <sup>[兴化]</sup> 拴在器物上的绳子：箬～；秤～。  
 1. 【[细](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi.md#细)】`xi5` ① 小，不大 ② 横剖面小。<sup>\[如东\]</sup>：这根木头～。<sup>\[如东\]</sup>  
 1. 【[细瘪子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_bih_zz.md#细瘪子)】`xi5 bih7 zz` <sup>[如东]</sup> 最小的男孩。  
 1. 【[细宝宝不识葵花稭——麻木](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_bo_bo_beh.md#细宝宝不识葵花稭——麻木)】`xi5 bo3 bo3 beh7 sheh7 kuei2 hua1 gae1 ma2 moh` <sup>[东台]</sup>   
@@ -170,10 +170,11 @@
 1. 【[细草席](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_co_qieh.md#细草席)】`xi5 co3 qieh8` <sup>[泰县]</sup> 补席。  
 1. 【[细草席子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_co_qieh_zz.md#细草席子)】`xi5 co3 qieh8 zz` <sup>[如皋]</sup> 乡村话，别于凉席。  
 1. 【[细底](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_di.md#细底)】`xi5 di3` <small>/ɕʝ5 tʝ3/<sup>如皋</sup>, /ɕʝ5 t͡ɕʝ3/<sup>泰兴</sup></small> ① 即“底情”。<sup>\[如皋\]</sup> ② 底细。<sup>\[如东\]</sup>：他晓得～。<sup>\[如东\]</sup> ③ 底细。根源；内情。<sup>\[泰兴\]</sup>  
-1. 【[细的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_dii.md#细的)】`xi5 dii` <sup>[兴化]</sup> 小孩。  
+1. 【[细的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_dii.md#细的)】`xi5 dii` <small>/ɕi5 təi/<sup>兴化</sup></small> 小孩。\[兴化：同“细小的”（小孩义）。\]  
 1. 【[细点滴<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_din_dieh_r.md#细点滴<sub>儿</sub>)】`xi5 din3 dieh8 r` <sup>[东台]</sup> 形容很小、很少。（点滴二字也作尐尐）：衣服上有个～斑/这～饭不够他吃。  
 1. 【[细东西](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_don_xi.md#细东西)】`xi5 don1 xi1` <sup>[如皋]</sup> 见“细杲子”。  
 1. 【[细儿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_er.md#细儿)】`xi5 er` <sup>[如东]</sup> 最小的一个儿子。  
+1. 【[细儿儿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_er_er.md#细儿儿)】`xi5 er2 er` <small>/ɕi5 ɚ2 ɚ/<sup>兴化</sup></small> 小孩。\[兴化：同“细小的”（小孩义）。\]  
 1. 【[细耳头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_er_teu.md#细耳头)】`xi5 er3 teu` <sup>[如东]</sup> 替别人探听消息的人：他是经理的～。  
 1. 【[细泛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_faen.md#细泛)】`xi5 faen` <sup>[如东]</sup> 细密：这块布料非常～。  
 1. 【[细泛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_faen.md#细泛)】`xi5 faen5` <sup>[如皋]</sup> ① 柔嫩细腻：细伢儿的皮子～。 ② 粒度小而匀：爽身粉～。 ③ 精致：布料～、针工～。  
@@ -189,7 +190,7 @@
 1. 【[细𪎉<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_haen_r.md#细𪎉<sub>儿</sub>)】`xi5 haen6 r` <sup>[如皋]</sup> 𪎉子中较细的一种。  
 1. 【[细𪎉筛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_haen_shae.md#细𪎉筛)】`xi5 haen6 shae1` <sup>[如皋]</sup> 专筛细𪎉子的筛子。  
 1. 【[细侯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_heu.md#细侯)】`xi5 heu` <sup>[如东]</sup> 小男孩。  
-1. 【[细货](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_hu.md#细货)】`xi5 hu5` <small>/ɕi5 xo5/<sup>兴化</sup>, /ɕʝ5 xʊ5/<sup>如皋</sup>, /ɕʝ5 xɤɯ5/<sup>泰兴</sup></small> ① 詈语、呢语，指小女孩。<sup>\[如皋\]</sup> ② 小孩（贬义）。<sup>\[如东\]</sup> ③ 对女孩轻薄的称谓<sup>\[兴化\]</sup>：“啊咦喂，还有～哩，这位大姑娘若实不丑……”（《武松》八）<sup>\[兴化\]</sup> ④ 多用于骂小女孩。<sup>\[泰兴\]</sup>  
+1. 【[细货](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_hu.md#细货)】`xi5 hu5` <small>/ɕi5 xo5/<sup>兴化</sup>, /ɕʝ5 xʊ5/<sup>如皋</sup>, /ɕʝ5 xɤɯ5/<sup>泰兴</sup></small> ① 詈语、呢语，指小女孩。<sup>\[如皋\]</sup> ② 小孩（贬义）。<sup>\[如东\]</sup> ③ 对女孩轻薄的称谓<sup>\[兴化\]</sup>：“啊咦喂，还有～哩，这位大姑娘着实不丑……”（《武松》八）<sup>\[兴化\]</sup> ④ 多用于骂小女孩。<sup>\[泰兴\]</sup>  
 1. 【[细货<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_hu_r.md#细货<sub>儿</sub>)】`xi5 hu5 r` <sup>[泰县]</sup> （禁忌语）小女孩。  
 1. 【[细花子盐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_hua_zz_in.md#细花子盐)】`xi5 hua1 zz in2` <small>/ɕʝ5 xua1 t͡sɿ ĩ2/<sup>如皋</sup>, /ɕʝ5 xuɑ1 t͡sɿ ĩ2/<sup>泰兴</sup></small> 精盐，细盐<sup>\[如皋\]</sup>\[泰兴：相对于“粗花子盐”。\]  
 1. 【[细话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_hua.md#细话)】`xi5 hua6` <small>/ɕʝ5 xuɑ1/<sup>泰兴</sup></small> 详细的话，慢慢地说的知心话。<sup>\[泰兴\]</sup>  
@@ -247,36 +248,37 @@
 1. 【[细软](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_run.md#细软)】`xi5 run3` <small>/ɕi5 lũ3/<sup>兴化</sup></small> ① 精贵的衣料，如丝绸等。<sup>\[如东\]</sup>：把～的东西都带啊跑啊。<sup>\[如东\]</sup> ② 形容纤细柔软，特指男子性格谦和、温顺，使人感到亲切。<sup>\[兴化\]</sup> ③ 指首饰和贵重衣物等便于携带的东西<sup>\[兴化\]</sup>：收拾～。<sup>\[兴化\]</sup>  
 1. 【[细软平和](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_run_pien_hu.md#细软平和)】`xi5 run3 pien2 hu2` <sup>[如皋]</sup> 语速轻柔缓慢，态度和蔼可亲。  
 1. 【[细啬](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_seh.md#细啬)】`xi5 seh7` <sup>[东台]</sup> 小气，吝啬，算小账。  
-1. 【[细食](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_sheh.md#细食)】`xi5 sheh8` <small>/ɕi5 səʔ8/<sup>兴化</sup>, /ɕʝ5 səʔ8/<sup>如皋</sup></small> ① 精饲料。<sup>\[如皋\]</sup> ② 精细的食品，如糕点、补品等<sup>\[兴化\]</sup>：我这次生病住院，是粗人吃～。<sup>\[兴化\]</sup>  
+1. 【[细食](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_sheh.md#细食)】`xi5 sheh8` <small>/ɕi5 səʔ8/<sup>兴化</sup>, /ɕʝ5 səʔ8/<sup>如皋</sup></small> ① 精饲料。<sup>\[如皋\]</sup> ② 精细的食品，如糕点、补品等\[兴化：《兴化方言词典》注“食”为səʔ˦。\]：我这次生病住院，是粗人吃～。<sup>\[兴化\]</sup>  
 1. 【[细寿宝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_sheu_bo.md#细寿宝)】`xi5 sheu6 bo` 小孩子，最小的儿子或者女儿。  
 1. 【[细梢<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_sho_r.md#细梢<sub>儿</sub>)】`xi5 sho1 r` <sup>[如皋]</sup> ① 络丝时分出的细于肥梢儿的一类。 ② 细长端：藕的～、竹的～。  
 1. 【[细水长流](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_shuei_chan_lieu.md#细水长流)】`xi5 shuei3 chan2 lieu2` <sup>[泰州]</sup> 流量虽然很小但能长久流淌的水，喻指精细安排财物使用，保持经常不缺状态：这个伢儿过去在家里不晓得节省，现在上吖大学以后，懂得咖要细水长流唻，把两个零用钱把他，他要用好长时间唻。  
 1. 【[细𪨊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_son.md#细𪨊)】`xi5 son2` <small>/ɕʝ5 sɔŋ2/<sup>泰兴</sup></small> 骂小孩的话<sup>\[泰兴\]</sup>  
 1. 【[细𪨊<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_son_r.md#细𪨊<sub>儿</sub>)】`xi5 son2 r` <sup>[东台]</sup> ① 指小孩子、小人物：（詈语）骂某个比自己年轻者｜那个～太不像话！ ② （昵称）你家～好玩！  
-1. 【[细头摸角](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_teu_mah_gah.md#细头摸角)】`xi5 teu2 mah8 gah7` <sup>[兴化]</sup> 形容认真过细地：请你把电视机～的查啊子，看毛病在哪块。  
+1. 【[细头摸角](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_teu_mah_gah.md#细头摸角)】`xi5 teu mah8 gah7` <small>/ɕi5 tʰɤ maʔ8 kaʔ7/<sup>兴化</sup></small> 形容认真过细地<sup>\[兴化\]</sup>：请你把电视机～的查啊子，看毛病在哪块。<sup>\[兴化\]</sup>  
 1. 【[细头子犯上](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_teu_zz_faen.md#细头子犯上)】`xi5 teu2 zz faen6 shan1` <sup>[如皋]</sup> 贬指冒犯尊长的行为。  
 1. 【[细豆<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_teu_r.md#细豆<sub>儿</sub>)】`xi5 teu6 r` <sup>[泰州]</sup> ① 蔑称瘦小的人：他这个～还想同老王打架。 ② 蔑称地位或者职位低下的人：他在单位上～一个，说话不算数的。  
 1. 【[细挑席子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_tio_qieh_zz.md#细挑席子)】`xi5 tio qieh8 zz` <small>/ɕʝ5 tʰiɔ t͡ɕʰiʔ8 t͡sɿ/<sup>泰兴</sup></small> 一种用蒲丝编成的暧席，冬天使用，区别于夏日用的“凉席”。<sup>\[泰兴\]</sup>  
 1. 【[细条席](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_tio_qieh.md#细条席)】`xi5 tio2 qieh8` <sup>[如东]</sup> 铺在床上睡觉的席子，以席草编成，光滑凉爽。  
 1. 【[细网<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_van_r.md#细网<sub>儿</sub>)】`xi5 van3 r` <sup>[如东]</sup> 捞网的一种。网眼较细。作业时，渔人把细网儿扛在肩上，踩着潮头，追逐鱼群。一旦发现鱼群，迅速把网放下，飞快地在潮水中拼命向前推动，把鱼捞进网兜。  
-1. 【[细物](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_veh.md#细物)】`xi5 veh8` <sup>[兴化]</sup> 精致的东西，特指比较高档的食品：“哎哟喂，粗人吃～呢……”（扬二《混城》）  
+1. 【[细物](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_veh.md#细物)】`xi5 veh8` <small>/ɕi5 uəʔ8/<sup>兴化</sup></small> 精致的东西，特指比较高档的食品<sup>\[兴化\]</sup>：“哎哟喂，粗人吃～呢……”（扬二：《混城》）<sup>\[兴化\]</sup>  
 1. 【[细微](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_vei.md#细微)】`xi5 vei` <sup>[如皋]</sup> 细心、细致、耐心、周到。  
 1. 【[细微下子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_vei_ha_zz.md#细微下子)】`xi5 vei ha6 zz` <sup>[如皋]</sup> 仔细一下。  
 1. 【[细细的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xi_dii.md#细细的)】`xi5 xi5 dii` <sup>[泰州]</sup> 慢慢地，一点一点地：就这些菜，你～吃，吃掉就没得咖唻。  
 1. 【[细相](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xian.md#细相)】`xi5 xian5` <sup>[如皋]</sup> ① 仔细地看。 ② 仔细看到的样子。  
 1. 【[细心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xien.md#细心)】`xi5 xien1` <sup>[如东]</sup> ① 仔细：绣这种花要～。 ② 小心：跟他这种人谈话要～。 ③ 耐心：除草要～。  
-1. 【[细小的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xio_dii.md#细小的)】`xi5 xio3 dii` <sup>[兴化]</sup> ① 小孩。也说“细的”“细儿儿”。 ② 子女：他又当爹又做娘……两个～领得滑滴滴的。（《中国民间文学集成·兴化市卷本·“勤俭”二字不可分家》）  
+1. 【[细小的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xio_dii.md#细小的)】`xi5 xio3 dii` <small>/ɕi5 ɕiɔ3 təi/<sup>兴化</sup></small> ① 小孩。\[兴化：也说“细的”“细儿儿”。\] ② 子女<sup>\[兴化\]</sup>：他又当爹又做娘……两个～领得滑滴滴的。（《中国民间文学集成·兴化市卷本·“勤俭”二字不可分家》）<sup>\[兴化\]</sup>  
 1. 【[细小侯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xio_heu.md#细小侯)】`xi5 xio3 heu` <sup>[如东]</sup> ① 小男孩。 ② 家中最小的一个儿子。  
-1. 【[细小伙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xio_hu.md#细小伙)】`xi5 xio3 hu` <sup>[兴化]</sup> 年幼的男孩：夫妻俩带着个六七岁的～……沿途乞讨到了南通（兴文《张文板》）。这是哪家的～，玩到这晚不归家？  
+1. 【[细小伙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xio_hu.md#细小伙)】`xi5 xio3 hu` <small>/ɕi5 ɕiɔ3 xo/<sup>兴化</sup></small> 年幼的男孩<sup>\[兴化\]</sup>：夫妻俩带着个六七岁的～……沿途乞讨到了南通。（兴文：《张文板》）<sup>\[兴化\]</sup>｜这是哪家的～，玩到这晚不归家？<sup>\[兴化\]</sup>  
 1. 【[细小伙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xio_hu.md#细小伙)】`xi5 xio3 hu3` <sup>[如东]</sup> 小男孩。  
 1. 【[细小伙<sub>儿</sub>养麻雀<sub>儿</sub>——死多活少](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xio_hu_r.md#细小伙<sub>儿</sub>养麻雀<sub>儿</sub>——死多活少)】`xi5 xio3 hu3 r ian3 ma2 jiah7 r——sz3 du1 huh8 sho3` <sup>[如皋]</sup> 小孩养宠物，成活的不多。  
 1. 【[细鱼<sub>儿</sub>有个细肚肠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_y_r_ieu.md#细鱼<sub>儿</sub>有个细肚肠)】`xi5 y2 r ieu3 gu5 xi5 tv6 chan2` <sup>[如皋]</sup> 就是小孩子也有他的小盘算、小计划。  
 1. 【[细云](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_yen.md#细云)】`xi5 yen2` <sup>[如皋]</sup> 络丝时分出的稍细的一类。  
-1. 【[细作](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_zah.md#细作)】`xi5 zah7` <small>/ɕi5 t͡saʔ7/<sup>兴化</sup>, /ɕʝ5 t͡saʔ7/<sup>如皋</sup></small> ① 细致，仔细。<sup>\[如皋\]</sup><sup>\[如东\]</sup> ② 细致；周到。小心谨慎。<sup>\[东台\]</sup> ③ 形容作事认真仔细（多指家务劳动而言）。<sup>\[兴化\]</sup> ④ 做事仔细，考虑周全<sup>\[泰州\]</sup>：老李他做事～得很。<sup>\[泰州\]</sup>｜当办公室主任的人要～，旁人不曾想到的你要想到。<sup>\[泰州\]</sup>  
+1. 【[细作](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_zah.md#细作)】`xi5 zah7` <small>/ɕi5 t͡saʔ/<sup>兴化</sup>, /ɕʝ5 t͡saʔ7/<sup>如皋</sup></small> ① 细致，仔细。<sup>\[如皋\]</sup><sup>\[如东\]</sup> ② 细致；周到。小心谨慎。<sup>\[东台\]</sup> ③ 形容作事认真仔细（多指家务劳动而言）。<sup>\[兴化\]</sup> ④ 做事仔细，考虑周全<sup>\[泰州\]</sup>：老李他做事～得很。<sup>\[泰州\]</sup>｜当办公室主任的人要～，旁人不曾想到的你要想到。<sup>\[泰州\]</sup>  
 1. 【[细作活技](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_zah_uh_qi.md#细作活技)】`xi5 zah7 uh8 qi` <small>/ɕʝ5 t͡sɑʔ7 ʊʔ8 t͡ɕʰʝ/<sup>泰兴</sup></small> 指必须耐心细致地进行的精细的工作。<sup>\[泰兴\]</sup>  
 1. 【[细砟砖<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_zha_zhun_r.md#细砟砖<sub>儿</sub>)】`xi5 zha3 zhun1 r` <sup>[如东]</sup> ① 很小很小的颗粒：剩下的都是一些～。 ② 最小的儿子：亮亮是我家的～。  
-1. 【[系](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi.md#系)】`xi6` <small>/ɕi6/<sup>兴化</sup>, /ɕʝ1/<sup>如皋</sup></small> ① 提环、提绳等<sup>\[如皋\]</sup>：水桶～、笿儿～。<sup>\[如皋\]</sup> ② 用绳索或棍棒将物体从高处放到低处，或从低处拉到高处<sup>\[兴化\]</sup>：～上来～下去。甘婆子却又出去将那白纸灯笼～下来……（《三侠五义》一〇八）。<sup>\[兴化\]</sup> ③ 容器中液体沿缝隙、管道缓慢渗溢。<sup>\[兴化\]</sup> ④ 旋风将河湖中的水吸上天空，远看像水柱。这种现象俗称“乌龙～水”。<sup>\[兴化\]</sup> ⑤ 用绳捆住物体有高处放至低处，或由低处拉至高处<sup>\[泰州\]</sup>：弄个篮子把你，你把房顶上工具～下来。<sup>\[泰州\]</sup>｜你把井里的水～上来。<sup>\[泰州\]</sup> ⑥ 从高处顺着杆、棒下至低处<sup>\[泰州\]</sup>：你顺住旁边的电线杆子～下来。<sup>\[泰州\]</sup>  
+1. 【[系](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi.md#系)】`xi6` <small>/ɕi6/<sup>兴化</sup>, /ɕʝ1/<sup>如皋</sup></small> ① 提环、提绳等<sup>\[如皋\]</sup>：水桶～、笿儿～。<sup>\[如皋\]</sup> ② 用绳索或棍棒将物体从高处放到低处，或从低处拉到高处<sup>\[兴化\]</sup>：～上来<sup>\[兴化\]</sup>｜～下去<sup>\[兴化\]</sup>｜甘婆子却又出去，将那白纸灯笼～下来……（《三侠五义》一〇八）<sup>\[兴化\]</sup> ③ 容器中液体沿缝隙、管道缓慢渗溢。<sup>\[兴化\]</sup> ④ 旋风将河湖中的水吸上天空，远看像水柱。这种现象俗称“乌龙～水”。<sup>\[兴化\]</sup> ⑤ 用绳捆住物体有高处放至低处，或由低处拉至高处<sup>\[泰州\]</sup>：弄个篮子把你，你把房顶上工具～下来。<sup>\[泰州\]</sup>｜你把井里的水～上来。<sup>\[泰州\]</sup> ⑥ 从高处顺着杆、棒下至低处<sup>\[泰州\]</sup>：你顺住旁边的电线杆子～下来。<sup>\[泰州\]</sup>  
 1. 【[系<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_r.md#系<sub>儿</sub>)】`xi6 r` <small>/sɿ1 ɚ/<sup>泰县</sup></small> ① 拉线。<sup>\[如东\]</sup>：风筝～。<sup>\[如东\]</sup> ② 竹篮、竹筐等工具上的拉绳。<sup>\[如东\]</sup>：鐅篮～。<sup>\[如东\]</sup> ③ 数<sup>\[泰县\]</sup>：没～。<sup>\[泰县\]</sup>  
+1. 【[系子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_zz.md#系子)】`xi6 zz` <small>/ɕi6 t͡sɿ/<sup>兴化</sup></small> 拴在器物上的绳子<sup>\[兴化\]</sup>：箬～<sup>\[兴化\]</sup>｜秤～。<sup>\[兴化\]</sup>  
 1. 【[荠菜<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_cae_r.md#荠菜<sub>儿</sub>)】`xi6 cae5 r` <sup>[如皋]</sup> 荠菜。  
 1. 【[㗿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia.md#㗿)】`xia1` <sup>[泰州]</sup> 严厉驳斥：老张不买他的账，当场就～啊他。｜这种东西把不得穷脸，你不～他啊子不行。  
 1. 【[些](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia.md#些)】`xia1` <small>/ɕia1/<sup>兴化</sup>, /ɕia1/<sup>如皋</sup>, /ɕiɑ1/<sup>泰兴</sup>, /ɕia1/<sup>泰县</sup></small> ① 表复数的前缀<sup>\[通用\]</sup>：～人/人们<sup>\[通用\]</sup>｜～伢儿/孩子们<sup>\[通用\]</sup> ② 表示不确定的数量<sup>\[东台\]</sup>：我晒的干咸菜把～他带家去弄吖吃。<sup>\[东台\]</sup>  

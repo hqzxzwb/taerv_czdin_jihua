@@ -30,7 +30,7 @@
 1. 【[爬根草](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_gen_co.md#爬根草)】`pa2 gen1 co3` <sup>[如东]</sup> 多年生草本植物。茎蔓生，叶尖长，每节生根。花白色，很小。生长在田边、路旁，繁殖力强，防害农作物。  
 1. 【[爬高上梯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_go_shan_ti.md#爬高上梯)】`pa2 go1 shan6 ti1` <small>/pʰa2 kɔ1 saŋ6 tʰəi1/<sup>兴化</sup></small> ① 爬上高处<sup>\[兴化\]</sup>：你太顽皮，动不动～的，跌下来覅哭。<sup>\[兴化\]</sup> ② 登梯攀到高处。<sup>\[泰州\]</sup> ③ 泛指登高作业<sup>\[泰州\]</sup>：他家老大在供电局工作，成天～，蛮危险的。<sup>\[泰州\]</sup>｜没得点儿～的本事，也不能在消防队里蹾吖。<sup>\[泰州\]</sup>  
 1. 【[爬蟹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_hae.md#爬蟹)】`pa2 hae3` 螃蟹  
-1. 【[爬窠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_ku.md#爬窠)】`pa2 ku1` <small>/pʰa2 kʰʊ1/<sup>如皋</sup></small> ① 牲畜交配。<sup>\[如皋\]</sup><sup>\[如东\]</sup> ② 牲口自行交配。<sup>\[东台\]</sup>  
+1. 【[爬窠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_ku.md#爬窠)】`pa2 ku1` <small>/pʰa2 kʰo1/<sup>兴化</sup>, /pʰa2 kʰʊ1/<sup>如皋</sup></small> ① 牲畜交配。<sup>\[如皋\]</sup><sup>\[如东\]</sup> ② 牲口自行交配。<sup>\[东台\]</sup> ③ 狗交配\[兴化：同“起草”。\]  
 1. 【[爬癞宝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_lae_bo.md#爬癞宝)】`pa2 lae6 bo3` <sup>[如皋]</sup> 人爬行。  
 1. 【[爬爬](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_pa.md#爬爬)】`pa2 pa2` <small>/pʰɑ2 pʰɑ2/<sup>泰兴</sup></small> 一种矮而小的单人坐凳。<sup>\[泰兴\]</sup>  
 1. 【[爬爬凳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_pa_den.md#爬爬凳)】`pa2 pa2 den5` <small>/pʰa2 pʰa2 tən5/<sup>兴化</sup></small> ① 小矮凳。<sup>\[如东\]</sup> ② 小板凳。也称矮爬爬。<sup>\[东台\]</sup> ③ 又小又矮的凳子。<sup>\[兴化\]</sup> ④ 一种凳面较短的矮凳。<sup>\[泰州\]</sup>  
@@ -366,7 +366,7 @@
 1. 【[啤酒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_jieu.md#啤酒)】`pi2 jieu3` <sup>[如东]</sup> 酒的一种。以大麦为原料酿制而成，乙醇含量较低。  
 1. 【[琵琶骨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_pa_gueh.md#琵琶骨)】`pi2 pa2 gueh7` <small>/pʰi2 pʰa2 kuəʔ7/<sup>兴化</sup>, /pʰʝ2 pʰɑ2 kuəʔ7/<sup>泰兴</sup></small> 肩胛骨。<sup>\[泰兴\]</sup><sup>\[兴化\]</sup>  
 1. 【[琵琶扣<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_pa_keu_r.md#琵琶扣<sub>儿</sub>)】`pi2 pa2 keu1 r` <sup>[如皋]</sup> 尾若琵琶的布纽扣儿。  
-1. 【[琵琶三](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_pa_saen.md#琵琶三)】`pi2 pa2 saen1` <sup>[兴化]</sup> 缩脚语：～——弦。弦、嫌同音，暗指讨嫌的人｜他有点～。  
+1. 【[琵琶三](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_pa_saen.md#琵琶三)】`pi2 pa2 saen1` <small>/pʰi2 pʰa2 sɛ̃1/<sup>兴化</sup></small> （缩脚语）讨嫌的人\[兴化：～——弦。弦、嫌同音。\]：他有点～。<sup>\[兴化\]</sup>  
 1. 【[琵琶断吖弦——弹（谈）不得](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_pa_tun_nga.md#琵琶断吖弦——弹（谈）不得)】`pi2 pa2 tun6 nga xin2 taen2 beh7 deh7` <sup>[东台]</sup>   
 1. 【[琵琶弦子都不要，只要饶瞎子一条命](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_pa_xin_zz.md#琵琶弦子都不要，只要饶瞎子一条命)】`pi2 pa2 xin2 zz du1 beh7 io5 zheh7 io5 ro2 haeh7 zz ieh7 tio2 mien6` <sup>[东台]</sup> 喻指骗术败露时的狼狈相。  
 1. 【[疲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi.md#疲)】`pi2` <sup>[如皋]</sup> 秤的称量不足，秤尾低于秤头。见“袒”。  
@@ -383,13 +383,13 @@
 1. 【[皮𧘸子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_den_zz.md#皮𧘸子)】`pi2 den5 zz` <sup>[泰州]</sup> 皮袄，表层为布，里层为动物皮毛。  
 1. 【[皮肚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_dv.md#皮肚)】`pi2 dv3` <sup>[兴化]</sup> 油炸的熟猪皮，用来做菜。  
 1. 【[皮二索二的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_er_sah_er.md#皮二索二的)】`pi2 er sah7 er6 dii` <sup>[如皋]</sup> 调皮加媚的样子。  
-1. 【[皮儿搭赖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_er_daeh_lae.md#皮儿搭赖)】`pi2 er daeh7 lae6` <sup>[兴化]</sup> 见“皮儿耷儿”。  
-1. 【[皮儿耷儿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_er_dah_er.md#皮儿耷儿)】`pi2 er dah7 er` <sup>[兴化]</sup> 形容很不严肃的样子：这个小伙～的，没得大人样子。也说“皮儿搭赖”。  
+1. 【[皮儿搭赖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_er_daeh_lae.md#皮儿搭赖)】`pi2 er daeh7 lae6` <small>/pʰi2 ɚ tæʔ7 lɛ6/<sup>兴化</sup></small> 形容很不严肃的样子\[兴化：同“皮儿耷儿”。\]  
+1. 【[皮儿耷儿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_er_dah_er.md#皮儿耷儿)】`pi2 er dah7 er` <small>/pʰi2 ɚ taʔ7 ɚ/<sup>兴化</sup></small> 形容很不严肃的样子\[兴化：也说“皮儿搭赖”。\]：这个小伙～的，没得大人样子。<sup>\[兴化\]</sup>  
 1. 【[皮尔耷尔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_er_dah_er.md#皮尔耷尔)】`pi2 er dah7 er` <small>/pʰɿ2 ɚ tɑʔ7 ɚ/<sup>泰县</sup></small> 调皮<sup>\[泰县\]</sup>：你不要～的，快去上学。<sup>\[泰县\]</sup>  
 1. 【[皮而耷二](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_er_dah_er.md#皮而耷二)】`pi2 er dah7 er` <sup>[东台]</sup> ① 不分场合的顽皮，不严肃。 ② 不理睬，或爱理不理的。  
 1. 【[皮风骚痒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_fon_so_ian.md#皮风骚痒)】`pi2 fon1 so1 ian3` <sup>[兴化]</sup> ① 皮肤受刺激，产生要抓挠的感觉。 ② 因兴奋而坐立不安：小道人少年心性，见说有些口风儿，便一团高兴，～起来……（《二刻》二）  
 1. 【[皮肤辣子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_fv_laeh_zz.md#皮肤辣子)】`pi2 fv1 laeh8 zz` <sup>[如东]</sup> 有一种毛毛虫，身上长着毒毛，人的皮肤接触后，就会瘙痒、痛疼。比喻不能接触：他是个～，你要当心。  
-1. 【[皮家把倪家](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_ga_ba_ni.md#皮家把倪家)】`pi2 ga ba3 ni2 ga` <sup>[兴化]</sup> （借）一回事，没有区别。源自扬州评话《皮五辣子》，主人公和倪四两家一破笆之隔，实为一家。  
+1. 【[皮家把倪家](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_ga_ba_ni.md#皮家把倪家)】`pi2 ga ba3 ni2 ga` <small>/pʰi2 ka pa3 ləi2 ka/<sup>兴化</sup></small> （借）一回事，没有区别。\[兴化：源自扬州评话《皮五辣子》，主人公和倪四两家一破笆之隔，实为一家。\]  
 1. 【[皮家把啊倪家](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_ga_ba_a.md#皮家把啊倪家)】`pi2 ga1 ba3 a ni2 ga1` <small>/pʰʝ2 kɑ1 pɑ3 a nʝ2 kɑ1/<sup>泰兴</sup></small> 皮五、倪四为扬州评话《清风闸》中两个相类似的人物，两家只隔一破篱笆，可通。借喻实际上是一回事，相互等同。<sup>\[泰兴\]</sup>  
 1. 【[皮家入咖倪家](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_ga_reh_ga.md#皮家入咖倪家)】`pi2 ga1 reh8 ga ni2 ga1` <sup>[如皋]</sup> 反正一样。贬指。源自《清风闸》主角皮风山住进倪四家，一齐受苦的典故。  
 1. 【[皮夹子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_gaeh_zz.md#皮夹子)】`pi2 gaeh7 zz` <small>/pʰʝ2 kæʔ7 t͡sɿ/<sup>泰兴</sup></small> ① 钱包 ② 皮革制成的钱包。<sup>\[泰兴\]</sup>  
@@ -413,7 +413,7 @@
 1. 【[皮老五](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_lo_v.md#皮老五)】`pi2 lo3 v3` <sup>[如皋]</sup> ① 调皮者。 ② 虘子。源自扬州评话《清风闸》。  
 1. 【[皮马褂换小猪——毛对（兑）毛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_ma_gua_hun.md#皮马褂换小猪——毛对（兑）毛)】`pi2 ma3 gua5 hun6 xio3 zhv1 mo2 duei5 mo2` <sup>[东台]</sup>   
 1. 【[皮棉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_min.md#皮棉)】`pi2 min2` <sup>[东台]</sup> 去掉棉籽的棉花，也叫皮花：东台历史上三次～总产突破百万担。  
-1. 【[皮儾儾](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_nan_nan.md#皮儾儾)】`pi2 nan5 nan5` <sup>[兴化]</sup> 形容皮肤松驰、下垂：他肚皮瘦得～的。  
+1. 【[皮儾儾](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_nan_nan.md#皮儾儾)】`pi2 nan5 nan5` <small>/pʰi2 laŋ5 laŋ5/<sup>兴化</sup></small> 形容皮肤松弛、下垂<sup>\[兴化\]</sup>：他肚皮瘦得～的。<sup>\[兴化\]</sup>  
 1. 【[皮儾儾](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_nan_nan.md#皮儾儾)】`pi2 nan6 nan6` <sup>[泰州]</sup> 人消瘦时皮肤松弛的样子：他开啊刀以后，人就瘦啊变吖形，衣裳一脱，身上～的。  
 1. 【[皮馕馕的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_nan_nan_dii.md#皮馕馕的)】`pi2 nan6 nan6 dii` <sup>[如皋]</sup> 皮肤松弛貌：奶奶的瘪奶子～。  
 1. 【[皮棒<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_pan_r.md#皮棒<sub>儿</sub>)】`pi2 pan6 r` <sup>[如皋]</sup> 腐竹。一种豆制食品干。  
@@ -427,8 +427,8 @@
 1. 【[皮蛋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_taen.md#皮蛋)】`pi2 taen6` <small>/pʰɿ2 tʰɛ̃1/<sup>泰县</sup></small> 调皮的人<sup>\[泰县\]</sup>：他是个小～。<sup>\[泰县\]</sup>  
 1. 【[皮糖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_tan.md#皮糖)】`pi2 tan2` <sup>[如皋]</sup> 咀嚼韧而有弹性的软糖。  
 1. 【[皮条子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_tio_zz.md#皮条子)】`pi2 tio2 zz` <sup>[东台]</sup> 昵称十分调皮的孩子。  
-1. 【[皮桶子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_ton_zz.md#皮桶子)】`pi2 ton3 zz` <small>/pʰʝ2 tʰɔŋ3 t͡sɿ/<sup>泰兴</sup></small> 做皮衣用的大件毛皮。<sup>\[泰兴\]</sup>  
-1. 【[皮五辣子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_v_laeh_zz.md#皮五辣子)】`pi2 v laeh8 zz` <sup>[兴化]</sup> （借）形容喜欢放刁、要赖的人：他是～，不能惹。  
+1. 【[皮筒子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_ton_zz.md#皮筒子)】`pi2 ton3 zz` <small>/pʰi2 tʰoŋ3 t͡sɿ/<sup>兴化</sup>, /pʰʝ2 tʰɔŋ3 t͡sɿ/<sup>泰兴</sup></small> ① 做皮衣用的大件毛皮。<sup>\[泰兴\]</sup> ② 毛皮，多指羊皮。\[兴化：同“皮子”。\]  
+1. 【[皮五辣子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_v_laeh_zz.md#皮五辣子)】`pi2 v laeh8 zz` <small>/pʰi2 u læʔ7 t͡sɿ/<sup>兴化</sup></small> （借）形容喜欢放刁、要赖的人<sup>\[兴化\]</sup>：他是～，不能惹。<sup>\[兴化\]</sup>  
 1. 【[皮五爹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_v_dia.md#皮五爹)】`pi2 v3 dia1` <sup>[如皋]</sup> 见“皮老五”。  
 1. 【[皮五瘌子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_v_laeh_zz.md#皮五瘌子)】`pi2 v3 laeh8 zz` <sup>[泰州]</sup> 小说《清风闸》的主人公皮奉山，排行第五，因为头生恶疮而秃，人称“皮五瘌子”，皮奉山未发迹时是个地痞光棍，一旦身上无钱赌博之时，就会想方设法放刁耍赖讹人钱物。后来遂以“皮五瘌子”指想方设法放刁耍赖讹人的人：他是个～，你惹上吖甩都甩不掉。  
 1. 【[皮五辣子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_v_laeh_zz.md#皮五辣子)】`pi2 v3 laeh8 zz` <small>/pʰʝ2 ʋu3 leʔ8 t͡sɿ/<sup>如皋</sup></small> ① 见“皮老五”。<sup>\[如皋\]</sup> ② 小说《清风闸》的主人公，一个谁也惹不起的泼皮无赖。<sup>\[东台\]</sup> ③ 戏称顽皮小儿。清浦琳撰扬州评话《清风闸》中的主人翁。皮市井无赖，绰号皮五辣子，日久人皆不知其名。本故事在苏皖地区流传甚广。《扬州画航录》卷9《小秦淮录》载：“浦琳，字天玉，……乃以己历之境，假名皮五，撰为《清风闸》故事。”是书脍炙人口，阅者无不称羡之。  
@@ -436,11 +436,11 @@
 1. 【[皮形](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_xien.md#皮形)】`pi2 xien2` <sup>[如皋]</sup> 调皮的样子。  
 1. 【[皮𣻏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_xio.md#皮𣻏)】`pi2 xio1` <sup>[如东]</sup> 皮肤薄。比喻爱面子：红红～，不肯去说。  
 1. 【[皮血](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_xiuh.md#皮血)】`pi2 xiuh7` <sup>[如皋]</sup> 自尊：没皮血，没皮没血。  
-1. 【[皮子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_zz.md#皮子)】`pi2 zz` <small>/pʰi2 t͡sɿ/<sup>兴化</sup>, /pʰʝ2 t͡sɿ/<sup>如皋</sup>, /pʰʝ2 t͡sɿ/<sup>泰兴</sup>, /pʰɿ2 t͡se/<sup>泰县</sup></small> ① 毛皮。<sup>\[如皋\]</sup> ② 人皮肤<sup>\[如皋\]</sup><sup>\[兴化\]</sup><sup>\[泰县\]</sup>：她～细泛（细腻）。<sup>\[如皋\]</sup>｜二姑娘的～又白又细腻。<sup>\[兴化\]</sup>｜这个伢儿～黑。<sup>\[泰县\]</sup> ③ 包子、饺子等食品的表层。<sup>\[如皋\]</sup><sup>\[泰兴\]</sup><sup>\[东台\]</sup>：扁食～<sup>\[泰兴\]</sup>｜他吃包子只吃肚（tv6）子不吃～<sup>\[泰兴\]</sup>｜浆～<sup>\[泰兴\]</sup>｜豆腐～<sup>\[泰兴\]</sup> ④ 皮袄的毛皮。<sup>\[东台\]</sup> ⑤ 毛皮，多指羊皮，又叫“皮筒子”。<sup>\[兴化\]</sup> ⑥ 豆腐皮，又称“膜儿”。<sup>\[兴化\]</sup> ⑦ 加工以后带毛的动物皮。<sup>\[泰州\]</sup>  
+1. 【[皮子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_zz.md#皮子)】`pi2 zz` <small>/pʰi2 t͡sɿ/<sup>兴化</sup>, /pʰʝ2 t͡sɿ/<sup>如皋</sup>, /pʰʝ2 t͡sɿ/<sup>泰兴</sup>, /pʰɿ2 t͡se/<sup>泰县</sup></small> ① 毛皮。<sup>\[如皋\]</sup> ② 人皮肤<sup>\[如皋\]</sup><sup>\[兴化\]</sup><sup>\[泰县\]</sup>：她～细泛（细腻）。<sup>\[如皋\]</sup>｜二姑娘的～又白又细腻。<sup>\[兴化\]</sup>｜这个伢儿～黑。<sup>\[泰县\]</sup> ③ 包子、饺子等食品的表层。<sup>\[如皋\]</sup><sup>\[泰兴\]</sup><sup>\[东台\]</sup>：扁食～<sup>\[泰兴\]</sup>｜他吃包子只吃肚（tv6）子不吃～<sup>\[泰兴\]</sup>｜浆～<sup>\[泰兴\]</sup>｜豆腐～<sup>\[泰兴\]</sup> ④ 皮袄的毛皮。<sup>\[东台\]</sup> ⑤ 毛皮，多指羊皮。\[兴化：又叫“皮筒子”。\] ⑥ 豆腐皮。\[兴化：又称“膜儿”。\] ⑦ 加工以后带毛的动物皮。<sup>\[泰州\]</sup>  
 1. 【[纰漏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_leu.md#纰漏)】`pi2 leu6` <small>/pʰʝ2 ləɪ1/<sup>泰兴</sup></small> ① 差错。<sup>\[如东\]</sup>：出～。<sup>\[如东\]</sup> ② 错误，疏失；问题。<sup>\[泰兴\]</sup>  
 1. 【[纰漏公司](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_leu_gon_sz.md#纰漏公司)】`pi2 leu6 gon1 sz1` <sup>[如东]</sup> 比喻经常闯祸的人。  
-1. 【[脾家](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_jia.md#脾家)】`pi2 jia1` <small>/pʰi2 t͡ɕia1/<sup>兴化</sup>, /pʰʝ2 t͡ɕia1/<sup>如皋</sup>, /pʰʝ2 t͡ɕiɑ1/<sup>泰兴</sup>, /pʰɿ2 t͡ɕia1/<sup>泰县</sup></small> ① 脾气。<sup>\[如皋\]</sup><sup>\[如东\]</sup><sup>\[泰县\]</sup><sup>\[泰兴\]</sup>：发～。<sup>\[如东\]</sup>｜这个～不丑。<sup>\[泰县\]</sup> ② 脾气，脾性<sup>\[东台\]</sup>：她～好！<sup>\[东台\]</sup> ③ 品性<sup>\[兴化\]</sup>：他的～不好，跟人借钱总不想还。<sup>\[兴化\]</sup> ④ 性情，也说“脾气”。<sup>\[兴化\]</sup>：老刘～不小，一碰就发火。<sup>\[兴化\]</sup> ⑤ 脾气，怒气<sup>\[泰州\]</sup>：你有话好好的说，不要发～。<sup>\[泰州\]</sup>｜岁数大啊，～也大啊。<sup>\[泰州\]</sup> ⑥ 性格<sup>\[泰州\]</sup>：他就这个～，改不掉啊。<sup>\[泰州\]</sup>｜他～多好啊，做事多一当吖。<sup>\[泰州\]</sup> ⑦ 习性<sup>\[泰兴\]</sup>  
-1. 【[脾气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_qi.md#脾气)】`pi2 qi` <sup>[如东]</sup> 性情：～不好。  
+1. 【[脾家](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_jia.md#脾家)】`pi2 jia1` <small>/pʰi2 t͡ɕia1/<sup>兴化</sup>, /pʰʝ2 t͡ɕia1/<sup>如皋</sup>, /pʰʝ2 t͡ɕiɑ1/<sup>泰兴</sup>, /pʰɿ2 t͡ɕia1/<sup>泰县</sup></small> ① 脾气。<sup>\[如皋\]</sup><sup>\[如东\]</sup><sup>\[泰县\]</sup><sup>\[泰兴\]</sup>：发～。<sup>\[如东\]</sup>｜这个～不丑。<sup>\[泰县\]</sup> ② 脾气，脾性<sup>\[东台\]</sup>：她～好！<sup>\[东台\]</sup> ③ 品性\[兴化：东南乡语。《兴化方言词典》注pʰi34 tɕia21。\]：他的～不好，跟人借钱总不想还。<sup>\[兴化\]</sup> ④ 性情\[兴化：东南乡语。《兴化方言词典》注pʰi34 tɕia21。\]：老刘～不小，一碰就发火。<sup>\[兴化\]</sup> ⑤ 脾气，怒气<sup>\[泰州\]</sup>：你有话好好的说，不要发～。<sup>\[泰州\]</sup>｜岁数大啊，～也大啊。<sup>\[泰州\]</sup> ⑥ 性格<sup>\[泰州\]</sup>：他就这个～，改不掉啊。<sup>\[泰州\]</sup>｜他～多好啊，做事多一当吖。<sup>\[泰州\]</sup> ⑦ 习性<sup>\[泰兴\]</sup>  
+1. 【[脾气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_qi.md#脾气)】`pi2 qi` <small>/pʰi2 t͡ɕʰi/<sup>兴化</sup></small> ① 性情。<sup>\[如东\]</sup>\[兴化：兴化市东南乡以外地区用语。\]：～不好。<sup>\[如东\]</sup> ② 品性\[兴化：兴化市东南乡以外地区用语。\]  
 1. 【[脾胃](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_vei.md#脾胃)】`pi2 vei` <small>/pʰʝ2 ʋəɪ/<sup>泰兴</sup></small> 脾气，性情。<sup>\[泰兴\]</sup>  
 1. 【[脾性](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_xien.md#脾性)】`pi2 xien5` <small>/pʰʝ2 ɕiŋ5/<sup>泰兴</sup></small> 脾气、性格；习性。<sup>\[泰兴\]</sup>  
 1. 【[赔匠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_qian.md#赔匠)】`pi2 qian` 损坏了别人的东西而要赔偿的人。戏谑性的说法。  
@@ -451,7 +451,7 @@
 1. 【[否](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi.md#否)】`pi3` <sup>[东台]</sup> 引称秤不足秤，或指怠慢：这许条件差，招待贵客有点～。  
 1. 【[痞](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi.md#痞)】`pi3` <sup>[如皋]</sup> 奇怪癖好：烟～（吞烟丝、烟灰）、土～（吞吃泥土）、纸～（吃纸团儿）、瓦～（嚼食瓦块）。  
 1. 【[痞子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_zz.md#痞子)】`pi3 zz` 闲荡在社会底层的流氓无赖。<sup>\[泰州\]</sup>  
-1. 【[𤿎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi.md#𤿎)】`pi3` <small>/pʰi3/<sup>兴化</sup>, /pʰʝ3/<sup>泰兴</sup></small> ① 破裂，《集韵·旨韵》普鄙切“《方言》南楚谓器破而未离曰～。”<sup>\[兴化\]</sup>：凳腿子～掉啊。<sup>\[兴化\]</sup>｜树枝～开啊。<sup>\[兴化\]</sup> ② 谓物虽坏面尚未离析，看上去仍像好的。<sup>\[泰兴\]</sup>：箇件衣裳～啊lo，不好穿<sup>\[泰兴\]</sup>  
+1. 【[𤿎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi.md#𤿎)】`pi3` <small>/pʰi3/<sup>兴化</sup>, /pʰʝ3/<sup>泰兴</sup></small> ① 破裂\[兴化：《兴化方言词典》分作“㱟”“𤿎”两条。\]：凳腿子～掉啊。<sup>\[兴化\]</sup>｜树枝～开啊。<sup>\[兴化\]</sup> ② 谓物虽坏面尚未离析，看上去仍像好的。<sup>\[泰兴\]</sup>：箇件衣裳～啊lo，不好穿<sup>\[泰兴\]</sup>  
 1. 【[屁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi.md#屁)】`pi5` <small>/pʰʝ5/<sup>泰兴</sup></small> 没有。粗俗语。<sup>\[泰兴\]</sup>  
 1. 【[屁巴子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_ba_zz.md#屁巴子)】`pi5 ba1 zz` <small>/pʰi5 pa1 t͡sɿ/<sup>兴化</sup>, /pʰʝ5 pa1 t͡sɿ/<sup>如皋</sup></small> ① 比喻什么都没有，什么都不是 ② 没有，没有了。<sup>\[如皋\]</sup> ③ 屁是从肛门喷出的一种臭气，不可能形成巴子。比喻什么都没有。<sup>\[如东\]</sup> ④ 什么也没有；不可能。<sup>\[东台\]</sup> ⑤ 屁，形容什么也没有。<sup>\[兴化\]</sup>  
 1. 【[屁大的辰光](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_da_dii_chen.md#屁大的辰光)】`pi5 da6 dii chen2 guan1` <sup>[如皋]</sup> 短暂、一刻儿。  
@@ -460,15 +460,15 @@
 1. 【[屁放气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_fan_qi.md#屁放气)】`pi5 fan5 qi5` <sup>[如东]</sup> 从屁眼里喷出来的气，不会形成强大的风力。比喻力量不强，作用不大：他说话，又是～，没有多大用处。  
 1. 【[屁夹虫<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_gaeh_chon_r.md#屁夹虫<sub>儿</sub>)】`pi5 gaeh7 chon2 r` <sup>[如皋]</sup> ① 斑蝥，鞘翅目。 ② 比喻放屁多的人。  
 1. 【[屁股板子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_gu_baen_zz.md#屁股板子)】`pi5 gu baen3 zz` <sup>[如东]</sup> 屁股：要打～。  
-1. 【[屁股坐子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_gu_cu_zz.md#屁股坐子)】`pi5 gu cu6 zz` <sup>[兴化]</sup> 跌跤时屁股着地的姿势：跌咖个～。也说“屁股蹾儿”。  
+1. 【[屁股坐子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_gu_cu_zz.md#屁股坐子)】`pi5 gu cu6 zz` <small>/pʰi5 ku3 t͡sʰo6 t͡sɿ/<sup>兴化</sup></small> 跌跤时屁股着地的姿势。\[兴化：也说“屁股蹾儿”。\]：跌咖个～。<sup>\[兴化\]</sup>  
 1. 【[屁股墩<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_gu_den_r.md#屁股墩<sub>儿</sub>)】`pi5 gu den1 r` <sup>[如东]</sup> 屁股上的肌肉部分：她的～大。  
-1. 【[屁股蹾<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_gu_den_r.md#屁股蹾<sub>儿</sub>)】`pi5 gu den1 r` <sup>[兴化]</sup> 见“屁股坐子”。  
+1. 【[屁股蹾<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_gu_den_r.md#屁股蹾<sub>儿</sub>)】`pi5 gu den1 r` <small>/pʰi5 ku3 tən1 ɚ/<sup>兴化</sup></small> 跌跤时屁股着地的姿势。\[兴化：同“屁股坐子”。\]  
 1. 【[屁股一转](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_gu_ieh_zhun.md#屁股一转)】`pi5 gu ieh7 zhun5` <sup>[如皋]</sup> 形容变化极快：1948年谚：“金圆券，～，落咖一半。”  
 1. 【[屁股尖<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_gu_jin_r.md#屁股尖<sub>儿</sub>)】`pi5 gu jin1 r` <sup>[如东]</sup> 屁股肌肉上的突出部分。  
 1. 【[屁股里夹大斧——斫屎（作死）](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_gu_lii_gaeh.md#屁股里夹大斧——斫屎（作死）)】`pi5 gu lii gaeh7 tae6 fv3 zhah7 shr3 （zah7 sz3）` <sup>[东台]</sup>   
 1. 【[屁股丫巴<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_gu_nga_ba.md#屁股丫巴<sub>儿</sub>)】`pi5 gu nga1 ba1 r` <sup>[如东]</sup> 两条大腿的连接处，称屁股丫巴儿。  
 1. 【[屁股眼<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_gu_ngaen_r.md#屁股眼<sub>儿</sub>)】`pi5 gu ngaen3 r` <sup>[如东]</sup> 肛门。  
-1. 【[屁股头子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_gu_teu_zz.md#屁股头子)】`pi5 gu teu2 zz` <small>/pʰi5 ko tʰɤ2 t͡sɿ/<sup>兴化</sup>, /pʰʝ5 kɤɯ tʰəɪ2 t͡sɿ/<sup>泰兴</sup></small> ① 指大腿根部以上，臀部以下部分。<sup>\[兴化\]</sup> ② 臀部凸出之处<sup>\[泰州\]</sup>：他晚上七多钟到家，～还不曾挨到板凳，夜饭都不曾吃，就又捱人喊吖走啊唻。<sup>\[泰州\]</sup> ③ 屁股。<sup>\[泰兴\]</sup>  
+1. 【[屁股头子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_gu_teu_zz.md#屁股头子)】`pi5 gu teu2 zz` <small>/pʰi5 ku3 tʰɤ2 t͡sɿ/<sup>兴化</sup>, /pʰʝ5 kɤɯ tʰəɪ2 t͡sɿ/<sup>泰兴</sup></small> ① 指大腿根部以上，臀部以下部分。<sup>\[兴化\]</sup> ② 臀部凸出之处<sup>\[泰州\]</sup>：他晚上七多钟到家，～还不曾挨到板凳，夜饭都不曾吃，就又捱人喊吖走啊唻。<sup>\[泰州\]</sup> ③ 屁股。<sup>\[泰兴\]</sup>  
 1. 【[屁股作痒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_gu_zah_ian.md#屁股作痒)】`pi5 gu zah7 ian3` <sup>[泰州]</sup> 屁股产生痒的感觉，意谓讨打，旧时官府审讯人犯时的肉刑之一就是用板抽打人犯屁股，故有此语：二小，你哿是～，要讨打啊！  
 1. 【[屁股嘴<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_gu_jy_r.md#屁股嘴<sub>儿</sub>)】`pi5 gu3 jy3 r` <sup>[东台]</sup> ① （詈语）指某人不负责任乱说，或者重三倒四瞎说。 ② 言而无信，说话不算数。  
 1. 【[屁股赖下来](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_gu_lae_ha.md#屁股赖下来)】`pi5 gu3 lae6 ha6 lae` <sup>[东台]</sup> ［喻］执着地拼命争取：人家本来不带他去旅行，他～说好说丑，才挤上这趟车。  
@@ -477,18 +477,18 @@
 1. 【[屁精](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_jien.md#屁精)】`pi5 jien` <sup>[兴化]</sup> ① 指男同性恋者。 ② 形容油头粉面，扭扭捏捏的男子。  
 1. 【[屁精](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_jien.md#屁精)】`pi5 jien1` <small>/pʰʝ5 t͡ɕiəŋ1/<sup>如皋</sup>, /pʰʝ5 t͡ɕiŋ1/<sup>泰兴</sup></small> ① 娈童。<sup>\[如皋\]</sup> ② 两性人。又称二姑娘。<sup>\[如皋\]</sup> ③ 詈语。指妖艳、女人腔的男人。<sup>\[如皋\]</sup> ④ 女性化的男人。<sup>\[如东\]</sup> ⑤ 性别特征不确定的畸性人<sup>\[东台\]</sup>：他娘娘腔腔的，十足的～。<sup>\[东台\]</sup> ⑥ 骂人语。专注打扮、油头粉面的男人。<sup>\[泰兴\]</sup>  
 1. 【[屁漏筒子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_leu_ton_zz.md#屁漏筒子)】`pi5 leu ton3 zz` <sup>[泰州]</sup> 肛瘘病的瘘管，比喻常出纰漏引发事故之人：这小伙是个～，最好不要派他，当心他给你弄出点事来。  
-1. 【[屁瘘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_leu.md#屁瘘)】`pi5 leu6` <sup>[兴化]</sup> ① 肛瘘。 ② 纰漏事故或漏洞：～，大门钥匙落去啊。  
+1. 【[屁瘘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_leu.md#屁瘘)】`pi5 leu6` <small>/pʰi5 lɤ6/<sup>兴化</sup></small> ① 肛瘘。<sup>\[兴化\]</sup> ② 纰漏，事故或漏洞。<sup>\[兴化\]</sup>：～，大门钥匙丢啊。<sup>\[兴化\]</sup>  
 1. 【[屁瘘筒子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_leu_ton_zz.md#屁瘘筒子)】`pi5 leu6 ton3 zz` <sup>[兴化]</sup> 指言行无定准，常出岔子，捅漏子的人。  
 1. 【[屁丫<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_nga_r.md#屁丫<sub>儿</sub>)】`pi5 nga1 r` 屁股，肛门附近。  
 1. 【[屁眼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_ngaen.md#屁眼)】`pi5 ngaen3` <sup>[东台]</sup> 肛门的俗称。  
 1. 【[屁眼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_ngaen.md#屁眼)】`pi5 ngaen3-1` <small>/pʰʝ5 ŋɛ̃3/<sup>泰兴</sup></small> 肛门。<sup>\[泰兴\]</sup>  
 1. 【[屁眼沟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_ngaen_geu.md#屁眼沟)】`pi5 ngaen3 geu1` <small>/pʰi5 ɛ̃3 kɤ1/<sup>兴化</sup></small> ① 肛门两侧<sup>\[兴化\]</sup>：～全是湿疹。<sup>\[兴化\]</sup> ② 屁股沟，屁股凹处。<sup>\[泰州\]</sup>  
-1. 【[屁眼门子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_ngaen_men_zz.md#屁眼门子)】`pi5 ngaen3 men2 zz` <sup>[兴化]</sup> 肛门：屎不到～不着忙（比喻办事拖拉，不到临时不去办）。  
+1. 【[屁眼门子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_ngaen_men_zz.md#屁眼门子)】`pi5 ngaen3 men2 zz` <small>/pʰi5 ɛ̃3 mən2 t͡sɿ/<sup>兴化</sup></small> 肛门。<sup>\[兴化\]</sup>：屎不到～不着忙（比喻办事拖拉，不到临时不去办）。<sup>\[兴化\]</sup>  
+1. 【[屁屁腔腔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_pi_qian_qian.md#屁屁腔腔)】`pi5 pi qian1 qian1` <small>/pʰi5 pʰi t͡ɕʰiaŋ1 t͡ɕʰiaŋ1/<sup>兴化</sup></small> 形容油头粉面，扮相不男不女或说话时头动肢摇，尖声尖气的男人。<sup>\[兴化\]</sup>  
 1. 【[屁屁拉拉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_pi_la_la.md#屁屁拉拉)】`pi5 pi5 la1 la1` <sup>[如东]</sup> 说话随便，不分场合。把不该说的话随便地向外叙说：他～的，到处乱说。  
 1. 【[屁屁赖赖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_pi_lae_lae.md#屁屁赖赖)】`pi5 pi5 lae6 lae6` <small>/pʰʝ5 pʰʝ5 lɛ1 lɛ1/<sup>泰兴</sup></small> 躲闪赖账；语言粗俗不雅。<sup>\[泰兴\]</sup>  
 1. 【[屁屁赖赖的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_pi_lae_lae.md#屁屁赖赖的)】`pi5 pi5 lae6 lae6 dii` <small>/pʰʝ5 pʰʝ5 lɛ1 lɛ1 tei/<sup>如皋</sup></small> ① 胡闹、耍赖、不守信。<sup>\[如皋\]</sup> ② 形容说话不算数，赖皮。<sup>\[东台\]</sup>  
 1. 【[屁屁连连](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_pi_lin_lin.md#屁屁连连)】`pi5 pi5 lin2 lin2` <small>/pʰɿ5 pʰɿ5 niɪ̃2 niɪ̃2/<sup>泰县</sup></small> 不断说些不干净的话<sup>\[泰县\]</sup>：你不要～的，不然我要打你啦。<sup>\[泰县\]</sup>  
-1. 【[屁屁腔腔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_pi_qian_qian.md#屁屁腔腔)】`pi5 pi5 qian1 qian1` <sup>[兴化]</sup> 形容油头粉面，扮相不男不女或说话时头动肢摇，尖声尖气的男人。  
 1. 【[屁事](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_shr.md#屁事)】`pi5 shr6` <small>/pʰi5 sɿ6/<sup>兴化</sup></small> ① 没有作用的事情。<sup>\[如东\]</sup>：那些都是～。<sup>\[如东\]</sup> ② 小事<sup>\[兴化\]</sup>：一点点～也大惊小怪的，真烦！<sup>\[兴化\]</sup> ③ 无关的事<sup>\[兴化\]</sup>：他不高兴关我～。<sup>\[兴化\]</sup> ④ 詈词，指与对方无关系的事<sup>\[泰州\]</sup>：关你甚的～！<sup>\[泰州\]</sup> ⑤ 指对方惹下的麻烦事<sup>\[泰州\]</sup>：你为他这些～去得罪人，不值得的。<sup>\[泰州\]</sup> ⑥ 指对方要求办的极小的事<sup>\[泰州\]</sup>：我这两天忙煞咖，你这种说不上嘴的～也来烦我？<sup>\[泰州\]</sup>  
 1. 【[屁祖宗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_zv_zon.md#屁祖宗)】`pi5 zv3 zon1` <sup>[如皋]</sup> 隐指大便。  
 1. 【[配](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi.md#配)】`pi5` <sup>[东台]</sup> 匹敌，媲美：相等相～。  
@@ -505,7 +505,7 @@
 1. 【[篦子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_zz.md#篦子)】`pi6 zz` <sup>[如东]</sup> 竹梳子。用竹丝制成，齿密。  
 1. 【[背书](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_shv.md#背书)】`pi6 shv1` <sup>[东台]</sup> 旧时读私塾背书，学生背过的部分，先生打个记号叫～。  
 1. 【[被](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi.md#被)】`pi6` 被子  
-1. 【[被单](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_daen.md#被单)】`pi6 daen1` <small>/pʰi6 tɛ̃1/<sup>兴化</sup>, /pʰʝ1 tẽ1/<sup>如皋</sup></small> ① 被子、盖被。<sup>\[如皋\]</sup> ② 棉被。（此处“单”有人读若“毯”）<sup>\[东台\]</sup> ③ 指被子、床单<sup>\[兴化\]</sup>：～行李。<sup>\[兴化\]</sup> ④ 棉被，被子。<sup>\[泰州\]</sup>  
+1. 【[被单](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_daen.md#被单)】`pi6 daen1` <small>/pʰi6 tɛ̃/<sup>兴化</sup>, /pʰʝ1 tẽ1/<sup>如皋</sup></small> ① 被子、盖被。<sup>\[如皋\]</sup> ② 棉被。（此处“单”有人读若“毯”）<sup>\[东台\]</sup> ③ 指被子、床单<sup>\[兴化\]</sup>：～行李。<sup>\[兴化\]</sup> ④ 棉被，被子。<sup>\[泰州\]</sup>  
 1. 【[被单里子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_daen_li_zz.md#被单里子)】`pi6 daen1 li3 zz` <sup>[泰州]</sup> 缝在棉胎下方表面、睡觉之时贴身一面的布，多以白布做成：～脏得这形象，也不洗啊子，你怎吖好噢？  
 1. 【[被单面<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_daen_min_r.md#被单面<sub>儿</sub>)】`pi6 daen1 min6 r` <sup>[如皋]</sup> ① 被子的面层。 ② 指扒红蹄表面的皮层。  
 1. 【[被单面子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pi_daen_min_zz.md#被单面子)】`pi6 daen1 min6 zz` <sup>[泰州]</sup> 缝在棉花胎的正面、睡觉时不贴身的布，多以绸缎、花布做成：你这是说的哪百年的话，现在哪块还有人结婚送～啊？  

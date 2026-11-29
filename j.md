@@ -1,14 +1,14 @@
 # 音序检索
 **[A](./a.md) | [B](./b.md) | [C](./c.md) | [D](./d.md) | [E](./e.md) | [F](./f.md) | [G](./g.md) | [H](./h.md) | [I](./i.md) | [J](./j.md) | [K](./k.md) | [L](./l.md) | [M](./m.md) | [N](./n.md) | [O](./o.md) | [P](./p.md) | [Q](./q.md) | [R](./r.md) | [S](./s.md) | [T](./t.md) | [U](./u.md) | [V](./v.md) | [X](./x.md) | [Y](./y.md) | [Z](./z.md)**  
 ## J
-1. 【[䤒花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_hua.md#䤒花)】`ji1 hua` 在盐卤、酱油之类盐分多的液体表面生长出的白色霉块。<sup>\[泰州\]</sup>  
-1. 【[䤒花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_hua.md#䤒花)】`ji1 hua1` <small>/t͡ɕi1 xua1/<sup>兴化</sup>, /t͡ɕʝ1 xua1/<sup>如皋</sup>, /t͡sɿ1 xua1/<sup>泰县</sup></small> 白醭，酒、酱油、醋、咸菜卤等溶液表面生长的一种白色霉菌。<sup>\[如东\]</sup><sup>\[如皋\]</sup><sup>\[兴化\]</sup><sup>\[泰县\]</sup>  
+1. 【[䤒花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_hua.md#䤒花)】`ji1 hua1` <small>/t͡ɕi1 xua1/<sup>兴化</sup>, /t͡ɕʝ1 xua1/<sup>如皋</sup>, /t͡sɿ1 xua1/<sup>泰县</sup></small> 白醭，酒、酱油、醋、咸菜卤等溶液表面生长的一种白色霉菌。<sup>\[如东\]</sup><sup>\[如皋\]</sup><sup>\[泰县\]</sup>\[兴化：《兴化方言词典》作“𲎊/𪊆花”。\]\[泰州：在盐卤、酱油之类盐分多的液体表面生长出的白色霉块。\]  
 1. 【[乩](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji.md#乩)】`ji1` <sup>[东台]</sup> 一种迷信方法。由二人扶一丁字形的木架竖在沙盘上，所谓神降临时会执木架画字，为人决疑治病，预示吉凶。  
 1. 【[几几乎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_ji_hv.md#几几乎)】`ji1 ji1 hv1` <sup>[如皋]</sup> 只差一点点：他～捱汽车轧咖。又作“差点儿”、“实险儿”。  
-1. 【[刏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji.md#刏)】`ji1` <small>/t͡ɕi1/<sup>兴化</sup></small> ① 断物。《广韵·微韵》居依切：“～，断切也……”<sup>\[兴化\]</sup>：～萝卜缨子；～草绳。<sup>\[兴化\]</sup> ② 用手将东西扭断或者拉断（*刉）<sup>\[泰州\]</sup>：你把萝卜缨儿～啊来腌咸菜。<sup>\[泰州\]</sup>｜你这个面擀得太长吖唻，把它～成两段，才好叉唻。<sup>\[泰州\]</sup>  
+1. 【[刏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji.md#刏)】`ji1` <small>/t͡ɕi1/<sup>兴化</sup></small> ① 断物。\[兴化：《广韵·微韵》居依切：“～，断切也……”\]：～萝卜缨子<sup>\[兴化\]</sup>｜～草绳。<sup>\[兴化\]</sup> ② 用手将东西扭断或者拉断（*刉）<sup>\[泰州\]</sup>：你把萝卜缨儿～啊来腌咸菜。<sup>\[泰州\]</sup>｜你这个面擀得太长吖唻，把它～成两段，才好叉唻。<sup>\[泰州\]</sup>  
 1. 【[叽](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji.md#叽)】`ji1` <small>/t͡ɕʝ1/<sup>如皋</sup>, /t͡sɿ1/<sup>泰县</sup></small> ① 副词，很。常组成“叽A的”或“A叽叽”的语式。可为苦、酸、涩、䴛、瘦等的缀词。如皋词典写“𪊆”。<sup>\[如皋\]</sup> ② 很<sup>\[泰县\]</sup>：地下～潮的。<sup>\[泰县\]</sup>  
-1. 【[叽嘈](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_co.md#叽嘈)】`ji1 co` <sup>[兴化]</sup> 因天气闷热或事情不顺利等原因引起的烦燥感：请你覅～！烦死啊。  
 1. 【[叽呱鬼叫的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_gua_guei_jio.md#叽呱鬼叫的)】`ji1 gua1 guei3 jio5 dii` <sup>[如皋]</sup> 号叫。又作“鬼叽哇召”。  
+1. 【[叽咕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_gv.md#叽咕)】`ji1 gv1` <small>/t͡ɕi1 ku1/<sup>兴化</sup></small> 口中唠唠叨叨，念念有词\[兴化：同“叽里入咕”。\]  
+1. 【[叽咕祷咂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_gv_do_zaeh.md#叽咕祷咂)】`ji1 gv1 do3 zaeh7` <small>/t͡ɕi1 ku1 tɔ3 t͡sæʔ7/<sup>兴化</sup></small> 口中唠唠叨叨，念念有词\[兴化：同“叽里入咕”。\]  
 1. 【[叽咕入咕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_gv_reh_gv.md#叽咕入咕)】`ji1 gv1 reh8 gv1` 嘀咕  
 1. 【[叽咕入咕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_gv_reh_gv.md#叽咕入咕)】`ji1 gv1 reh8-rah8 gv1` <sup>[东台]</sup> （贬）形容背后闲言碎语多。也称“叽吧啰唆”。  
 1. 【[叽叽量](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_ji_lian.md#叽叽量)】`ji1 ji1 lian6` <small>/t͡sɿ1 t͡sɿ1 niɑŋ1/<sup>泰县</sup></small> 气量狭窄<sup>\[泰县\]</sup>：这个人～，不要跟他较量。<sup>\[泰县\]</sup>  
@@ -17,8 +17,8 @@
 1. 【[叽哩抹喳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_li_maeh_zha.md#叽哩抹喳)】`ji1 li1 maeh8 zha1` <sup>[东台]</sup> 尖声讲话，使人感到刺耳：几个小丫头七嘴八舌，～的。  
 1. 【[叽里啯㖨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_lii_goh_loh.md#叽里啯㖨)】`ji1 lii goh7 loh` <small>/t͡ɕʝ1 ləɪ kɔʔ7 lɔʔ/<sup>泰兴</sup></small> 说话声，叽里咕噜。<sup>\[泰兴\]</sup>  
 1. 【[叽里咕噜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_lii_gv_lv.md#叽里咕噜)】`ji1 lii gv1 lv1` <small>/t͡ɕʝ1 ləɪ ku1 lu1/<sup>泰兴</sup></small> ① 低声说话，别人听不清楚。<sup>\[东台\]</sup> ② 小声讲一些别人听不清的话；唠叨不停。<sup>\[泰兴\]</sup>  
-1. 【[叽里木促](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_lii_moh_coh.md#叽里木促)】`ji1 lii moh8 coh7` <sup>[兴化]</sup> 啰里啰唆，令人生厌：这个老太婆，成天～的。  
-1. 【[叽里入咕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_lii_reh_gv.md#叽里入咕)】`ji1 lii reh8 gv` <sup>[兴化]</sup> 口中唠唠叨叨，念念有词：你嘴里～的说甚的啊？也作“叽咕”“叽咕祷咂”。  
+1. 【[叽里木促](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_lii_moh_coh.md#叽里木促)】`ji1 lii moh8 coh7` <small>/t͡ɕi1 ləi mɔʔ8 t͡sʰɔʔ7/<sup>兴化</sup></small> 啰里啰嗦，令人生厌<sup>\[兴化\]</sup>：这个老太婆，成天～的。<sup>\[兴化\]</sup>  
+1. 【[叽里入咕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_lii_reh_gv.md#叽里入咕)】`ji1 lii reh8 gv1` <small>/t͡ɕi1 ləi ləʔ8 ku1/<sup>兴化</sup></small> 口中唠唠叨叨，念念有词\[兴化：《兴化方言词典》作“叽里日咕”。也说“叽咕”“叽咕祷咂”。\]：你嘴里～的说甚的啊？<sup>\[兴化\]</sup>  
 1. 【[叽里哇啦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_lii_va_la.md#叽里哇啦)】`ji1 lii va1 la1` <sup>[如皋]</sup> ① 形容语音尖厉刺耳。 ② 说话过快或声音嘈杂而听不清楚。  
 1. 【[叽湿的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_sheh_dii.md#叽湿的)】`ji1 sheh7 dii` <sup>[东台]</sup> 湿透了：落雨天他不曾打伞，浑身～。  
 1. 【[叽瘦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_sheu.md#叽瘦)】`ji1 sheu5` <sup>[如皋]</sup> 很瘦弱：这个猪子～。  
@@ -29,11 +29,11 @@
 1. 【[叽嗗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_vaeh.md#叽嗗)】`ji1 vaeh` <sup>[如皋]</sup> 象声词。  
 1. 【[机](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji.md#机)】`ji1` <small>/t͡ɕi1/<sup>兴化</sup>, /t͡sɿ1/<sup>泰县</sup></small> ① 用机器碾米或将加水后的面粉轧成面条。<sup>\[兴化\]</sup> ② 碾<sup>\[泰县\]</sup>：你把米拿去～下子。<sup>\[泰县\]</sup>  
 1. 【[机帆船](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_faen_chun.md#机帆船)】`ji1 faen2 chun2` <sup>[如东]</sup> 渔船的一种。木壳，以内燃机与风帆为动力。吨位较大。主要从事海洋捕捞作业。  
-1. 【[机耕桥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_gen_qio.md#机耕桥)】`ji1 gen1 qio2` <sup>[兴化]</sup> 能通过小型农业机械的钢筋混凝土桥梁。荷载略大于人行便桥。  
+1. 【[机耕桥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_gen_qio.md#机耕桥)】`ji1 gen qio2` <small>/t͡ɕi1 kən t͡ɕʰiɔ2/<sup>兴化</sup></small> 能通过小型农业机械的钢筋混凝土桥梁。荷载略大于人行便桥。<sup>\[兴化\]</sup>  
 1. 【[机工](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_gon.md#机工)】`ji1 gon1` <sup>[如东]</sup> 工种的一种，以操纵内燃机为职业的工人。  
 1. 【[机米](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_mi.md#机米)】`ji1 mi3` ① 给稻谷脱壳以获得米。又言机稻。 ② 碾米。<sup>\[如东\]</sup>  
 1. 【[机面](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_min.md#机面)】`ji1 min6` <sup>[如东]</sup> 用轧面机生产出来的面条，称机面。有细条的，有粗条的，有方形的，有扁形的。  
-1. 【[机器脚踏车](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_qi_jiah_taeh.md#机器脚踏车)】`ji1 qi5 jiah7 taeh cha1` <sup>[兴化]</sup> ① 带发动机的自行车。 ② 摩托车。  
+1. 【[机器脚踏车](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_qi_jiah_taeh.md#机器脚踏车)】`ji1 qi5 jiah7 taeh cha1` <small>/t͡ɕi1 t͡ɕʰi5 t͡ɕiaʔ7 tʰæʔ8 t͡sʰa1/<sup>兴化</sup></small> ① 带发动机的自行车。<sup>\[兴化\]</sup> ② 摩托车。<sup>\[兴化\]</sup>  
 1. 【[机器快](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_qi_kuae.md#机器快)】`ji1 qi5 kuae5` <small>/t͡ɕʝ1 t͡ɕʰʝ5 kʰuɛ5/<sup>如皋</sup></small> ① 一种老式的内河机动船，吨位小，载客，也载物。<sup>\[如东\]</sup> ② 内河用机器推动的客船。<sup>\[如皋\]</sup>  
 1. 【[机匠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_qian.md#机匠)】`ji1 qian6` <small>/t͡ɕʝ1 t͡ɕʰiɑŋ1/<sup>泰兴</sup></small> 旧时从事丝、棉织业工匠的通称。<sup>\[泰兴\]</sup>  
 1. 【[稽](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji.md#稽)】`ji1` <small>/t͡ɕʝ1/<sup>如皋</sup>, /t͡ɕʝ1/<sup>泰兴</sup></small> 耍赖皮<sup>\[如皋\]</sup><sup>\[泰兴\]</sup>：他来啊输掉啊就赌～（玩～）。<sup>\[如皋\]</sup>  
@@ -42,7 +42,7 @@
 1. 【[稽皮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_pi.md#稽皮)】`ji1 pi2` <small>/t͡ɕʝ1 pʰʝ2/<sup>泰兴</sup></small> 谓在玩牌、经济交往过程中不择手段面取胜。亦简称“稽”。<sup>\[泰兴\]</sup>  
 1. 【[稽品](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_pien.md#稽品)】`ji1 pien3` <sup>[如皋]</sup> 耍赖皮的品性。  
 1. 【[荠菜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_cae.md#荠菜)】`ji1 cae5` <sup>[东台]</sup> 十字花科，野生于田野。嫩株做蔬菜，全草可入药：～豆腐汤，环保又清爽。  
-1. 【[虮䗜<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_lieu_r.md#虮䗜<sub>儿</sub>)】`ji1 lieu r` <small>/t͡ɕi1 liɤ ɚ/<sup>兴化</sup>, /t͡ɕʝ1 lyʊ˞/<sup>如皋</sup></small> ① 体小色灰的一种蚱蟟。<sup>\[如皋\]</sup> ② 蝉的一种，浅黑色或深橙色，间有白色斑纹，对触角，夏秋间翅羽磨擦发出吱吱声。<sup>\[兴化\]</sup>  
+1. 【[虮䗜<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_lieu_r.md#虮䗜<sub>儿</sub>)】`ji1 lieu r` <small>/t͡ɕi1 liɤ2 ɚ/<sup>兴化</sup>, /t͡ɕʝ1 lyʊ˞/<sup>如皋</sup></small> ① 体小色灰的一种蚱蟟。<sup>\[如皋\]</sup> ② 蝉的一种，浅黑色或深橙色，间有白色斑纹，一对触角，夏秋间翅羽磨擦发出吱吱声。\[兴化：《兴化方言词典》作“叽牛儿”。\]  
 1. 【[虮䗜<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_lieu_r.md#虮䗜<sub>儿</sub>)】`ji1 lieu1 r` <sup>[如东]</sup> 蝉的一种，身体较小，鸣声响亮。  
 1. 【[讥人富贵笑人贫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_ren_fv_guei.md#讥人富贵笑人贫)】`ji1 ren2 fv5 guei5 xio5 ren2 pien2` <sup>[东台]</sup> （俗语）一种小市民心理。别人无论富贵还是贫穷，他都讥笑，既仇富，又嫌贫。  
 1. 【[饥饥瑟瑟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_ji_seh_seh.md#饥饥瑟瑟)】`ji1 ji1 seh7 seh7` <sup>[如皋]</sup> 困窘态，寒酸样。  
@@ -65,7 +65,7 @@
 1. 【[鸡脚菜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_jiah_cae.md#鸡脚菜)】`ji1 jiah7 cae5` <sup>[如皋]</sup> 石花菜。  
 1. 【[鸡脚糖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_jiah_tan.md#鸡脚糖)】`ji1 jiah7 tan2` <sup>[如皋]</sup> 衬金糖。  
 1. 【[鸡脚藤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_jiah_ten.md#鸡脚藤)】`ji1 jiah7 ten2` <sup>[东台]</sup> 野生攀援草本植物，因叶像鸡脚故名，学名海金沙草。可作药草、猪草。  
-1. 【[鸡脚爪子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_jiah_zhua_zz.md#鸡脚爪子)】`ji1 jiah7 zhua3 zz` <sup>[兴化]</sup> ① 枳椇，成熟时肉呈红棕色，形似鸡瓜，味甜可食用，也可酿酒。 ② （喻）新生儿用的绷带，因其形似故名。  
+1. 【[鸡脚爪子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_jiah_zhua_zz.md#鸡脚爪子)】`ji1 jiah7 zhua3 zz` <small>/t͡ɕi1 t͡ɕiaʔ7 t͡sua3 t͡sɿ/<sup>兴化</sup></small> ① 枳椇，成熟时肉呈红棕色，形似鸡爪，味甜可食用，也可酿酒。<sup>\[兴化\]</sup> ② （喻）新生儿用的绷带，因其形似，故名。<sup>\[兴化\]</sup>  
 1. 【[鸡浇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_jio.md#鸡浇)】`ji1 jio1` <small>/t͡ɕʝ1 t͡ɕiɔ1/<sup>泰兴</sup></small> 以鸡汤、鱼汤调和，加入干贝、虾米、长鱼骨等作成的食品，口感极佳，乡间特色食品。<sup>\[泰兴\]</sup>  
 1. 【[鸡嘴说到鸭嘴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_jy_shuh_do.md#鸡嘴说到鸭嘴)】`ji1 jy3 shuh7 do5 ngaeh7 jy3` <sup>[东台]</sup> 说了很多，但没有效果。  
 1. 【[鸡窠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_ku.md#鸡窠)】`ji1 ku1` <small>/t͡ɕʝ1 kʰɤɯ1/<sup>泰兴</sup></small> ① 用砖头在大屋旁边垒起来的小屋，一般三四尺高，两三个平方，供鸡住。<sup>\[如东\]</sup> ② 鸡窝。<sup>\[泰兴\]</sup>  
@@ -102,9 +102,9 @@
 1. 【[鸡头<sub>儿</sub>晕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_teu_r_yen.md#鸡头<sub>儿</sub>晕)】`ji1 teu2 r yen6` <sup>[如东]</sup> 因脑部瞬间缺血而产生的昏晕现象。  
 1. 【[鸡血子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_xiuh_zz.md#鸡血子)】`ji1 xiuh7 zz` <sup>[如皋]</sup> 用鸡血煮成的块状食品。  
 1. 【[鸡杂碎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_zaeh_xy.md#鸡杂碎)】`ji1 zaeh7 xy5` <sup>[如皋]</sup> 鸡的内脏、头、脚等次等食品的总称。  
-1. 【[鸡争鸭斗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_zhen_ngaeh_deu.md#鸡争鸭斗)】`ji1 zhen1 ngaeh7 deu5` <small>/t͡ɕi1 t͡sən1 æʔ7 tɤ5/<sup>兴化</sup>, /t͡ɕʝ1 t͡səŋ1 ŋeʔ7 tei5/<sup>如皋</sup>, /t͡ɕʝ1 t͡səŋ1 ŋæʔ7 təɪ5/<sup>泰兴</sup></small> 表示经常的小争执。<sup>\[如皋\]</sup><sup>\[东台\]</sup><sup>\[兴化\]</sup>\[泰兴：比喻双方争吵不休。\]：（他）从此一心一意做生意……不再跟人～的了。（《皮五辣子》一）<sup>\[兴化\]</sup>  
+1. 【[鸡争鸭斗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_zhen_ngaeh_deu.md#鸡争鸭斗)】`ji1 zhen1 ngaeh7 deu5` <small>/t͡ɕi1 t͡sən1 æʔ7 tɤ5/<sup>兴化</sup>, /t͡ɕʝ1 t͡səŋ1 ŋeʔ7 tei5/<sup>如皋</sup>, /t͡ɕʝ1 t͡səŋ1 ŋæʔ7 təɪ5/<sup>泰兴</sup></small> 表示经常的小争执。<sup>\[如皋\]</sup><sup>\[东台\]</sup>\[泰兴：比喻双方争吵不休。\]\[兴化：（喻）吵吵闹闹的。\]：（他）从此一心一意做生意……不再跟人～的了。（《皮五辣子》一）<sup>\[兴化\]</sup>  
 1. 【[鸡爪<sub>儿</sub>风](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_zho_r_fon.md#鸡爪<sub>儿</sub>风)】`ji1 zho r fon1` <sup>[如皋]</sup> 指（趾）肌肉痉挛。  
-1. 【[鸡爪疯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_zhua_fon.md#鸡爪疯)】`ji1 zhua3 fon1` <sup>[兴化]</sup> 由于手足痉挛，指头不能伸屈的一种疾病：（这个小伙）手朝起环，筋朝起皱，又疼又痠……活象得了～。（扬一《扬香武一盗九龙杯》）  
+1. 【[鸡爪疯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_zhua_fon.md#鸡爪疯)】`ji1 zhua3 fon1` <small>/t͡ɕi1 t͡sua3 foŋ1/<sup>兴化</sup></small> 由于手足痉挛，指头不能伸屈的一种疾病<sup>\[兴化\]</sup>：（这个小伙）手朝起环，筋朝起皱，又疼又痠……活象得了～。（扬一：《扬香武一盗九龙杯》）<sup>\[兴化\]</sup>  
 1. 【[鸡肫子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_zhuen_zz.md#鸡肫子)】`ji1 zhuen1 zz` <sup>[如皋]</sup> 鸡的沙囊，即胃。  
 1. 【[鸡子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_zz.md#鸡子)】`ji1 zz` <small>/t͡ɕi1 t͡sɿ/<sup>兴化</sup>, /t͡ɕʝ1 t͡sɿ/<sup>泰兴</sup>, /t͡sɿ1 t͡se/<sup>泰县</sup></small> 鸡。<sup>\[泰县\]</sup><sup>\[兴化\]</sup><sup>\[泰兴\]</sup>  
 1. 【[鸡子不尿尿——各有各的去处](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_zz_beh_nio.md#鸡子不尿尿——各有各的去处)】`ji1 zz beh7 nio6 xy1 gah7 ieu3 gah7 dii qy5 chv5` <sup>[东台]</sup>   
@@ -114,8 +114,8 @@
 1. 【[鸡子只㗇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_zz_zheh_ha.md#鸡子只㗇)】`ji1 zz zheh7 ha2` <sup>[如皋]</sup> 鸡张口喘气状。表天气炎热。  
 1. 【[鸡子翅膀只躴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_zz_zhr_ban.md#鸡子翅膀只躴)】`ji1 zz zhr5 ban zheh7 lan2` <sup>[如皋]</sup> 表天气炎热或闷热。  
 1. 【[麂毛草](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_mo_co.md#麂毛草)】`ji1 mo2 co3` <sup>[如东]</sup> 草本植物，丛生，叶细长，似猪毛。  
-1. 【[齑菜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_cae.md#齑菜)】`ji1 cae5` <small>/t͡ɕi1 t͡sʰɛ5/<sup>兴化</sup></small> ① 见“酸齑菜”。“齑”古籍用“虀”，现也用“𪊆”。<sup>\[东台\]</sup> ② 小青菜用热水烫后发酵，色青黄，味微酸，可用米烧汤<sup>\[兴化\]</sup>：～散花坨子（肉圆）。<sup>\[兴化\]</sup>  
-1. 【[齑糟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_zo.md#齑糟)】`ji1 zo1` <small>/t͡ɕʝ1 t͡sɔ1/<sup>泰兴</sup></small> ① 因琐碎小事而处于焦虑状态<sup>\[泰州\]</sup>：他就是个～人，一点儿小事，他有泡的作阴躁唻。<sup>\[泰州\]</sup>｜她这个人～啊不得命，大事小事都要操心。<sup>\[泰州\]</sup> ② 烦躁，不耐烦<sup>\[泰兴\]</sup>：你佼不要～，一刻儿就妥了<sup>\[泰兴\]</sup>  
+1. 【[齑菜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_cae.md#齑菜)】`ji1 cae5` <small>/t͡ɕi1 t͡sʰɛ5/<sup>兴化</sup></small> ① 见“酸齑菜”。“齑”古籍用“虀”，现也用“𪊆”。<sup>\[东台\]</sup> ② 小青菜用热水烫后发酵，色青黄，味微酸，可用来烧汤\[兴化：《兴化方言词典》作“𲎊/𪊆菜”。\]：～散花坨子（肉圆）。<sup>\[兴化\]</sup>  
+1. 【[齑糟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_zo.md#齑糟)】`ji1 zo1` <small>/t͡ɕi1 t͡sɔ/<sup>兴化</sup>, /t͡ɕʝ1 t͡sɔ1/<sup>泰兴</sup></small> ① 因琐碎小事而处于焦虑状态<sup>\[泰州\]</sup>：他就是个～人，一点儿小事，他有泡的作阴躁唻。<sup>\[泰州\]</sup>｜她这个人～啊不得命，大事小事都要操心。<sup>\[泰州\]</sup> ② 烦躁，不耐烦<sup>\[泰兴\]</sup>：你佼不要～，一刻儿就妥了<sup>\[泰兴\]</sup> ③ 因天气闷热或事情不顺利等原因引起的烦燥感\[兴化：《兴化方言词典》作“叽嘈”。\]：请你覅～！烦死啊。<sup>\[兴化\]</sup>  
 1. 【[𨳻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji.md#𨳻)】`ji1` ① 门臼。 ② 拧着转  
 1. 【[几](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji.md#几)】`ji3` <sup>[如皋]</sup> 条几、香几等的通称。  
 1. 【[几下](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_ha.md#几下)】`ji3 ha6` <sup>[东台]</sup> 几个地方。“下”相当于量词“处”。  
@@ -124,16 +124,15 @@
 1. 【[几时](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_shr.md#几时)】`ji3 shr2` <small>/t͡ɕʝ3 sɿ2/<sup>泰兴</sup></small> 什么时候<sup>\[泰兴\]</sup>：大姑娘～好日？<sup>\[泰兴\]</sup>  
 1. 【[几代人裔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_tae_ren_i.md#几代人裔)】`ji3 tae6 ren2 i6` <sup>[如皋]</sup> 一个家族的几代人。  
 1. 【[几天头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_tin_teu.md#几天头)】`ji3 tin1 teu2` <small>/t͡ɕʝ3 tʰĩ1 tʰei2/<sup>如皋</sup></small> ① 十天之内。<sup>\[如东\]</sup>：来回不过～。<sup>\[如东\]</sup> ② 只须×天<sup>\[如皋\]</sup>：做完这件事只要～！<sup>\[如皋\]</sup>  
-1. 【[几文](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_ven.md#几文)】`ji3 ven2` <sup>[兴化]</sup> “文”是旧时铜钱的计量单位，～即多少钱，也指不确定数量的钱：这件衬衣卖～？“……比如今夕，家人团聚一堂，何等清闲自在！虽则多费一，心中也是快活的。”（《广陵潮》一〇〇）“……却不料他官虽然只做得一任，任上的钱倒着实弄得～回来……”（《官场现形记》二）  
+1. 【[几文](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_ven.md#几文)】`ji3 ven2` <small>/t͡ɕi3 uən2/<sup>兴化</sup></small> “文”是旧时铜钱的计量单位，～即多少钱，也指不确定数量的钱<sup>\[兴化\]</sup>：这件衬衣卖～？<sup>\[兴化\]</sup>｜“……比如今夕，家人团聚一堂，何等清闲自在！虽则多费～，心中也是快活的。”（《广陵潮》一〇〇）<sup>\[兴化\]</sup>｜“……却不料他官虽然只做得一任，任上的钱倒着实弄得～回来……”（《官场现形记》二）<sup>\[兴化\]</sup>  
 1. 【[几张灯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_zhan_den.md#几张灯)】`ji3 zhan1 den1` <sup>[东台]</sup> 讽喻调皮、不正派的几个人：那许有～，不怎吖好玩吖！  
 1. 【[姐姐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_ji.md#姐姐)】`ji3 ji3` <sup>[如皋]</sup> 姊姊的变音。Jia3 jia3的俗称音。  
 1. 【[己](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji.md#己)】`ji3` <sup>[东台]</sup> ① 自己：身不由～。 ② 天干的第六位。  
 1. 【[己财<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_cae_r.md#己财<sub>儿</sub>)】`ji3 cae2 r` <sup>[东台]</sup> 私房钱。也作“底财儿”。  
-1. 【[挤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji.md#挤)】`ji3` <sup>[如东]</sup> ① 两物相压。 ② 拧：把衣裳～干。  
-1. 【[挤处](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_chv.md#挤处)】`ji3 chv` <sup>[兴化]</sup> 即挤对，迫使屈从：我本不愿意，捱人～啊没办法。  
+1. 【[挤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji.md#挤)】`ji3` <small>/t͡ɕi3/<sup>兴化</sup></small> ① 两物相压。<sup>\[如东\]</sup> ② 拧。<sup>\[如东\]</sup>：把衣裳～干。<sup>\[如东\]</sup> ③ 挤兑。\[兴化：《兴化方言词典》以“挤住”立目。\]：我本不愿意，捱人～住啊没办法。<sup>\[兴化\]</sup>  
 1. 【[挤肚子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_dv_zz.md#挤肚子)】`ji3 dv3 zz` <sup>[如东]</sup> ① 一种游戏。两个人把扁担头放在肚子上，互相向对方推，谁超过中间的划线，即为赢家。 ② 比喻互相推挤：这次本来是分配给李家俊的任务，可是，由于他～，张牛儿也一起出征吖。  
 1. 【[挤油](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_ieu.md#挤油)】`ji3 ieu2` <sup>[如皋]</sup> ① 游戏名。又叫“挤矮子”。 ② 比喻迫使一点一点交出。  
-1. 【[挤挤夹夹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_ji_gaeh_gaeh.md#挤挤夹夹)】`ji3 ji3 gaeh7 gaeh7` <small>/t͡ɕi3 t͡ɕi3 kæʔ7 kæʔ7/<sup>兴化</sup>, /t͡sɿ3 t͡sɿ3 kæʔ7 kæʔ7/<sup>泰县</sup></small> ① 拥挤<sup>\[泰县\]</sup>：这个地方～的。<sup>\[泰县\]</sup> ② 人群拥挤不堪样子<sup>\[泰州\]</sup>：老街上～的全是人。<sup>\[泰州\]</sup> ③ 人或物紧紧靠在一起<sup>\[兴化\]</sup>：上下班时间路上人多、车多，～的。张妈妈把屋里的东西顺顺弄弄……再不象以前那样～……（《皮五辣子》四）<sup>\[兴化\]</sup>  
+1. 【[挤挤夹夹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_ji_gaeh_gaeh.md#挤挤夹夹)】`ji3 ji3 gaeh7 gaeh7` <small>/t͡ɕi3 t͡ɕi kæʔ7 kæʔ7/<sup>兴化</sup>, /t͡sɿ3 t͡sɿ3 kæʔ7 kæʔ7/<sup>泰县</sup></small> ① 拥挤<sup>\[泰县\]</sup>：这个地方～的。<sup>\[泰县\]</sup> ② 人群拥挤不堪样子<sup>\[泰州\]</sup>：老街上～的全是人。<sup>\[泰州\]</sup> ③ 人或物紧紧靠在一起\[兴化：《兴化方言词典》作“挤挤轧轧”。\]：上、下班时间路上人多、车多，～的。<sup>\[兴化\]</sup>｜张妈妈把屋里的东西顺顺弄弄……再不象以前那样～……（《皮五辣子》四）<sup>\[兴化\]</sup>  
 1. 【[挤挤轧轧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_ji_kaeh_kaeh.md#挤挤轧轧)】`ji3 ji3 kaeh8 kaeh8` <small>/t͡ɕʝ3 t͡ɕʝ3 kʰeʔ8 kʰeʔ8/<sup>如皋</sup>, /t͡ɕʝ3 t͡ɕʝ3 kʰæʔ8 kʰæʔ8/<sup>泰兴</sup></small> ① 形容很紧很满<sup>\[如皋\]</sup><sup>\[泰兴\]</sup>：这双鞋子～的一脚<sup>\[如皋\]</sup>｜会场上～的满是人。<sup>\[如皋\]</sup> ② 十分拥挤的样子。众多貌。<sup>\[泰兴\]</sup>  
 1. 【[挤脚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_jiah.md#挤脚)】`ji3 jiah7` <small>/t͡ɕi3 t͡ɕiaʔ7/<sup>兴化</sup>, /t͡ɕʝ3 t͡ɕiaʔ7/<sup>如皋</sup></small> ① 鞋过小，脚受挤。<sup>\[如皋\]</sup> ② 新的或尺码小的鞋，穿上使脚受轧不适<sup>\[兴化\]</sup>：“……初穿新鞋子觉得受拘束，好象～，你跑跑就好了。”（《皮五辣子》三）<sup>\[兴化\]</sup>  
 1. 【[挤轧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_kaeh.md#挤轧)】`ji3 kaeh8` <sup>[如东]</sup> 拥挤。  
@@ -177,7 +176,7 @@
 1. 【[继配](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_pei.md#继配)】`ji5 pei5` <sup>[兴化]</sup> ① 器物中另配的零件。 ② 续娶的妻。  
 1. 【[虮䗜<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_lieu_r.md#虮䗜<sub>儿</sub>)】`ji5 lieu2 r` <sup>[泰县]</sup> 蝉的一种。  
 1. 【[记不住](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_beh_chv.md#记不住)】`ji5 beh7 chv6` <sup>[如皋]</sup> 不能记住，老是忘掉。  
-1. 【[记才](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_cae.md#记才)】`ji5 cae` <small>/t͡ɕi5 t͡sʰɛ/<sup>兴化</sup>, /t͡ɕʝ5 t͡sʰɛ/<sup>如皋</sup>, /t͡ɕʝ5 t͡ɕʰiɛ/<sup>泰兴</sup>, /t͡sɿ5 t͡sʰe/<sup>泰县</sup></small> 记性，记忆的能力<sup>\[通用\]</sup><sup>\[如东\]</sup><sup>\[如皋\]</sup><sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup>：～好<sup>\[通用\]</sup>｜有～<sup>\[通用\]</sup>｜你家妈妈的岁数大啊唻，～不行唻。<sup>\[泰州\]</sup>｜你家小伙的～好，学堂里的先生说他是块学历史的好料子。<sup>\[泰州\]</sup>  
+1. 【[记才](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_cae.md#记才)】`ji5 cae` <small>/t͡ɕi5 t͡sʰɛ/<sup>兴化</sup>, /t͡ɕʝ5 t͡sʰɛ/<sup>如皋</sup>, /t͡ɕʝ5 t͡ɕʰiɛ/<sup>泰兴</sup>, /t͡sɿ5 t͡sʰe/<sup>泰县</sup></small> 记性，记忆的能力<sup>\[通用\]</sup><sup>\[如东\]</sup><sup>\[如皋\]</sup><sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup>：～好<sup>\[通用\]</sup>｜有～<sup>\[通用\]</sup>｜老刘～真好。<sup>\[兴化\]</sup>｜你家妈妈的岁数大啊唻，～不行唻。<sup>\[泰州\]</sup>｜你家小伙的～好，学堂里的先生说他是块学历史的好料子。<sup>\[泰州\]</sup>  
 1. 【[记仇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_cheu.md#记仇)】`ji5 cheu2` <sup>[如东]</sup> 记住已经发生的不满或仇恨。  
 1. 【[记得](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_deh.md#记得)】`ji5 deh7` <sup>[如东]</sup> 没有忘记。  
 1. 【[记得住](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_deh_chv.md#记得住)】`ji5 deh7 chv6` <sup>[如皋]</sup> 能记住，不忘记。  
@@ -198,8 +197,7 @@
 1. 【[鬾报子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_bo_zz.md#鬾报子)】`ji5 bo5 zz` <sup>[如皋]</sup> 见“鬾”。  
 1. 【[鬾报子话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_bo_zz_hua.md#鬾报子话)】`ji5 bo5 zz hua6` <sup>[如皋]</sup> 反悔的话。抱怨对方不好好回报。  
 1. 【[鬾二爹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_er_dia.md#鬾二爹)】`ji5 er6 dia1` <sup>[如皋]</sup> 见“鬾”。  
-1. 【[鯚花鱼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_hua_y.md#鯚花鱼)】`ji5 hua y2` <small>/t͡ɕi5 xua y2/<sup>兴化</sup>, /t͡ɕʝ5 xua y2/<sup>如皋</sup></small> 鳜鱼<sup>\[兴化\]</sup><sup>\[如皋\]</sup>：～不用整条的，只取两块嘴后腮边眼下蒜瓣肉。（汪曾祺《金冬心》）<sup>\[兴化\]</sup>  
-1. 【[鯚花鱼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_hua_y.md#鯚花鱼)】`ji5 hua1 y2` ① 又叫鳜鱼、桂鱼，是淡水鱼中的名贵鱼类，肉质纯白细嫩，味道鲜美可口。<sup>\[东台\]</sup> ② 鳜鱼，青黄色或褐色身体侧上部有不规则的暗棕色或黑色斑点和斑块。<sup>\[泰州\]</sup>  
+1. 【[鯚花鱼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_hua_y.md#鯚花鱼)】`ji5 hua1 y2` <small>/t͡ɕi5 xua y2/<sup>兴化</sup>, /t͡ɕʝ5 xua y2/<sup>如皋</sup></small> 鳜鱼<sup>\[兴化\]</sup><sup>\[如皋\]</sup>\[东台：又叫鳜鱼、桂鱼，是淡水鱼中的名贵鱼类，肉质纯白细嫩，味道鲜美可口。\]\[泰州：鳜鱼，青黄色或褐色身体侧上部有不规则的暗棕色或黑色斑点和斑块。\]：～不用整条的，只取两块嘴后腮边眼下蒜瓣肉。（汪曾祺：《金冬心》）<sup>\[兴化\]</sup>  
 1. 【[鯚婆子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_pu_zz.md#鯚婆子)】`ji5 pu2 zz` <sup>[如皋]</sup> 鳜鱼。又称鯚花鱼。  
 1. 【[𪊆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji.md#𪊆)】`ji5` <sup>[如东]</sup> 一种腌制方法。鲜鱼、虾、菜，加少许盐，腌渍一会儿，即可食。  
 1. 【[佳济](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jia_ji.md#佳济)】`jia1 ji` <sup>[如东]</sup> 结实而便宜：王师傅做的工具～。  

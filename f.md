@@ -61,7 +61,7 @@
 1. 【[发霉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faeh_mei.md#发霉)】`faeh7 mei2` <small>/fæʔ7 məɪ2/<sup>泰兴</sup></small> ① 物体上孳生霉菌。<sup>\[如东\]</sup>：衣服～。<sup>\[如东\]</sup> ② 物体因变质而生霉菌。<sup>\[泰兴\]</sup>：面包总发咖霉<sup>\[泰兴\]</sup>  
 1. 【[发闷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faeh_men.md#发闷)】`faeh7 men6` <sup>[如东]</sup> 透气不顺畅：胸口～。  
 1. 【[发闷六宫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faeh_men_loh_gon.md#发闷六宫)】`faeh7 men6 loh8 gon1` <sup>[如东]</sup> 因为不顺心而一个人关在屋子里生气：他在房里～。  
-1. 【[发毛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faeh_mo.md#发毛)】`faeh7 mo2` <small>/fæʔ7 mɔ2/<sup>兴化</sup>, /feʔ7 mɔ2/<sup>如皋</sup></small> ① 见“起毛”。<sup>\[如皋\]</sup> ② 生气而挑起事端<sup>\[如皋\]</sup>：他是出名的“毛爹”，你惹他～你是自讨苦吃。<sup>\[如皋\]</sup> ③ 发急，光火。<sup>\[兴化\]</sup> ④ 发脾气<sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup>：他最近一不高兴就～。<sup>\[兴化\]</sup>｜不晓得在哪块得罪啊他，动不动就同人～。<sup>\[泰州\]</sup> ⑤ 发慌<sup>\[泰州\]</sup>：望吖老板的脸色不好，他心里就～。<sup>\[泰州\]</sup>  
+1. 【[发毛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faeh_mo.md#发毛)】`faeh7 mo2` <small>/fæʔ7 mɔ2/<sup>兴化</sup>, /feʔ7 mɔ2/<sup>如皋</sup></small> ① 见“起毛”。<sup>\[如皋\]</sup> ② 生气而挑起事端<sup>\[如皋\]</sup>：他是出名的“毛爹”，你惹他～你是自讨苦吃。<sup>\[如皋\]</sup> ③ 发急、光火。\[兴化：同“起毛”。\] ④ 发脾气<sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup>：他最近一不高兴就～。<sup>\[兴化\]</sup>｜不晓得在哪块得罪啊他，动不动就同人～。<sup>\[泰州\]</sup> ⑤ 发慌<sup>\[泰州\]</sup>：望吖老板的脸色不好，他心里就～。<sup>\[泰州\]</sup>  
 1. 【[发木](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faeh_moh.md#发木)】`faeh7 moh8` <sup>[如皋]</sup> 变得麻木了。  
 1. 【[发嫩](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faeh_nen.md#发嫩)】`faeh7 nen6` <sup>[如皋]</sup> 转嫩：春天的番芋～，比水果好吃；她做月子之后脸上～。  
 1. 【[发芽](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faeh_nga.md#发芽)】`faeh7 nga2` <sup>[如东]</sup> 植物种子的胚胎发育生长，突破种皮而出。  
@@ -338,7 +338,7 @@
 1. 【[饭口里](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faen_keu_lii.md#饭口里)】`faen6 keu3 lii` <sup>[东台]</sup> 到吃饭时间了。  
 1. 【[饭量](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faen_lian.md#饭量)】`faen6 lian6` <small>/fɛ̃1 liɑŋ1/<sup>泰兴</sup></small> 一个人一顿饭能吃的食物的量。<sup>\[泰兴\]</sup>  
 1. 【[饭力](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faen_lieh.md#饭力)】`faen6 lieh8` <sup>[东台]</sup> 就是饭量，指一顿饭能吃多少。  
-1. 【[饭米糁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faen_mi_sun.md#饭米糁)】`faen6 mi3 sun` <small>/fɛ̃6 mi3 sũ/<sup>兴化</sup>, /fẽ1 mʝ3 sʊ̃/<sup>如皋</sup></small> ① 熟米粒。<sup>\[如皋\]</sup> ② 米饭粒。<sup>\[兴化\]</sup>  
+1. 【[饭米糁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faen_mi_sun.md#饭米糁)】`faen6 mi3 sun` <small>/fɛ̃6 mi3 sũ/<sup>兴化</sup>, /fẽ1 mʝ3 sʊ̃/<sup>如皋</sup></small> ① 熟米粒。<sup>\[如皋\]</sup> ② 米饭粒。\[兴化：同“米糁”。\]  
 1. 【[饭面子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faen_min_zz.md#饭面子)】`faen6 min6 zz` <sup>[如皋]</sup> 饭的上表层。  
 1. 【[饭牙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faen_nga.md#饭牙)】`faen6 nga2` <sup>[兴化]</sup> 恒齿。  
 1. 【[饭前](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faen_qin.md#饭前)】`faen6 qin2` ① 上午。<sup>\[如东\]</sup>：～出发。<sup>\[如东\]</sup> ② 上午9点至中午12点这段时间。<sup>\[泰州\]</sup>  
