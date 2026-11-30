@@ -1521,7 +1521,7 @@
 1. 【[百路<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/boh_lv_r.md#百路<sub>儿</sub>)】`boh7 lv6 r` <sup>[如皋]</sup> 婴儿出身一百天庆贺式。见“过百路儿”。  
 1. 【[百年松树五月芭蕉——粗枝大叶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/boh_nin_son_shv.md#百年松树五月芭蕉——粗枝大叶)】`boh7 nin2 son1 shv6 v3 iuh8 ba1 jio1 cv1 zhr1 da6 ih8` <sup>[东台]</sup>   
 1. 【[百年之后](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/boh_nin_zhr_heu.md#百年之后)】`boh7 nin2 zhr1 heu6` <sup>[如东]</sup> 比喻人死之后。  
-1. 【[百日](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/boh_rih.md#百日)】`boh7 rih8` <small>/pɔʔ7 liɪʔ8/<sup>兴化</sup>, /pɔʔ7 ɻiʔ8/<sup>如皋</sup></small> 人死一百天祭。<sup>\[如皋\]</sup><sup>\[兴化\]</sup>  
+1. 【[百日](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/boh_rih.md#百日)】`boh7 rih8` <small>/pɔʔ7 iɪʔ8/<sup>兴化</sup>, /pɔʔ7 ɻiʔ8/<sup>如皋</sup></small> 人死一百天祭。<sup>\[如皋\]</sup><sup>\[兴化\]</sup>  
 1. 【[百日子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/boh_rih_zz.md#百日子)】`boh7 rih8 zz` <sup>[如皋]</sup> 如皋特产冬季萝卜，口感佳，生长期约100天。  
 1. 【[百索<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/boh_sah_r.md#百索<sub>儿</sub>)】`boh7 sah7 r` <sup>[兴化]</sup> 彩色丝绒编成的环状带子，幼儿于端午佩在腕上避邪。梁·宗懔《荆楚岁时记》中谓之“辟兵”。‖东南部分村镇又称“百脚绳儿”。  
 1. 【[百十](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/boh_sheh.md#百十)】`boh7 sheh` 一百左右的概数。<sup>\[如东\]</sup><sup>\[东台\]</sup>：有～个吧。<sup>\[如东\]</sup>  
@@ -1723,11 +1723,11 @@
 1. 【[半桩子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bun_zhuan_zz.md#半桩子)】`bun5 zhuan1 zz` <small>/pũ5 t͡suaŋ1 t͡sɿ/<sup>兴化</sup>, /pʊ̃5 t͡suã1 t͡sɿ/<sup>如皋</sup>, /pʊ̃5 t͡suɑŋ1 t͡sɿ/<sup>泰兴</sup>, /põ5 t͡ɕyɑŋ1 t͡se/<sup>泰县</sup></small> 青春发育期的孩子<sup>\[如皋\]</sup><sup>\[兴化\]</sup><sup>\[泰县\]</sup><sup>\[泰兴\]</sup>\[泰州：十五岁左右的男孩，身体发育介于少年与青年之间\]：俗云：“～，饭缸子。”<sup>\[如皋\]</sup>｜几年不见，倒也长成吖个～唻。<sup>\[泰州\]</sup>  
 1. 【[半桩子，饭缸子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bun_zhuan_zz_faen.md#半桩子，饭缸子)】`bun5 zhuan1 zz faen6 gan1 zz` <sup>[东台]</sup> 处在发育期的青少年饭量很大。  
 1. 【[半籽](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bun_zz.md#半籽)】`bun5 zz3` <small>/pũ5 t͡sɿ3/<sup>兴化</sup></small> 西瓜中部分种子尚未成熟<sup>\[兴化\]</sup>：～瓜甜虽甜，就是不酥。<sup>\[兴化\]</sup>  
-1. 【[𡜵](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv.md#𡜵)】`bv1` <small>/pu1/<sup>兴化</sup></small> ① 姑妈，即东台话中的孃孃。受盐阜方言影响，对与父母同辈或大致同龄的女士也叫“大～”“～儿”“～子”。<sup>\[东台\]</sup> ② 姑母<sup>\[兴化\]</sup>：～子<sup>\[兴化\]</sup>  
+1. 【[𡜵](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv.md#𡜵)】`bv1` <small>/pu1/<sup>兴化</sup></small> ① 姑妈，即东台话中的孃孃。受盐阜方言影响，对与父母同辈或大致同龄的女士也叫“大～”“～儿”“～子”。<sup>\[东台\]</sup> ② 姑母<sup>\[兴化\]</sup>：～子。<sup>\[兴化\]</sup>  
 1. 【[补](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv.md#补)】`bv3` <small>/pu3/<sup>兴化</sup>, /pu3/<sup>如皋</sup></small> ① 插言揭短<sup>\[如皋\]</sup>：他说得太不像话，我～啊他两句，他就不好开口啊。<sup>\[如皋\]</sup> ② 反唇相讥<sup>\[兴化\]</sup>：“我说了一句玩话，你还要来～我……”（《广陵潮》八四）<sup>\[兴化\]</sup> ③ 反唇相讥，某人前后说话意思相反，将其人的前面所说用来“补充”其人的后面所说，以达到讽刺目的<sup>\[泰州\]</sup>：（《广陵潮》）我说了一句玩话，你还要来～我，我始终说你是放屁。<sup>\[泰州\]</sup>｜甲：你刚才不是说你认不得她的嘛？怎吖这一刻儿又说你俫是同学的㖸！乙：先头子不曾望吖清，这一刻儿才望吖清吖，你这小伙没得意思，你也不作兴当吖女同学面～我啊！<sup>\[泰州\]</sup>  
 1. 【[补疤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_ba.md#补疤)】`bv3 ba1` <sup>[如皋]</sup> 用锔疤或烫疤法修锅、缸、碗等。  
-1. 【[补补连连](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_bv_lin_lin.md#补补连连)】`bv3 bv3 lin2 lin2` <sup>[兴化]</sup> 缝补衣裳：老太婆下午没事，把旧衣裳寻出来～。  
-1. 【[补补纳纳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_bv_naeh_naeh.md#补补纳纳)】`bv3 bv3 naeh8 naeh8` <small>/pu3 pu3 læʔ8 læʔ8/<sup>兴化</sup>, /pu3 pu3 næʔ8 næʔ8/<sup>泰兴</sup></small> ① 形容衣服破旧，打了许多补丁<sup>\[兴化\]</sup>：“……我怕人闲言闲语，说我有吃有穿的，就穿上件～的千佛衣……”（马春阳《告状》）。也说“补天纳地”。<sup>\[兴化\]</sup> ② 谓做一些针线活计。也说“补补连连”。<sup>\[泰兴\]</sup>  
+1. 【[补补连连](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_bv_lin_lin.md#补补连连)】`bv3 bv lin2 lin` <small>/pu3 pu liɪ̃2 liɪ̃/<sup>兴化</sup></small> 缝补衣裳<sup>\[兴化\]</sup>：老太婆下午没事，把旧衣裳找出来～。<sup>\[兴化\]</sup>  
+1. 【[补补纳纳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_bv_naeh_naeh.md#补补纳纳)】`bv3 bv naeh8 naeh` <small>/pu3 pu læʔ8 læʔ/<sup>兴化</sup>, /pu3 pu næʔ8 næʔ/<sup>泰兴</sup></small> ① 形容衣服破旧，打了许多补丁\[兴化：也说“补天纳地”。\]：“……我怕人闲言闲语，说我有吃有穿的，就穿上件～的千佛衣……”（马春阳《告状》）<sup>\[兴化\]</sup> ② 谓做一些针线活计。也说“补补连连”。<sup>\[泰兴\]</sup>  
 1. 【[补丁/帄](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_dien.md#补丁/帄)】`bv3 dien` <sup>[泰州]</sup> 补丁，补在破损衣服上的小块布片。  
 1. 【[补丁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_dien.md#补丁)】`bv3 dien1` <small>/pu3 tiŋ1/<sup>泰兴</sup></small> ① 衣服破后缝上的一块布，称补丁。<sup>\[如东\]</sup> ② 补在破损的衣服上的零头布料。<sup>\[东台\]</sup> ③ 补在破损的衣服或物件上的同类物。<sup>\[泰兴\]</sup>  
 1. 【[补房](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_fan.md#补房)】`bv3 fan2` <sup>[兴化]</sup> 续娶的妻：“……只说是个过路官员要娶他做～……”（《梼杌闲评》四二）  
@@ -1738,10 +1738,10 @@
 1. 【[补锅匠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_gu_qian.md#补锅匠)】`bv3 gu1 qian6` <sup>[如东]</sup> ① 从事补锅业务的手工业者。 ② 比喻修正错误：还是请～来处理吧！  
 1. 【[补酒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_jieu.md#补酒)】`bv3 jieu3` <sup>[如皋]</sup> ① 事后补办的酒席，补请客人。 ② 用药浸泡，有滋补作用的酒。  
 1. 【[补苗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_mio.md#补苗)】`bv3 mio2` <sup>[如东]</sup> 棉花或其他植物缺棵，进行补种或移栽，这种方法叫做补苗。  
-1. 【[补穷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_qion.md#补穷)】`bv3 qion2` <small>/pu3 t͡ɕʰioŋ2/<sup>兴化</sup>, /pu3 t͡ɕʰiɔŋ2/<sup>如皋</sup></small> ① 旧称织补业。<sup>\[如皋\]</sup> ② 旧指贫苦妇女以代人缝补衣装维持生计。也称“缝穷”。<sup>\[兴化\]</sup>  
+1. 【[补穷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_qion.md#补穷)】`bv3 qion2` <small>/pu3 t͡ɕʰioŋ2/<sup>兴化</sup>, /pu3 t͡ɕʰiɔŋ2/<sup>如皋</sup></small> ① 旧称织补业。<sup>\[如皋\]</sup> ② 旧指贫苦妇女以代人缝补衣裳维持生计。\[兴化：也称“缝穷”。\]  
 1. 【[补寿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_sheu.md#补寿)】`bv3 sheu6` <small>/pu3 sɤ6/<sup>兴化</sup>, /pu3 sei1/<sup>如皋</sup></small> ① 补行祝寿。<sup>\[如皋\]</sup> ② 过了寿诞之期，补行祝寿<sup>\[兴化\]</sup>：孙子出差回来，为奶奶～。<sup>\[兴化\]</sup> ③ 补办生日宴会<sup>\[泰州\]</sup>：他过生日那天子出差，今朝家里人同他～。<sup>\[泰州\]</sup>  
 1. 【[补数](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_shv.md#补数)】`bv3 shv5` <small>/pu3 su5/<sup>兴化</sup>, /pu3 su5/<sup>泰兴</sup></small> ① 把所欠或不足部分补上<sup>\[兴化\]</sup>：“……只你大太爷一句话，多不敢想，把大人库里的元宝赏咱两个，补补上回的数……”（《官场现形记》四）<sup>\[兴化\]</sup> ② 补足不足数额的部分。多作劝慰语。<sup>\[泰兴\]</sup>：下次～<sup>\[泰兴\]</sup>  
-1. 【[补天纳地](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_tin_naeh_ti.md#补天纳地)】`bv3 tin1 naeh8 ti6` <sup>[兴化]</sup> 见“补补纳纳”。  
+1. 【[补天纳地](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_tin_naeh_ti.md#补天纳地)】`bv3 tin1 naeh8 ti6` <small>/pu3 tʰiɪ̃1 læʔ8 tʰəi6/<sup>兴化</sup></small> 形容衣服破旧，打了许多补丁\[兴化：同“补补纳纳”。\]  
 1. 【[布宝<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_bo_r.md#布宝<sub>儿</sub>)】`bv5 bo3 r` <sup>[东台]</sup> 棉袄：把～穿起来。  
 1. 【[布布底](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_bv_di.md#布布底)】`bv5 bv5 di3` <sup>[泰县]</sup> 毛边的布鞋底。  
 1. 【[布菜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_cae.md#布菜)】`bv5 cae5` <sup>[泰州]</sup> 将菜肴分敬席上的宾客或者尊长：你只顾同大家～，你自己也搛吖吃唦。  
@@ -1757,6 +1757,6 @@
 1. 【[布蒜头<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_sun_teu_r.md#布蒜头<sub>儿</sub>)】`bv5 sun5 teu2 r` <sup>[如皋]</sup> 玩具蒜头儿。  
 1. 【[布袜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_vaeh.md#布袜)】`bv5 vaeh8` <sup>[如皋]</sup> 旧时用棉布缝的袜子。后被“洋袜”取代。  
 1. 【[布袜套<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_vaeh_to_r.md#布袜套<sub>儿</sub>)】`bv5 vaeh8 to5 r` <sup>[如皋]</sup> 旧时衬在布袜或洋袜里的布套，称布袜套儿，形似软底走鞋。  
-1. 【[布腥臭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_xien_cheu.md#布腥臭)】`bv5 xien cheu5` <sup>[兴化]</sup> 棉织品燃烧时产生的异味：……那老者一条棉袍早氤氤氲氲冒起烟来。大家嚷着“～！”（《广陵潮》十八）  
+1. 【[布腥臭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_xien_cheu.md#布腥臭)】`bv5 xien cheu5` <small>/pu5 ɕin t͡sʰɤ5/<sup>兴化</sup></small> 棉织品燃烧时产生的异味<sup>\[兴化\]</sup>：……那老者一条棉袍早氤氤氲氲冒起烟来。大家嚷着：“～！”（《广陵潮》十八）<sup>\[兴化\]</sup>  
 1. 【[布庄](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bv_zhuan.md#布庄)】`bv5 zhuan1` <sup>[如东]</sup> 经营布料的商行。  
 **[▲](#音序检索)**  

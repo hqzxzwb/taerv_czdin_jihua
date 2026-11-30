@@ -2848,9 +2848,9 @@
 1. 【[书包](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_bo.md#书包)】`shv1 bo1` <sup>[东台]</sup> 学生上学时装书籍簿本、文具的包或袋子。  
 1. 【[书橱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_chv.md#书橱)】`shv1 chv2` <small>/su1 t͡sʰu2/<sup>泰兴</sup></small> 装书的橱柜。<sup>\[泰兴\]</sup>  
 1. 【[书呆子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_dae_zz.md#书呆子)】`shv1 dae1 zz` <small>/su1 tɛ1 t͡sɿ/<sup>泰兴</sup></small> ① 死读书而缺乏实际知识的人。<sup>\[泰州\]</sup> ② 指只知读书，脱离实际、看问题幼稚、单纯的人；言谈不切实际、不知变通的读书人。<sup>\[泰兴\]</sup>  
-1. 【[书房](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_fan.md#书房)】`shv1 fan2` <small>/su1 faŋ2/<sup>兴化</sup>, /su1 fɑŋ/<sup>泰兴</sup></small> ① 学校 ② 大户人家看书写字的地方。<sup>\[如东\]</sup>：老爷在～里。<sup>\[如东\]</sup> ③ 私塾。<sup>\[如东\]</sup>：上～。<sup>\[如东\]</sup> ④ 藏书、读书、写字的房间。<sup>\[东台\]</sup> ⑤ 旧指私塾，今指学校<sup>\[东台\]</sup>：你家小孙子到啊上～的年龄吖啦？<sup>\[东台\]</sup> ⑥ 旧称私塾<sup>\[兴化\]</sup>：“象今日那个少年……正是上～读书的时候……”（《广陵潮》三九）<sup>\[兴化\]</sup> ⑦ 私塾，学校。<sup>\[泰兴\]</sup>  
+1. 【[书房](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_fan.md#书房)】`shv1 fan2` <small>/su1 faŋ2/<sup>兴化</sup>, /su1 fɑŋ/<sup>泰兴</sup></small> ① 学校 ② 大户人家看书写字的地方。<sup>\[如东\]</sup>：老爷在～里。<sup>\[如东\]</sup> ③ 私塾。<sup>\[如东\]</sup>：上～。<sup>\[如东\]</sup> ④ 藏书、读书、写字的房间。<sup>\[东台\]</sup> ⑤ 旧指私塾，今指学校<sup>\[东台\]</sup>：你家小孙子到啊上～的年龄吖啦？<sup>\[东台\]</sup> ⑥ 旧称私塾<sup>\[兴化\]</sup>：“……象今日那个少年……正是上～读书的时候……”（《广陵潮》三九）<sup>\[兴化\]</sup> ⑦ 私塾，学校。<sup>\[泰兴\]</sup>  
 1. 【[书公子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_gon_zz.md#书公子)】`shv1 gon1 zz3` <sup>[如皋]</sup> 对读书人的呢、鄙称。  
-1. 【[书瓤子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_ran_zz.md#书瓤子)】`shv1 ran2 zz` <sup>[兴化]</sup> 装在信封里写好的信：哪晓得周瑜只看书面子，不看～……（《火烧赤壁》四）。也称“信瓤子”。  
+1. 【[书瓤子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_nan_zz.md#书瓤子)】`shv1 nan2 zz` <small>/su1 laŋ2 t͡sɿ/<sup>兴化</sup></small> 装在信封里写好的信\[兴化：也称“信瓤子”。\]：哪晓得周瑜只看书面子，不看～……（《火烧赤壁》四）<sup>\[兴化\]</sup>  
 1. 【[书生气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_shen_qi.md#书生气)】`shv1 shen1 qi5` <sup>[泰州]</sup> 读书人表现出的死抱书本所说，理论脱离实际，看待问题单纯的言行特征。  
 1. 【[书箱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_xian.md#书箱)】`shv1 xian1` <small>/su1 ɕiɑŋ1/<sup>泰兴</sup></small> 旧时读书人用的便携式小木箱。<sup>\[泰兴\]</sup>  
 1. 【[书桌](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_zhuah.md#书桌)】`shv1 zhuah7` <sup>[如东]</sup> 写字台。  
@@ -2858,16 +2858,16 @@
 1. 【[梳鬏<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_jieu_r.md#梳鬏<sub>儿</sub>)】`shv1 jieu r` <small>/su1 t͡ɕiɤɯ˞/<sup>泰兴</sup></small> 旧时妇女的一种发型。将头发盘髻于脑后，以网鬏罩住，曰“鬏儿”。<sup>\[泰兴\]</sup>  
 1. 【[梳锯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_jy.md#梳锯)】`shv1 jy5` <sup>[如东]</sup> 工具。锯条嵌在木柄上，长约10厘米，像梳子。用以加工特殊形状的木料。  
 1. 【[梳梁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_lian.md#梳梁)】`shv1 lian2` <sup>[如东]</sup> 在排五柱中间的横梁。  
-1. 【[梳头妈子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_teu_ma_zz.md#梳头妈子)】`shv1 teu2 ma1 zz` <sup>[兴化]</sup> 旧时，以给富婆和老、病、残妇女梳头为业的女性。  
+1. 【[梳头妈子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_teu_ma_zz.md#梳头妈子)】`shv1 teu2 ma1 zz` <small>/su1 tʰɤ2 ma1 t͡sɿ/<sup>兴化</sup></small> 旧时，以给富婆和老、病、残妇女梳头为业的女性。<sup>\[兴化\]</sup>  
 1. 【[梳桌](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_zhuah.md#梳桌)】`shv1 zhuah7` <small>/su1 t͡suaʔ7/<sup>兴化</sup>, /su1 t͡suaʔ7/<sup>如皋</sup></small> ① 旧时房间内的长桌，供梳妆用。<sup>\[如皋\]</sup> ② 梳妆用的长条桌，有抽屉。<sup>\[兴化\]</sup> ③ 妇女化妆用的桌子，上面有梳子、镜子、粉盒、胭脂盒等化妆用品。<sup>\[泰州\]</sup>  
 1. 【[梳妆盒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_zhuan_huh.md#梳妆盒)】`shv1 zhuan1 huh8` <small>/su1 t͡suɑŋ1 xʊʔ8/<sup>泰兴</sup></small> ① 一种小型木盒，外边饰有花纹，十分精致。搁在梳妆台上，放置化妆品。<sup>\[如东\]</sup> ② 旧时妇女装梳妆用品的小盒。<sup>\[泰兴\]</sup>  
 1. 【[梳妆台](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_zhuan_tae.md#梳妆台)】`shv1 zhuan1 tae2` <small>/su1 t͡suɑŋ1 tʰɛ2/<sup>泰兴</sup></small> ① 放置梳妆用品的桌子，一般长方形，有的上面设有镜、盒等装置。<sup>\[如东\]</sup> ② 旧时妇女梳妆时用的桌子。<sup>\[泰兴\]</sup>  
 1. 【[梳子板](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_zz_baen.md#梳子板)】`shv1 zz baen3` <sup>[如东]</sup> 帆船船底板下面的一块梳子形的木板。  
 1. 【[梳子肉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_zz_roh.md#梳子肉)】`shv1 zz roh8` <small>/su1 t͡sɿ ɻɔʔ8/<sup>如皋</sup></small> ① 跑油肉。<sup>\[如皋\]</sup> ② 炮油肉。<sup>\[如皋\]</sup> ③ 见“跑油肉”。<sup>\[如皋\]</sup>  
-1. 【[舒趣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_qy.md#舒趣)】`shv1 qy` <sup>[兴化]</sup> 舒服、偷快：今朝老友聚会谈天，心里蛮～的。  
+1. 【[舒趣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_qy.md#舒趣)】`shv1 qy` <small>/su1 t͡ɕʰy/<sup>兴化</sup></small> 舒服、愉快<sup>\[兴化\]</sup>：今朝老友聚会谈天，心里蛮～的。<sup>\[兴化\]</sup>  
 1. 【[舒泰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_tae.md#舒泰)】`shv1 tae5` <small>/su1 tʰɛ5/<sup>如皋</sup>, /su1 tʰɛ5/<sup>泰兴</sup></small> ① 舒服、舒坦、安逸。<sup>\[如皋\]</sup> ② 舒畅安宁。<sup>\[泰兴\]</sup>  
-1. 【[舒坦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_taen.md#舒坦)】`shv1 taen` <sup>[兴化]</sup> ① 舒服、适意：劳动过后，到澡堂里泡他一个钟头，浑身～。黏食吃多了，胃子不～。 ② 高兴：看他虚情假意的样子，心里不～。  
-1. 【[舒心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_xien.md#舒心)】`shv1 xien1` <small>/su1 ɕin1/<sup>兴化</sup>, /su1 ɕiŋ1/<sup>泰兴</sup></small> ① 心情舒畅、惬意<sup>\[兴化\]</sup>：“唉，苦命啦！一辈子没过一日子，死还没落个好死！”（陈登科《淮河边上的儿女》一）<sup>\[兴化\]</sup> ② 心情舒畅，适意。<sup>\[泰兴\]</sup>  
+1. 【[舒坦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_taen.md#舒坦)】`shv1 taen` <small>/su1 tʰɛ̃/<sup>兴化</sup></small> ① 舒服、适意<sup>\[兴化\]</sup>：劳动过后，到澡堂里泡他一个钟头，浑身～。<sup>\[兴化\]</sup>｜黏食吃多了，胃子不～。<sup>\[兴化\]</sup> ② 高兴<sup>\[兴化\]</sup>：看他虚情假意的样子，心里真不～。<sup>\[兴化\]</sup>  
+1. 【[舒心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_xien.md#舒心)】`shv1 xien1` <small>/su1 ɕin1/<sup>兴化</sup>, /su1 ɕiŋ1/<sup>泰兴</sup></small> ① 心情舒畅、惬意<sup>\[兴化\]</sup>：“唉，苦命啦！一辈子没过～日子，死还没落个好死！”（陈登科：《淮河边上的儿女》一）<sup>\[兴化\]</sup> ② 心情舒畅，适意。<sup>\[泰兴\]</sup>  
 1. 【[蔬菜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_cae.md#蔬菜)】`shv1 cae5` <sup>[如皋]</sup> 可供作菜的植物，它与“菜蔌”不同。  
 1. 【[输赢](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_ien.md#输赢)】`shv1 ien` <sup>[东台]</sup> 反正、横竖、死活、颠倒的意思：在家忙菜～比上饭店实惠。（赢轻读）  
 1. 【[输赢](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_ien.md#输赢)】`shv1 ien2` <small>/su1 in2/<sup>兴化</sup>, /su1 iəŋ2/<sup>如皋</sup></small> ① 见“里外里”。<sup>\[如皋\]</sup> ② 副词，相当“反正”<sup>\[兴化\]</sup>：～要去，不如早点儿去。<sup>\[兴化\]</sup> ③ 横竖，反正，无论怎样都<sup>\[泰州\]</sup>：同他说咖半天，他还是～不同意。<sup>\[泰州\]</sup>  
@@ -2882,12 +2882,12 @@
 1. 【[数一数二](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_ieh_shv_er.md#数一数二)】`shv3 ieh7 shv3 er6` ① 形容突出、冒尖<sup>\[东台\]</sup>：他在年级里头是～的尖子。<sup>\[东台\]</sup> ② 比较起来属于第一、第二，意谓人之某个方面非常突出<sup>\[泰州\]</sup>：三小的成绩在班上是数一数二的。<sup>\[泰州\]</sup>  
 1. 【[数九](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_jieu.md#数九)】`shv3 jieu3` ① 从冬至这一天开始“交冬～”，九九八十一天后“清九”，亦称“～寒冬”。<sup>\[东台\]</sup> ② 指“一九”至“九九”这段时间<sup>\[泰州\]</sup>：马上就要～，天就更加冷唻。<sup>\[泰州\]</sup>  
 1. 【[数石头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_sheh_teu.md#数石头)】`shv3 sheh8 teu` <sup>[东台]</sup> 从前有些街巷铺的是青石板，所以人们把没事在外面闲逛叫做“数石头”。  
-1. 【[数砖头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_zhun_teu.md#数砖头)】`shv3 zhun1 teu` <sup>[兴化]</sup> 形容低着头缓步行走的姿态：老陈病后走路就像～，慢得凶哎！  
+1. 【[数砖头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_zhun_teu.md#数砖头)】`shv3 zhun1 teu` <small>/su3 t͡sũ1 tʰɤ/<sup>兴化</sup></small> 形容低着头缓步行走的姿态<sup>\[兴化\]</sup>：老陈病后走路就像～，慢得凶哎！<sup>\[兴化\]</sup>  
 1. 【[黍](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv.md#黍)】`shv3` <sup>[如东]</sup> 禾本科植物黍，又名穄子，一年生草本。高约120厘米。秆直立，单生或丛生，有节，节上密生髭毛。叶线形。圆锥花序披散状，成熟后下垂。颖果椭圆形，平滑，淡白色或淡黄色。种子白色或黄色，有黏性。人工种植。  
 1. 【[黍根](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_gen.md#黍根)】`shv3 gen1` <sup>[如东]</sup> 禾本科植物黍根。  
 1. 【[黍茎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_jien.md#黍茎)】`shv3 jien1` <sup>[如东]</sup> 禾本科植物黍茎。  
 1. 【[数](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv.md#数)】`shv5` <sup>[东台]</sup> ① 数目。 ② 事情的原委、底细或基本情况：哑巴吃饺子一心中有～。  
-1. 【[数范](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_faen.md#数范)】`shv5 faen` <small>/su5 fɛ̃/<sup>兴化</sup>, /su5 fẽ/<sup>如皋</sup>, /su5 fɛ̃/<sup>泰兴</sup></small> 准备、打算<sup>\[兴化\]</sup><sup>\[泰兴\]</sup><sup>\[如皋\]</sup>：我～明吖子进城看戏带买书。也说“预办”。<sup>\[兴化\]</sup>  
+1. 【[数范](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_faen.md#数范)】`shv5 faen` <small>/su5 fɛ̃/<sup>兴化</sup>, /su5 fẽ/<sup>如皋</sup>, /su5 fɛ̃/<sup>泰兴</sup></small> 准备、打算<sup>\[泰兴\]</sup><sup>\[如皋\]</sup>\[兴化：也说“预办”。\]：我～明吖子进城看戏带买书。<sup>\[兴化\]</sup>  
 1. 【[数范](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_faen.md#数范)】`shv5 faen5` <sup>[东台]</sup> 也称“数意”，筹划、准备：元旦后就～春节的事。  
 1. 【[数摸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_mah.md#数摸)】`shv5 mah` <small>/su5 mɑʔ/<sup>泰兴</sup></small> 对情况、底细的掌握<sup>\[泰兴\]</sup>：有～<sup>\[泰兴\]</sup>｜没～<sup>\[泰兴\]</sup>  
 1. 【[漱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv.md#漱)】`shv5` <sup>[泰州]</sup> 含水荡洗口腔：他忙吖嘴也不～就吃早饭。  
@@ -2928,7 +2928,7 @@
 1. 【[竖扒<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_pa_r.md#竖扒<sub>儿</sub>)】`shv6 pa2 r` <sup>[如皋]</sup> 盖屋匠盖草的工具，像大梳子。  
 1. 【[竖旗杆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_qi_gun.md#竖旗杆)】`shv6 qi2 gun3` <sup>[泰州]</sup> 谑称男性阴茎勃起。  
 1. 【[竖樯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_qian.md#竖樯)】`shv6 qian2` <sup>[如东]</sup> 帆船上把桅樯竖起来。  
-1. 【[竖头觉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_teu_go.md#竖头觉)】`shv6 teu go5` <sup>[兴化]</sup> 坐着打瞌睡：（庞先生）一只手担在椅把上，～在这块𥅻……（扬一《风雏理事》）  
+1. 【[竖头觉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_teu_go.md#竖头觉)】`shv6 teu go5` <small>/su6 tʰɤ kɔ5/<sup>兴化</sup></small> 坐着打瞌睡<sup>\[兴化\]</sup>：（庞先生）一只手担在椅把上，～在这块𥅻……（扬一：《凤雏理事》）<sup>\[兴化\]</sup>  
 1. 【[竖头肉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_teu_roh.md#竖头肉)】`shv6 teu roh8` <sup>[如皋]</sup> 见“千日疮”。  
 1. 【[竖头𣑁<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_teu_chon_r.md#竖头𣑁<sub>儿</sub>)】`shv6 teu2 chon5 r` <sup>[如皋]</sup> 见“竖𣑁儿”。  
 1. 【[竖头丁<sub>儿</sub>疮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_teu_dien_r.md#竖头丁<sub>儿</sub>疮)】`shv6 teu2 dien1 r chuan1` <sup>[如皋]</sup> 疣的一种。  
@@ -3109,7 +3109,7 @@
 1. 【[送年礼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/son_nin_li.md#送年礼)】`son5 nin2 li3` <small>/sɔŋ5 nĩ2 lʝ3/<sup>泰兴</sup></small> 民俗。春节前娘家为新婚女儿女婿送炒花生、鱼肉、馒头糕点等等过年的礼品。<sup>\[泰兴\]</sup>  
 1. 【[送亲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/son_qien.md#送亲)】`son5 qien1` <small>/soŋ5 t͡ɕʰin1/<sup>兴化</sup>, /sɔŋ5 t͡ɕʰiəŋ1/<sup>如皋</sup></small> ① 旧式婚仪之一新娘出门时，有兄弟二人手提灯笼随轿（车）护送，至中途，男方接亲，互行鞠躬礼，不说话，各回。<sup>\[如皋\]</sup> ② 农村婚俗<sup>\[兴化\]</sup>：喜日，近亲属数人（偶数）随轿子船送新娘至婆家拜堂成亲。<sup>\[兴化\]</sup> ③ 民俗，男女成亲当日，旧时女方少年亲属随同花轿送新娘到男方家中，途中遇到男方接亲之人即返回。<sup>\[泰州\]</sup>  
 1. 【[送穷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/son_qion.md#送穷)】`son5 qion2` <sup>[如皋]</sup> 年三十，檐插芝麻稭、柏枝、冬青枝，上挂元宝纸钱，称送穷。即穷神见此，认为此家富有，不敢上门。  
-1. 【[送日子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/son_rih_zz.md#送日子)】`son5 rih8 zz` <small>/soŋ5 liɪʔ8 t͡sɿ/<sup>兴化</sup>, /sɔŋ5 iʔ8 t͡sɿ/<sup>泰兴</sup></small> ① 婚俗，男方用大红柬帖将喜期正式通知女方。<sup>\[兴化\]</sup> ② 旧俗结婚之前，男方把挑选的吉日送给女方，谓之“送日子”。也称“行日帖”。<sup>\[泰兴\]</sup>  
+1. 【[送日子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/son_rih_zz.md#送日子)】`son5 rih8 zz` <small>/soŋ5 iɪʔ8 t͡sɿ/<sup>兴化</sup>, /sɔŋ5 iʔ8 t͡sɿ/<sup>泰兴</sup></small> ① 婚俗，男方用大红柬帖将喜期正式通知女方。<sup>\[兴化\]</sup> ② 旧俗结婚之前，男方把挑选的吉日送给女方，谓之“送日子”。也称“行日帖”。<sup>\[泰兴\]</sup>  
 1. 【[送塞包](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/son_sae_bo.md#送塞包)】`son5 sae1 bo1` <sup>[东台]</sup> ［喻］把不吉利的或者不喜欢的东西送出去，（见“塞包”）  
 1. 【[送三](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/son_saen.md#送三)】`son5 saen1` <sup>[如皋]</sup> 新丧三日内，每天去土地庙送饭、化锞的习俗。据说是灵魂暂押庙中，三日后才去地府之故。  
 1. 【[送丧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/son_san.md#送丧)】`son5 san1` <sup>[如皋]</sup> 给新死者上祭品。  
@@ -3278,7 +3278,7 @@
 1. 【[素粉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sv_fen.md#素粉)】`sv5 fen3` <sup>[兴化]</sup> 制成后泡在水中的粉条。水粉。  
 1. 【[素和](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sv_hv.md#素和)】`sv5 hv` <sup>[如东]</sup> 在耷子和（长牌）游戏中，全部由耷子构成的和称素和。  
 1. 【[素油](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sv_ieu.md#素油)】`sv5 ieu2` <small>/su5 iɤɯ2/<sup>泰兴</sup></small> 供食用的植物油。例如花生油、黄豆油、菜籽油。<sup>\[东台\]</sup><sup>\[泰兴\]</sup>  
-1. 【[素鸡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sv_ji.md#素鸡)】`sv5 ji1` <small>/su5 t͡ɕi1/<sup>兴化</sup>, /su5 t͡ɕʝ1/<sup>如皋</sup>, /su5 t͡ɕʝ1/<sup>泰兴</sup></small> ① 卜页卷成柱状扎紧，加五香等作料煮透，切成的片，鲜嫩若鸡肉，故名。<sup>\[如皋\]</sup> ② 百页卷起来，加调料煮透，切成小块，似鸡肉，味道鲜。这种菜叫素鸡。<sup>\[如东\]</sup> ③ 用百叶卷紧加卤汁调料煮成的小菜。<sup>\[东台\]</sup> ④ 豆制品，由多层百叶或豆腐皮卷叠压制面成。<sup>\[兴化\]</sup> ⑤ 一种豆制食品，用多层百叶卷压而成。<sup>\[泰州\]</sup> ⑥ 豆制食品，状似鸡肉。<sup>\[泰兴\]</sup>  
+1. 【[素鸡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sv_ji.md#素鸡)】`sv5 ji1` <small>/su5 t͡ɕi1/<sup>兴化</sup>, /su5 t͡ɕʝ1/<sup>如皋</sup>, /su5 t͡ɕʝ1/<sup>泰兴</sup></small> ① 卜页卷成柱状扎紧，加五香等作料煮透，切成的片，鲜嫩若鸡肉，故名。<sup>\[如皋\]</sup> ② 百页卷起来，加调料煮透，切成小块，似鸡肉，味道鲜。这种菜叫素鸡。<sup>\[如东\]</sup> ③ 用百叶卷紧加卤汁调料煮成的小菜。<sup>\[东台\]</sup> ④ 豆制品，由多层百叶或豆腐皮卷叠压制而成。<sup>\[兴化\]</sup> ⑤ 一种豆制食品，用多层百叶卷压而成。<sup>\[泰州\]</sup> ⑥ 豆制食品，状似鸡肉。<sup>\[泰兴\]</sup>  
 1. 【[素酒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sv_jieu.md#素酒)】`sv5 jieu3` <sup>[兴化]</sup> ① 就着素菜喝的酒。 ② 全用素菜，不用荤菜的筵席。  
 1. 【[素净](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sv_qien.md#素净)】`sv5 qien` <small>/su5 t͡ɕʰiŋ/<sup>泰兴</sup></small> ① 朴素大方的修饰<sup>\[东台\]</sup>：她穿得蛮～的。<sup>\[东台\]</sup> ② 室内装饰高雅，简洁大器，相对“奢华”<sup>\[泰州\]</sup>：他家家里布置得蛮～的，一望就晓得是知识分子的家。<sup>\[泰州\]</sup> ③ 化妆不施脂粉，显得朴实整洁，相对“浓艳”<sup>\[泰州\]</sup>：她欢喜～打扮，从来不用化妆品。<sup>\[泰州\]</sup> ④ 服装颜色淡雅，质朴清纯，相对“华丽”<sup>\[泰州\]</sup>：你穿得这吖～。<sup>\[泰州\]</sup> ⑤ 泛指蔬菜瓜果之类食物清淡不油腻<sup>\[泰州\]</sup>：最近荤的吃得嫌多，今朝中上的菜弄吖～点儿。<sup>\[泰州\]</sup> ⑥ 色彩淡雅，不浓艳。<sup>\[泰兴\]</sup>  
 1. 【[素净](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sv_qien.md#素净)】`sv5 qien6` <sup>[如皋]</sup> ① 素食。 ② 素雅。  

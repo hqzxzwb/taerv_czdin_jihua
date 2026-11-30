@@ -798,7 +798,7 @@
 1. 【[头梳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/teu_shv.md#头梳)】`teu2 shv1` <sup>[如东]</sup> 妇女固定发型的工具。桃木或黄杨木制，月牙形，两寸半长。  
 1. 【[头胎猪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/teu_tae_zhv.md#头胎猪)】`teu2 tae1 zhv1` <sup>[如东]</sup> 比喻头脑笨拙，不会办事：像个～，没有出息。  
 1. 【[头汤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/teu_tan.md#头汤)】`teu2 tan1` <small>/tʰɤ2 tʰaŋ1/<sup>兴化</sup></small> ① 澡堂里刚烧热的清水<sup>\[兴化\]</sup>：他有个怪癖，几乎每日酒足饭饱后，总要到澡堂里来泡一泡，而且他要洗～……（兴文《永福泉“无头案”》）<sup>\[兴化\]</sup> ② 公共浴室中缸烧烫的热水，因为还没有人洗过，故名。<sup>\[泰州\]</sup>  
-1. 【[头疼脑热](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/teu_ten_no_rih.md#头疼脑热)】`teu2 ten2 no3 rih8` <small>/tʰɤ2 tʰən2 lɔ3 liɪʔ8/<sup>兴化</sup></small> ① 指一般小的病痛。<sup>\[兴化\]</sup> ② 生病导致头脑疼痛发热，意谓生病<sup>\[泰州\]</sup>：房子最好靠啊医院，有个头疼脑热的也方便。<sup>\[泰州\]</sup>  
+1. 【[头疼脑热](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/teu_ten_no_rih.md#头疼脑热)】`teu2 ten2 no3 rih8` <small>/tʰɤ2 tʰən2 lɔ3 iɪʔ8/<sup>兴化</sup></small> ① 指一般小的病痛。<sup>\[兴化\]</sup> ② 生病导致头脑疼痛发热，意谓生病<sup>\[泰州\]</sup>：房子最好靠啊医院，有个头疼脑热的也方便。<sup>\[泰州\]</sup>  
 1. 【[头疼伤风](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/teu_ten_shan_fon.md#头疼伤风)】`teu2 ten2 shan1 fon1` <sup>[兴化]</sup> 指一般小的病痛：有个～的，跟前有个人照应也好啊！也说“头疼脑热”。  
 1. 【[头头脑脑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/teu_teu_no_no.md#头头脑脑)】`teu2 teu2 no3 no3` <small>/tʰəɪ2 tʰəɪ2 nɔ3 nɔ3/<sup>泰兴</sup></small> 杂七杂八。<sup>\[泰兴\]</sup>：把箇些～的总收啊一起<sup>\[泰兴\]</sup>  
 1. 【[头桶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/teu_ton.md#头桶)】`teu2 ton3` <sup>[如皋]</sup> 推车用的大号木桶，可𣥼小麦200斤。  
@@ -2121,7 +2121,7 @@
 1. 【[脱手](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tuh_sheu.md#脱手)】`tuh7 sheu3` <sup>[如东]</sup> 商品卖出去，叫脱手。  
 1. 【[脱水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tuh_shuei.md#脱水)】`tuh7 shuei3` <sup>[如东]</sup> 使潮湿的东西干燥起来。  
 1. 【[脱体](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tuh_ti.md#脱体)】`tuh7 ti3` <small>/tʰuʔ7 tʰəi3/<sup>兴化</sup>, /tʰʊʔ7 tʰʝ3/<sup>如皋</sup></small> ① 痊愈<sup>\[如皋\]</sup>：你不要性急，等～啊再出医院。<sup>\[如皋\]</sup> ② 疾病离身，这个病缠身，几年不曾～。<sup>\[兴化\]</sup> ③ 摆脱干系<sup>\[兴化\]</sup>：这件事好容易才～，覅再把我扯进去。<sup>\[兴化\]</sup>  
-1. 【[脱孝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tuh_xio.md#脱孝)】`tuh7 xio5` <small>/tʰuʔ7 ɕiɔ/<sup>兴化</sup>, /tʰʊʔ7 ɕiɔ5/<sup>如皋</sup>, /tʰʊʔ7 ɕiɔ5/<sup>泰兴</sup></small> ① 出孝。守孝期满。<sup>\[如皋\]</sup> ② 一种民俗。长辈死后晚辈要戴孝。一般经过三年，举行一定的纪念仪式，表示不再戴孝，叫做脱孝。<sup>\[如东\]</sup> ③ 守孝期满，除去丧服。<sup>\[东台\]</sup> ④ 见“除孝”。<sup>\[兴化\]</sup> ⑤ 服丧期满，脱去丧服<sup>\[泰州\]</sup>：你家里不曾放鞭，人家怎吖晓得你家～㖸。<sup>\[泰州\]</sup> ⑥ 指丧事期满，脱去孝衣。旧时常有一定的仪式。<sup>\[泰兴\]</sup>  
+1. 【[脱孝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tuh_xio.md#脱孝)】`tuh7 xio5` <small>/tʰuʔ7 ɕiɔ/<sup>兴化</sup>, /tʰʊʔ7 ɕiɔ5/<sup>如皋</sup>, /tʰʊʔ7 ɕiɔ5/<sup>泰兴</sup></small> ① 出孝。守孝期满。<sup>\[如皋\]</sup> ② 一种民俗。长辈死后晚辈要戴孝。一般经过三年，举行一定的纪念仪式，表示不再戴孝，叫做脱孝。<sup>\[如东\]</sup> ③ 守孝期满，除去丧服。<sup>\[东台\]</sup> ④ 民俗，尊亲属死后，晚辈要戴孝\[兴化：同“除孝”。\] ⑤ 服丧期满，脱去丧服<sup>\[泰州\]</sup>：你家里不曾放鞭，人家怎吖晓得你家～㖸。<sup>\[泰州\]</sup> ⑥ 指丧事期满，脱去孝衣。旧时常有一定的仪式。<sup>\[泰兴\]</sup>  
 1. 【[脱榫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tuh_xyen.md#脱榫)】`tuh7 xyen3` <sup>[兴化]</sup> ① 木器的榫头松动，离开卯眼：椅子～，不能再坐啊。 ② 俗谓骨头脱位。  
 1. 【[夺](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tuh.md#夺)】`tuh8` <small>/tʰʊʔ8/<sup>如皋</sup></small> ① 用石磨磨粮，磨完不筛再磨一次，儘眼淌，称一磨一～。<sup>\[如皋\]</sup> ② 石磨磨粮，磨完了不筛，再磨一次，称夺。<sup>\[如东\]</sup>  
 1. 【[夺台](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tuh_tae.md#夺台)】`tuh8 tae2` <sup>[如东]</sup> 房屋的一种结构形式。两排房屋的前后檐连在一起，称夺台。  
@@ -2199,8 +2199,8 @@
 1. 【[徒弟伢<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_ti_nga_r.md#徒弟伢<sub>儿</sub>)】`tv2 ti6 nga2 r` <small>/tʰu2 tʰʝ1 ŋa˞2/<sup>如皋</sup></small> ① 学徒的小年轻。<sup>\[如皋\]</sup> ② 徒弟。<sup>\[如皋\]</sup>  
 1. 【[徒子八孙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_zz_baeh_suen.md#徒子八孙)】`tv2 zz3 baeh7 suen1` <sup>[兴化]</sup> （贬）徒弟、徒孙们。喻指某些团伙头头下面的追随者：二癞子过五十岁生日，～几十个来磕头拜寿。  
 1. 【[徒子徒孙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_zz_tv_suen.md#徒子徒孙)】`tv2 zz3 tv2 suen1` <sup>[东台]</sup> 徒弟和徒弟的徒弟，借指党羽或众多追随者。  
-1. 【[涂涂沰沰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_tv_dah_dah.md#涂涂沰沰)】`tv2 tv2 dah7 dah7` <small>/tʰu2 tʰu2 taʔ7 taʔ7/<sup>兴化</sup>, /tʰu2 tʰu2 tɑʔ7 tɑʔ7/<sup>泰县</sup></small> ① 乱涂乱画<sup>\[兴化\]</sup>：他～把墙上弄得斑斑点点的。老汤居家无事，成天～，不晓得写甚的？‖也作“涂涂搨搨”。<sup>\[兴化\]</sup> ② 不干净。<sup>\[泰县\]</sup> ③ 乱涂<sup>\[泰县\]</sup>：你这篇文章写得～的。<sup>\[泰县\]</sup> ④ 书写的纸上留下多处被涂过的墨印，意谓书写极不整洁<sup>\[泰州\]</sup>：你望他的作业本子上弄得～的，人家老师怎吖望得清嗷。<sup>\[泰州\]</sup>  
-1. 【[涂涂搨搨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_tv_taeh_taeh.md#涂涂搨搨)】`tv2 tv2 taeh7 taeh7` <small>/tʰu2 tʰu2 tʰæʔ7 tʰæʔ7/<sup>兴化</sup></small> ① 乱写或乱画。<sup>\[东台\]</sup> ② 乱涂乱画。<sup>\[兴化\]</sup>  
+1. 【[涂涂沰沰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_tv_dah_dah.md#涂涂沰沰)】`tv2 tv2 dah7 dah7` <small>/tʰu2 tʰu2 taʔ7 taʔ/<sup>兴化</sup>, /tʰu2 tʰu2 tɑʔ7 tɑʔ7/<sup>泰县</sup></small> ① 乱涂乱画\[兴化：《兴化方言词典》作“涂涂㓈㓈”。也说“涂涂搨搨”。\]：他～把墙上弄得斑斑点点的。<sup>\[兴化\]</sup>｜老汤居家无事，成天～，不晓得写甚的？<sup>\[兴化\]</sup> ② 不干净。<sup>\[泰县\]</sup> ③ 乱涂<sup>\[泰县\]</sup>：你这篇文章写得～的。<sup>\[泰县\]</sup> ④ 书写的纸上留下多处被涂过的墨印，意谓书写极不整洁<sup>\[泰州\]</sup>：你望他的作业本子上弄得～的，人家老师怎吖望得清嗷。<sup>\[泰州\]</sup>  
+1. 【[涂涂搨搨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_tv_taeh_taeh.md#涂涂搨搨)】`tv2 tv2 taeh7 taeh7` <small>/tʰu2 tʰu2 tʰæʔ7 tʰæʔ7/<sup>兴化</sup></small> ① 乱写或乱画。<sup>\[东台\]</sup> ② 乱涂乱画。\[兴化：同“涂涂沰沰”。\]  
 1. 【[吐口](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_keu.md#吐口)】`tv3 keu3` <sup>[如东]</sup> 把话说出来：他终于吐啊口。  
 1. 【[吐穗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_qy.md#吐穗)】`tv3 qy6` <sup>[如东]</sup> 植物抽穗。  
 1. 【[吐涎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_saen.md#吐涎)】`tv3 saen2` <sup>[如皋]</sup> 吐口水、吐口中黏液。  
@@ -2210,14 +2210,14 @@
 1. 【[土布](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_bv.md#土布)】`tv3 bv5` <small>/tʰu3 pu5/<sup>如皋</sup></small> ① 见“大布”。<sup>\[如皋\]</sup> ② 手机织成的布，比较粗糙，称土布。<sup>\[如东\]</sup>  
 1. 【[土虫<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_chon_r.md#土虫<sub>儿</sub>)】`tv3 chon2 r` <sup>[如皋]</sup> 土狗儿的幼虫。  
 1. 【[土疮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_chuan.md#土疮)】`tv3 chuan1` <sup>[如皋]</sup> 见“鼠疮”。  
-1. 【[土蚕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_cun.md#土蚕)】`tv3 cun2` <sup>[兴化]</sup> 俗称“地老虎”一种夜蛾的幼虫，形状像蚕，生活在土壤中，昼伏夜出，吃作物的根和幼苗，主要危害棉花。  
+1. 【[土蚕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_cun.md#土蚕)】`tv3 cun2` <small>/tʰu3 t͡sʰɛ̃2/<sup>兴化</sup></small> 一种夜蛾的幼虫，形状像蚕，生活在土壤中，昼伏夜出，吃作物的根和幼苗，主要危害棉花。\[兴化：俗称“地老虎”。\]  
 1. 【[土大黄](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_da_huan.md#土大黄)】`tv3 da6 huan2` <small>/tʰu3 ta1 xuã2/<sup>如皋</sup></small> ① 见“地方根”。<sup>\[如皋\]</sup> ② 即“地方根”。<sup>\[如皋\]</sup>  
 1. 【[土墩](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_den.md#土墩)】`tv3 den1` <sup>[泰县]</sup> 临时砌的大锅灶：他家办喜事，特地沰个大～。  
 1. 【[土耳其](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_er_qi.md#土耳其)】`tv3 er3 qi2` <small>/tʰu3 ɚ3 t͡ɕʰʝ2/<sup>如皋</sup></small> ① 土气十足的人。<sup>\[如皋\]</sup> ② 谐音“土而奇”，常戏称土里土气的事物<sup>\[东台\]</sup>：这件衣服～，你看不上。<sup>\[东台\]</sup>  
 1. 【[土方草药，气死名医](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_fan_co_iah.md#土方草药，气死名医)】`tv3 fan1 co3 iah8 qi5 sz3 mien2 i1` <sup>[东台]</sup> 民间实践经验有时比名家的办法管用。  
 1. 【[土狗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_geu.md#土狗)】`tv3 geu3` <sup>[兴化]</sup> 蝼蛄。  
 1. 【[土狗<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_geu_r.md#土狗<sub>儿</sub>)】`tv3 geu3 r` <small>/tʰu3 kei˞3/<sup>如皋</sup></small> 蝼蛄。<sup>\[如皋\]</sup><sup>\[东台\]</sup>  
-1. 【[土狗子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_geu_zz.md#土狗子)】`tv3 geu3 zz` <small>/tʰu3 kəɪ3 t͡sɿ/<sup>泰兴</sup></small> 蝼蛄的俗称。有的地区称“地牛儿”。<sup>\[泰兴\]</sup>  
+1. 【[土狗子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_geu_zz.md#土狗子)】`tv3 geu3 zz` <small>/tʰu3 kɤ3 t͡sɿ/<sup>兴化</sup>, /tʰu3 kəɪ3 t͡sɿ/<sup>泰兴</sup></small> ① 蝼蛄的俗称。有的地区称“地牛儿”。<sup>\[泰兴\]</sup> ② 蝼蛄\[兴化：同“杜狗”。\]  
 1. 【[土工](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_gon.md#土工)】`tv3 gon` ① 给死人洗澡更衣的人。 ② 以殡葬为职业的人。<sup>\[泰州\]</sup>  
 1. 【[土工](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_gon.md#土工)】`tv3 gon1` <small>/tʰu3 koŋ1/<sup>兴化</sup></small> ① 为死人洗澡、穿衣整容以及埋葬的人，叫土工。<sup>\[如东\]</sup> ② 旧称从事送葬、造坟等殡葬服务的人。<sup>\[兴化\]</sup>  
 1. 【[土货](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_hu.md#土货)】`tv3 hu5` <sup>[如东]</sup> 当地手工生产的农产品和工业品。  
@@ -2228,8 +2228,8 @@
 1. 【[土楼里造飞机——异想天开](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_leu_lii_co.md#土楼里造飞机——异想天开)】`tv3 leu2 lii co6 fei1 ji1 i6 xian3 tin1 kae1` <sup>[东台]</sup>   
 1. 【[土佬<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_lo_r.md#土佬<sub>儿</sub>)】`tv3 lo3 r` <small>/tʰu3 lɔ˞3/<sup>如皋</sup></small> ① 土气十足的人。<sup>\[如皋\]</sup> ② 经济、文化贫泛的人群。主要指缺乏文化的人。<sup>\[如东\]</sup>  
 1. 【[土佬<sub>儿</sub>牌<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_lo_r_pae.md#土佬<sub>儿</sub>牌<sub>儿</sub>)】`tv3 lo3 r pae2 r` 扑克牌  
-1. 【[土老<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_lo_r.md#土老<sub>儿</sub>)】`tv3 lo3 r` <sup>[兴化]</sup> 旧时，对农民和小城镇居民的郡称：“你的表哥哥，不是田舍翁，定是～，我为什么要怕他？”（《四杰传》五二）  
-1. 【[土六碗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_loh_un.md#土六碗)】`tv3 loh8 un3` <sup>[兴化]</sup> 城乡贫家小户宴客的规格。一般由猪肉、鱼、鸡鸭和芋头、慈姑等凑成六样。也称“六碗头”。  
+1. 【[土老<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_lo_r.md#土老<sub>儿</sub>)】`tv3 lo3 r` <small>/tʰu3 lɔ3 ɚ/<sup>兴化</sup></small> 旧时，对农民和小城镇居民的鄙称<sup>\[兴化\]</sup>：“你的表哥哥，不是田舍翁，定是～，我为什么要怕他？”（《四杰传》五二）<sup>\[兴化\]</sup>  
+1. 【[土六碗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_loh_un.md#土六碗)】`tv3 loh8 un3` <small>/tʰu3 lɔʔ8 ũ3/<sup>兴化</sup></small> 城乡贫家小户宴客的规格。一般由猪肉、鱼、鸡鸭和芋头、慈姑等凑成六样。\[兴化：也称“六碗头”。\]  
 1. 【[土麦冬](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_moh_don.md#土麦冬)】`tv3 moh8 don1` <sup>[如东]</sup> 百合科植物三角草，多年生草本。叶基出，线形，有一条明显的中脉。总状花序从叶丛抽出。花淡紫色。蒴果三角状。种子圆形。生长在湿润肥沃的草土或庭园。  
 1. 【[土鳔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_pio.md#土鳔)】`tv3 pio5` <sup>[东台]</sup> 炸肉皮，（鮸鱼的鳔是美味佳肴。猪皮油炸后与之相似，故称土鳔）。与小肉圆、青菜头、虾米等烧成的杂烩汤，又叫“烧南洋”。  
 1. 【[土气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_qi.md#土气)】`tv3 qi5` <small>/tʰu3 t͡ɕʰʝ5/<sup>泰兴</sup></small> 不时髦、不时尚<sup>\[如东\]</sup><sup>\[泰兴\]</sup>  
@@ -2245,7 +2245,7 @@
 1. 【[土豆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_teu.md#土豆)】`tv3 teu6` <small>/tʰu3 tʰəɪ1/<sup>泰兴</sup></small> 马铃薯。<sup>\[泰兴\]</sup>  
 1. 【[土豆搬家——滚蛋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_teu_bun_ga.md#土豆搬家——滚蛋)】`tv3 teu6 bun1 ga1 guen3 taen6` <sup>[东台]</sup>   
 1. 【[土地狗<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_ti_geu_r.md#土地狗<sub>儿</sub>)】`tv3 ti6 geu3 r` <sup>[泰县]</sup> ① 蝼蛄。 ② 骨子里捣蛋的人。  
-1. 【[土地狗子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_ti_geu_zz.md#土地狗子)】`tv3 ti6 geu3 zz` <sup>[兴化]</sup> 蝼蛄。  
+1. 【[土地狗子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_ti_geu_zz.md#土地狗子)】`tv3 ti6 geu3 zz` <small>/tʰu3 tʰəi6 kɤ3 t͡sɿ/<sup>兴化</sup></small> 蝼蛄。\[兴化：同“杜狗”。\]  
 1. 【[土地工](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_ti_gon.md#土地工)】`tv3 ti6 gon1` <sup>[如东]</sup> 用工制度的一种。因土地被企业征用而吸收的工人。  
 1. 【[土地会](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_ti_huei.md#土地会)】`tv3 ti6 huei6` <sup>[如皋]</sup> 夏季祭祀土地菩萨的庙会，给一方住户送太平。  
 1. 【[土地佬<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_ti_lo_r.md#土地佬<sub>儿</sub>)】`tv3 ti6 lo3 r` <small>/tʰu3 tʰʝ1 lɔ˞3/<sup>如皋</sup>, /tʰu3 t͡ɕʰʝ1 lɔ˞3/<sup>泰兴</sup></small> ① 土地神，土地菩萨。<sup>\[如皋\]</sup><sup>\[如东\]</sup>\[泰兴：也称土地公公。旧时几乎每个村庄都有供奉土地神的小庙。\] ② 贬指农民。<sup>\[如皋\]</sup> ③ 贬指土气的人。<sup>\[如皋\]</sup>  
@@ -2272,7 +2272,7 @@
 1. 【[菟丝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_sz.md#菟丝)】`tv5 sz1` <sup>[如东]</sup> 旋花科植物菟丝子，又名无根草，一年生寄生草本。茎细柔呈线状，左旋缠绕，多分枝，黄色，随处生吸器，侵入寄主组织内。无绿色叶，而有三角状卵形鳞片叶。花白色，簇生。蒴果扁球形，褐色。种子卵圆形，黄褐色。寄生在草本植物秆茎上。  
 1. 【[度](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv.md#度)】`tv6` <sup>[东台]</sup> ① 跨过，越过：春风不～玉门关/飞～天堑。 ② 经过，经历：虚～青春/欢～春节。 ③ 用于动作次数（经历几次就是几度）：一年一～/几～风雨，几～春秋/再～上映。 ④ 佛教、道教指让人超越尘俗或脱离苦难：剃～/超～。  
 1. 【[度量](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_lian.md#度量)】`tv6 lian6` <sup>[东台]</sup> 宽容的程度，气度：他交关有～，尽管有人当面骂他，他还是和颜悦色的耐心解释。  
-1. 【[度命](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_mien.md#度命)】`tv6 mien6` <small>/tʰu6 miɪ̃6/<sup>兴化</sup>, /tʰu1 miəŋ1/<sup>如皋</sup></small> ① 不顾艰苦，保全生命。<sup>\[如皋\]</sup> ② 同“餬嘴”。<sup>\[如皋\]</sup> ③ 勉强维持生命。<sup>\[如东\]</sup>：这吖点儿粮食只能～。<sup>\[如东\]</sup> ④ 饥荒年代或非常时期采取措施维持生存<sup>\[泰州\]</sup>：最困难的时候，他就靠山芋、胡萝卜～。<sup>\[泰州\]</sup> ⑤ 被迫在最艰苦条件下维持生命<sup>\[兴化\]</sup>：过去每逢荒年，穷人就靠野菜、皮糠～。<sup>\[兴化\]</sup>  
+1. 【[度命](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_mien.md#度命)】`tv6 mien6` <small>/tʰu6 miɪ̃6/<sup>兴化</sup>, /tʰu1 miəŋ1/<sup>如皋</sup></small> ① 不顾艰苦，保全生命。<sup>\[如皋\]</sup> ② 同“餬嘴”。<sup>\[如皋\]</sup> ③ 勉强维持生命。<sup>\[如东\]</sup>：这吖点儿粮食只能～。<sup>\[如东\]</sup> ④ 饥荒年代或非常时期采取措施维持生存<sup>\[泰州\]</sup>：最困难的时候，他就靠山芋、胡萝卜～。<sup>\[泰州\]</sup> ⑤ 被迫在最艰苦条件下维持生命\[兴化：《兴化方言词典》作“渡命”。\]：过去每逢荒年，穷人就靠野菜、皮糠～。<sup>\[兴化\]</sup>  
 1. 【[度命粮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_mien_lian.md#度命粮)】`tv6 mien6 lian2` <small>/tu5 miŋ1 niɑŋ2/<sup>泰县</sup></small> ① 勉强维持生命的粮食。也称救命粮。<sup>\[如东\]</sup> ② 仅有的一点口粮。<sup>\[泰县\]</sup>  
 1. 【[度日如年](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_rih_rv_nin.md#度日如年)】`tv6 rih8 rv2 nin2` <sup>[如东]</sup> 心中有一种焦虑的情绪，怨恨时间走得太慢。  
 1. 【[度种](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_zhon.md#度种)】`tv6 zhon3` <sup>[如皋]</sup> ① 受孕。传后代。 ② 引进，以繁衍后代。  
@@ -2292,7 +2292,7 @@
 1. 【[肚肠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_chan.md#肚肠)】`tv6 chan` <small>/tʰu1 t͡sʰɑŋ/<sup>泰兴</sup></small> 内脏<sup>\[泰兴\]</sup>  
 1. 【[肚里](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_li.md#肚里)】`tv6 li` ① 心里<sup>\[泰州\]</sup>：你对他的好，他～都明白。<sup>\[泰州\]</sup> ② 物体中间空旷部分<sup>\[泰州\]</sup>：铫子～水透啊唻。<sup>\[泰州\]</sup> ③ 泛指物体里面<sup>\[泰州\]</sup>：不晓得他脑～想甚的。<sup>\[泰州\]</sup> ④ 事情内里<sup>\[泰州\]</sup>：三月份的奖金到现在都不发，这～有问题。<sup>\[泰州\]</sup>  
 1. 【[肚量](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_lian.md#肚量)】`tv6 lian6` <sup>[如皋]</sup> 气量。另读dv3 lian。  
-1. 【[肚里](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_lii.md#肚里)】`tv6 lii` <small>/tʰu6 ləi/<sup>兴化</sup>, /tʰu1 ləɪ/<sup>泰兴</sup>, /tʰu1 tiɪ/<sup>泰县</sup></small> ① 里面 ② 腹中<sup>\[兴化\]</sup>：～饿；～疼。<sup>\[兴化\]</sup> ③ 心里、心地<sup>\[兴化\]</sup><sup>\[泰兴\]</sup>：石秀是个精细的人，看在～，便省得了……（《水浒传》四四）<sup>\[兴化\]</sup> ④ 里面<sup>\[泰县\]</sup><sup>\[兴化\]</sup><sup>\[泰兴\]</sup>：这箱子～有甚的杲子我不晓得。<sup>\[泰县\]</sup>｜他一个猛子能伏咖水～好几分钟。<sup>\[兴化\]</sup>  
+1. 【[肚里](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_lii.md#肚里)】`tv6 lii` <small>/tʰu6 ləi/<sup>兴化</sup>, /tʰu1 ləɪ/<sup>泰兴</sup>, /tʰu1 tiɪ/<sup>泰县</sup></small> ① 里面 ② 腹中<sup>\[兴化\]</sup>：～饿。<sup>\[兴化\]</sup>｜～疼。<sup>\[兴化\]</sup> ③ 心里、心地<sup>\[兴化\]</sup><sup>\[泰兴\]</sup>：石秀是个精细的人，看在～，便省得了……（《水浒传》四四）<sup>\[兴化\]</sup> ④ 里面<sup>\[泰县\]</sup><sup>\[兴化\]</sup><sup>\[泰兴\]</sup>：这箱子～有甚的杲子我不晓得。<sup>\[泰县\]</sup>｜他一个猛子能伏咖水～好几分钟。<sup>\[兴化\]</sup>  
 1. 【[肚里唱空城计](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_lii_chan_kon.md#肚里唱空城计)】`tv6 lii chan5 kon1 chen2 ji5` <sup>[如皋]</sup> 饿了。  
 1. 【[肚里二条啊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_lii_er_tio.md#肚里二条啊)】`tv6 lii er6 tio2 a` <sup>[如皋]</sup> 比喻饿了，要吃。  
 1. 【[肚脐眼子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_qi_ngaen_zz.md#肚脐眼子)】`tv6 qi ngaen3 zz` <small>/tʰu1 t͡ɕʰʝ ŋɛ̃3 t͡sɿ/<sup>泰兴</sup></small> 肚脐。<sup>\[泰兴\]</sup>  
@@ -2300,7 +2300,7 @@
 1. 【[肚脐眼雕花——刻脐（客气）](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_qi_ngaen_dio.md#肚脐眼雕花——刻脐（客气）)】`tv6 qi2 ngaen3 dio1 hua1 keh7 qi2 （keh7 qi）` <sup>[东台]</sup>   
 1. 【[肚脐眼放屁——怎响（想）得起来的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_qi_ngaen_fan.md#肚脐眼放屁——怎响（想）得起来的)】`tv6 qi2 ngaen3 fan5 pi5 zen3 xian3 deh7 qi3 lae2 dii` <sup>[东台]</sup>   
 1. 【[肚全](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_qiun.md#肚全)】`tv6 qiun` <sup>[如皋]</sup> 成套猪内脏，含肝、肠、肚、肺、心。  
-1. 【[肚肉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_roh.md#肚肉)】`tv6 roh8` <sup>[兴化]</sup> ① 用作菜肴的家畜、家禽的内脏。 ② 鱼肚皮上的肉。  
+1. 【[肚肉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_roh.md#肚肉)】`tv6 roh` <small>/tʰu6 lɔʔ/<sup>兴化</sup></small> ① 用作菜肴的家畜、家禽的内脏。<sup>\[兴化\]</sup> ② 鱼肚皮上的肉。<sup>\[兴化\]</sup>  
 1. 【[肚梢](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_sho.md#肚梢)】`tv6 sho1` 用来食用的动物内脏<sup>\[泰州\]</sup>：听吖说扬桥口有～卖，你去买点儿大肠家来。<sup>\[泰州\]</sup>  
 1. 【[肚骚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_so.md#肚骚)】`tv6 so1` <sup>[东台]</sup> 猪子内脏。  
 1. 【[肚子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tv_zz.md#肚子)】`tv6 zz` <small>/tʰu1 t͡sɿ/<sup>泰兴</sup></small> 馅心<sup>\[泰兴\]</sup>：扁食～<sup>\[泰兴\]</sup>｜馒头～<sup>\[泰兴\]</sup>｜拌～/拌馅<sup>\[泰兴\]</sup>  

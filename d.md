@@ -2603,14 +2603,14 @@
 1. 【[□动](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_ton.md#□动)】`dv3 ton` <sup>[如东]</sup> 液体向外涌流：李龙山的手指划破了，鲜血朝外～。  
 1. 【[堵](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv.md#堵)】`dv3` <sup>[如东]</sup> ① 塞。把水沟～住。 ② 挡：～住他，不让他进来。  
 1. 【[堵头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_teu.md#堵头)】`dv3 teu2` <sup>[兴化]</sup> 用来堵塞管道的东西：把管子的另一头拿～塞起来。  
-1. 【[肚肠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_chan.md#肚肠)】`dv3 chan2` <sup>[兴化]</sup> 肠的俗称，心地、心思：“富贵的人，与贫贱的人，不是一般～……”（《醒世恒言》二）  
-1. 【[肚大腰圆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_da_io_iun.md#肚大腰圆)】`dv3 da6 io1 iun2` <sup>[兴化]</sup> ① 形容孕妇身段：她怀孕七个多月，～的，身子不灵便。 ② 因肥胖而腰腹粗大：……中军～，窄肩厚背，……（扬一《火烧博望坡》）  
+1. 【[肚肠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_chan.md#肚肠)】`dv3 chan2` <small>/tu3 t͡sʰaŋ2/<sup>兴化</sup></small> ① 肠的俗称。<sup>\[兴化\]</sup> ② 心地、心思<sup>\[兴化\]</sup>：“富贵的人，与贫贱的人，不是一般～……”（《醒世恒言》二）<sup>\[兴化\]</sup>  
+1. 【[肚大腰圆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_da_io_iun.md#肚大腰圆)】`dv3 da6 io1 iun2` <small>/tu3 ta6 iɔ1 yũ2/<sup>兴化</sup></small> ① 形容孕妇身段<sup>\[兴化\]</sup>：她怀孕七个多月，～的，身子不灵便。<sup>\[兴化\]</sup> ② 因肥胖而腰腹粗大<sup>\[兴化\]</sup>：……中军～，窄肩厚背，……（扬一：《火烧博望坡》）<sup>\[兴化\]</sup>  
 1. 【[肚肺](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_fei.md#肚肺)】`dv3 fei5` <small>/tu3 fəi5/<sup>兴化</sup>, /tu3 fei5/<sup>如皋</sup>, /tu3 fəɪ5/<sup>泰兴</sup></small> ① 猪的胃和心肺，配套出售。<sup>\[如皋\]</sup> ② 用作食品的猪胃和肺。通常指猪肺而言<sup>\[兴化\]</sup>：灌～。<sup>\[兴化\]</sup> ③ 猪的肚和肺，作食品用。<sup>\[泰兴\]</sup>：买一副～<sup>\[泰兴\]</sup>  
 1. 【[肚肺脸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_fei_lin.md#肚肺脸)】`dv3 fei5 lin3` <small>/tu3 fəi5 liɪ̃3/<sup>兴化</sup>, /tu3 fei5 lĩ3/<sup>如皋</sup></small> ① 倒挂、脸皮松弛的脸型。<sup>\[如皋\]</sup> ② 形容两腮肥大下垂的脸型。<sup>\[兴化\]</sup>  
 1. 【[肚肺汤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_fei_tan.md#肚肺汤)】`dv3 fei5 tan1` <sup>[东台]</sup> 由猪肚、猪肺、猪心一起煨成的汤。  
 1. 【[肚量](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_lian.md#肚量)】`dv3 lian` <small>/tu3 liɑŋ/<sup>泰兴</sup></small> 容量；胸怀。<sup>\[泰兴\]</sup>：大财要大量，发财要肚量<sup>\[泰兴\]</sup>  
 1. 【[肚量大](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_lian_da.md#肚量大)】`dv3 lian6 da6` <sup>[如东]</sup> ① 饮食数量较多：他的～，一顿要吃两大碗饭。 ② 有涵养，能容人：这个人～，好相处。  
-1. 【[肚皮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_pi.md#肚皮)】`dv3 pi2` <sup>[兴化]</sup> ① 腹部：（华老）指着太夫人的腹部说道｜“都是你的～不挣气。”（《唐祝文周四杰传》十二）。（《唐祝文周四杰传》） ② 胃：“好兄弟……你先吃饱了～再替你想法。”（《四杰传》二八） ③ 心里：……（他）又想到兰仙死的冤枉，心上好不凄惨。～里寻思……（《官场现形记》十四）  
+1. 【[肚皮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_pi.md#肚皮)】`dv3 pi2` <small>/tu3 pʰi2/<sup>兴化</sup></small> ① 腹部<sup>\[兴化\]</sup>：（华老）指着太夫人的腹部说道：“都是你的～不挣气。”（《四杰传》十二）。<sup>\[兴化\]</sup> ② 胃<sup>\[兴化\]</sup>：“好兄弟……你先吃饱了～再替你想法。”（《四杰传》二八）<sup>\[兴化\]</sup> ③ 心里<sup>\[兴化\]</sup>：……（他）又想到兰仙死的冤枉，心上好不凄惨。～里寻思……（《官场现形记》十四）<sup>\[兴化\]</sup>  
 1. 【[肚脐眼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_qi_ngaen.md#肚脐眼)】`dv3 qi2 ngaen3` <sup>[泰州]</sup> 肚脐。  
 1. 【[肚脐眼<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_qi_ngaen_r.md#肚脐眼<sub>儿</sub>)】`dv3 qi2 ngaen3 r` <sup>[如东]</sup> 肚皮中间脐带脱落的地方。通称肚脐。  
 1. 【[肚<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_r.md#肚<sub>儿</sub>)】`dv3 r` ① 胃。也叫“肚子”。 ② 牲畜的胃。<sup>\[如东\]</sup>：猪～。<sup>\[如东\]</sup> ③ 人的腹部。<sup>\[如东\]</sup>：小明的～痛。<sup>\[如东\]</sup>  
@@ -2641,7 +2641,7 @@
 1. 【[赌吃嫖遥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_qieh_pio_io.md#赌吃嫖遥)】`dv3 qieh7 pio2 io2` <small>/tu3 t͡ɕʰiəʔ7 pʰiɔ2 iɔ2/<sup>如皋</sup>, /tu3 t͡ɕʰiəʔ7 pʰiɔ2 iɔ2/<sup>泰兴</sup></small> ① 赌博、大吃大喝、乱搞性关系，任性玩乐。<sup>\[如皋\]</sup> ② 吃喝嫖赌，逍遥法外<sup>\[东台\]</sup>：他终于改掉啊～的恶习。<sup>\[东台\]</sup> ③ 泛指各种丑陋行径<sup>\[泰州\]</sup>：这小伙不胎谐，～全花色。<sup>\[泰州\]</sup> ④ 泛指沾各种恶习于一身<sup>\[泰兴\]</sup>  
 1. 【[赌钱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_qin.md#赌钱)】`dv3 qin2` <sup>[如东]</sup> 用钱钞进行赌博活动。  
 1. 【[赌钱贼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_qin_ceh.md#赌钱贼)】`dv3 qin2 ceh8` <sup>[兴化]</sup> 对赌棍的鄙称：他是个～，到哪块要提防点儿。  
-1. 【[赌钱盘<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_qin_pun_r.md#赌钱盘<sub>儿</sub>)】`dv3 qin2 pun2 r` <sup>[兴化]</sup> 赌场：……这个混账王八蛋，一定是后街上丁二家～上的……（扬三《朱元璋贩卖乌梅》）  
+1. 【[赌钱盘<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_qin_pun_r.md#赌钱盘<sub>儿</sub>)】`dv3 qin2 pun2 r` <small>/tu3 t͡ɕʰiɪ̃2 pʰũ2 ɚ/<sup>兴化</sup></small> 赌场<sup>\[兴化\]</sup>：……这个混账王八蛋，一定是后街上丁二家～上的……（扬二：《朱元璋贩卖乌梅》）<sup>\[兴化\]</sup>  
 1. 【[赌局](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_qioh.md#赌局)】`dv3 qioh8` <sup>[泰州]</sup> 赌赌运气：买彩票有甚的技巧啊，说咖白咖就是～。  
 1. 【[赌头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_teu.md#赌头)】`dv3 teu` <sup>[如皋]</sup> 赌的兴致和收益，常冠以有～、无～。  
 1. 【[赌头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_teu.md#赌头)】`dv3 teu2` <sup>[如皋]</sup> ① 为证明某种重大预见的可能性或请求采取重大行动，用自己的人头（生命）作押。 ② 赌博的组织者，以抽头、放债为目的。  
@@ -2649,7 +2649,7 @@
 1. 【[赌虘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_zha.md#赌虘)】`dv3 zha1` <sup>[如皋]</sup> 耍无赖，蛮不讲理。  
 1. 【[赌咒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_zheu.md#赌咒)】`dv3 zheu5` 发誓。<sup>\[如东\]</sup><sup>\[泰州\]</sup>  
 1. 【[赌咒发誓](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_zheu_faeh_shr.md#赌咒发誓)】`dv3 zheu5 faeh7 shr` <sup>[东台]</sup> 用赌咒证明自己的清白：他常说谎，谁也不信他的～。  
-1. 【[赌嘴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_zuei.md#赌嘴)】`dv3 zuei3` <sup>[兴化]</sup> （贬）比说的功夫，不干实事：“洒家同你打仗，不同你～！”（扬二《收关胜》）  
+1. 【[赌嘴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_zuei.md#赌嘴)】`dv3 zuei3` <small>/tu3 t͡suəi3/<sup>兴化</sup></small> （贬）比说的功夫，不干实事<sup>\[兴化\]</sup>：“洒家同你打仗，不同你～！”（扬二：《收关胜》）<sup>\[兴化\]</sup>  
 1. 【[□](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv.md#□)】`dv5` <small>/tu5/<sup>泰兴</sup></small> 速行、逃逸<sup>\[泰兴\]</sup>：那只兔子～掉lo<sup>\[泰兴\]</sup>  
 1. 【[嘟䗜<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv_lieu_r.md#嘟䗜<sub>儿</sub>)】`dv5 lieu r` <sup>[如皋]</sup> 体小色绿秋鸣的蝉，鸣声每节近似“机——遇丝”。  
 1. 【[妒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dv.md#妒)】`dv5` <sup>[如皋]</sup> ① 嫉妒。 ② 生气的表情：脸～啊下。  

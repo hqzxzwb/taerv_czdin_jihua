@@ -497,7 +497,7 @@
 1. 【[夏枯草](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_kv_co.md#夏枯草)】`xia6 kv1 co3` <sup>[如东]</sup> 唇形科植物夏枯草，又名灯笼头，多年生草本。茎方形，基部匍匐。高约30厘米。叶对生，椭圆状披针形，全缘。轮伞花序顶生，呈穗状。花紫色或白色。小坚果褐色，长椭圆形。生长在荒地、路边。  
 1. 【[夏熟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_shoh.md#夏熟)】`xia6 shoh8` <small>/ɕia6 sɔʔ8/<sup>兴化</sup>, /ɕia1 sɔʔ8/<sup>如皋</sup></small> ① 又称上熟，即夏季收割的作物。<sup>\[如皋\]</sup> ② 夏粮成熟的时候<sup>\[兴化\]</sup>：今年～丰收。<sup>\[兴化\]</sup>  
 1. 【[夏天](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_tin.md#夏天)】`xia6 tin1` <sup>[如东]</sup> 夏季，通称夏天。  
-1. 【[夏天暑热](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_tin_chv_rih.md#夏天暑热)】`xia6 tin1 chv3 rih8` <small>/ɕia6 tʰiɪ̃1 t͡sʰu3 liɪʔ8/<sup>兴化</sup></small> ① 见“暑热夏天”。<sup>\[兴化\]</sup> ② 夏天炎热之时<sup>\[泰州\]</sup>：`的，你到人家去做甚的！<sup>\[泰州\]</sup>  
+1. 【[夏天暑热](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_tin_chv_rih.md#夏天暑热)】`xia6 tin1 chv3 rih8` <small>/ɕia6 tʰiɪ̃1 t͡sʰu3 iɪʔ8/<sup>兴化</sup></small> ① 指夏季最炎热的时候\[兴化：同“暑热夏天”。\] ② 夏天炎热之时<sup>\[泰州\]</sup>：`的，你到人家去做甚的！<sup>\[泰州\]</sup>  
 1. 【[夏天暖日的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_tin_nun_rih.md#夏天暖日的)】`xia6 tin1 nun3 rih8 dii` <small>/ɕia1 tʰĩ1 nʊ̃3 ɻiʔ8 tei/<sup>如皋</sup></small> ① 劝语。指在夏天要注意行为的适度<sup>\[如皋\]</sup>：～，不要作气。<sup>\[如皋\]</sup> ② 见“暖日夏天的”。<sup>\[如皋\]</sup>  
 1. 【[夏天时候](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_tin_shr_heu.md#夏天时候)】`xia6 tin1 shr2 heu6` <sup>[如皋]</sup> 夏季。  
 1. 【[夏至](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_zhr.md#夏至)】`xia6 zhr5` 二十四节气之一。通常在6月21或22日。  
@@ -518,7 +518,7 @@
 1. 【[闲篇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xiaen_pin.md#闲篇)】`xiaen2 pin1` <small>/ɕiɛ̃2 pʰiɪ̃1/<sup>兴化</sup></small> 与正事无关的话<sup>\[兴化\]</sup>：大家手上都忙，没工夫跟你扯～。<sup>\[兴化\]</sup>  
 1. 【[闲气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xiaen_qi.md#闲气)】`xiaen2 qi5` <small>/ɕiɛ̃2 t͡ɕʰʝ5/<sup>泰兴</sup></small> ① 为了无关紧要的事而生的气<sup>\[东台\]</sup>：我没工夫同你着～。<sup>\[东台\]</sup> ② 因无关紧要的事惹起的气恼。<sup>\[泰兴\]</sup>：不要惹～<sup>\[泰兴\]</sup>  
 1. 【[闲钱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xiaen_qin.md#闲钱)】`xiaen2 qin2` <small>/ɕiɛ̃2 t͡ɕʰĩ2/<sup>泰兴</sup></small> ① 暂时不需要用的钱<sup>\[东台\]</sup>：我是一个月等不到一个月，哪许有～啊！<sup>\[东台\]</sup> ② 生活必需费用以外的多余的钱。<sup>\[泰兴\]</sup>  
-1. 【[闲生日](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xiaen_shen_rih.md#闲生日)】`xiaen2 shen1 rih8` <small>/ɕiɛ̃2 sən1 liɪʔ8/<sup>兴化</sup>, /ɕiẽ2 səŋ1 ɻiʔ8/<sup>如皋</sup></small> ① “整生日”以外的生日。<sup>\[如皋\]</sup> ② 虚岁逢十以外的生日。不祝寿，一般举行家宴。<sup>\[如东\]</sup> ③ 与“整生日”相对，指年岁逢十以外的平常生日<sup>\[兴化\]</sup>：今年是～，不热嘈（即不请客祝寿）。‖也称“散生日”。<sup>\[兴化\]</sup>  
+1. 【[闲生日](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xiaen_shen_rih.md#闲生日)】`xiaen2 shen1 rih8` <small>/ɕiɛ̃2 sən1 iɪʔ8/<sup>兴化</sup>, /ɕiẽ2 səŋ1 ɻiʔ8/<sup>如皋</sup></small> ① “整生日”以外的生日。<sup>\[如皋\]</sup> ② 虚岁逢十以外的生日。不祝寿，一般举行家宴。<sup>\[如东\]</sup> ③ 与“整生日”相对，指年岁逢十以外的平常生日<sup>\[兴化\]</sup>：今年是～，不热嘈（即不请客祝寿）。‖也称“散生日”。<sup>\[兴化\]</sup>  
 1. 【[闲时](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xiaen_shr.md#闲时)】`xiaen2 shr2` <small>/ɕiɛ̃2 sɿ2/<sup>兴化</sup></small> 空闲时间，特指农闲<sup>\[兴化\]</sup>：等～陪你出去走走。<sup>\[兴化\]</sup>｜忙时吃干，～吃稀。<sup>\[兴化\]</sup>  
 1. 【[闲时候](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xiaen_shr_heu.md#闲时候)】`xiaen2 shr2 heu` <sup>[如皋]</sup> 空闲的时段里。不紧张的日子里。  
 1. 【[闲事营](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xiaen_shr_ien.md#闲事营)】`xiaen2 shr6 ien2` <small>/ɕiɛ̃2 sɿ6 in2/<sup>兴化</sup></small> ① ［喻］清闲、没有多少任务的单位或岗位，其负责人被戏称为～长。<sup>\[东台\]</sup> ② 翻弄成天游荡，无事可干的人<sup>\[兴化\]</sup>：他是～营长，不是上街数砖头，就是在家里望天花板。<sup>\[兴化\]</sup>  
@@ -1032,12 +1032,11 @@
 1. 【[信壳子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xien_kah_zz.md#信壳子)】`xien5 kah7 zz` <small>/ɕin5 kʰaʔ7 t͡sɿ/<sup>兴化</sup>, /ɕiŋ5 kʰɑʔ7 t͡sɿ/<sup>泰兴</sup></small> 信封。<sup>\[兴化\]</sup><sup>\[泰兴\]</sup>  
 1. 【[信口开河](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xien_keu_kae_hu.md#信口开河)】`xien5 keu3 kae1 hu2` <sup>[如东]</sup> 随便乱说：不要～，以免影响团结。  
 1. 【[信口𧪦佯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xien_keu_taeh_ian.md#信口𧪦佯)】`xien5 keu3 taeh7 ian2` <sup>[如皋]</sup> 见“信嘴𧪦佯”。  
-1. 【[信瓤子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xien_nan_zz.md#信瓤子)】`xien5 nan2 zz` <sup>[兴化]</sup> 写好了装在信封里的信：他把～抽出来看吖一遍。  
+1. 【[信瓤子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xien_nan_zz.md#信瓤子)】`xien5 nan2 zz` <small>/ɕin5 laŋ2 t͡sɿ/<sup>兴化</sup></small> 写好了装在信封里的信\[兴化：同“书瓤子”。\]：他把～抽出来看吖一遍。<sup>\[兴化\]</sup>  
 1. 【[信吖鬼，下啊水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xien_nga_guei_ha.md#信吖鬼，下啊水)】`xien5 nga guei3 ha6 a shuei3` <sup>[东台]</sup> 因轻信坏人或素质差的人，上当吃亏了。  
 1. 【[信吖意的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xien_nga_i_dii.md#信吖意的)】`xien5 nga i5 dii` <sup>[如皋]</sup> 任意地，随意地。  
 1. 【[信捧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xien_pon.md#信捧)】`xien5 pon3` <sup>[泰县]</sup> 喜欢奉承。  
 1. 【[信邪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xien_qia.md#信邪)】`xien5 qia2` <sup>[兴化]</sup> 屈服于落后势力：我就不～，不做犯法的事怕他甚的？  
-1. 【[信瓤子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xien_ran_zz.md#信瓤子)】`xien5 ran2 zz` <sup>[兴化]</sup> 见“书瓤子”。  
 1. 【[信任](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xien_ren.md#信任)】`xien5 ren6` <sup>[如东]</sup> 相信而敢于托付。  
 1. 【[信识](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xien_sheh.md#信识)】`xien5 sheh7` <sup>[如东]</sup> 相信：我～他。  
 1. 【[信手](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xien_sheu.md#信手)】`xien5 sheu3` <sup>[如东]</sup> 随手：～拿啊一只馒头。  
@@ -1674,7 +1673,7 @@
 1. 【[小人发财如受罪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xio_ren_faeh_cae.md#小人发财如受罪)】`xio3 ren2 faeh7 cae2 rv2 sheu6 cuei6` <small>/ɕiɔ3 ɻəŋ2 fæʔ7 t͡ɕʰiɛ2 ɻu2 ɕiɤɯ1 t͡sʰuəɪ1/<sup>泰兴</sup></small> ① 有了点小钱就不知所措，也说“小人发财活受罪”。<sup>\[东台\]</sup> ② 谓小人有了钱不知如何收藏、支用，反而担心，犹若受罪。贬语，多用于责骂他人。<sup>\[泰兴\]</sup>  
 1. 【[小人书](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xio_ren_shv.md#小人书)】`xio3 ren2 shv1` <small>/ɕiɔ3 ɻəŋ2 su1/<sup>泰兴</sup></small> 连环画。<sup>\[泰兴\]</sup>\[东台：20世纪七十年代，东台～创作很有名气。\]：小时候我最欢喜看～。<sup>\[泰兴\]</sup>  
 1. 【[小人物](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xio_ren_veh.md#小人物)】`xio3 ren2 veh8` <small>/ɕiɔ3 ɻəŋ2 ʋəʔ8/<sup>泰兴</sup></small> 地位不高，没有名望的普通人。<sup>\[泰兴\]</sup>  
-1. 【[小日中](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xio_rih_zhon.md#小日中)】`xio3 rih8 zhon1` <small>/ɕiɔ3 liɪʔ8 t͡soŋ1/<sup>兴化</sup>, /ɕiɔ3 ɻiʔ8 t͡sɔŋ1/<sup>如皋</sup>, /ɕiɔ3 iʔ8 t͡sɔŋ1/<sup>泰兴</sup>, /ɕiɔ3 iɪʔ8 t͡soŋ1/<sup>泰县</sup></small> 将近中午的时候<sup>\[如皋\]</sup><sup>\[泰兴\]</sup><sup>\[兴化\]</sup>\[泰县：上午十点左右。\]  
+1. 【[小日中](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xio_rih_zhon.md#小日中)】`xio3 rih8 zhon1` <small>/ɕiɔ3 iɪʔ8 t͡soŋ1/<sup>兴化</sup>, /ɕiɔ3 ɻiʔ8 t͡sɔŋ1/<sup>如皋</sup>, /ɕiɔ3 iʔ8 t͡sɔŋ1/<sup>泰兴</sup>, /ɕiɔ3 iɪʔ8 t͡soŋ1/<sup>泰县</sup></small> 将近中午的时候<sup>\[如皋\]</sup><sup>\[泰兴\]</sup><sup>\[兴化\]</sup>\[泰县：上午十点左右。\]  
 1. 【[小日子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xio_rih_zz.md#小日子)】`xio3 rih8 zz` <small>/ɕiɔ3 iʔ8 t͡sɿ/<sup>泰兴</sup></small> 家庭日常生活。<sup>\[泰兴\]</sup>：他现在的～过得很舒服。<sup>\[泰兴\]</sup>  
 1. 【[小食](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xio_sheh.md#小食)】`xio3 sheh8` <sup>[兴化]</sup> 茶食、糕点：他吃饭有限，就喜欢吃～。｜……贾母等五更便去了。下处用些点心～，然后入朝。（《红楼梦》五八）  
 1. 【[小生意](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xio_shen_i.md#小生意)】`xio3 shen1 i` <sup>[如皋]</sup> 小本经营。  

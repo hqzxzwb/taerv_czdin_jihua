@@ -1032,7 +1032,7 @@
 1. 【[白净净的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/poh_qien_qien_dii.md#白净净的)】`poh8 qien6 qien6 dii` <sup>[如皋]</sup> 状肤色白浄细匀。  
 1. 【[白<sub>儿</sub>大](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/poh_r_da.md#白<sub>儿</sub>大)】`poh8 r da5` <sup>[如皋]</sup> 见“白大”。  
 1. 【[白日闯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/poh_rih_chuan.md#白日闯)】`poh8 rih8 chuan3` <small>/pʰɔʔ8 ɻiʔ8 t͡sʰuã3/<sup>如皋</sup></small> ① 大白天径自到人家闯骗或行窃的人。<sup>\[如皋\]</sup> ② 白天闯入人家作案的贼<sup>\[泰州\]</sup>：生人敲门不能随便开门，当心是～。<sup>\[泰州\]</sup>  
-1. 【[白日撞](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/poh_rih_chuan.md#白日撞)】`poh8 rih8 chuan6` <small>/pʰɔʔ8 liɪʔ8 t͡sʰuaŋ6/<sup>兴化</sup>, /pʰɔʔ8 iʔ8 t͡sʰuɑŋ1/<sup>泰兴</sup></small> ① 小偷白天潜入人家行窃者<sup>\[兴化\]</sup>：一个～掩进门来，见家里有人，讪讪地走了。<sup>\[兴化\]</sup> ② 白天闯入人家作案的窃贼。<sup>\[泰兴\]</sup>：昨朝有个～被逮住了。<sup>\[泰兴\]</sup>  
+1. 【[白日撞](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/poh_rih_chuan.md#白日撞)】`poh8 rih8 chuan6` <small>/pʰɔʔ8 iɪʔ8 t͡sʰuaŋ6/<sup>兴化</sup>, /pʰɔʔ8 iʔ8 t͡sʰuɑŋ1/<sup>泰兴</sup></small> ① 小偷白天潜入人家行窃者<sup>\[兴化\]</sup>：一个～掩进门来，见家里有人，讪讪地走了。<sup>\[兴化\]</sup> ② 白天闯入人家作案的窃贼。<sup>\[泰兴\]</sup>：昨朝有个～被逮住了。<sup>\[泰兴\]</sup>  
 1. 【[白日皇天](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/poh_rih_huan_tin.md#白日皇天)】`poh8 rih8 huan2 tin1` <sup>[如东]</sup> 晴好的白天：～，还怕甚的！  
 1. 【[白沙糖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/poh_sha_tan.md#白沙糖)】`poh8 sha1 tan2` <sup>[如东]</sup> 禾本科植物甘蔗的茎汁，经精制而成的乳白色结晶体。也称白糖。  
 1. 【[白芍药](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/poh_shah_iah.md#白芍药)】`poh8 shah8 iah8` <sup>[如东]</sup> 毛茛科植物芍药，多年生草本。  
@@ -1360,7 +1360,7 @@
 1. 【[拌食](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pun_sheh.md#拌食)】`pun6 sheh8` <sup>[东台]</sup> 给牲畜调和好饲料。  
 1. 【[拌种](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pun_zhon.md#拌种)】`pun6 zhon3` <sup>[如东]</sup> 把杀虫剂或激素等加在种子中搅拌，杀死病菌害虫，以提高产量。  
 1. 【[哹来喝去](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_lae_huh_qy.md#哹来喝去)】`pv1 lae2 huh7 qy5` <sup>[如皋]</sup> 粗暴的对别人说话，盘使别人。  
-1. 【[潽](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv.md#潽)】`pv1` <small>/pʰu1/<sup>兴化</sup>, /pʰu1/<sup>如皋</sup>, /pʰu1/<sup>泰兴</sup>, /pʰu1/<sup>泰县</sup></small> ① 溢出 ② 沸腾至液体溢出。<sup>\[如皋\]</sup> ③ 液体受热后从锅中往外流淌，叫做潽。<sup>\[如东\]</sup> ④ 液体因沸腾而溢出<sup>\[东台\]</sup>：快！粥锅～起来啊，快点儿把锅盖𫽐开。<sup>\[东台\]</sup> ⑤ 液体沸腾从锅中溢出<sup>\[兴化\]</sup>：豆浆～出来啊。<sup>\[兴化\]</sup> ⑥ 因发酵而膨胀<sup>\[兴化\]</sup>：面酵～出来啊。<sup>\[兴化\]</sup> ⑦ 向外喷<sup>\[兴化\]</sup>：他搬吖一气砖头，嘴里直～气。老七捱摩托车撞倒，嘴里血～～的。<sup>\[兴化\]</sup> ⑧ 形容伸展开<sup>\[兴化\]</sup>：老吴的脸胖吖～开来啦！<sup>\[兴化\]</sup> ⑨ 水开了后往外淌。<sup>\[泰县\]</sup> ⑩ 沸腾的液体溢出。<sup>\[泰州\]</sup><sup>\[泰兴\]</sup>：锅里～lo<sup>\[泰兴\]</sup>  
+1. 【[潽](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv.md#潽)】`pv1` <small>/pʰu1/<sup>兴化</sup>, /pʰu1/<sup>如皋</sup>, /pʰu1/<sup>泰兴</sup>, /pʰu1/<sup>泰县</sup></small> ① 溢出 ② 沸腾至液体溢出。<sup>\[如皋\]</sup> ③ 液体受热后从锅中往外流淌，叫做潽。<sup>\[如东\]</sup> ④ 液体因沸腾而溢出<sup>\[东台\]</sup>：快！粥锅～起来啊，快点儿把锅盖𫽐开。<sup>\[东台\]</sup> ⑤ 液体沸腾从锅中溢出<sup>\[兴化\]</sup>：豆浆～出来啊。<sup>\[兴化\]</sup> ⑥ 因发酵而膨胀<sup>\[兴化\]</sup>：面酵～出来啊。<sup>\[兴化\]</sup> ⑦ 向外喷<sup>\[兴化\]</sup>：他搬吖一气砖头，嘴里直～气。<sup>\[兴化\]</sup>｜老七捱摩托车撞倒，嘴里血～～的。<sup>\[兴化\]</sup> ⑧ 形容伸展开<sup>\[兴化\]</sup>：老吴的脸胖吖～开来啦！<sup>\[兴化\]</sup> ⑨ 水开了后往外淌。<sup>\[泰县\]</sup> ⑩ 沸腾的液体溢出。<sup>\[泰州\]</sup><sup>\[泰兴\]</sup>：锅里～lo<sup>\[泰兴\]</sup>  
 1. 【[潽𣳠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_mu.md#潽𣳠)】`pv1 mu3` 人在昏厥、抽搐时从嘴角渗出白色唾液，口吐白沫<sup>\[泰州\]</sup>：不得命唻，年纪大的嘴里～唻。<sup>\[泰州\]</sup>  
 1. 【[潽蛋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_taen.md#潽蛋)】`pv1 taen6` <sup>[如皋]</sup> 加水多炖得嫩的蛋。  
 1. 【[豧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv.md#豧)】`pv1` <sup>[东台]</sup> 猪的喘息声，引申为人的喘息：～气。（《说文·豕部》“豧，豕息也。从豕，甫声。”）  
@@ -1369,7 +1369,7 @@
 1. 【[豧涎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_saen.md#豧涎)】`pv1 saen2` <sup>[如皋]</sup> 合唇吐气随有涎沫，常为小儿恶作剧表现。  
 1. 【[铺](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv.md#铺)】`pv1` <sup>[如皋]</sup> 发胖：她坐啊个月子养吖～下来啊。  
 1. 【[铺床](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_chuan.md#铺床)】`pv1 chuan2` <sup>[东台]</sup> ① 睡觉前整理床铺。 ② 为新婚夫妇整理床铺。  
-1. 【[铺房](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_fan.md#铺房)】`pv1 fan2` <small>/pʰu1 faŋ2/<sup>兴化</sup></small> ① 为新婚夫妇陈设布置婚房，一般要事先选择“吉日”。<sup>\[东台\]</sup> ② 婚俗<sup>\[兴化\]</sup>：在农村，嫁妆随带亲船（城镇于正日前数日）发至男家，随后布置新房，即～。<sup>\[兴化\]</sup> ③ 男女正式举行婚礼之前一日，女方安排专人至女婿家布置洞房，铺房之人多为“福太太”，即夫妇双全、有子有孙的老年妇女。<sup>\[泰州\]</sup>  
+1. 【[铺房](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_fan.md#铺房)】`pv1 fan2` <small>/pʰu1 faŋ2/<sup>兴化</sup></small> ① 为新婚夫妇陈设布置婚房，一般要事先选择“吉日”。<sup>\[东台\]</sup> ② （婚俗）在农村，嫁妆随带亲船（城镇于正日前数日）发至男家，随后布置新房，即～。<sup>\[兴化\]</sup> ③ 男女正式举行婚礼之前一日，女方安排专人至女婿家布置洞房，铺房之人多为“福太太”，即夫妇双全、有子有孙的老年妇女。<sup>\[泰州\]</sup>  
 1. 【[铺行](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_han.md#铺行)】`pv1 han2` <sup>[泰县]</sup> 男方到新娘家取嫁妆。  
 1. 【[铺铺](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_pv.md#铺铺)】`pv1 pv5` <sup>[如皋]</sup> 铺开被褥垫盖，整理床铺。  
 1. 【[铺摊<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_taen_r.md#铺摊<sub>儿</sub>)】`pv1 taen1 r` <sup>[兴化]</sup> （喻）设置或增加机构：他每到一处，不曾开展工作，先忙吖～。  
@@ -1378,12 +1378,12 @@
 1. 【[铺天撒地](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_tin_saeh_ti.md#铺天撒地)】`pv1 tin1 saeh7 ti6` <small>/pʰu1 tʰĩ1 ɕiæʔ7 t͡ɕʰʝ1/<sup>泰兴</sup></small> ① 到处都有。<sup>\[如东\]</sup>：地下的黄豆～的。<sup>\[如东\]</sup> ② 上下左右，到处都是。<sup>\[泰兴\]</sup>：场上～的总是粮食。<sup>\[泰兴\]</sup>  
 1. 【[菩荠糕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_ji_go.md#菩荠糕)】`pv2 ji go1` <sup>[东台]</sup> 东台城传统小吃。取鲜荸荠淀粉和面粉、日糖、桂花发酵后上笼屉蒸熟即可。  
 1. 【[菩荠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_ji.md#菩荠)】`pv2 ji1` <sup>[东台]</sup> 草本水生作物，地下茎扁圆形，皮赤褐色或黑褐色，肉质洁白，味甜多汁，清脆可口，也可制淀粉。有的地方叫地栗、水栗、马蹄。  
-1. 【[菩萨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_saeh.md#菩萨)】`pv2 saeh` <sup>[兴化]</sup> ① 本为佛教中仅次于佛的人，但民间泛将佛、～和一切神衹都称为～：观音～；关帝～；土地～；老郎～（梨园始祖）。 ② （喻）指心地慈善的人：“……那是他们瞅着大奶奶是个～，姑娘又是腼腆小姐，固然是托懒来混。”（《红楼梦》五五）  
+1. 【[菩萨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_saeh.md#菩萨)】`pv2 saeh` <small>/pʰu2 sæʔ/<sup>兴化</sup></small> ① 本为佛教中仅次于佛的人，但民间泛将佛、～和一切神祇都称为～<sup>\[兴化\]</sup>：观音～；关帝～；土地～；老郎～（梨园始祖）。<sup>\[兴化\]</sup> ② （喻）指心地慈善的人<sup>\[兴化\]</sup>：“……那是他们瞅着大奶奶是个～，姑娘又是腼腆小姐，固然是托懒来混。”（《红楼梦》五五）<sup>\[兴化\]</sup>  
 1. 【[菩萨家儿子，小神](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_saeh_ga_er.md#菩萨家儿子，小神)】`pv2 saeh ga er2 zz xio3 shen2` <small>/pʰu2 ɕiæʔ kɑ ɚ2 t͡sɿ ɕiɔ3 səŋ2/<sup>泰兴</sup></small> 歇后语。谓小神气，小聪明。<sup>\[泰兴\]</sup>  
 1. 【[菩萨窠<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_saeh_ku_r.md#菩萨窠<sub>儿</sub>)】`pv2 saeh ku1 r` <sup>[兴化]</sup> 神龛。  
 1. 【[菩萨龛子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_saeh_kun_zz.md#菩萨龛子)】`pv2 saeh kun1 zz` <small>/pʰu2 ɕiæʔ kʰʊ̃1 t͡sɿ/<sup>泰兴</sup></small> 供奉菩萨塑像或神像的龛笼。<sup>\[泰兴\]</sup>  
-1. 【[菩萨老爷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_saeh_lo_ia.md#菩萨老爷)】`pv2 saeh lo3 ia` <sup>[兴化]</sup> ① 泛指佛和神。 ② 表示对人轻蔑的称呼：这块的事情不要他这个～来管。  
-1. 【[菩萨面前](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_saeh_min_qin.md#菩萨面前)】`pv2 saeh min6 qin2` <sup>[兴化]</sup> ① 神像前：郑板桥找不到纸就在大殿的墙上……～的帷幔上画画。（兴文《童年学画》） ② 堂屋正中靠北墙的橱、几，其上放置神龛、香炉、烛台等，也称～。  
+1. 【[菩萨老爷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_saeh_lo_i.md#菩萨老爷)】`pv2 saeh lo3 i` <small>/pʰu2 sæʔ lɔ3 i/<sup>兴化</sup></small> ① 泛指佛和神。<sup>\[兴化\]</sup> ② 表示对人轻蔑的称呼<sup>\[兴化\]</sup>：这块的事情不要他这个～来管。<sup>\[兴化\]</sup>  
+1. 【[菩萨面前](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_saeh_min_qin.md#菩萨面前)】`pv2 saeh min6 qin` <small>/pʰu2 sæʔ miɪ̃6 t͡ɕʰiɪ̃/<sup>兴化</sup></small> ① 神像前<sup>\[兴化\]</sup>：郑板桥找不到纸就在大殿的墙上……～的帏幔上画画。（兴文：《童年学画》）<sup>\[兴化\]</sup> ② 堂屋正中靠北墙的橱、几，其上放置神龛、香炉、烛台等，也称～。<sup>\[兴化\]</sup>  
 1. 【[菩萨人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_saeh_ren.md#菩萨人)】`pv2 saeh ren2` <small>/pʰu2 ɕiæʔ ɻəŋ2/<sup>泰兴</sup></small> 好人；善良的人。<sup>\[泰兴\]</sup>  
 1. 【[菩萨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_saeh.md#菩萨)】`pv2 saeh7` <sup>[东台]</sup> 佛教用语，指修行到了一定程度，地位仅次于佛的人：泥～过河，自身难保。  
 1. 【[菩萨窠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_saeh_ku.md#菩萨窠)】`pv2 saeh7 ku1` <sup>[泰县]</sup> 神龛。  
@@ -1392,11 +1392,11 @@
 1. 【[菩萨鱼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_saeh_y.md#菩萨鱼)】`pv2 saeh7 y2` <sup>[如东]</sup> 攀鲈科动物歧尾斗鱼，体型极为侧扁，略似纺锤形。  
 1. 【[葡萄](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_to.md#葡萄)】`pv2 to2` <sup>[如东]</sup> 葡萄科植物葡萄，高大缠绕藤本。  
 1. 【[蒲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv.md#蒲)】`pv2` <sup>[东台]</sup> ① 菖蒲：～剑。端午节民间有插艾草和菖蒲的风俗。 ② 蒲草。可做蒲包。  
+1. 【[蒲包嘴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_bo_zuei.md#蒲包嘴)】`pv2 bo zuei3` <small>/pʰu2 pɔ t͡suəi3/<sup>兴化</sup>, /pʰu2 pɔ t͡suəɪ3/<sup>泰兴</sup></small> ① 大而阔的口形。<sup>\[兴化\]</sup> ② 善啖的人<sup>\[兴化\]</sup>：他这张～吃起来厉害哩！<sup>\[兴化\]</sup> ③ 谓嘴大而宽厚。<sup>\[泰兴\]</sup>  
 1. 【[蒲包](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_bo.md#蒲包)】`pv2 bo1` <small>/pʰu2 pɔ1/<sup>如皋</sup>, /pʰu2 pɔ1/<sup>泰兴</sup></small> ① 蒲叶编成的大小不等的包，作包裹用。<sup>\[如皋\]</sup> ② 用香蒲叶编成的草包，通常用于包装水产品、打石灰印的洋灰粉，或其它杂物。<sup>\[东台\]</sup> ③ 用蒲草编成的装东西的用具。<sup>\[泰兴\]</sup>  
-1. 【[蒲包干<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_bo_gun_r.md#蒲包干<sub>儿</sub>)】`pv2 bo1 gun1 r` <small>/pʰu2 pɔ1 kũ1 ɚ/<sup>兴化</sup>, /pʰu2 pɔ1 kʊ˞1/<sup>如皋</sup></small> ① 一种用小蒲包灌豆腐脑儿榨成圆饼后油炸的豆腐。<sup>\[如皋\]</sup> ② 豆制品，用点过卤的豆浆在圆筒形蒲包中压成，有细密的织纹，比豆腐略老，可凉拌，也可烧菜。<sup>\[兴化\]</sup>  
+1. 【[蒲包干<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_bo_gun_r.md#蒲包干<sub>儿</sub>)】`pv2 bo1 gun1 r` <small>/pʰu2 pɔ kũ1 ɚ/<sup>兴化</sup>, /pʰu2 pɔ1 kʊ˞1/<sup>如皋</sup></small> ① 一种用小蒲包灌豆腐脑儿榨成圆饼后油炸的豆腐。<sup>\[如皋\]</sup> ② 豆制品，用点过卤的豆浆在圆筒形蒲包中压成，有细密的织纹，比豆腐略老，可凉拌，也可烧菜。<sup>\[兴化\]</sup>  
 1. 【[蒲包嘴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_bo_jy.md#蒲包嘴)】`pv2 bo1 jy3` <sup>[如皋]</sup> 形容嘴大，满嘴吞，一副贪婪相。  
 1. 【[蒲包里的钉子——个个想出头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_bo_lii_dii.md#蒲包里的钉子——个个想出头)】`pv2 bo1 lii dii dien1 zz gu5 gu5 xian3 chueh7 teu2` <sup>[东台]</sup>   
-1. 【[蒲包嘴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_bo_zuei.md#蒲包嘴)】`pv2 bo1 zuei3` <small>/pʰu2 pɔ1 t͡suəi3/<sup>兴化</sup>, /pʰu2 pɔ1 t͡suəɪ3/<sup>泰兴</sup></small> ① 大而阔的口形。<sup>\[兴化\]</sup> ② 善啖的人<sup>\[兴化\]</sup>：他这张～吃起来厉害哩！<sup>\[兴化\]</sup> ③ 谓嘴大而宽厚。<sup>\[泰兴\]</sup>  
 1. 【[蒲草](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_co.md#蒲草)】`pv2 co3` <small>/pʰu2 t͡sʰɔ3/<sup>泰兴</sup></small> 生于水边的草，叶片可编蒲包、蒲席。<sup>\[泰兴\]</sup>  
 1. 【[蒲公英](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_gon_ien.md#蒲公英)】`pv2 gon1 ien1` <sup>[如东]</sup> 菊科植物蒲公英，又名水山药，多年生草本。  
 1. 【[蒲鞋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_hae.md#蒲鞋)】`pv2 hae2` <small>/pʰu2 xɛ2/<sup>兴化</sup>, /pʰu2 xɛ2/<sup>如皋</sup>, /pʰu2 xɛ2/<sup>泰兴</sup></small> ① 蒲叶编成的矮帮鞋。多产于姜堰。<sup>\[如皋\]</sup> ② 用旱蒲叶子编织的草鞋，有帮。穿着轻便、透气、扒滑。<sup>\[如东\]</sup> ③ 旧时农村用蒲叶、棉絮等编织的鞋履，轻松柔软，但不耐穿。<sup>\[东台\]</sup> ④ 用蒲草编织的鞋。<sup>\[兴化\]</sup><sup>\[泰兴\]</sup>  
@@ -1405,7 +1405,7 @@
 1. 【[蒲棒头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_pan_teu.md#蒲棒头)】`pv2 pan6 teu` <small>/pʰu2 pʰɑŋ1 tʰəɪ/<sup>泰兴</sup></small> 蒲草；亦指蒲草的花果。<sup>\[泰兴\]</sup>  
 1. 【[蒲棒头<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_pan_teu_r.md#蒲棒头<sub>儿</sub>)】`pv2 pan6 teu r` <sup>[如皋]</sup> 蒲的穗状花序。旧时点燃熏蚊，又作火绒绳，供击石取火用。  
 1. 【[蒲荠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_qi.md#蒲荠)】`pv2 qi2` <sup>[兴化]</sup> 荸荠。“菩荠”。  
-1. 【[蒲席](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_qieh.md#蒲席)】`pv2 qieh8` <small>/pʰu2 t͡ɕʰiəʔ8/<sup>兴化</sup>, /pʰu2 t͡ɕʰiəʔ8/<sup>如皋</sup>, /pʰu2 t͡ɕʰiʔ8/<sup>泰兴</sup></small> ① 蒲叶编成的席，坐垫用。<sup>\[如皋\]</sup> ② 用香蒲叶编织的席子。<sup>\[东台\]</sup> ③ 用蒲叶编成的可铺在床上御寒的片状物。<sup>\[兴化\]</sup> ④ 用蒲草编织的席子。<sup>\[泰兴\]</sup>  
+1. 【[蒲席](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_qieh.md#蒲席)】`pv2 qieh8` <small>/pʰu2 ɕiəʔ8/<sup>兴化</sup>, /pʰu2 t͡ɕʰiəʔ8/<sup>如皋</sup>, /pʰu2 t͡ɕʰiʔ8/<sup>泰兴</sup></small> ① 蒲叶编成的席，坐垫用。<sup>\[如皋\]</sup> ② 用香蒲叶编织的席子。<sup>\[东台\]</sup> ③ 用蒲叶编成的可铺在床上御寒的片状物。<sup>\[兴化\]</sup> ④ 用蒲草编织的席子。<sup>\[泰兴\]</sup>  
 1. 【[蒲锹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_qio.md#蒲锹)】`pv2 qio1` ① 农具。铁制，锹身长，扇面呈弧形，似蒲叶。有柄。用于挖泥。<sup>\[如东\]</sup> ② 农具。像蒲叶一样长长的铁锹。也称“划锹”。<sup>\[东台\]</sup>  
 1. 【[蒲锹头子饼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_qio_teu_zz.md#蒲锹头子饼)】`pv2 qio1 teu2 zz bien3` <sup>[东台]</sup> 旧时东台夏季的一种传统面食。用剩粥自然发酵后加大麦或玉米粉调和，做成类似蒲锹形状的面饼。  
 1. 【[蒲芹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pv_qyen.md#蒲芹)】`pv2 qyen` 芹菜  

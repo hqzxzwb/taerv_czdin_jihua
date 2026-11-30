@@ -71,7 +71,7 @@
 1. 【[耳头端<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/e/er_teu_dun_r.md#耳头端<sub>儿</sub>)】`er3 teu dun1 r` <sup>[如皋]</sup> 耳垂。也说“耳头端子”。  
 1. 【[耳头端子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/e/er_teu_dun_zz.md#耳头端子)】`er3 teu dun1 zz` <small>/ɚ3 tʰɤ tũ1 t͡sɿ/<sup>兴化</sup>, /ɚ3 tʰei tʊ̃1 t͡sɿ/<sup>如皋</sup></small> ① 耳垂。<sup>\[如东\]</sup><sup>\[如皋\]</sup> ② 耳垂，在耳廓（边）的下部。<sup>\[兴化\]</sup>  
 1. 【[耳头发背](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/e/er_teu_faeh_bei.md#耳头发背)】`er3 teu faeh7 bei5` <sup>[如皋]</sup> 听觉不灵敏。  
-1. 【[耳头发热](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/e/er_teu_faeh_rih.md#耳头发热)】`er3 teu faeh7 rih8` <small>/ɚ3 tʰɤ fæʔ7 liɪʔ8/<sup>兴化</sup>, /ɚ3 tʰei feʔ7 ɻiʔ8/<sup>如皋</sup></small> ① 俗称背后遭别人议论会使～。<sup>\[如皋\]</sup> ② 家畜有病。<sup>\[如皋\]</sup> ③ （戏）谓背后有人提及或遭人议论<sup>\[兴化\]</sup>：怪不得这几天我～，原来是你在背后说我嗲！<sup>\[兴化\]</sup>  
+1. 【[耳头发热](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/e/er_teu_faeh_rih.md#耳头发热)】`er3 teu faeh7 rih8` <small>/ɚ3 tʰɤ fæʔ7 iɪʔ8/<sup>兴化</sup>, /ɚ3 tʰei feʔ7 ɻiʔ8/<sup>如皋</sup></small> ① 俗称背后遭别人议论会使～。<sup>\[如皋\]</sup> ② 家畜有病。<sup>\[如皋\]</sup> ③ （戏）谓背后有人提及或遭人议论<sup>\[兴化\]</sup>：怪不得这几天我～，原来是你在背后说我嗲！<sup>\[兴化\]</sup>  
 1. 【[耳头根子软](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/e/er_teu_gen_zz.md#耳头根子软)】`er3 teu gen1 zz run3` <sup>[如皋]</sup> 指缺主见，易受别人左右的个性。  
 1. 【[耳头眼<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/e/er_teu_ngaen_r.md#耳头眼<sub>儿</sub>)】`er3 teu ngaen3 r` <sup>[如皋]</sup> ① 耳道口。 ② 耳垂上人工穿出的小孔。  
 1. 【[耳屑子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/e/er_xih_zz.md#耳屑子)】`er3 xih zz` <small>/ɚ3 ɕiʔ t͡sɿ/<sup>泰兴</sup></small> 耳垢。<sup>\[泰兴\]</sup>  

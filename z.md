@@ -869,7 +869,7 @@
 1. 【[整裤腰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhen_kv_io.md#整裤腰)】`zhen3 kv5 io1` <sup>[如皋]</sup> 老式大腰裤的腰。  
 1. 【[整理](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhen_li.md#整理)】`zhen3 li3` <sup>[兴化]</sup> 充分的、正确的理由：你俫随便进屋搜查，人家告你俫“侵犯住宅”是个～。  
 1. 【[整礼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhen_li.md#整礼)】`zhen3 li3` <sup>[如皋]</sup> ① 讲究礼仪。 ② 计较别人的礼仪。  
-1. 【[整生日](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhen_shen_rih.md#整生日)】`zhen3 shen1 rih` <small>/t͡sən3 sən1 liɪʔ/<sup>兴化</sup>, /t͡səŋ3 səŋ1 ɻiʔ/<sup>如皋</sup>, /t͡səŋ3 səŋ1 iʔ/<sup>泰兴</sup></small> ① 逢十岁的生日。<sup>\[东台\]</sup> ② 岁数逢十的生日，与“闲生日”相对。俗计虚岁。<sup>\[如皋\]</sup><sup>\[泰兴\]</sup>：“听说薛大妹妹今年十五岁，虽不算是～，也算得将笄的年分儿了。”（《红楼梦》第22回）<sup>\[泰兴\]</sup> ③ 虚岁逢十的生日。一般要吃面祝寿。<sup>\[如东\]</sup> ④ 年岁逢十进那年的生日<sup>\[兴化\]</sup>：这年是叶三五十岁～，一家子商量怎么给老爷子做寿。（汪曾祺《鉴赏家》）<sup>\[兴化\]</sup>  
+1. 【[整生日](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhen_shen_rih.md#整生日)】`zhen3 shen1 rih` <small>/t͡sən3 sən1 iɪʔ/<sup>兴化</sup>, /t͡səŋ3 səŋ1 ɻiʔ/<sup>如皋</sup>, /t͡səŋ3 səŋ1 iʔ/<sup>泰兴</sup></small> ① 逢十岁的生日。<sup>\[东台\]</sup> ② 岁数逢十的生日，与“闲生日”相对。俗计虚岁。<sup>\[如皋\]</sup><sup>\[泰兴\]</sup>：“听说薛大妹妹今年十五岁，虽不算是～，也算得将笄的年分儿了。”（《红楼梦》第22回）<sup>\[泰兴\]</sup> ③ 虚岁逢十的生日。一般要吃面祝寿。<sup>\[如东\]</sup> ④ 年岁逢十进那年的生日<sup>\[兴化\]</sup>：这年是叶三五十岁～，一家子商量怎么给老爷子做寿。（汪曾祺《鉴赏家》）<sup>\[兴化\]</sup>  
 1. 【[整田](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhen_tin.md#整田)】`zhen3 tin2` <sup>[如东]</sup> 一种耕作方法，用农具将田块松土、治平，以便种植，叫做整田。  
 1. 【[整心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhen_xien.md#整心)】`zhen3 xien1` <sup>[如皋]</sup> 见“心整”。  
 1. 【[整枝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhen_zhr.md#整枝)】`zhen3 zhr1` <sup>[如东]</sup> 剪除棉花、果树等植物的无用枝条，叫做整枝。  
@@ -1785,11 +1785,11 @@
 1. 【[猪食](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_sheh.md#猪食)】`zhv1 sheh8` <sup>[如东]</sup> 猪饲料。  
 1. 【[猪食槽](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_sheh_co.md#猪食槽)】`zhv1 sheh8 co2` <small>/t͡su1 səʔ8 t͡sʰɔ2/<sup>兴化</sup></small> ① 存放猪饲料的容器。长方形或方形，石制或砖制，也有木制的。喂猪用。<sup>\[如东\]</sup> ② 供猪吃食的器具，长条形，高约5寸许，中间为盛放猪食的凹槽。用木板、石料或混凝土制成。<sup>\[兴化\]</sup>  
 1. 【[猪屎豆<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_shr_teu_r.md#猪屎豆<sub>儿</sub>)】`zhv1 shr3 teu6 r` <sup>[如东]</sup> 野生绿豆。种子小，深褐色。可食。  
-1. 【[猪尿泡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_suei_po.md#猪尿泡)】`zhv1 suei1 po1` <sup>[兴化]</sup> 猪膀胱。  
+1. 【[猪尿泡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_suei_po.md#猪尿泡)】`zhv1 suei1 po` <small>/t͡su1 suəi1 pʰɔ/<sup>兴化</sup></small> 猪膀胱。<sup>\[兴化\]</sup>  
 1. 【[猪头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_teu.md#猪头)】`zhv1 teu2` <sup>[如皋]</sup> 笨蛋，傻蛋。  
 1. 【[猪头脸<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_teu_lin_r.md#猪头脸<sub>儿</sub>)】`zhv1 teu2 lin3 r` <sup>[如皋]</sup> 食品名：猪子的脸盘。  
 1. 【[猪头肉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_teu_roh.md#猪头肉)】`zhv1 teu2 roh8` <sup>[泰州]</sup> 用猪头为原料加工成的卤菜。  
-1. 【[猪头三](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_teu_saen.md#猪头三)】`zhv1 teu2 saen1` <small>/t͡su1 tʰɤ2 sɛ̃1/<sup>兴化</sup>, /t͡su1 tʰei2 sẽ1/<sup>如皋</sup></small> ① 蛮横，不讲理。<sup>\[如皋\]</sup> ② 智力低下的人。<sup>\[如东\]</sup>：像个～。<sup>\[如东\]</sup> ③ （詈语）多指肥头胖脑、笨头笨脑的男人。<sup>\[东台\]</sup> ④ 指不明事理或不识好歹的人<sup>\[兴化\]</sup><sup>\[泰州\]</sup>：“在那时，不能谈，人人喊我～……”（兴文《唱五更》）。《清裨类钞》<sup>\[兴化\]</sup>｜一，其源盖出于猪头三牲一语，呼为～，歇后语则为一个牲字，牲生谐声，言初来之人，到处不熟之谓也。<sup>\[兴化\]</sup>｜人家同你好好的说话，你怎吖就～似的，一点儿道理都不讲。<sup>\[泰州\]</sup>  
+1. 【[猪头三](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_teu_saen.md#猪头三)】`zhv1 teu2 saen1` <small>/t͡su1 tʰɤ2 sɛ̃1/<sup>兴化</sup>, /t͡su1 tʰei2 sẽ1/<sup>如皋</sup></small> ① 蛮横，不讲理。<sup>\[如皋\]</sup> ② 智力低下的人。<sup>\[如东\]</sup>：像个～。<sup>\[如东\]</sup> ③ （詈语）多指肥头胖脑、笨头笨脑的男人。<sup>\[东台\]</sup> ④ 指不明事理或不识好歹的人<sup>\[泰州\]</sup>\[兴化：《清稗类钞》：～，其源盖出于猪头三牲一语，呼为～，歇后语则为一个牲字，牲生谐声，言初来之人，到处不熟之谓也。\]：“在那时，不能谈，人人喊我～……”（兴文：《唱五更》）<sup>\[兴化\]</sup>｜人家同你好好的说话，你怎吖就～似的，一点儿道理都不讲。<sup>\[泰州\]</sup>  
 1. 【[猪头猪脑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_teu_zhv_no.md#猪头猪脑)】`zhv1 teu2 zhv1 no3` <small>/t͡su1 tʰei2 t͡su1 nɔ3/<sup>如皋</sup></small> ① 粗鄙愚蠢的样子。<sup>\[如皋\]</sup> ② 比喻笨拙。<sup>\[如东\]</sup>：王二～的，不能做这项工作。<sup>\[如东\]</sup>  
 1. 【[猪蹄](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_ti.md#猪蹄)】`zhv1 ti2` <sup>[如东]</sup> 猪科动物猪蹄。  
 1. 【[猪蹄甲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_ti_jiaeh.md#猪蹄甲)】`zhv1 ti2 jiaeh7` <sup>[如东]</sup> 猪科动物猪蹄甲。  
@@ -1798,7 +1798,7 @@
 1. 【[猪腥气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_xien_qi.md#猪腥气)】`zhv1 xien1 qi5` <small>/t͡su1 ɕiəŋ1 t͡ɕʰʝ5/<sup>如皋</sup></small> ① 猪特有的腥味。<sup>\[如皋\]</sup> ② 猪身上散发出来的一种特殊的气味。<sup>\[如东\]</sup>  
 1. 【[猪弦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_xin.md#猪弦)】`zhv1 xin2` <sup>[兴化]</sup> 公猪的阴茎。  
 1. 【[猪血](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_xiuh.md#猪血)】`zhv1 xiuh7` <sup>[如东]</sup> 猪科动物猪血。  
-1. 【[猪血子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_xiuh_zz.md#猪血子)】`zhv1 xiuh7 zz` <sup>[兴化]</sup> 猪血加少量盐面凝成的块子，可做菜。  
+1. 【[猪血子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_xiuh_zz.md#猪血子)】`zhv1 xiuh7 zz` <small>/t͡su1 ɕyuʔ7 t͡sɿ/<sup>兴化</sup></small> 猪血加少量盐而凝成的块子，可做菜。<sup>\[兴化\]</sup>  
 1. 【[猪髓](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_xyen.md#猪髓)】`zhv1 xyen3` <sup>[如东]</sup> 猪科动物猪的骨髓或骨体。  
 1. 【[猪杂碎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_zaeh_xy.md#猪杂碎)】`zhv1 zaeh7 xy5` <sup>[如皋]</sup> 香肉店售煮熟的猪头肉、腮肉、舌、耳以外的杂碎，如喉咙管儿、鼻孔、脑子、眼睛、骨间肉。  
 1. 【[猪子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_zz.md#猪子)】`zhv1 zz` 猪  
@@ -1807,8 +1807,8 @@
 1. 【[诸葛菜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_guh_cae.md#诸葛菜)】`zhv1 guh7 cae5` <sup>[如皋]</sup> 二月蓝。  
 1. 【[诸泡交易诸泡怨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_po_jio_i.md#诸泡交易诸泡怨)】`zhv1 po1 jio1 i6 zhv1 po1 iun5` <sup>[东台]</sup> 每个行业都有难处，干久了都会产生疲劳感厌倦感。  
 1. 【[诸泡交易诸泡怨，窑子里婊子怕讨汉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_po_jio_i.md#诸泡交易诸泡怨，窑子里婊子怕讨汉)】`zhv1 po1 jio1 i6 zhv1 po1 iun5 io2 zz lii bio3 zz pa5 to3 hun5` <sup>[东台]</sup> 什么活儿干多了都会产生厌倦情绪。  
-1. 【[诸亲六眷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_qien_loh_jiun.md#诸亲六眷)】`zhv1 qien1 loh8 jiun5` <small>/t͡su1 t͡ɕʰin1 lɔʔ8 t͡ɕyũ5/<sup>兴化</sup>, /t͡su1 t͡ɕʰiŋ1 lɔʔ8 t͡ɕyʊ̃5/<sup>泰兴</sup></small> 泛指各方面亲戚<sup>\[兴化\]</sup><sup>\[泰州\]</sup>\[泰兴：所有的亲眷、门房。\]：过了三日，王德、王仁果然到严家来写了几十副贴子，遍请……（《儒林外史》五）<sup>\[兴化\]</sup>｜他家家里～中没得一个人当干部的。<sup>\[泰州\]</sup>  
-1. 【[诸债临门](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_zhae_lien_men.md#诸债临门)】`zhv1 zhae5 lien2 men2` <sup>[兴化]</sup> 各方面债权人登门讨债：他为何要卖这个宅子呢？因一，生活不得过了……（《扬州说书选·戴宗巧计请萧止》）  
+1. 【[诸亲六眷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_qien_loh_jiun.md#诸亲六眷)】`zhv1 qien1 loh8 jiun5` <small>/t͡su1 t͡ɕʰin1 lɔʔ8 t͡ɕyũ5/<sup>兴化</sup>, /t͡su1 t͡ɕʰiŋ1 lɔʔ8 t͡ɕyʊ̃5/<sup>泰兴</sup></small> 泛指各方面亲戚<sup>\[兴化\]</sup><sup>\[泰州\]</sup>\[泰兴：所有的亲眷、门房。\]：过了三日，王德、王仁果然到严家来写了几十副贴子，遍请～……（《儒林外史》五）<sup>\[兴化\]</sup>｜他家家里～中没得一个人当干部的。<sup>\[泰州\]</sup>  
+1. 【[诸债临门](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_zhae_lien_men.md#诸债临门)】`zhv1 zhae5 lien2 men2` <small>/t͡su1 t͡sɛ5 liɪ̃2 mən2/<sup>兴化</sup></small> 各方面债权人登门讨债<sup>\[兴化\]</sup>：他为何要卖这个宅子呢？因～，生活不得过了……（《扬州说书选·戴宗巧计请萧让》）<sup>\[兴化\]</sup>  
 1. 【[主家](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_ga.md#主家)】`zhv3 ga` <sup>[如皋]</sup> 主方、主人。  
 1. 【[主家](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_ga.md#主家)】`zhv3 ga1` <sup>[泰县]</sup> ① 老板。 ② 主人翁。  
 1. 【[主顾](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhv_gv.md#主顾)】`zhv3 gv5` <sup>[如皋]</sup> 老顾客。  
@@ -2259,8 +2259,8 @@
 1. 【[祖代相传](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zv_tae_xian_chun.md#祖代相传)】`zv3 tae6 xian5 chun2` <sup>[如东]</sup> 家族的风俗或技术一代一代地向下流传：李家勤俭的风俗～。  
 1. 【[祖先龛子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zv_xin_kun_zz.md#祖先龛子)】`zv3 xin1 kun1 zz` <sup>[东台]</sup> 摆放历代祖先木牌位神主的仿真亭阁。  
 1. 【[祖宗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zv_zon.md#祖宗)】`zv3 zon` <small>/t͡su3 t͡sɔŋ/<sup>泰兴</sup></small> 泛指祖先。<sup>\[泰兴\]</sup>  
-1. 【[祖宗八代](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zv_zon_baeh_tae.md#祖宗八代)】`zv3 zon baeh7 tae6` <small>/t͡su3 t͡soŋ pæʔ7 tʰɛ6/<sup>兴化</sup>, /t͡su3 t͡sɔŋ pæʔ7 tʰɛ1/<sup>泰兴</sup></small> ① 列祖列宗。极言则“祖宗十八代”。<sup>\[兴化\]</sup> ② 泛指祖宗上辈。常用于骂人或对人鄙夷的场合。<sup>\[泰兴\]</sup>  
-1. 【[祖宗十八代](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zv_zon_sheh_baeh.md#祖宗十八代)】`zv3 zon sheh8 baeh7 tae6` <sup>[兴化]</sup> 列祖列宗。  
+1. 【[祖宗八代](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zv_zon_baeh_tae.md#祖宗八代)】`zv3 zon baeh7 tae6` <small>/t͡su3 t͡soŋ pæʔ7 tʰɛ6/<sup>兴化</sup>, /t͡su3 t͡sɔŋ pæʔ7 tʰɛ1/<sup>泰兴</sup></small> ① 列祖列宗。\[兴化：极言则“祖宗十八代”。\] ② 泛指祖宗上辈。常用于骂人或对人鄙夷的场合。<sup>\[泰兴\]</sup>  
+1. 【[祖宗十八代](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zv_zon_sheh_baeh.md#祖宗十八代)】`zv3 zon sheh8 baeh7 tae6` <small>/t͡su3 t͡soŋ səʔ8 pæʔ7 tʰɛ6/<sup>兴化</sup></small> 列祖列宗。\[兴化：同“祖宗八代”，程度更甚。\]  
 1. 【[祖宗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zv_zon.md#祖宗)】`zv3 zon1` <sup>[如东]</sup> ① 对长辈的通称。 ② 年尊的长者。 ③ 对儿子的既疼爱又批评的称呼：我的～，你不要调皮！  
 1. 【[祖宗八代](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zv_zon_baeh_tae.md#祖宗八代)】`zv3 zon1 baeh7 tae6` <sup>[东台]</sup> 通常指从自己的父母向止，依次序为祖父母、曾祖父母、高祖父母、天祖父母、烈祖父母、太祖父母、远祖父母、鼻祖父母。（向下的次序见“屑屑孙儿”）  
 1. 【[祖宗亡人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zv_zon_van_ren.md#祖宗亡人)】`zv3 zon1 van2 ren2` <small>/t͡su3 t͡sɔŋ uɑŋ2 ɻəŋ2/<sup>泰兴</sup></small> ① 已经死亡的前辈。<sup>\[如东\]</sup> ② 已故长辈。清明、农历七月半、冬至和大年三十民间有敬一的习俗，“早烧清明（祭奠）晚烧冬（冬至），七月半等不到小日中”。<sup>\[东台\]</sup> ③ 过世的祖先。<sup>\[泰兴\]</sup>  

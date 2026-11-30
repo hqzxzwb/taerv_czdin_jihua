@@ -353,7 +353,7 @@
 1. 【[刚巧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/g/gan_qio.md#刚巧)】`gan1 qio3` <sup>[如皋]</sup> 正好。  
 1. 【[江北驴子学马叫，学不起来惹人笑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/g/gan_boh_ly_zz.md#江北驴子学马叫，学不起来惹人笑)】`gan1 boh7 ly2 zz hah8 ma3 jio5 hah8 beh qi3 lae2 ra3 ren2 xio5` <small>/kɑŋ1 pɔʔ7 ləɪ2 t͡sɿ xɑʔ8 mɑ3 t͡ɕiɔ5 xɑʔ8 pəʔ t͡ɕʰʝ3 lɛ2 ɻɑ3 ɻəŋ2 ɕiɔ5/<sup>泰兴</sup></small> 乡谚。谓不懂的不要装懂，以免出现笑话。<sup>\[泰兴\]</sup>  
 1. 【[江芦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/g/gan_lv.md#江芦)】`gan1 lv2, gan1 lv3` <sup>[如皋]</sup> 芦苇的一种，传统用其篾编制粪箕，即“江芦粪箕”，耐用。  
-1. 【[江芦柴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/g/gan_lv_shae.md#江芦柴)】`gan1 lv2 shae2` <sup>[兴化]</sup> 又称芦竹。一种株型较大的芦苇。  
+1. 【[江芦柴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/g/gan_lv_shae.md#江芦柴)】`gan1 lv2 shae2` <small>/kaŋ1 lu2 t͡sʰɛ2/<sup>兴化</sup></small> 一种高大、粗壮，质地比较坚韧的芦苇，原产江边。\[兴化：同“芦竹”。\]  
 1. 【[纲子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/g/gan_zz.md#纲子)】`gan1 zz` <sup>[如东]</sup> 网口上的一根粗绳，叫纲子。简称纲。  
 1. 【[缸塴<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/g/gan_bon_r.md#缸塴<sub>儿</sub>)】`gan1 bon5 r` <sup>[如皋]</sup> 缸与邻物相夹的空间。  
 1. 【[缸锅腔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/g/gan_gu_qian.md#缸锅腔)】`gan1 gu1 qian1` <small>/kɑŋ1 kɤɯ1 t͡ɕʰiɑŋ1/<sup>泰兴</sup></small> 像小缸似的无烟囱的小锅灶。可移动。<sup>\[泰兴\]</sup>  

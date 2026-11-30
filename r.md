@@ -378,19 +378,19 @@
 1. 【[日光灯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_guan_den.md#日光灯)】`rih8 guan1 den1` <small>/iʔ8 kuɑŋ1 təŋ1/<sup>泰兴</sup></small> 荧光灯。<sup>\[如东\]</sup><sup>\[泰兴\]</sup>  
 1. 【[日干日消](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_gun_rih_xio.md#日干日消)】`rih8 gun1 rih8 xio1` <sup>[兴化]</sup> 赚的钱钱只够当天开支：寻两个钱～，哪许有余钱供伢儿上学？  
 1. 【[日夜班](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_ia_baen.md#日夜班)】`rih8 ia6 baen1` <sup>[如东]</sup> 上班制度的一种，分为白天和黑夜两班。  
-1. 【[日脚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_jiah.md#日脚)】`rih8 jiah7` <small>/liɪʔ8 t͡ɕiaʔ7/<sup>兴化</sup>, /iʔ8 t͡ɕiɑʔ7/<sup>泰兴</sup>, /iɪʔ8 t͡ɕiɑʔ7/<sup>泰县</sup></small> ① 日期。<sup>\[如东\]</sup><sup>\[泰兴\]</sup> ② 日子<sup>\[如东\]</sup><sup>\[兴化\]</sup><sup>\[泰县\]</sup><sup>\[泰兴\]</sup>：～不好过。<sup>\[如东\]</sup>｜《吴下方言考》：“～，晷影也。今吴谚谓去日之速曰～快也”。<sup>\[兴化\]</sup>｜“大哥休怪。正是要紧的～，先说得明白最好。”（《水浒传》七四）<sup>\[兴化\]</sup>  
+1. 【[日脚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_jiah.md#日脚)】`rih8 jiah7` <small>/iɪʔ8 t͡ɕiaʔ7/<sup>兴化</sup>, /iʔ8 t͡ɕiɑʔ7/<sup>泰兴</sup>, /iɪʔ8 t͡ɕiɑʔ7/<sup>泰县</sup></small> ① 日期。<sup>\[如东\]</sup><sup>\[泰兴\]</sup> ② 日子<sup>\[如东\]</sup><sup>\[兴化\]</sup><sup>\[泰县\]</sup><sup>\[泰兴\]</sup>：～不好过。<sup>\[如东\]</sup>｜《吴下方言考》：“～，晷影也。今吴谚谓去日之速曰～快也”。<sup>\[兴化\]</sup>｜“大哥休怪。正是要紧的～，先说得明白最好。”（《水浒传》七四）<sup>\[兴化\]</sup>  
 1. 【[日脚老](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_jiah_lo.md#日脚老)】`rih8 jiah7 lo3` <sup>[如皋]</sup> 一般指休养天数长。  
 1. 【[日脚嫩](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_jiah_nen.md#日脚嫩)】`rih8 jiah7 nen6` <sup>[如皋]</sup> 修养天数短。  
 1. 【[日进分文](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_jien_fen_ven.md#日进分文)】`rih8 jien5 fen1 ven2` <sup>[兴化]</sup> 指有经常性经济收入：谚曰：家有良田千顷，不抵～。  
 1. 【[日久](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_jieu.md#日久)】`rih8 jieu3` <sup>[兴化]</sup> 时间长了：兴哥虽然想家，到得～，索性把念头放慢了。（《古今小说》一）｜谚曰：路遥知马力，～见人心。  
 1. 【[日历头子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_lieh_teu_zz.md#日历头子)】`rih8 lieh8 teu2 zz` <sup>[兴化]</sup> 历书。  
-1. 【[日里](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_lii.md#日里)】`rih8 lii` <small>/liɪʔ8 ləi/<sup>兴化</sup>, /ɻiʔ8 tei/<sup>如皋</sup>, /iʔ8 ləɪ/<sup>泰兴</sup>, /iɪʔ8 nɿ/<sup>泰县</sup></small> 白天<sup>\[如皋\]</sup><sup>\[如东\]</sup><sup>\[泰县\]</sup><sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰兴\]</sup>\[泰州：（泰州音in1 in1）\]：～热时走不得（《水浒》）。<sup>\[东台\]</sup>｜～抓紧做，免得开夜车。<sup>\[兴化\]</sup>｜他同人是反的，夜里不睡～睡。<sup>\[泰州\]</sup>  
+1. 【[日里](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_lii.md#日里)】`rih8 lii` <small>/iɪʔ8 ləi/<sup>兴化</sup>, /ɻiʔ8 tei/<sup>如皋</sup>, /iʔ8 ləɪ/<sup>泰兴</sup>, /iɪʔ8 nɿ/<sup>泰县</sup></small> 白天<sup>\[如皋\]</sup><sup>\[如东\]</sup><sup>\[泰县\]</sup><sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰兴\]</sup>\[泰州：（泰州音in1 in1）\]：～热时走不得（《水浒》）。<sup>\[东台\]</sup>｜～抓紧做，免得开夜车。<sup>\[兴化\]</sup>｜他同人是反的，夜里不睡～睡。<sup>\[泰州\]</sup>  
 1. 【[日里家](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_lii_ga.md#日里家)】`rih8 lii ga` <sup>[泰县]</sup> 白天。  
 1. 【[日里跑四方，晚上补裤裆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_lii_po_sz.md#日里跑四方，晚上补裤裆)】`rih8 lii po2 sz5 fan1 vaen3 shan bv3 kv5 dan1` <sup>[如皋]</sup> ① 词面义：白天游逸四方，忘情快活，晚上补缀衣衫，考虑生计。 ② 警语：好逸恶劳，必然穷极潦倒。 ③ 奚落语：死要面子，晚上躲着补裤档，怕被人看到。  
 1. 【[日前](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_qin.md#日前)】`rih8 qin2` <sup>[如东]</sup> 在这天之前。  
 1. 【[日晒夜露](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_shae_ia_lv.md#日晒夜露)】`rih8 shae5 ia6 lv6` <sup>[如皋]</sup> 露天放置。承受自然力磨炼。  
 1. 【[日头卯鼓](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_teu_mo_gv.md#日头卯鼓)】`rih8 teu2 mo3 gv3` <sup>[兴化]</sup> 形容莽撞冒失：他～的乱说一气，把人心里说得五点六点的。  
-1. 【[日天](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_tin.md#日天)】`rih8 tin1` <small>/liɪʔ8 tʰiɪ̃1/<sup>兴化</sup>, /ɻiʔ8 tʰĩ1/<sup>如皋</sup></small> ① 日出到日落的时段<sup>\[如皋\]</sup>：夏至的～最长，冬至的～最短。<sup>\[如皋\]</sup> ② 白天<sup>\[兴化\]</sup>：夏季～长冬季～短。<sup>\[兴化\]</sup>  
+1. 【[日天](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_tin.md#日天)】`rih8 tin1` <small>/iɪʔ8 tʰiɪ̃1/<sup>兴化</sup>, /ɻiʔ8 tʰĩ1/<sup>如皋</sup></small> ① 日出到日落的时段<sup>\[如皋\]</sup>：夏至的～最长，冬至的～最短。<sup>\[如皋\]</sup> ② 白天<sup>\[兴化\]</sup>：夏季～长冬季～短。<sup>\[兴化\]</sup>  
 1. 【[日消货](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_xio_hu.md#日消货)】`rih8 xio hu5` <sup>[兴化]</sup> 每天都要消费的商品：米面油盐是～，每天少不了。  
 1. 【[日朝日晚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_zho_rih_vaen.md#日朝日晚)】`rih8 zho rih8 vaen3` <sup>[兴化]</sup> 早早晚晚：她过门不多时，就～的吵啊要分家。  
 1. 【[日中](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_zhon.md#日中)】`rih8 zhon1` <small>/iʔ8 t͡sɔŋ1/<sup>泰兴</sup></small> ① 中午 ② 中午<sup>\[东台\]</sup><sup>\[泰兴\]</sup>：早烧清明晚烧冬，七月半的亡人等不到小～。<sup>\[东台\]</sup>｜你到～时候来。<sup>\[泰兴\]</sup> ③ 午饭<sup>\[泰兴\]</sup>：快，家去吃～<sup>\[泰兴\]</sup>  
@@ -402,7 +402,7 @@
 1. 【[热嘈](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_co.md#热嘈)】`rih8 co` 热闹。<sup>\[如东\]</sup>\[泰州：热闹，景象繁盛，人声喧杂状态\]：泰州城里最～的地方就是坡子街。<sup>\[泰州\]</sup>  
 1. 【[热嘈人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_co_ren.md#热嘈人)】`rih8 co ren2` ① 喜欢说笑、逗趣的人。<sup>\[如东\]</sup> ② 擅长通过说笑营造热闹氛围的人<sup>\[泰州\]</sup>：老王是个～，他人到啊哪块，哪块就笑声不断。<sup>\[泰州\]</sup>  
 1. 【[热嘈射啊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_co_sha_a.md#热嘈射啊)】`rih8 co sha6 a` <sup>[如东]</sup> 非常高兴，“射啊”做补语，表示程度深：他今朝去看庙会，～。  
-1. 【[热嘈](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_co.md#热嘈)】`rih8 co2` <small>/liɪʔ8 t͡sʰɔ2/<sup>兴化</sup>, /ɻiʔ8 t͡sʰɔ2/<sup>如皋</sup></small> ① 热闹<sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[如皋\]</sup>：婚礼办得蛮～的。<sup>\[东台\]</sup>｜每逢集期，街上蛮～的。<sup>\[兴化\]</sup>｜今年闲生日，不～。<sup>\[兴化\]</sup> ② 开玩笑<sup>\[兴化\]</sup>：覅～，我这刻儿心情不好。<sup>\[兴化\]</sup>  
+1. 【[热嘈](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_co.md#热嘈)】`rih8 co2` <small>/iɪʔ8 t͡sʰɔ2/<sup>兴化</sup>, /ɻiʔ8 t͡sʰɔ2/<sup>如皋</sup></small> ① 热闹<sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[如皋\]</sup>：婚礼办得蛮～的。<sup>\[东台\]</sup>｜每逢集期，街上蛮～的。<sup>\[兴化\]</sup>｜今年闲生日，不～。<sup>\[兴化\]</sup> ② 开玩笑<sup>\[兴化\]</sup>：覅～，我这刻儿心情不好。<sup>\[兴化\]</sup>  
 1. 【[热嘈人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_co_ren.md#热嘈人)】`rih8 co2 ren2` <sup>[兴化]</sup> 爱说爱笑的人：他是个～，来不多时，同上上下下都处得蛮合式的。  
 1. 【[热沰沰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_dah_dah.md#热沰沰)】`rih8 dah7 dah7` <sup>[兴化]</sup> 热情可掬：小吴待人～的。  
 1. 【[热得只㗇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_deh_zheh_ha.md#热得只㗇)】`rih8 deh7 zheh7 ha2` <sup>[如皋]</sup> 热得直喘气。  
@@ -410,7 +410,7 @@
 1. 【[热饭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_faen.md#热饭)】`rih8 faen6` <sup>[如东]</sup> 温度较高的饭。给冷饭加温。  
 1. 【[热炕气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_han_qi.md#热炕气)】`rih8 han qi5` <sup>[如皋]</sup> ① 发热者口中呼出的热臭气味。 ② 豆、菜、粮堆积发热的气味。  
 1. 【[热炕炕的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_han_han_dii.md#热炕炕的)】`rih8 han5 han5 dii` <sup>[如皋]</sup> 有点发热：伢儿额头上～。  
-1. 【[热烘烘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_hon_hon.md#热烘烘)】`rih8 hon1 hon1` <small>/liɪʔ8 xoŋ1 xoŋ1/<sup>兴化</sup></small> ① 形容热气蒸发的情景<sup>\[兴化\]</sup>：冬天从外头跑到家里觉察～的。<sup>\[兴化\]</sup> ② 燃烧着的炭火柴火热气扑人的感觉<sup>\[泰州\]</sup>：炭炉子旁边～的。<sup>\[泰州\]</sup> ③ 身体内部热气外冒的感觉<sup>\[泰州\]</sup>：才在体育场溜啊三圈下来，这一刻儿我浑身～的。<sup>\[泰州\]</sup>  
+1. 【[热烘烘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_hon_hon.md#热烘烘)】`rih8 hon1 hon1` <small>/iɪʔ8 xoŋ1 xoŋ1/<sup>兴化</sup></small> ① 形容热气蒸发的情景<sup>\[兴化\]</sup>：冬天从外头跑到家里觉察～的。<sup>\[兴化\]</sup> ② 燃烧着的炭火柴火热气扑人的感觉<sup>\[泰州\]</sup>：炭炉子旁边～的。<sup>\[泰州\]</sup> ③ 身体内部热气外冒的感觉<sup>\[泰州\]</sup>：才在体育场溜啊三圈下来，这一刻儿我浑身～的。<sup>\[泰州\]</sup>  
 1. 【[热和](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_hu.md#热和)】`rih8 hu` <sup>[兴化]</sup> 形容待人热情：老王一家见来啊乡亲总是蛮～的。  
 1. 【[热和/热火](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_hu.md#热和/热火)】`rih8 hu` 对人态度亲热<sup>\[泰州\]</sup>：老李他望见人不晓得多～唻。<sup>\[泰州\]</sup>  
 1. 【[热火](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_hu.md#热火)】`rih8 hu` <sup>[东台]</sup> 形容某人阳气足热气高：他冬天也不穿棉袄，真～。  
@@ -422,7 +422,7 @@
 1. 【[热乎巴剌的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_hv_ba_laeh.md#热乎巴剌的)】`rih8 hv ba1 laeh8 dii` <sup>[如皋]</sup> 状热得难受：这种天～。中昼里歇歇，下下儿昼再做。  
 1. 【[热乎乎的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_hv_hv_dii.md#热乎乎的)】`rih8 hv hv dii` <sup>[如皋]</sup> 待人热情的样子。  
 1. 【[热乎天](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_hv_tin.md#热乎天)】`rih8 hv tin1` <sup>[如皋]</sup> 见“热天”。  
-1. 【[热疖子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_jih_zz.md#热疖子)】`rih8 jih7 zz` <small>/liɪʔ8 t͡ɕiɪʔ7 t͡sɿ/<sup>兴化</sup>, /ɻiʔ8 t͡ɕiʔ7 t͡sɿ/<sup>如皋</sup></small> ① 夏天生的皮疮。<sup>\[如皋\]</sup> ② 夏天生的疖子，多患于头部。<sup>\[兴化\]</sup>  
+1. 【[热疖子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_jih_zz.md#热疖子)】`rih8 jih7 zz` <small>/iɪʔ8 t͡ɕiɪʔ7 t͡sɿ/<sup>兴化</sup>, /ɻiʔ8 t͡ɕiʔ7 t͡sɿ/<sup>如皋</sup></small> ① 夏天生的皮疮。<sup>\[如皋\]</sup> ② 夏天生的疖子，多患于头部。<sup>\[兴化\]</sup>  
 1. 【[热脸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_lin.md#热脸)】`rih8 lin3` <sup>[兴化]</sup> 热切的表情：与“冷脸”相对｜你处处巴结他，拿～蠚他冷屁股，何苦𪠸？  
 1. 【[热脸蠚咖个冷屁股](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_lin_hah_ga.md#热脸蠚咖个冷屁股)】`rih8 lin3 hah7 ga gu len3 pi5 gu` <sup>[如皋]</sup> 热情而来，遭到冷遇后的叹语。冷屁股，贬指对方的冷脸。  
 1. 【[热脸蠚冷屁股](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_lin_hah_len.md#热脸蠚冷屁股)】`rih8 lin3 hah7 len3 pi5 gu` <sup>[东台]</sup> ［喻］指一方套近乎，另一方不理睬。  
@@ -437,19 +437,19 @@
 1. 【[热煞人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_shaeh_ren.md#热煞人)】`rih8 shaeh7 ren2` <sup>[如皋]</sup> 见“热煞咖”。  
 1. 【[热上赶热](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_shan_gun_rih.md#热上赶热)】`rih8 shan6 gun3 rih8` ① 趁着大好时机，一个接着一个地抓紧快干。<sup>\[如东\]</sup>：要～，把它完成。<sup>\[如东\]</sup> ② 趁着热气上来的势头再加油鼓劲。<sup>\[东台\]</sup>  
 1. 【[热身子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_shen_zz.md#热身子)】`rih8 shen1 zz` <sup>[兴化]</sup> 指夜晚或寒天从室内走出者：“怪道人说～不可被风吹，这一冷果然利害。”（《红楼梦》五一）  
-1. 【[热闪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_shin.md#热闪)】`rih8 shin3` <small>/liɪʔ8 siɪ̃3/<sup>兴化</sup>, /ɻiʔ8 sĩ3/<sup>如皋</sup></small> ① 见“干闪”。<sup>\[如皋\]</sup> ② 夏夜，远天闪光不断，但不闻雷声。<sup>\[如皋\]</sup> ③ 夏夜常见的远处闪光，而不闻雷鸣，谓之～。<sup>\[兴化\]</sup>  
+1. 【[热闪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_shin.md#热闪)】`rih8 shin3` <small>/iɪʔ8 siɪ̃3/<sup>兴化</sup>, /ɻiʔ8 sĩ3/<sup>如皋</sup></small> ① 见“干闪”。<sup>\[如皋\]</sup> ② 夏夜，远天闪光不断，但不闻雷声。<sup>\[如皋\]</sup> ③ 夏夜常见的远处闪光，而不闻雷鸣，谓之～。<sup>\[兴化\]</sup>  
 1. 【[热尸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_shr.md#热尸)】`rih8 shr` <sup>[东台]</sup> （詈语）意思是怎么热得连衣服都穿不住。  
 1. 【[热水瓶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_shuei_pien.md#热水瓶)】`rih8 shuei pien2` <small>/iʔ8 suəɪ pʰiŋ2/<sup>泰兴</sup></small> 装开水的暖瓶。<sup>\[泰兴\]</sup>  
 1. 【[热水袋子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_shuei_tae_zz.md#热水袋子)】`rih8 shuei tae6 zz` <small>/iʔ8 suəɪ tʰɛ1 t͡sɿ/<sup>泰兴</sup></small> 装热水的橡胶袋，用于热敷或取暖。<sup>\[泰兴\]</sup>  
 1. 【[热水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_shuei.md#热水)】`rih8 shuei3` <sup>[如东]</sup> 温度高的水。  
 1. 【[热水瓶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_shuei_pien.md#热水瓶)】`rih8 shuei3 pien2` <sup>[如皋]</sup> 保温瓶。  
-1. 【[热说](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_shuh.md#热说)】`rih8 shuh7` <small>/liɪʔ8 suʔ7/<sup>兴化</sup>, /iɪʔ8 sʊʔ7/<sup>泰县</sup></small> ① （詈语）像头脑发热一样瞎说<sup>\[东台\]</sup>：亩产万斤的说法是～。<sup>\[东台\]</sup> ② 因发高烧，神智昏迷而胡说。<sup>\[兴化\]</sup> ③ （借）骂人吹牛撒谎太离谱<sup>\[兴化\]</sup>：他～一亩水塘能产五千斤鱼，哪个信？<sup>\[兴化\]</sup>｜……他居然说他家烧火打杂的都知阵法，真是～！（扬一《大被八门阵》）<sup>\[兴化\]</sup> ④ 没有根据地乱说。<sup>\[泰县\]</sup> ⑤ 人在生病发烧是说的话，指荒谬糊涂的话<sup>\[泰州\]</sup>：你不要听他～，根本就没得这回事。<sup>\[泰州\]</sup>  
+1. 【[热说](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_shuh.md#热说)】`rih8 shuh7` <small>/iɪʔ8 suʔ7/<sup>兴化</sup>, /iɪʔ8 sʊʔ7/<sup>泰县</sup></small> ① （詈语）像头脑发热一样瞎说<sup>\[东台\]</sup>：亩产万斤的说法是～。<sup>\[东台\]</sup> ② 因发高烧，神智昏迷而胡说。<sup>\[兴化\]</sup> ③ （借）骂人吹牛撒谎太离谱<sup>\[兴化\]</sup>：他～一亩水塘能产五千斤鱼，哪个信？<sup>\[兴化\]</sup>｜……他居然说他家烧火打杂的都知阵法，真是～！（扬一《大被八门阵》）<sup>\[兴化\]</sup> ④ 没有根据地乱说。<sup>\[泰县\]</sup> ⑤ 人在生病发烧是说的话，指荒谬糊涂的话<sup>\[泰州\]</sup>：你不要听他～，根本就没得这回事。<sup>\[泰州\]</sup>  
 1. 【[热汤汤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_tan_tan.md#热汤汤)】`rih8 tan tan1` <sup>[兴化]</sup> 热乎乎：～的包子不吃，你想吃甚的？｜那厨房却在外面，那～的燕窝、海参，一碗碗在跟前捧过去……（《儒林外史》十四）也作“热烫烫”。  
 1. 【[热汤汤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_tan_tan.md#热汤汤)】`rih8 tan1 tan1` <small>/iʔ8 tʰɑŋ1 tʰɑŋ1/<sup>泰兴</sup>, /iɪʔ8 tʰɑŋ1 tʰɑŋ1/<sup>泰县</sup></small> ① 热乎乎<sup>\[泰县\]</sup>：这碗面～的，你快点儿吃。<sup>\[泰县\]</sup> ② 刚起锅的时候热气腾腾的样子<sup>\[泰州\]</sup>：才走锅上下笼的肉包子，～的，你哿弄两个尝啊子。<sup>\[泰州\]</sup> ③ 形容很热。<sup>\[泰兴\]</sup>  
 1. 【[热汤汤的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_tan_tan_dii.md#热汤汤的)】`rih8 tan1 tan1 dii` <sup>[如皋]</sup> 物之温暖，情之温暖：他一回到家，就能捧到～饭碗。  
 1. 【[热堂堂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_tan_tan.md#热堂堂)】`rih8 tan2-1 tan2-1` <sup>[东台]</sup> 热乎乎的。  
 1. 【[热烫烫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_tan_tan.md#热烫烫)】`rih8 tan5 tan5` <sup>[如东]</sup> 温度比较高：这碗粉丝～的，快点儿吃吧。  
-1. 【[热天](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_tin.md#热天)】`rih8 tin1` <small>/liɪʔ8 tʰiɪ̃1/<sup>兴化</sup>, /ɻiʔ8 tʰĩ1/<sup>如皋</sup></small> ① 夏天。与“暖天”“寒天”相对。<sup>\[如皋\]</sup> ② 夏天<sup>\[兴化\]</sup>：他这个老肺气肿～好过，冷天难捱。<sup>\[兴化\]</sup>  
+1. 【[热天](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_tin.md#热天)】`rih8 tin1` <small>/iɪʔ8 tʰiɪ̃1/<sup>兴化</sup>, /ɻiʔ8 tʰĩ1/<sup>如皋</sup></small> ① 夏天。与“暖天”“寒天”相对。<sup>\[如皋\]</sup> ② 夏天<sup>\[兴化\]</sup>：他这个老肺气肿～好过，冷天难捱。<sup>\[兴化\]</sup>  
 1. 【[热天时候](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_tin_shr_heu.md#热天时候)】`rih8 tin1 shr2 heu` <sup>[如皋]</sup> 见“热天”。  
 1. 【[热天时候](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_tin_shr_heu.md#热天时候)】`rih8 tin1 shr2 heu6` <sup>[如皋]</sup> 夏季。  
 1. 【[热血奔心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_xiuh_ben_xien.md#热血奔心)】`rih8 xiuh7 ben5 xien1` <sup>[东台]</sup> 形容奔走得很急促。  
@@ -703,7 +703,7 @@
 1. 【[如其不然](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rv_qi_beh_rin.md#如其不然)】`rv2 qi2 beh7 rin2` <small>/ɻu2 t͡ɕʰʝ2 pəʔ7 ĩ2/<sup>泰兴</sup></small> 如果不这样。<sup>\[泰兴\]</sup>  
 1. 【[如色](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rv_seh.md#如色)】`rv2 seh7` <sup>[如皋]</sup> 如愿、满意的样子。见“称心”。  
 1. 【[如适](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rv_sheh.md#如适)】`rv2 sheh7` <sup>[兴化]</sup> 满意、舒服：“她这个病啊，都是心里不快乐，不～，郁闷出来的……”（《武松》五）  
-1. 【[如兄若弟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rv_xion_rah_ti.md#如兄若弟)】`rv2 xion1 rah8 ti6` <sup>[兴化]</sup> 关系密切，就像兄弟一样：数月之中……我请你，你请我，日日欢饮，真个～，形迹俱忘。（《一刻》四）  
+1. 【[如兄若弟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rv_xion_rah_ti.md#如兄若弟)】`rv2 xion1 rah8 ti6` <small>/lu2 ɕioŋ1 laʔ8 tʰəi6/<sup>兴化</sup></small> 关系密切，就像兄弟一样<sup>\[兴化\]</sup>：数月之中……我请你，你请我，日日欢饮，真个～，形迹俱忘。（《二刻》四）<sup>\[兴化\]</sup>  
 1. 【[如者](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rv_zhae.md#如者)】`rv2 zhae3` <sup>[如皋]</sup> 如果：～他不去你就去。  
 1. 【[襦衣大吊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rv_i_da_dio.md#襦衣大吊)】`rv2 i da6 dio5` <sup>[如皋]</sup> 自由散漫，毫无拘束。襦，短衣。～则肉体裸露。  
 1. 【[乳猪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rv_zhv.md#乳猪)】`rv3 zhv1` <sup>[东台]</sup> 刚刚断奶的小猪：四灶烤～远销东南亚。  

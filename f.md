@@ -32,7 +32,7 @@
 1. 【[发慌](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faeh_huan.md#发慌)】`faeh7 huan1` <sup>[如东]</sup> 因害怕、着急或虚弱而心神不定：心里～。  
 1. 【[发昏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faeh_huen.md#发昏)】`faeh7 huen1` <sup>[如东]</sup> 神志不清：头脑～。  
 1. 【[发寒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faeh_hun.md#发寒)】`faeh7 hun2` <small>/feʔ7 xʊ̃2/<sup>如皋</sup>, /fæʔ7 xõ2/<sup>泰县</sup></small> ① 身上感觉寒冷。<sup>\[如东\]</sup> ② 体温降低而觉冷。<sup>\[如皋\]</sup> ③ 冷的感觉，常因内部发热。<sup>\[如皋\]</sup> ④ 发烧。<sup>\[泰县\]</sup>  
-1. 【[发寒热](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faeh_hun_rih.md#发寒热)】`faeh7 hun2 rih8` <small>/fæʔ7 xũ2 liɪʔ8/<sup>兴化</sup>, /fæʔ7 xʊ̃2 iʔ8/<sup>泰兴</sup></small> ① 发烧，发热 ② 因发烧而怕冷，又特指发疟疾<sup>\[兴化\]</sup>：他～，几条被单焐啊身上还发抖。<sup>\[兴化\]</sup> ③ 发寒，发热。代指生病。<sup>\[泰兴\]</sup>  
+1. 【[发寒热](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faeh_hun_rih.md#发寒热)】`faeh7 hun2 rih8` <small>/fæʔ7 xũ2 iɪʔ8/<sup>兴化</sup>, /fæʔ7 xʊ̃2 iʔ8/<sup>泰兴</sup></small> ① 发烧，发热 ② 因发烧而怕冷，又特指发疟疾<sup>\[兴化\]</sup>：他～，几条被单焐啊身上还发抖。<sup>\[兴化\]</sup> ③ 发寒，发热。代指生病。<sup>\[泰兴\]</sup>  
 1. 【[发汗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faeh_hun.md#发汗)】`faeh7 hun6` <small>/fæʔ7 xʊ̃1/<sup>泰兴</sup>, /fæʔ7 xõ1/<sup>泰县</sup></small> ① 出汗。<sup>\[如东\]</sup><sup>\[泰县\]</sup>：多盖一条被，让他～。<sup>\[如东\]</sup>｜他感冒啊啦，多喝点儿开水，～就好啊。<sup>\[泰县\]</sup> ② 出汗。用药物、衣被等使身体出汗。<sup>\[泰兴\]</sup>：他吃药发咖汗，感觉好得多lo<sup>\[泰兴\]</sup>  
 1. 【[发意](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faeh_i.md#发意)】`faeh7 i5` <sup>[兴化]</sup> 表明想法，准备做某件事：小两口～带双方老人到苏杭二州玩几天。  
 1. 【[发野](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faeh_ia.md#发野)】`faeh7 ia3` <sup>[如东]</sup> 撒野：这个伢儿又在下～。  
@@ -889,7 +889,7 @@
 1. 【[缝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fon.md#缝)】`fon2` <sup>[如东]</sup> 一种缝纫方法。用针线将两块布料连起来，称缝。  
 1. 【[缝补](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fon_bv.md#缝补)】`fon2 bv3` <sup>[如东]</sup> 缝和补，主要是补：～衣裳。  
 1. 【[缝联补绽](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fon_lin_bv_chaen.md#缝联补绽)】`fon2 lin2 bv3 chaen6` <sup>[兴化]</sup> 泛指缝补：“……如今……只得寻个人早晚伏待，也好替我～的。”（《醒世姻缘传》十八）“联”也作“连”。  
-1. 【[缝穷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fon_qion.md#缝穷)】`fon2 qion2` <sup>[兴化]</sup> 见“补穷”。  
+1. 【[缝穷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fon_qion.md#缝穷)】`fon2 qion2` <small>/foŋ2 t͡ɕʰioŋ2/<sup>兴化</sup></small> 旧指贫苦妇女以代人缝补衣裳维持生计。\[兴化：同“补穷”。\]  
 1. 【[缝纫工](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fon_ren_gon.md#缝纫工)】`fon2 ren6 gon1` <sup>[如东]</sup> 从事服装制作的工人。  
 1. 【[逢场做戏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fon_chan_zu_xi.md#逢场做戏)】`fon2 chan2 zu5 xi5` <sup>[如东]</sup> 碰上机会而说说笑话。  
 1. 【[逢高兴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fon_go_xien.md#逢高兴)】`fon2 go1 xien5` <small>/foŋ2 kɔ1 ɕin5/<sup>兴化</sup>, /fɔŋ2 kɔ1 ɕiŋ5/<sup>泰兴</sup></small> ① 赶上高兴的时候<sup>\[兴化\]</sup>：他大多时间玩电脑、上网，看书学习是～。<sup>\[兴化\]</sup> ② 随自己的情绪、意愿而办理某事。<sup>\[泰兴\]</sup>  
@@ -915,7 +915,7 @@
 1. 【[夫妻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_qi.md#夫妻)】`fv1 qi1` <sup>[如东]</sup> 通过法律程序结婚的男女称夫妻。  
 1. 【[夫妻店](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_qi_din.md#夫妻店)】`fv1 qi1 din5` <small>/fʋ1 t͡ɕʰʝ1 tĩ5/<sup>泰兴</sup></small> 夫妻一起经营的商店。有时也指夫妻做官“一唱一和”的家天下，含贬义。<sup>\[泰兴\]</sup>  
 1. 【[夫妻两个佮的一副脸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_qi_laen_gu.md#夫妻两个佮的一副脸)】`fv1 qi1 laen3 gu guh7 dii ieh7 fv5 lin3` <sup>[东台]</sup> 指夫妻要团结和睦，荣辱与共。  
-1. 【[夫妻老小店](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_qi_lo_xio.md#夫妻老小店)】`fv1 qi1 lo3 xio3 din5` <sup>[兴化]</sup> 由家庭经营，一般不雇用员工的小店。  
+1. 【[夫妻老小店](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_qi_lo_xio.md#夫妻老小店)】`fv1 qi1 lo3 xio din5` <small>/fu1 t͡ɕʰi1 lɔ3 ɕiɔ tiɪ̃5/<sup>兴化</sup></small> 由家庭经营，一般不雇用员工的小店。<sup>\[兴化\]</sup>  
 1. 【[夫妻相](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_qi_xian.md#夫妻相)】`fv1 qi1 xian5` <sup>[东台]</sup> 夫妻之间面容相似的现象：他俫越来越有～。  
 1. 【[妋𪙍](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_bah.md#妋𪙍)】`fv1 bah7` <sup>[泰州]</sup> ① （泰县作 呼剥） ② 詈词，贪婪吃的样子，形容看到食物以后迫不及待、不顾一切狼吞虎咽的样子：这小伙～咖，就像八年不曾吃过。  
 1. 【[敷心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_xien.md#敷心)】`fv1 xien1` <sup>[东台]</sup> 极其用心、认真（“敷”有“足、够”之义，故“敷心”可理解为“尽心”“全心”）：多亏你～，这件事才办成功吖。  
@@ -931,7 +931,7 @@
 1. 【[扶犁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_li.md#扶犁)】`fv2 li2` <sup>[如东]</sup> 操纵犁梢耕田。  
 1. 【[扶娘巧气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_nian_qio_qi.md#扶娘巧气)】`fv2 nian2 qio3 qi5` <sup>[泰县]</sup> 矫滴滴：这伢儿～的，你要好好教育下子。  
 1. 【[扶墙倒壁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_qian_do_bieh.md#扶墙倒壁)】`fv2 qian2 do3 bieh7` <sup>[如东]</sup> 因为体弱无力，扶着墙壁行走的样子。  
-1. 【[扶墙摸壁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_qian_mah_bieh.md#扶墙摸壁)】`fv2 qian2 mah8 bieh7` <sup>[兴化]</sup> 扶着墙壁行走：（云解）刚挨得下床，重又倒在地下了……咬一咬牙，～的走出来。（《广陵潮》四二）  
+1. 【[扶墙摸壁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_qian_mah_bieh.md#扶墙摸壁)】`fv2 qian2 mah8 bieh7` <small>/fu2 t͡ɕʰiaŋ2 maʔ8 piɪʔ7/<sup>兴化</sup></small> 扶着墙壁行走<sup>\[兴化\]</sup>：（云麟）刚挨得下床，重又倒在地下了……咬一咬牙，～的走出来。（《广陵潮》四二）<sup>\[兴化\]</sup>  
 1. 【[扶桑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_san.md#扶桑)】`fv2 san1` <sup>[如东]</sup> 锦葵科植物朱槿，乔木，高约6米。  
 1. 【[扶桑花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_san_hua.md#扶桑花)】`fv2 san1 hua1` <sup>[如东]</sup> 锦葵科植物朱槿花。  
 1. 【[扶手](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_sheu.md#扶手)】`fv2 sheu3` <sup>[如皋]</sup> ① 脚踏式水车、碓臼上供劳作者扶手的横木。 ② 椅把子。  
@@ -944,25 +944,25 @@
 1. 【[浮啊马二](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_a_ma_er.md#浮啊马二)】`fv2 a ma3 er6` <sup>[东台]</sup> 形容心态浮躁，作风飘浮，干什么事都马虎，满不在乎，意为浮大老爷和马大哈的弟弟：这事要踏踏实实，不能～。  
 1. 【[浮啊通吖天](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_a_ton_nga.md#浮啊通吖天)】`fv2 a ton1 nga tin1` <sup>[东台]</sup> 形容作风飘浮到极点。  
 1. 【[浮颠吖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_din_nga.md#浮颠吖)】`fv2 din1 nga` <sup>[如东]</sup> 形容作风轻飘：听到两句好话就～，怎吖能不上当！  
-1. 【[浮而不实](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_er_beh_sheh.md#浮而不实)】`fv2 er beh7 sheh8` <sup>[兴化]</sup> ① 虚浮、无力：“人之不能生育，多因交会之际，精力衰微，～，故艰于种子……”（《初刻》二十） ② 敷衍、不扎实：（两人）又下水，到牌楼口，见有板门关着，圆洞弄锅盖挡住，～的……（扬一《通天河》）  
+1. 【[浮而不实](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_er_beh_sheh.md#浮而不实)】`fv2 er beh7 sheh8` <small>/fu2 ɚ pəʔ7 səʔ8/<sup>兴化</sup></small> ① 虚浮、无力<sup>\[兴化\]</sup>：“人之不能生育，多因交会之际，精力衰微，～，故艰于种子……”（《初刻》二十）<sup>\[兴化\]</sup> ② 敷衍、不扎实<sup>\[兴化\]</sup>：（两人）又下水，到牌楼口，见有板门关着，圆洞弄锅盖挡住，～的……（扬一：《通天河》）<sup>\[兴化\]</sup>  
 1. 【[浮而不实](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_er_beh_sheh.md#浮而不实)】`fv2 er2 beh7 sheh8` <sup>[如东]</sup> 做事不扎实：这个人做事～，不可委以重任。  
 1. 【[浮泛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_faen.md#浮泛)】`fv2 faen` <small>/fu2 fẽ/<sup>如皋</sup></small> ① 轻浮，不稳重 ② 调皮。<sup>\[如东\]</sup>：家里来啊客人，你俫不要～。<sup>\[如东\]</sup> ③ 不安神。<sup>\[如东\]</sup> ④ 娇惯的习性、样子，不实在，怕吃苦。<sup>\[如皋\]</sup>  
 1. 【[浮泛巧气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_faen_qio_qi.md#浮泛巧气)】`fv2 faen qio3 qi5` <sup>[如皋]</sup> 见“浮泛”。  
 1. 【[浮膏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_go.md#浮膏)】`fv2 go1` <sup>[东台]</sup> 浮，指作风凛浮，不靠实，指办事不扎实的人。也称“浮桃子”：他是个～，这吖大的事交给他办，叫人不放心。  
 1. 【[浮灰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_huei.md#浮灰)】`fv2 huei1` <sup>[如皋]</sup> 附于表面的灰尘。  
 1. 【[浮夸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_kua.md#浮夸)】`fv2 kua1` <sup>[如东]</sup> 虚夸：这是～。  
-1. 【[浮梁翘器](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_lian_qio_qi.md#浮梁翘器)】`fv2 lian2 qio5 qi5` <sup>[兴化]</sup> ① 形容人不稳重，难以负起责任。 ② 器物置放得不稳：这个花瓶摆得～的，一碰就倒下来啊。  
+1. 【[浮梁翘器](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_lian_qio_qi.md#浮梁翘器)】`fv2 lian2 qio5 qi5` <small>/fu2 liaŋ2 t͡ɕʰiɔ5 t͡ɕʰi5/<sup>兴化</sup></small> ① 形容人不稳重，难以负起责任。<sup>\[兴化\]</sup> ② 器物置放得不稳<sup>\[兴化\]</sup>：这个花瓶摆得～的，一碰就倒下来啊。<sup>\[兴化\]</sup>  
 1. 【[浮泥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_ni.md#浮泥)】`fv2 ni2` <sup>[兴化]</sup> ① 地表的松土。 ② 河泥上层比较稀薄的部分。  
-1. 【[浮皮潦草](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_pi_lio_co.md#浮皮潦草)】`fv2 pi2 lio2 co3` <sup>[兴化]</sup> 见“浮皮搔痒”。  
-1. 【[浮皮搔痒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_pi_so_ian.md#浮皮搔痒)】`fv2 pi2 so1 ian3` <sup>[兴化]</sup> 形容不认真、不仔细、不深入。也说“浮皮潦草”。  
+1. 【[浮皮潦草](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_pi_lio_co.md#浮皮潦草)】`fv2 pi2 lio2 co3` <small>/fu2 pʰi2 liɔ2 t͡sʰɔ3/<sup>兴化</sup></small> 形容不认真、不仔细、不深入。\[兴化：同“浮皮搔痒”。\]  
+1. 【[浮皮搔痒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_pi_so_ian.md#浮皮搔痒)】`fv2 pi2 so1 ian3` <small>/fu2 pʰi2 sɔ1 iaŋ3/<sup>兴化</sup></small> 形容不认真、不仔细、不深入。\[兴化：也说“浮皮潦草”。\]  
 1. 【[浮萍](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_pien.md#浮萍)】`fv2 pien2` <sup>[如东]</sup> 浮萍科植物紫背浮萍或青背浮萍，多年生漂浮植物。  
 1. 【[浮上<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_shan_r.md#浮上<sub>儿</sub>)】`fv2 shan6 r` <sup>[兴化]</sup> 浮面的：篓子里苹果～全是大的。  
 1. 【[浮水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_shuei.md#浮水)】`fv2 shuei3` <small>/fu2 suei3/<sup>如皋</sup></small> 一根木头搁在水面上搭成的桥。<sup>\[如东\]</sup><sup>\[如皋\]</sup>  
-1. 【[浮头<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_teu_r.md#浮头<sub>儿</sub>)】`fv2 teu2 r` <sup>[兴化]</sup> ① 因水中缺氧而浮上水面的鱼。 ② 表面上的：篓子芦柑，就～几个整齐些。  
-1. 【[浮头肿脸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_teu_zhon_lin.md#浮头肿脸)】`fv2 teu2 zhon3 lin3` <small>/fu2 tʰɤ2 t͡soŋ3 liɪ̃3/<sup>兴化</sup></small> ① 形容浮肿的外貌。<sup>\[东台\]</sup> ② 面部浮肿<sup>\[兴化\]</sup>：他病吖几天，睏得～的。胖得～的。<sup>\[兴化\]</sup> ③ 脑袋以及面部浮肿的样子，多由疾病、外伤或者深度睡眠初醒引发<sup>\[泰州\]</sup>：她捱男将打得不轻，到现在还～的。<sup>\[泰州\]</sup>｜他人才睡啊醒吖，～的就来上班。<sup>\[泰州\]</sup>  
+1. 【[浮头<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_teu_r.md#浮头<sub>儿</sub>)】`fv2 teu2 r` <small>/fu2 tʰɤ2 ɚ/<sup>兴化</sup></small> ① 因水中缺氧而浮上水面的鱼。<sup>\[兴化\]</sup> ② 表面上的<sup>\[兴化\]</sup>：一篓子芦柑，就～几个整齐些。<sup>\[兴化\]</sup>  
+1. 【[浮头肿脸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_teu_zhon_lin.md#浮头肿脸)】`fv2 teu2 zhon3 lin3` <small>/fu2 tʰɤ2 t͡soŋ3 liɪ̃3/<sup>兴化</sup></small> ① 形容浮肿的外貌。<sup>\[东台\]</sup> ② 面部浮肿<sup>\[兴化\]</sup>：他病吖几天，睡得～的。<sup>\[兴化\]</sup>｜胖得～的。<sup>\[兴化\]</sup> ③ 脑袋以及面部浮肿的样子，多由疾病、外伤或者深度睡眠初醒引发<sup>\[泰州\]</sup>：她捱男将打得不轻，到现在还～的。<sup>\[泰州\]</sup>｜他人才睡啊醒吖，～的就来上班。<sup>\[泰州\]</sup>  
 1. 【[浮动](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_ton.md#浮动)】`fv2 ton` <small>/fʋ2 tʰɔŋ/<sup>泰兴</sup></small> 小孩纠缠，故意找麻烦，轻浮。<sup>\[泰兴\]</sup>  
 1. 【[浮屠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_tv.md#浮屠)】`fv2 tv2` <sup>[东台]</sup> 指佛塔。  
-1. 【[浮文](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_ven.md#浮文)】`fv2 ven2` <small>/fu2 uən2/<sup>兴化</sup></small> ① 指表面文章，形式主义的东西，实际作用不大。<sup>\[东台\]</sup> ② 无实际意义的形式或虚言<sup>\[兴化\]</sup>：有的现场会专搞花架子，闹～。“老爹，你老这话玩的都是～啊……我们要见实际的……”（杨二《混城》）<sup>\[兴化\]</sup> ③ 客套而无实际意义的话或者行为<sup>\[泰州\]</sup>：在路上遇到你家姨妈，谈吖两句～就分吖手。<sup>\[泰州\]</sup> ④ 表面好看而不结实耐用的东西<sup>\[泰州\]</sup>：你这把新椅子也太～唻，用吖不到个月就坏啊唻。<sup>\[泰州\]</sup>  
+1. 【[浮文](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_ven.md#浮文)】`fv2 ven2` <small>/fu2 uən2/<sup>兴化</sup></small> ① 指表面文章，形式主义的东西，实际作用不大。<sup>\[东台\]</sup> ② 无实际意义的形式或虚言<sup>\[兴化\]</sup>：有的现场会专搞花架子，闹～。<sup>\[兴化\]</sup>｜“老爹，你老这话玩的都是～啊……我们要见实际的……”（扬二：《混城》）<sup>\[兴化\]</sup> ③ 客套而无实际意义的话或者行为<sup>\[泰州\]</sup>：在路上遇到你家姨妈，谈吖两句～就分吖手。<sup>\[泰州\]</sup> ④ 表面好看而不结实耐用的东西<sup>\[泰州\]</sup>：你这把新椅子也太～唻，用吖不到个月就坏啊唻。<sup>\[泰州\]</sup>  
 1. 【[浮小麦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_xio_moh.md#浮小麦)】`fv2 xio3 moh8` <sup>[如东]</sup> 禾本科植物小麦的干瘪小麦，入中药。  
 1. 【[浮躁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_zo.md#浮躁)】`fv2 zo5` <sup>[如东]</sup> 轻浮急躁：性情～。  
 1. 【[浮子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_zz.md#浮子)】`fv2 zz` <small>/fu2 t͡sɿ/<sup>如皋</sup>, /fʋ2 t͡sɿ/<sup>泰兴</sup></small> ① 一种能够浮在液体表面上的物体。<sup>\[如东\]</sup> ② 芋叶和叶柄<sup>\[如皋\]</sup>：芋头～。<sup>\[如皋\]</sup> ③ 菱茎叶<sup>\[如皋\]</sup>：老菱～。<sup>\[如皋\]</sup> ④ 鱼漂儿。扣在钓鱼线上的能浮动的小浮标。<sup>\[泰兴\]</sup>  
@@ -988,15 +988,16 @@
 1. 【[副](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv.md#副)】`fv5` <sup>[东台]</sup> 次要的、附带的、起辅助作用：～产品；～业；～手。  
 1. 【[副业](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_ih.md#副业)】`fv5 ih8` <sup>[如东]</sup> 主要生产任务以外，附带经营的事业，例如农民在农闲时节下海捕鱼捞蟹等。  
 1. 【[富在深山有远亲，穷居闹市无人问](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_cae_shen_shaen.md#富在深山有远亲，穷居闹市无人问)】`fv5 cae6 shen1 shaen1 ieu3 iun3 qien1 qion2 jy1 no6 shr6 v2 ren2 ven6` <sup>[东台]</sup> 反映一种重钱轻义的势利现象。  
-1. 【[富而好礼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_er_ho_li.md#富而好礼)】`fv5 er ho5 li3` <sup>[兴化]</sup> ① 富而不骄，能够尽礼：“……谁知他家那等荣贵，却是个～之家……”（《红楼梦》二） ② （借）奢侈铺张，把钱花在没有实际意义的事情上：“……谁知他送来的礼物，竟如此之厚，这真是～哩！”（《广陵湖》八七）｜语出《论语·学而》子曰：“可也，若贫而乐，～者也。”现多为套用。  
+1. 【[富而好礼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_er_ho_li.md#富而好礼)】`fv5 er ho5 li3` <small>/fu5 ɚ xɔ5 ləi3/<sup>兴化</sup></small> ① 富而不骄，能够尽礼<sup>\[兴化\]</sup>：“……谁知他家那等荣贵，却是个～之家……”（《红楼梦》二）<sup>\[兴化\]</sup> ② （借）奢侈铺张，把钱花在没有实际意义的事情上\[兴化：语出《论语·学而》子曰：“可也，若贫而乐，～者也。”现多为套用。\]：“……谁知他送来的礼物，竟如此之厚，这真是～哩！”（《广陵潮》八七）<sup>\[兴化\]</sup>  
 1. 【[富而好礼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_er_ho_li.md#富而好礼)】`fv5 er2 ho5 li3` <small>/fu5 ɚ2 xɔ5 lʝ3/<sup>如皋</sup></small> ① 表面的、不实的、或被忽视的。又含“糊而不理”之意。<sup>\[如皋\]</sup> ② 富裕之后重礼节。<sup>\[东台\]</sup>  
+1. 【[富富态态](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_fv_tae_tae.md#富富态态)】`fv5 fv5 tae5 tae5` <small>/fu5 fu5 tʰɛ5 tʰɛ5/<sup>兴化</sup></small> ① 对胖子的恭维话，所谓“富贵之态”。<sup>\[兴化\]</sup> ② 形容物体宽大饱满。<sup>\[兴化\]</sup>  
 1. 【[富富大大](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_fv_tae_tae.md#富富大大)】`fv5 fv5 tae6 tae6` <sup>[如皋]</sup> 同“富态”，但不受副词修饰。  
-1. 【[富贵不离其身](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_guei_beh_li.md#富贵不离其身)】`fv5 guei5 beh7 li2 qi2 shen1` <sup>[兴化]</sup> （戏）指某一物件长年随身携带：（这只骰子）经过沈万山多年挂在裤带上，～……（扬二《朱元璋贩卖乌梅》）  
+1. 【[富贵不离其身](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_guei_beh_li.md#富贵不离其身)】`fv5 guei5 beh7 li2 qi2 shen1` <small>/fu5 kuəi5 pəʔ7 ləi2 t͡ɕʰi2 sən1/<sup>兴化</sup></small> （戏）指某一物件长年随身携带<sup>\[兴化\]</sup>：（这只骰子）经过沈万山多年挂在裤带上，～……（扬二：《朱元璋贩卖乌梅》）<sup>\[兴化\]</sup>  
 1. 【[富贵不断头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_guei_beh_tun.md#富贵不断头)】`fv5 guei5 beh7 tun6 teu2` <sup>[兴化]</sup> 指多次重复某一动作或某件事：（这个伙计）又邀客去了……三五邀，不算数；七八邀，不得成功；十几邀，～……（《武松》二）  
 1. 【[富贵碗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_guei_un.md#富贵碗)】`fv5 guei5 un3` <sup>[东台]</sup> 亦称龙凤富贵碗。东台旧时婚俗，新房案台上放置一对～，碗内有双喜剪纸，桂圆红枣，以图吉祥，早生贵子。  
 1. 【[富贵鱼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_guei_y.md#富贵鱼)】`fv5 guei5 y2` <sup>[兴化]</sup> 放在新房桌上的一对红烧鲫鱼，㓾破的肚皮相对，取成双成对的吉兆。  
 1. 【[富实](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_sheh.md#富实)】`fv5 sheh` <small>/fʋ5 səʔ/<sup>泰兴</sup></small> 结实稳妥<sup>\[泰兴\]</sup>  
-1. 【[富态](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_tae.md#富态)】`fv5 tae` <sup>[兴化]</sup> ① 对胖子的恭维话，所谓“富贵之态”。 ② 形容物体宽大饱满。也说“富富态态”。  
+1. 【[富态](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_tae.md#富态)】`fv5 tae` <small>/fu5 tʰɛ/<sup>兴化</sup></small> ① 对胖子的恭维话，所谓“富贵之态”。<sup>\[兴化\]</sup> ② 形容物体宽大饱满。<sup>\[兴化\]</sup>  
 1. 【[富态](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_tae.md#富态)】`fv5 tae5` <small>/fu5 tʰɛ5/<sup>如皋</sup>, /fʋ5 tʰɛ5/<sup>泰兴</sup></small> ① 身体肥胖。<sup>\[如东\]</sup>：你越来越～啊。<sup>\[如东\]</sup> ② 体积较大。<sup>\[如东\]</sup> ③ 丰满舒展的仪表<sup>\[如皋\]</sup>：他样子蛮～的。<sup>\[如皋\]</sup> ④ 人体发胖、物体丰满之形。<sup>\[东台\]</sup> ⑤ 肤色白净，体态丰腴的样子<sup>\[泰州\]</sup>：样子生得～。<sup>\[泰州\]</sup> ⑥ 胖乎乎的样子。<sup>\[泰兴\]</sup>  
 1. 【[富安民居](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_un_mien_jy.md#富安民居)】`fv5 un1 mien2 jy1` <sup>[东台]</sup> 富安镇尚存一组明代民居建筑群。  
 1. 【[富余](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_y.md#富余)】`fv5 y2` <small>/fʋ5 y2/<sup>泰兴</sup></small> 足够而有剩余。<sup>\[泰兴\]</sup>  
@@ -1006,10 +1007,10 @@
 1. 【[负气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_qi.md#负气)】`fv5 qi5` <small>/fu5 t͡sʰɿ5/<sup>泰县</sup></small> 赌气、斗气<sup>\[如东\]</sup><sup>\[东台\]</sup><sup>\[泰县\]</sup>：要任劳任怨，肚量大一些，不能动不动就～。<sup>\[东台\]</sup>｜这事你不能～，否则办不成。<sup>\[泰县\]</sup>  
 1. 【[负心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_xien.md#负心)】`fv5 xien1` <sup>[如东]</sup> 背叛原来的誓言。  
 1. 【[负债](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_zhae.md#负债)】`fv5 zhae5` <sup>[如东]</sup> 欠别人的钱。  
-1. 【[赴命](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_mien.md#赴命)】`fv5 mien6` <sup>[兴化]</sup> 形容不顾一切，为达目的竭尽全力：他两口子为伢儿治病，简直～吖。为当上这个宝贝局长，他就像赴啊命。  
-1. 【[附](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv.md#附)】`fv5` <sup>[兴化]</sup> 迷信所说的鬼神附着身体：“……卢伯的魂～在你身上啦！”（马春阳《翁婿同还乡》）｜他听见就象神～着的发了疯，从此不应考了，要做个高人。（《儒林外史》十二）  
+1. 【[赴命](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_mien.md#赴命)】`fv5 mien6` <small>/fu5 miɪ̃6/<sup>兴化</sup></small> 形容不顾一切，为达目的竭尽全力<sup>\[兴化\]</sup>：他两口子为伢儿治病，简直～吖。<sup>\[兴化\]</sup>｜为当上这个宝贝局长，他就像赴啊命。<sup>\[兴化\]</sup>  
+1. 【[附](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv.md#附)】`fv5` <small>/fu5/<sup>兴化</sup></small> 迷信所说的鬼神附着身体<sup>\[兴化\]</sup>：“……卢伯的魂～在你身上啦！”（马春阳：《翁婿同还乡》）<sup>\[兴化\]</sup>｜他听见就象神～着的发了疯，从此不应考了，要做个高人。（《儒林外史》十二）<sup>\[兴化\]</sup>  
 1. 【[附<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_r.md#附<sub>儿</sub>)】`fv5 r` <sup>[如东]</sup> ① 板嶂外面的把扶，叫做附儿。 ② 加在木板外面的木条，叫做附儿。  
-1. 【[妇男小女](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_nun_xio_ny.md#妇男小女)】`fv6 nun2 xio3 ny3` <sup>[兴化]</sup> 泛指男女老幼：全庄～加起来一共五百多人。  
+1. 【[妇男小女](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_nun_xio_ny.md#妇男小女)】`fv6 nun2 xio3 ny3` <small>/fu6 lɛ̃2 ɕiɔ3 ly3/<sup>兴化</sup></small> 泛指男女老幼<sup>\[兴化\]</sup>：全庄～加起来一共五百多人。<sup>\[兴化\]</sup>  
 1. 【[妇道人家](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_to_ren_ga.md#妇道人家)】`fv6 to6 ren2 ga` <small>/fʋ1 tʰɔ1 ɻəŋ2 kɑ/<sup>泰兴</sup></small> ① 中年女妇。<sup>\[如东\]</sup> ② 泛指已婚妇女。含重男轻女之意。<sup>\[泰兴\]</sup>  
 1. 【[父](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv.md#父)】`fv6` <small>/fu1/<sup>如皋</sup></small> ① 爸爸（指称，面称） ② 父亲。老派口称。<sup>\[如皋\]</sup> ③ 有子女的男子；子女称生育自己的男子<sup>\[东台\]</sup>：～子；～女；同～异母。<sup>\[东台\]</sup> ④ 对男性长辈通称<sup>\[东台\]</sup>：伯～；姨～；岳～；～老。<sup>\[东台\]</sup>  
 1. 【[父不慈，子不孝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_beh_cz_zz.md#父不慈，子不孝)】`fv6 beh7 cz2 zz3 beh7 xio5` <sup>[东台]</sup> （俗语）意思是说父亲对儿子怀有慈爱之心，儿子才会对父亲尽孝道，和谐的父子关系要靠双方努力。下句还有“锅不热，饼不靠”。  
