@@ -706,12 +706,12 @@
 1. 【[乌阵陡暗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_chen_deu_un.md#乌阵陡暗)】`v1 chen6 deu3 un5` <small>/ʋ1 t͡sʰəŋ1 təɪ3 ʊ̃5/<sup>泰兴</sup></small> 乌云密布，暴雨将至的样子。<sup>\[泰兴\]</sup>：外头～的，要落大雨了。<sup>\[泰兴\]</sup>  
 1. 【[乌灯瞎火](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_den_haeh_hu.md#乌灯瞎火)】`v1 den1 haeh7 hu3` <sup>[如皋]</sup> 见“乌灯熄火”。  
 1. 【[乌灯黑火](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_den_heh_hu.md#乌灯黑火)】`v1 den1 heh7 hu3` <sup>[如皋]</sup> 见“乌灯熄火”。  
-1. 【[乌灯熄火](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_den_xieh_hu.md#乌灯熄火)】`v1 den1 xieh7 hu3` <small>/u1 tən1 ɕiəʔ7 xo3/<sup>兴化</sup>, /ʋu1 təŋ1 ɕiəʔ7 xʊ3/<sup>如皋</sup>, /ʋ1 təŋ1 ɕiʔ7 xɤɯ3/<sup>泰兴</sup>, /u1 təŋ1 ɕiɪʔ7 xo3/<sup>泰县</sup></small> 夜间，无一星灯火，一片漆黑<sup>\[如皋\]</sup><sup>\[如东\]</sup><sup>\[兴化\]</sup><sup>\[泰县\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>：往家里一望，～的。<sup>\[如东\]</sup>｜下啊晚自修，学校里到处～的。<sup>\[兴化\]</sup>｜晚上十点，学生宿舍里就～的唻。<sup>\[泰州\]</sup>｜半夜了，块块～的。<sup>\[泰兴\]</sup>  
+1. 【[乌灯熄火](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_den_xieh_hu.md#乌灯熄火)】`v1 den1 xieh7 hu3` <small>/u1 tən1 ɕiəʔ7 xo3/<sup>兴化</sup>, /ʋu1 təŋ1 ɕiəʔ7 xʊ3/<sup>如皋</sup>, /ʋ1 təŋ1 ɕiʔ7 xɤɯ3/<sup>泰兴</sup>, /u1 təŋ1 ɕiɪʔ7 xo3/<sup>泰县</sup></small> 夜间，无一星灯火，一片漆黑<sup>\[如皋\]</sup><sup>\[如东\]</sup><sup>\[泰县\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>\[兴化：“灯”或轻声。\]：往家里一望，～的。<sup>\[如东\]</sup>｜下啊晚自修，学校里到处～的。<sup>\[兴化\]</sup>｜晚上十点，学生宿舍里就～的唻。<sup>\[泰州\]</sup>｜半夜了，块块～的。<sup>\[泰兴\]</sup>  
 1. 【[乌风陡浪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_fon_deu_lan.md#乌风陡浪)】`v1 fon1 deu3 lan6` <sup>[东台]</sup> 形容暴风雨来到之前乌云翻滚狂风大作的气象。有时也喻指政治气候险恶。  
 1. 【[乌骨鸡子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_gueh_ji_zz.md#乌骨鸡子)】`v1 gueh ji1 zz` <small>/ʋ1 kuəʔ t͡ɕʝ1 t͡sɿ/<sup>泰兴</sup></small> 乌鸡<sup>\[泰兴\]</sup>  
 1. 【[乌骨鸡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_gueh_ji.md#乌骨鸡)】`v1 gueh7 ji1` 乌鸡<sup>\[如东\]</sup><sup>\[东台\]</sup>  
 1. 【[乌龟吼曲子——鳖（别）调](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_guei_heu_qioh.md#乌龟吼曲子——鳖（别）调)】`v1 guei1 heu3 qioh7 zz bih7 dio5` <sup>[东台]</sup>   
-1. 【[乌龟壳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_guei_kah.md#乌龟壳)】`v1 guei1 kah7` <sup>[兴化]</sup> 旧时一种小木船，棚子低矮成弧形，似龟壳，故名。又称“龟壳船”。  
+1. 【[乌龟壳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_guei_kah.md#乌龟壳)】`v1 guei1 kah7` <small>/u1 kuəi1 kʰaʔ7/<sup>兴化</sup></small> 旧时一种小木船，棚子低矮成弧形，似龟壳，故名。\[兴化：又称“龟壳船”。\]  
 1. 【[乌龟壳<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_guei_kah_r.md#乌龟壳<sub>儿</sub>)】`v1 guei1 kah7 r` <sup>[如东]</sup> 乌龟的甲壳。指一种老式的汽车。指日本人的碉堡。  
 1. 【[乌龟吃馓子——自绕头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_guei_qieh_caen.md#乌龟吃馓子——自绕头)】`v1 guei1 qieh7 caen3 zz——cz6 ro6 teu2` <sup>[如皋]</sup> 自己钻进了自己做的圈套里。  
 1. 【[乌龟吃秤砣——铁咖心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_guei_qieh_chen.md#乌龟吃秤砣——铁咖心)】`v1 guei1 qieh7 chen5 tu2 tih7 ga xien1` <sup>[东台]</sup>   
@@ -725,9 +725,14 @@
 1. 【[乌黑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_heh.md#乌黑)】`v1 heh7` <sup>[如东]</sup> 非常黑。  
 1. 【[乌黑的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_heh_dii.md#乌黑的)】`v1 heh7 dii` <sup>[如皋]</sup> ① 色彩很黑。 ② 没有光线，很暗。  
 1. 【[乌黑黑的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_heh_heh_dii.md#乌黑黑的)】`v1 heh7 heh7 dii` <sup>[如皋]</sup> 形容叶子黑而有光、有生机的样子：玉米叶子～。  
-1. 【[乌酣酣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_hun_hun.md#乌酣酣)】`v1 hun1 hun1` <sup>[兴化]</sup> 形容房屋鳞次栉比、树木葱笼，暗中透亮的景象：……英雄腹中饥馁，意欲打尖，抬头一望，只见前面～一座镇市（《武松》一）。太阳蒸在瓦房上～的，蒸在草房上黄腾腾的。（《武松》四）  
+1. 【[乌酣酣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_hun_hun.md#乌酣酣)】`v1 hun1 hun1` <small>/u1 xɛ̃1 xɛ̃1/<sup>兴化</sup></small> 形容房屋鳞次栉比、树木葱笼，暗中透亮的景象<sup>\[兴化\]</sup>：……英雄腹中饥馁，意欲打尖，抬头一望，只见前面～一座镇市。（《武松》一）<sup>\[兴化\]</sup>｜太阳蒸在瓦房上～的，蒸在草房上黄腾腾的。（《武松》四）<sup>\[兴化\]</sup>  
 1. 【[乌烟瘴气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_in_zhan_qi.md#乌烟瘴气)】`v1 in1 zhan5 qi5` <sup>[泰州]</sup> 人际环境污浊、秩序混乱的状态：好好的个公司，打他来当一把手以后，行贿收贿，买官卖官，拉帮结派，闹得～，现在连工资都不能按时发。  
 1. 【[乌叽麻黑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_ji_ma_heh.md#乌叽麻黑)】`v1 ji1 ma heh7` <small>/u1 t͡sɿ1 ma xəʔ7/<sup>泰县</sup></small> 非常黑<sup>\[泰县\]</sup>：家里～的。<sup>\[泰县\]</sup>  
+1. 【[乌精](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_jien.md#乌精)】`v1 jien1` <sup>[泰县]</sup> 马虎到极点的人。  
+1. 【[乌金齿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_jien_chr.md#乌金齿)】`v1 jien1 chr3` <sup>[如皋]</sup> 齿面或齿间发黑的牙齿。  
+1. 【[乌焦巴弓](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_jio_ba_gon.md#乌焦巴弓)】`v1 jio1 ba1 gon1` <small>/u1 t͡ɕiɔ1 pa1 koŋ1/<sup>兴化</sup>, /ʋu1 t͡ɕiɔ1 pa1 kɔŋ1/<sup>如皋</sup></small> ① 脸色焦黑。<sup>\[如皋\]</sup> ② 原指《百家姓》中的四姓，此处用来形容又焦又黑。<sup>\[东台\]</sup> ③ （借）形容人的皮肤因风吹日晒而呈现灰黑色\[兴化：语出《百家姓》：井段富巫，～。\]：（曹操当年中连环计），被周郎一把火，烧的落花流水，～，败回中原。（扬二：《张松献地图》）<sup>\[兴化\]</sup> ④ 谑指物体烧焦变黑干枯弯曲样子<sup>\[泰州\]</sup>：他家家里失咖火，家具全部烧得～。<sup>\[泰州\]</sup> ⑤ 面孔黑瘦样子<sup>\[泰州\]</sup>：他在乡里蹾吖一个多月，脸上、身上晒得～。<sup>\[泰州\]</sup>  
+1. 【[乌焦巴黑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_jio_ba_heh.md#乌焦巴黑)】`v1 jio1 ba1 heh7` <small>/ʋ1 t͡ɕiɔ1 pɑ1 xəʔ7/<sup>泰兴</sup></small> 形容又焦又黑。<sup>\[泰兴\]</sup>：今朝做的烧饼不好，～的。<sup>\[泰兴\]</sup>  
+1. 【[乌浪黑瘦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_lan_heh_sheu.md#乌浪黑瘦)】`v1 lan6 heh7 sheu5` <small>/ʋ1 lɑŋ1 xəʔ7 sɤɯ5/<sup>泰兴</sup></small> 又黑又瘦，呈病态。<sup>\[泰兴\]</sup>：你望他～的样子，恐怕有病。<sup>\[泰兴\]</sup>  
 [更多...](./v.md)
 ## X
 1. 【[兮兮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_xi.md#兮兮)】`xi1 xi1` <sup>[东台]</sup> 加在某些词后面，充当语气助词，表示“很”“太”的意思：神经～/脏～。  

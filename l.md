@@ -1295,7 +1295,7 @@
 1. 【[蹓](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu.md#蹓)】`lieu1` <sup>[东台]</sup> 快跑疾走：他～起来特别凶，哪个也赶不上。  
 1. 【[遛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu.md#遛)】`lieu1` <small>/lyʊ1/<sup>如皋</sup></small> ① 跑<sup>\[如皋\]</sup>：才学咖走路的，倒想～啦？<sup>\[如皋\]</sup> ② 逃<sup>\[如皋\]</sup>：她从家里～掉啊。<sup>\[如皋\]</sup> ③ 悄悄地不引人注意地走掉<sup>\[泰州\]</sup>：会议还不曾结束，他就从会场～出来啊。<sup>\[泰州\]</sup> ④ 逃跑<sup>\[泰州\]</sup>：夜里仓库失咖贼，小偷～掉啊，不曾捉得到。<sup>\[泰州\]</sup> ⑤ 跑步，奔跑<sup>\[泰州\]</sup>：他天天早上在校场～6圈，我～不过他。<sup>\[泰州\]</sup>  
 1. 【[遛掉啊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_tio_a.md#遛掉啊)】`lieu1 tio a` <sup>[如皋]</sup> ① 逃走了。 ② 避讳语，指小孩死了，即“跑掉啊”。  
-1. 【[刘海](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_hae.md#刘海)】`lieu2 hae3` <small>/liɤ2 xɛ3/<sup>兴化</sup></small> ① 未婚女子垂在前额的整齐的短发。<sup>\[兴化\]</sup> ② 额前的整齐短发，多为女性所留，据说神仙刘海额前垂发就是这个造型，故名。<sup>\[泰州\]</sup>  
+1. 【[刘海](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_hae.md#刘海)】`lieu2 hae3` <small>/liɤ2 xɛ3/<sup>兴化</sup></small> ① 未婚女子垂在前额的整齐的短发。\[兴化：同“箍”。\] ② 额前的整齐短发，多为女性所留，据说神仙刘海额前垂发就是这个造型，故名。<sup>\[泰州\]</sup>  
 1. 【[刘海<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_hae_r.md#刘海<sub>儿</sub>)】`lieu2 hae3 r` <sup>[如皋]</sup> ① 姑娘额髮。 ② 民间传说中的神仙～，其额髮短而下垂。故名。  
 1. 【[刘埠港](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_pv_gan.md#刘埠港)】`lieu2 pv6 gan3` <sup>[如东]</sup> 如东渔港，位于县城背部。高潮位，水深5米，低潮位，水深2米。历史最高潮位6.4米（1981年9月1日）。港宽30米，长3000米。可泊50吨以下渔船500多艘。  
 1. 【[流爹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_dia.md#流爹)】`lieu2 dia1` <sup>[如皋]</sup> 对“二流子”的婉称。  
@@ -1866,7 +1866,7 @@
 1. 【[老君须](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_jyen_xy.md#老君须)】`lo3 jyen1 xy1` <sup>[如东]</sup> 萝藦科植物雪里蟠桃，又名婆婆针线包，多年生草本。  
 1. 【[老掐掐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_kaeh_kaeh.md#老掐掐)】`lo3 kaeh7 kaeh7` <small>/lɔ3 kʰæʔ7 kʰæʔ7/<sup>兴化</sup></small> ① 形容早熟，与“嫩”相对<sup>\[兴化\]</sup>：这个韭菜～的，不好吃。<sup>\[兴化\]</sup> ② 指年轻人老气横秋的样子<sup>\[兴化\]</sup>：这个小伙～的，不讨喜。<sup>\[兴化\]</sup> ③ 叶类蔬菜老得掐不下或者截不断<sup>\[泰州\]</sup>：这个青菜薹儿～的，怕的不能吃唻。<sup>\[泰州\]</sup> ④ 比喻青少年人老气横秋的样子<sup>\[泰州\]</sup>：这小伙岁数不大，说话～的。<sup>\[泰州\]</sup>  
 1. 【[老壳子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_kah_zz.md#老壳子)】`lo3 kah7 zz` <sup>[如东]</sup> ① 陈旧的外壳：只剩下一个～。 ② 比喻老年妇女：她是一个～。  
-1. 【[老硍](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_ken.md#老硍)】`lo3 ken5` <small>/lɔ3 kʰən5/<sup>兴化</sup>, /lɔ3 kʰəŋ5/<sup>泰兴</sup>, /nɔ3 kʰəŋ5/<sup>泰县</sup></small> ① 身上的汗腺分泌物，污垢。<sup>\[泰县\]</sup> ② 长时间积聚的污垢。<sup>\[兴化\]</sup> ③ 久积的污渍<sup>\[兴化\]</sup>：身上的～难洗哩！也称“古硍”。<sup>\[兴化\]</sup> ④ 积久成块的污渍物。<sup>\[泰兴\]</sup>  
+1. 【[老硍](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_ken.md#老硍)】`lo3 ken5` <small>/lɔ3 kʰən5/<sup>兴化</sup>, /lɔ3 kʰəŋ5/<sup>泰兴</sup>, /nɔ3 kʰəŋ5/<sup>泰县</sup></small> ① 身上的汗腺分泌物，污垢。<sup>\[泰县\]</sup> ② 久积的污渍\[兴化：也称“古硍”。\]：身上的～难洗哩！<sup>\[兴化\]</sup> ③ 积久成块的污渍物。<sup>\[泰兴\]</sup>  
 1. 【[老扣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_keu.md#老扣)】`lo3 keu1` <small>/lɔ3 kʰei1/<sup>如皋</sup></small> ① 严密<sup>\[如皋\]</sup>：他做事～。<sup>\[如皋\]</sup> ② 坚决缜密<sup>\[如皋\]</sup>：你同他说话要下～，一点不能带游扣。<sup>\[如皋\]</sup>  
 1. 【[老抠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_keu.md#老抠)】`lo3 keu1` <sup>[如东]</sup> 小气：王二是个～。  
 1. 【[老口](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_keu.md#老口)】`lo3 keu3` <small>/lɔ3 kʰɤ3/<sup>兴化</sup>, /lɔ3 kʰei3/<sup>如皋</sup></small> ① 经验丰富而不谦让的人。<sup>\[如皋\]</sup> ② 年老的牛马。<sup>\[如皋\]</sup> ③ 形容擅于辞令的人<sup>\[兴化\]</sup>：他是个～，不大好说话。<sup>\[兴化\]</sup>  
@@ -2587,14 +2587,13 @@
 1. 【[雷神菩萨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/ly_shen_pv_saeh.md#雷神菩萨)】`ly2 shen2 pv2 saeh7` <sup>[如皋]</sup> 雷神、雷公、雷震子。  
 1. 【[雷神霍闪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/ly_shen_vah_shin.md#雷神霍闪)】`ly2 shen2 vah8 shin3` <sup>[泰县]</sup> 雷电交加。  
 1. 【[驴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/ly.md#驴)】`ly2` <small>/ly2/<sup>兴化</sup></small> ① 马科动物驴，体形如马而较小。<sup>\[如东\]</sup> ② （喻）形容人性情执拗<sup>\[兴化\]</sup>：小余怒气冲冲的，不晓得又为甚的事～起来啊？<sup>\[兴化\]</sup>  
-1. 【[驴吵马喊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/ly_cho_ma_haen.md#驴吵马喊)】`ly2 cho3 ma3 haen3` <sup>[兴化]</sup> 见“驴喊马叫”。  
-1. 【[驴喊马叫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/ly_haen_ma_jio.md#驴喊马叫)】`ly2 haen3 ma3 jio5` <sup>[兴化]</sup> ① 形容牲畜叫声。 ② 骂人的话，用以指斥人大喊大叫：“不要～的，罗哩罗苏……滚！滚！”（扬说《闯昭关》）也说“驴吵马喊”。  
+1. 【[驴喊马叫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/ly_haen_ma_jio.md#驴喊马叫)】`ly2 haen3 ma3 jio5` <small>/ly2 xɛ̃3 ma3 t͡ɕiɔ5/<sup>兴化</sup></small> ① 形容牲畜叫声。<sup>\[兴化\]</sup> ② 骂人的话，用以指斥人大喊大叫\[兴化：也说“驴吵马喊”。按：“吵”疑为“召”（cho6）。\]：“不要～的，罗哩罗苏……滚！滚！”（扬说：《闯昭关》）<sup>\[兴化\]</sup>  
 1. 【[驴栗子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/ly_lieh_zz.md#驴栗子)】`ly2 lieh8 zz` <sup>[如皋]</sup> 驴粪蛋。  
 1. 【[驴撩子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/ly_lio_zz.md#驴撩子)】`ly2 lio2 zz` <sup>[如东]</sup> 马科动物雄性驴的外生殖器，也叫驴阴茎。  
 1. 【[驴磨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/ly_mu.md#驴磨)】`ly2 mu6` <sup>[如皋]</sup> 驴力拉的磨。  
+1. 【[驴囚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/ly_qieu.md#驴囚)】`ly2 qieu2` <small>/ly2 t͡ɕʰiɤ2/<sup>兴化</sup></small> 骂人的话<sup>\[兴化\]</sup>：“～！你认不得城里程抚台大人……”（《广陵潮》四七）<sup>\[兴化\]</sup>  
 1. 【[驴球](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/ly_qieu.md#驴球)】`ly2 qieu2` <sup>[东台]</sup> （詈语）也作愚球，指笨蛋。  
 1. 【[驴前马后](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/ly_qin_ma_heu.md#驴前马后)】`ly2 qin2 ma3 heu6` <sup>[泰州]</sup> 形容为人效力忙碌不停的样子：他也跟啊你厂长后栋驴前马后的有十几年，你马上就要调啊走唻，你最后也要对他有个交待，这才说得过去。  
-1. 【[驴四](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/ly_sz.md#驴四)】`ly2 sz5` <sup>[兴化]</sup> 骂人的话：“～！你认不得城里程抚台大人……”（《广陵潮》四七）  
 1. 【[驴子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/ly_zz.md#驴子)】`ly2 zz` <small>/ly2 t͡sɿ/<sup>兴化</sup>, /ly2 t͡sɿ/<sup>如皋</sup>, /ləɪ2 t͡sɿ/<sup>泰兴</sup></small> ① 驴。哺乳纲，奇蹄目。<sup>\[如皋\]</sup><sup>\[泰兴\]</sup> ② （讽）俗谓脾气执拗的人<sup>\[兴化\]</sup>：他这种脾气好说丑说听不进，活像个～。<sup>\[兴化\]</sup>  
 1. 【[驴子的𬥐𬥐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/ly_zz_dii_bae.md#驴子的𬥐𬥐)】`ly2 zz dii bae1 bae1` <sup>[如皋]</sup> 北方人称为“驴爹”。“爹”一音di1，dy1相近。故谐音“累堆”。  
 1. 【[驴子卖不过骡子的钱——贱在嘴上](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/ly_zz_mae_beh.md#驴子卖不过骡子的钱——贱在嘴上)】`ly2 zz mae6 beh7 gu5 lu2 zz dii qin2 qin6 cae6 jy3 shan6` <sup>[东台]</sup>   
@@ -2606,5 +2605,5 @@
 1. 【[䓞草](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/ly_co.md#䓞草)】`ly6 co3` <sup>[如皋]</sup> 狼尾草。另见“扎草”。  
 1. 【[泪斑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/ly_baen.md#泪斑)】`ly6 baen1` <sup>[如皋]</sup> 泪水干后的痕迹。  
 1. 【[累伢<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/ly_nga_r.md#累伢<sub>儿</sub>)】`ly6 nga2 r` <sup>[如皋]</sup> 指哺育小孩的劳累过程。又叫“过伢儿关”。  
-1. 【[鑢](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/ly.md#鑢)】`ly6` <small>/ly5/<sup>兴化</sup>, /ny1/<sup>泰县</sup></small> ① 用钝器磨、制<sup>\[兴化\]</sup>：在墙角上把麻绳～断。<sup>\[兴化\]</sup> ② 划破<sup>\[泰县\]</sup>：草把他的手～开来啊。<sup>\[泰县\]</sup>  
+1. 【[鑢/𮣶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/ly.md#鑢/𮣶)】`ly6` <small>/ly5/<sup>兴化</sup>, /ny1/<sup>泰县</sup></small> ① 用钝器磨、割<sup>\[兴化\]</sup>：在墙角上把麻绳～断。<sup>\[兴化\]</sup> ② 划破<sup>\[泰县\]</sup>：草把他的手～开来啊。<sup>\[泰县\]</sup>  
 **[▲](#音序检索)**  

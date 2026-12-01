@@ -86,7 +86,7 @@
 1. 【[三滴水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/saen_dieh_shuei.md#三滴水)】`saen1 dieh7 shuei3` <small>/sɛ̃1 tiɪʔ7 suəi3/<sup>兴化</sup></small> ① 汉字偏旁，形状是“氵”。<sup>\[兴化\]</sup> ② 三道檐木床的别称<sup>\[兴化\]</sup>：～的床。又称“三点水”。<sup>\[兴化\]</sup>  
 1. 【[三丁包子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/saen_dien_bo_zz.md#三丁包子)】`saen1 dien1 bo1 zz` <small>/ɕiɛ̃1 tiŋ1 pɔ1 t͡sɿ/<sup>泰兴</sup></small> 乡间美食。内馅为鸡丁、肉丁、笋丁。故名。<sup>\[泰兴\]</sup>  
 1. 【[三点水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/saen_din_shuei.md#三点水)】`saen1 din3 shuei3` <small>/ɕiɛ̃1 tĩ3 suəɪ3/<sup>泰兴</sup></small> 汉字偏旁。如“江河湖海”等字的左边部分。<sup>\[泰兴\]</sup>  
-1. 【[三番五次](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/saen_faen_v_cz.md#三番五次)】`saen1 faen1 v3 cz5` <small>/sɛ̃1 fɛ̃1 u3 t͡sʰɿ5/<sup>兴化</sup>, /ɕiɛ̃1 fɛ̃1 ʋ3 t͡sʰɿ5/<sup>泰兴</sup></small> 多次，一次又一次的<sup>\[兴化\]</sup><sup>\[泰兴\]</sup>  
+1. 【[三番五次](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/saen_faen_v_cz.md#三番五次)】`saen1 faen1 v3 cz5` <small>/sɛ̃1 fɛ̃1 u3 t͡sʰɿ5/<sup>兴化</sup>, /ɕiɛ̃1 fɛ̃1 ʋ3 t͡sʰɿ5/<sup>泰兴</sup></small> 多次，一次又一次的<sup>\[泰兴\]</sup>\[兴化：同“五次三番”。\]  
 1. 【[三分钱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/saen_fen_qin.md#三分钱)】`saen1 fen qin2` <small>/sɛ̃1 fən t͡ɕʰiɪ̃2/<sup>兴化</sup></small> 指借贷时月息三分<sup>\[兴化\]</sup>：汤瞎子放债，～的利，借一千块，每月利息三十块钱。<sup>\[兴化\]</sup>  
 1. 【[三分帮人真帮人，七分帮人帮煞人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/saen_fen_ban_ren.md#三分帮人真帮人，七分帮人帮煞人)】`saen1 fen1 ban1 ren2 zhen1 ban1 ren2 qieh7 fen1 ban1 ren2 ban1 shaeh7 ren2` <sup>[东台]</sup> 过分向某人倾斜帮助反而有害。  
 1. 【[三分像人，七分像鬼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/saen_fen_qian_ren.md#三分像人，七分像鬼)】`saen1 fen1 qian6 ren2 qieh7 fen1 qian6 guei3` <small>/ɕiɛ̃1 fəŋ1 t͡ɕʰiɑŋ1 ɻəŋ2 t͡ɕʰiəʔ7 fəŋ1 t͡ɕʰiɑŋ1 kuəɪ3/<sup>泰兴</sup></small> 骂人长相难看。<sup>\[泰兴\]</sup>  
@@ -2896,7 +2896,7 @@
 1. 【[漱口](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_keu.md#漱口)】`shv5 keu3` <sup>[如东]</sup> 刷牙：早晨起来要～。  
 1. 【[漱嘴缸子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_zuei_gan_zz.md#漱嘴缸子)】`shv5 zuei3 gan1 zz` <sup>[兴化]</sup> 盛漱口水用的有把的杯子。  
 1. 【[树膀子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_ban_zz.md#树膀子)】`shv6 ban3 zz` <small>/su1 pɑŋ3 t͡sɿ/<sup>泰兴</sup></small> 树干。<sup>\[如东\]</sup><sup>\[泰兴\]</sup>  
-1. 【[树杈](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_cha.md#树杈)】`shv6 cha1` <sup>[兴化]</sup> 树干分岔的部位：（孙新）跨在～内，双手抱着，一溜溜下去……（《水浒后传》二）。又称“树丫”。  
+1. 【[树杈](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_cha.md#树杈)】`shv6 cha5` <small>/su6 t͡sʰa5/<sup>兴化</sup></small> 树干分岔的部位\[兴化：《兴化方言词典》作“树叉”。又称“树丫”。\]：（孙新）跨在树叉内，双手抱着，一溜溜下去……（《水浒后传》二）<sup>\[兴化\]</sup>  
 1. 【[树大招风](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_da_zho_fon.md#树大招风)】`shv6 da6 zho1 fon1` <sup>[东台]</sup> ［喻］因名气大引人注意或惹人嫉妒。  
 1. 【[树的影，人的名](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_dii_ien_ren.md#树的影，人的名)】`shv6 dii ien3， ren2 dii mien2` <sup>[东台]</sup> ［喻］人生在世要注意个人的形象、名誉。  
 1. 【[树秧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_ian.md#树秧)】`shv6 ian1` 树苗。<sup>\[泰州\]</sup>  
@@ -2907,7 +2907,7 @@
 1. 【[树窠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_ku.md#树窠)】`shv6 ku1` <small>/su1 kʰɤɯ1/<sup>泰兴</sup></small> 灌木丛<sup>\[泰州\]</sup><sup>\[泰兴\]</sup>：猫儿𠞖吖～里去啊。<sup>\[泰州\]</sup>  
 1. 【[树兰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_laen.md#树兰)】`shv6 laen2` <sup>[如皋]</sup> 米仔兰。  
 1. 【[树老根多，人老话多](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_lo_gen_du.md#树老根多，人老话多)】`shv6 lo3 gen1 du1 ren2 lo3 hua6 du1` <small>/su1 lɔ3 kəŋ1 tɤɯ1 ɻəŋ2 lɔ3 xuɑ1 tɤɯ1/<sup>泰兴</sup></small> ① 人的经历丰富了感慨就多，但也容易啰啰唆。<sup>\[东台\]</sup> ② 谓人老了喜欢啰嗦，重复的话多。<sup>\[泰兴\]</sup>  
-1. 【[树丫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_nga.md#树丫)】`shv6 nga1` <sup>[兴化]</sup> 见“树杈”。或作“树桠”。  
+1. 【[树丫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_nga.md#树丫)】`shv6 nga1` <small>/su6 a1/<sup>兴化</sup></small> 树干分岔的部位\[兴化：同“树杈”。也作“树桠”。\]  
 1. 【[树桠巴<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_nga_ba_r.md#树桠巴<sub>儿</sub>)】`shv6 nga1 ba1 r` <sup>[如东]</sup> 树的粗枝。  
 1. 【[树桠杈<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_nga_cha_r.md#树桠杈<sub>儿</sub>)】`shv6 nga1 cha1 r` <sup>[如皋]</sup> 树枝的分叉处。  
 1. 【[树桠棒<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shv_nga_pan_r.md#树桠棒<sub>儿</sub>)】`shv6 nga1 pan6 r` <sup>[如皋]</sup> 树枝。  

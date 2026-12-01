@@ -557,6 +557,7 @@
 1. 【[柲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pieh.md#柲)】`pieh8` <sup>[如东]</sup> 门板后面的横条，叫做柲。  
 1. 【[鼻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pieh.md#鼻)】`pieh8` <sup>[如皋]</sup> 与木板缝正相交的加固木料，有的兼作提扭：釜㔶～。  
 1. 【[鼻根子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pieh_gen_zz.md#鼻根子)】`pieh8 gen1 zz` <sup>[如皋]</sup> 在眉心下部。  
+1. 【[鼻拘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pieh_jy.md#鼻拘)】`pieh8 jy1` <small>/pʰiɪʔ8 t͡ɕy1/<sup>兴化</sup></small> 旧俗，在小孩鼻中带的金属小环。意为拘住孩子不让“走”（死）了。\[兴化：同“拘”。\]  
 1. 【[鼻孔眼<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pieh_kon_ngaen_r.md#鼻孔眼<sub>儿</sub>)】`pieh8 kon3 ngaen3 r` <sup>[泰县]</sup> 鼻孔。  
 1. 【[鼻青眼肿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pieh_qien_ngaen_zhon.md#鼻青眼肿)】`pieh8 qien1 ngaen3 zhon3` <sup>[如东]</sup> 形容伤势十分严重：他捱打得～的。  
 1. 【[鼻屎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pieh_shr.md#鼻屎)】`pieh8 shr3` <small>/pʰiɪʔ8 sɿ3/<sup>兴化</sup>, /pʰiʔ8 sɿ3/<sup>泰兴</sup></small> ① 鼻腔里干结的鼻涕和其他分泌物。<sup>\[兴化\]</sup> ② 鼻涕。<sup>\[泰州\]</sup> ③ 鼻腔内凝结的污物。<sup>\[泰州\]</sup> ④ 干鼻涕。鼻腔内的分泌物。<sup>\[泰兴\]</sup>：《玉如意》第3回：“这是鼻涕淌到嘴里顺便话，叫我那时拿什么脸儿去见人。”<sup>\[泰兴\]</sup>  

@@ -1051,13 +1051,13 @@
 1. 【[看涨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kun_zhan.md#看涨)】`kun5 zhan3` <sup>[如东]</sup> 商品迅速涨价：棉花～。  
 1. 【[看中看](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kun_zhon_kun.md#看中看)】`kun5 zhon kun5` <small>/kʰũ5 t͡soŋ kʰũ5/<sup>兴化</sup></small> 互相依赖，互相推托<sup>\[兴化\]</sup>：他家老人生病，几个儿子～，一个也不主动送老人上医院<sup>\[兴化\]</sup>  
 1. 【[看中](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kun_zhon.md#看中)】`kun5 zhon5` <sup>[东台]</sup> 经过观察，感觉合适。  
-1. 【[枯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv.md#枯)】`kv1` <small>/kʰu1/<sup>兴化</sup></small> ① 焦、糊<sup>\[兴化\]</sup>：饭烧～啊；草晒～啊。<sup>\[兴化\]</sup> ② 焦，物体经火烧后呈黄黑色<sup>\[泰州\]</sup>：把饭烧啊～啊。<sup>\[泰州\]</sup>｜家里失咖火，柱子烧啊～啊。<sup>\[泰州\]</sup>  
+1. 【[枯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv.md#枯)】`kv1` <small>/kʰu1/<sup>兴化</sup></small> ① 焦、糊<sup>\[兴化\]</sup>：饭烧～啊<sup>\[兴化\]</sup>｜草晒～啊。<sup>\[兴化\]</sup> ② 焦，物体经火烧后呈黄黑色<sup>\[泰州\]</sup>：把饭烧啊～啊。<sup>\[泰州\]</sup>｜家里失咖火，柱子烧啊～啊。<sup>\[泰州\]</sup>  
 1. 【[枯膊子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_bah_zz.md#枯膊子)】`kv1 bah7 zz` <small>/kʰu1 pɑʔ7 t͡se/<sup>泰县</sup></small> 过分肥胖的人<sup>\[泰县\]</sup>：他是个～。<sup>\[泰县\]</sup>  
-1. 【[枯茶色](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_cha_seh.md#枯茶色)】`kv1 cha2 seh7` <sup>[兴化]</sup> 像栗子壳那样的颜色。现通称“咖啡色”。  
+1. 【[枯茶色](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_cha_seh.md#枯茶色)】`kv1 cha2 seh7` <small>/kʰu1 t͡sʰa2 səʔ7/<sup>兴化</sup></small> 像栗子壳那样的颜色。\[兴化：现通称“咖啡色”。\]  
 1. 【[枯陈酒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_chen_jieu.md#枯陈酒)】`kv1 chen2 jieu3` <small>/kʰu1 t͡sʰəŋ2 t͡ɕyʊ3/<sup>如皋</sup></small> ① 用夏枯草、茵陈草浸制的药酒。简称“枯陈”。<sup>\[如皋\]</sup> ② 酒名，泰州当地产的一种红酒，以其窖藏多年，芳香酷烈，故名；又因红曲酿制，酒色鲜红，又称红酒。清初，泰州人邹天德酒坊率先名“枯陈酒”，雍正年间酒坊改由陈氏经营，遂称“陈德兴枯陈药酒”。储树人《海陵竹枝词》<sup>\[泰州\]</sup>：“红香酿出瓮中春，细雨槽坊味独醇。风雪天寒浑不觉，三杯佳酿饮枯陈。”<sup>\[泰州\]</sup>  
 1. 【[枯空](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_kon.md#枯空)】`kv1 kon1` <small>/kʰu1 kʰoŋ1/<sup>泰县</sup></small> 幽默<sup>\[泰县\]</sup>：他说话～。<sup>\[泰县\]</sup>  
 1. 【[枯渴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_kuh.md#枯渴)】`kv1 kuh7` <small>/kʰu1 kʰʊʔ7/<sup>如皋</sup></small> ① 干瘪状<sup>\[如皋\]</sup>：老人伸出一双～的手。<sup>\[如皋\]</sup> ② 耗尽；他的心力～咖。<sup>\[如皋\]</sup> ③ 身体久无营养滋润儿呈枯槁状态<sup>\[泰州\]</sup>：他在食堂里能吃个甚的东西啊，肚子～咖唻，一大碗肉不费事就下去啊唻。<sup>\[泰州\]</sup>  
-1. 【[枯头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_teu.md#枯头)】`kv1 teu2` <sup>[兴化]</sup> 疮疖开始愈合，即将结痂。又谓“焦头”。  
+1. 【[枯头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_teu.md#枯头)】`kv1 teu2` <small>/kʰu1 tʰɤ2/<sup>兴化</sup></small> 疮疖开始愈合，即将结痂。\[兴化：又谓“焦头”。\]  
 1. 【[跍](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv.md#跍)】`kv1` <sup>[如皋]</sup> ① 连鞋子在泥水中走动：他一双皮鞋走水里～，总～啊坏啊。 ② 沾上、沾满：身上泥～～的。 ③ 硬缠着要求：他～着咖你要钱。  
 1. 【[骷榔头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_lan_teu.md#骷榔头)】`kv1 lan teu2` <sup>[兴化]</sup> 干枯无肉的死人头骨。  
 1. 【[骷髅](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_lan.md#骷髅)】`kv1 lan` <sup>[东台]</sup> 死人的头骨。  
@@ -1070,13 +1070,13 @@
 1. 【[喖喖<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_kv_r.md#喖喖<sub>儿</sub>)】`kv2 kv2 r` <sup>[如东]</sup> ① 糊涂：他是一个～。 ② 办事拖拉的人。  
 1. 【[喖伢狗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_nga_geu.md#喖伢狗)】`kv2 nga2 geu3` <sup>[如东]</sup> ① 经常呻吟的小狗。 ② 比喻经常哭叫的孩子。  
 1. 【[喖气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_qi.md#喖气)】`kv2 qi5` <small>/kʰu2 t͡sʰɿ5/<sup>泰县</sup></small> 生气<sup>\[泰县\]</sup>：他还在下～。<sup>\[泰县\]</sup>  
-1. 【[扝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv.md#扝)】`kv2` <sup>[兴化]</sup> 打：你再调皮捣蛋～你一顿。《集韵·模韵》空胡切｜“～，《方言》搷扬也。”（“搷”音田，击也）  
+1. 【[扝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv.md#扝)】`kv2` <small>/kʰu2/<sup>兴化</sup></small> 打\[兴化：《集韵·模韵》空胡切：“～，《方言》～搷扬也。”（“搷”音田，击也）\]：你再调皮捣蛋～你一顿。<sup>\[兴化\]</sup>  
 1. 【[𦙶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv.md#𦙶)】`kv2` <small>/kʰu2/<sup>如皋</sup></small> ① 涨起、凸起<sup>\[如皋\]</sup>：马粪纸受啊潮，中间～起来啊。<sup>\[如皋\]</sup> ② 丰满、满涨<sup>\[如皋\]</sup>：皮球的气打得急～～的。<sup>\[如皋\]</sup> ③ 涨破<sup>\[如皋\]</sup>：圆子煮熟咖，豆沙馅儿～出来啊。<sup>\[如皋\]</sup> ④ 凸起<sup>\[东台\]</sup>：补好内胎后一打气，车胎就～起来了。<sup>\[东台\]</sup>  
 1. 【[𦙶𦙶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_kv.md#𦙶𦙶)】`kv2 kv2` <small>/kʰu2 kʰu2/<sup>泰县</sup></small> 饱满、凸起<sup>\[泰县\]</sup>：他肚子吃得～的。<sup>\[泰县\]</sup>  
 1. 【[𦙶𦙶㧟㧟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_kv_kuae_kuae.md#𦙶𦙶㧟㧟)】`kv2 kv2 kuae3 kuae3` <small>/kʰu2 kʰu2 kʰue3 kʰue3/<sup>泰县</sup></small> 饱满的样子。<sup>\[泰县\]</sup><sup>\[泰县\]</sup>：这个袋儿里装得～的。<sup>\[泰县\]</sup>  
 1. 【[𦙶𦙶㧟㧟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_kv_kuae_kuae.md#𦙶𦙶㧟㧟)】`kv2 kv2 kuae6 kuae6` <sup>[兴化]</sup> ① 形容鼓鼓囊囊地：零头碎脑的东西把身上塞得～的。 ② 腹中气动，似有便意：肚子里～的。  
 1. 【[𦙶气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_qi.md#𦙶气)】`kv2 qi5` <sup>[东台]</sup> ① 气喘吁吁，呼吸急促，大口喘气的样子。 ② ［喻］指发泄不满情绪：他肚量大，受了委屈也不～。  
-1. 【[苦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv.md#苦)】`kv3` <small>/kʰu3/<sup>兴化</sup></small> ① 磨损太过<sup>\[兴化\]</sup>：他这双鞋子穿得太～啊。<sup>\[兴化\]</sup> ② 劳动强度大<sup>\[泰州\]</sup>：在厂里活技～，中上要吃八两米饭才够。<sup>\[泰州\]</sup> ③ 生活待遇差<sup>\[泰州\]</sup>：生活～，一个月也吃不到一回肉。<sup>\[泰州\]</sup> ④ 职业收入少<sup>\[泰州\]</sup>：这个单位～啊没得命，年底没得一分钱年终奖。<sup>\[泰州\]</sup>  
+1. 【[苦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv.md#苦)】`kv3` <small>/kʰu3/<sup>兴化</sup></small> ① 磨损太过<sup>\[兴化\]</sup>：他这双鞋子穿得太～了。<sup>\[兴化\]</sup> ② 劳动强度大<sup>\[泰州\]</sup>：在厂里活技～，中上要吃八两米饭才够。<sup>\[泰州\]</sup> ③ 生活待遇差<sup>\[泰州\]</sup>：生活～，一个月也吃不到一回肉。<sup>\[泰州\]</sup> ④ 职业收入少<sup>\[泰州\]</sup>：这个单位～啊没得命，年底没得一分钱年终奖。<sup>\[泰州\]</sup>  
 1. 【[苦啊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_a.md#苦啊)】`kv3 a` <sup>[如皋]</sup> 同“苦叨（幸好、幸亏、多亏、所幸）”  
 1. 【[苦巴㾭脸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_ba_jieu_lin.md#苦巴㾭脸)】`kv3 ba jieu5 lin3` <small>/kʰu3 pa t͡ɕiɤ5 liɪ̃3/<sup>兴化</sup>, /kʰu3 pɑ t͡ɕiɤɯ5 lĩ3/<sup>泰兴</sup></small> ① 心里不痛快，脸上流露出苦恼的样子<sup>\[兴化\]</sup>：他成天～的，就像日子难过得凶哩！<sup>\[兴化\]</sup> ② 苦着脸，多指生活艰辛或者内心苦恼而无快乐表情的人<sup>\[泰州\]</sup>：不要成天～的，教人望吖心里不晓得说甚的好。<sup>\[泰州\]</sup> ③ 显得十分痛苦的样子。<sup>\[泰兴\]</sup>  
 1. 【[苦巴㾭脸的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_ba_jieu_lin.md#苦巴㾭脸的)】`kv3 ba jieu5 lin3 dii` <sup>[如皋]</sup> ① 痛苦的表情。 ② 苦的脸型。  
@@ -1087,10 +1087,10 @@
 1. 【[苦害](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_hae.md#苦害)】`kv3 hae6` <sup>[兴化]</sup> 给别人带来痛苦和损害的人：三十几岁的人游手好闲，真是娘老子的～。  
 1. 【[苦咸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_haen.md#苦咸)】`kv3 haen2` <sup>[兴化]</sup> 过咸：这菜烧得～。｜“……叫你做口子汤，不是精淡，就是～……”（《金瓶梅词话》九四）  
 1. 【[苦话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_hua.md#苦话)】`kv3 hua6` <sup>[如皋]</sup> 陈说苦情的话。  
-1. 【[苦洇洇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_ien_ien.md#苦洇洇)】`kv3 ien1 ien1` <small>/kʰu3 iŋ1 iŋ1/<sup>泰兴</sup></small> ① 微苦。东台词典写“苦酓酓”。<sup>\[东台\]</sup> ② 淡淡苦味<sup>\[泰州\]</sup>：茶叶放吖多啊，喝咖嘴里～的。<sup>\[泰州\]</sup> ③ 有苦味，苦涩之味。<sup>\[泰兴\]</sup>  
+1. 【[苦洇洇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_ien_ien.md#苦洇洇)】`kv3 ien1 ien1` <small>/kʰu3 in1 in1/<sup>兴化</sup>, /kʰu3 iŋ1 iŋ1/<sup>泰兴</sup></small> ① 微苦\[东台：《东台方言词典》作“苦酓酓”。\]\[兴化：《兴化方言词典》作“苦茵茵”。\]：药芹吃咖嘴里～的。<sup>\[兴化\]</sup> ② 淡淡苦味<sup>\[泰州\]</sup>：茶叶放吖多啊，喝咖嘴里～的。<sup>\[泰州\]</sup> ③ 有苦味，苦涩之味。<sup>\[泰兴\]</sup>  
 1. 【[苦洇洇的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_ien_ien_dii.md#苦洇洇的)】`kv3 ien1 ien1 dii` <sup>[如皋]</sup> 有一点苦味。  
 1. 【[苦洇洇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_ien_ien.md#苦洇洇)】`kv3 ien5 ien` <small>/kʰu3 iŋ5 iŋ/<sup>泰县</sup></small> 苦味较浓<sup>\[泰县\]</sup>：这个药～的。<sup>\[泰县\]</sup>  
-1. 【[苦叽叽](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_ji_ji.md#苦叽叽)】`kv3 ji1 ji1` <small>/kʰu3 t͡ɕi1 t͡ɕi1/<sup>兴化</sup>, /kʰu3 t͡ɕʝ1 t͡ɕʝ1/<sup>如皋</sup></small> ① 有一点苦味。<sup>\[如皋\]</sup> ② 形容味苦<sup>\[兴化\]</sup>：黄花草吃咖在嘴里～的。<sup>\[兴化\]</sup> ③ 很苦<sup>\[泰州\]</sup>：你想病好，就不要嫌这个药～的。<sup>\[泰州\]</sup>  
+1. 【[苦叽叽](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_ji_ji.md#苦叽叽)】`kv3 ji1 ji1` <small>/kʰu3 t͡ɕi1 t͡ɕi1/<sup>兴化</sup>, /kʰu3 t͡ɕʝ1 t͡ɕʝ1/<sup>如皋</sup></small> ① 有一点苦味。<sup>\[如皋\]</sup> ② 形容味苦\[兴化：《兴化方言词典》作“苦蘻蘻”，标“苦叽叽”为俗作。\]：黄花草吃咖在嘴里～的。<sup>\[兴化\]</sup> ③ 很苦<sup>\[泰州\]</sup>：你想病好，就不要嫌这个药～的。<sup>\[泰州\]</sup>  
 1. 【[苦蘻蘻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_ji_ji.md#苦蘻蘻)】`kv3 ji5 ji` <sup>[东台]</sup> 味道很苦。（《说文：艸部》“蘻，狗毒也。从艸，繫声。古诣切。”註：樊光云俗語苦如蘻。）  
 1. 【[苦酒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_jieu.md#苦酒)】`kv3 jieu3` <small>/kʰu3 t͡ɕiɤɯ3/<sup>泰兴</sup></small> ① 酒的味道苦涩。<sup>\[如东\]</sup> ② 比喻上人情。<sup>\[如东\]</sup>：你又要吃～啦。<sup>\[如东\]</sup> ③ 比喻无可奈何地吃亏。<sup>\[如东\]</sup>：只好喝下这杯～。<sup>\[如东\]</sup> ④ 无菜而饮酒曰苦酒。<sup>\[泰兴\]</sup>  
 1. 【[苦娇𠆧<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_jio_nian_r.md#苦娇𠆧<sub>儿</sub>)】`kv3 jio nian2 r` <sup>[如皋]</sup> 日夜操劳十分辛苦的人。  
@@ -1102,21 +1102,20 @@
 1. 【[苦楝树](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_lin_shv.md#苦楝树)】`kv3 lin6 shv6` <sup>[兴化]</sup> 楝树，落叶乔木，树汁味苦，不生虫，果实、树皮可入药，木材可制作农具、家具。  
 1. 【[苦老伤心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_lo_shan_xien.md#苦老伤心)】`kv3 lo3 shan1 xien1` <small>/kʰu3 nɔ3 sɑŋ1 ɕiŋ1/<sup>泰县</sup></small> 很伤心<sup>\[泰县\]</sup>：她哭得～的，眼泪直淌。<sup>\[泰县\]</sup>  
 1. 【[苦麻草](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_ma_co.md#苦麻草)】`kv3 ma co3` <sup>[东台]</sup> 一年生草本野生植物，药名“败酱草”，异名女郎花，俗称苦菜，别名刺楬、天香菜等。药用食用兼具。本地常作猪草。  
-1. 【[苦捱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_ngae.md#苦捱)】`kv3 ngae2` <sup>[兴化]</sup> 在艰难困苦中度过岁月：为啊伢儿，再穷的日子也要朝前～呀！  
+1. 【[苦捱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_ngae.md#苦捱)】`kv3 ngae2` <small>/kʰu3 ɛ2/<sup>兴化</sup></small> 在艰难困苦中度过岁月\[兴化：《兴化方言词典》作“苦挨”。\]：为啊伢儿，再穷的日子也要朝前～呀！<sup>\[兴化\]</sup>  
 1. 【[苦脑子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_no_zz.md#苦脑子)】`kv3 no3 zz` <sup>[兴化]</sup> 遇上令人痛苦、烦恼的事而心烦意乱：他儿子又在外头闯祸，真～！  
 1. 【[苦闹闹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_no_no.md#苦闹闹)】`kv3 no6 no6` <sup>[东台]</sup> 十分痛苦的样子。  
-1. 【[苦凄凄](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_qi_qi.md#苦凄凄)】`kv3 qi1 qi1` <sup>[兴化]</sup> 形容悲痛的样子：酒保说得～的，眼泪就差掉下来了。（扬二《严秀打店》）  
+1. 【[苦凄凄](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_qi_qi.md#苦凄凄)】`kv3 qi1 qi1` <small>/kʰu3 t͡ɕʰi1 t͡ɕʰi1/<sup>兴化</sup></small> 形容悲痛的样子<sup>\[兴化\]</sup>：酒保说得～的，眼泪就差掉下来了。（扬二：《严秀打店》）<sup>\[兴化\]</sup>  
 1. 【[苦气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_qi.md#苦气)】`kv3 qi5` <sup>[兴化]</sup> 藏在心中的痛苦：丈夫家来探亲，小周把一肚子～全向他出咖。  
 1. 【[苦情](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_qien.md#苦情)】`kv3 qien2` <sup>[兴化]</sup> 所受苦痛、磨难和不幸：烦起来真想对亲人说说自己的～。  
 1. 【[苦钱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_qin.md#苦钱)】`kv3 qin2` 辛苦地挣钱，赚钱  
 1. 【[苦缺](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_qiuh.md#苦缺)】`kv3 qiuh7` <sup>[如东]</sup> 任职岗位条件艰苦，事情难办。  
 1. 【[苦人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_ren.md#苦人)】`kv3 ren2` <sup>[东台]</sup> 多灾多难的人。  
 1. 【[苦䴛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_so.md#苦䴛)】`kv3 so5` <sup>[如皋]</sup> 又咸、又苦的味道。  
-1. 【[苦桃子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_to_zz.md#苦桃子)】`kv3 to2 zz` <small>/kʰu3 tʰɔ2 t͡sɿ/<sup>兴化</sup>, /kʰu3 tʰɔ2 t͡sɿ/<sup>如皋</sup></small> ① 自幼在艰苦环境中长大，经受磨炼，不娇惯的人。<sup>\[如皋\]</sup> ② 出生很苦或从小就受苦<sup>\[东台\]</sup>：他是个～，应该得到关爱。<sup>\[东台\]</sup> ③ （喻）处境很苦的人<sup>\[兴化\]</sup>：“㗒，菩萨也不长眼睛，扔下这娘儿两个～……”（陈登科《淮河边上的儿女》一）<sup>\[兴化\]</sup> ④ 比喻遭受重大家庭变故，在艰苦环境中生活的人<sup>\[泰州\]</sup>：她三岁就成吖孤儿，是个～出身。<sup>\[泰州\]</sup>  
+1. 【[苦桃子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_to_zz.md#苦桃子)】`kv3 to2 zz` <small>/kʰu3 tʰɔ2 t͡sɿ/<sup>兴化</sup>, /kʰu3 tʰɔ2 t͡sɿ/<sup>如皋</sup></small> ① 自幼在艰苦环境中长大，经受磨炼，不娇惯的人。<sup>\[如皋\]</sup> ② 出生很苦或从小就受苦<sup>\[东台\]</sup>：他是个～，应该得到关爱。<sup>\[东台\]</sup> ③ （喻）处境很苦的人<sup>\[兴化\]</sup>：“㗒，菩萨也不长眼睛，扔下这娘儿两个～……”（陈登科：《淮河边上的儿女》一）<sup>\[兴化\]</sup> ④ 比喻遭受重大家庭变故，在艰苦环境中生活的人<sup>\[泰州\]</sup>：她三岁就成吖孤儿，是个～出身。<sup>\[泰州\]</sup>  
 1. 【[苦鹱鸟<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_vah_nio_r.md#苦鹱鸟<sub>儿</sub>)】`kv3 vah7 nio3 r` <sup>[如皋]</sup> 白胸秩鸡，又称姑恶鸟。民间传说是受迫害投河死的小媳妇儿变成的，故鸣声之一是“苦哇！”  
 1. 【[苦兮兮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_xi_xi.md#苦兮兮)】`kv3 xi1 xi1` <sup>[如皋]</sup> 有一点苦味。  
 1. 【[苦相](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_xian.md#苦相)】`kv3 xian5` <sup>[东台]</sup> 痛苦可怜的表情长相。  
-1. 【[苦辛辛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_xien_xien.md#苦辛辛)】`kv3 xien1 xien1` <sup>[兴化]</sup> 轻微的苦味：药芹吃咖嘴里～的。兴化词典作“苦茵茵”。  
 1. 【[苦形](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_xien.md#苦形)】`kv3 xien2` <sup>[如皋]</sup> 苦的样子。  
 1. 【[苦形样子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_xien_ian_zz.md#苦形样子)】`kv3 xien2 ian6 zz` <sup>[东台]</sup> 愁苦的心情表现在脸上。  
 1. 【[苦主](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_zhv.md#苦主)】`kv3 zhv3` <sup>[如东]</sup> 被害人的家属。  
@@ -1129,7 +1128,7 @@
 1. 【[裤裆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_dan.md#裤裆)】`kv5 dan1` <small>/kʰu5 tɑŋ1/<sup>泰兴</sup></small> 两条裤管相连的地方。<sup>\[泰兴\]</sup>  
 1. 【[裤裆巷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_dan_han.md#裤裆巷)】`kv5 dan1 han6` <sup>[东台]</sup> 原何垛场西一条形似裤衩的巷子，东台城名医姜子维私人医院（后为东台镇医院）住址也在此巷内。  
 1. 【[裤管<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_gun_r.md#裤管<sub>儿</sub>)】`kv5 gun3 r` <sup>[如皋]</sup> 裤腿。  
-1. 【[裤管子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_gun_zz.md#裤管子)】`kv5 gun3 zz` <sup>[兴化]</sup> 裤腿。  
+1. 【[裤管子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_gun_zz.md#裤管子)】`kv5 gun3 zz` <small>/kʰu5 kũ3 t͡sɿ/<sup>兴化</sup></small> 裤腿。\[兴化：同“裤筒子”。\]  
 1. 【[裤腰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_io.md#裤腰)】`kv5 io1` <small>/kʰu5 iɔ1/<sup>泰兴</sup></small> 裤子顶部束腰带的部位。<sup>\[泰兴\]</sup>  
 1. 【[裤腰带](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_io_dae.md#裤腰带)】`kv5 io1 dae5` <sup>[泰州]</sup> 裤带，腰带。  
 1. 【[裤腰带子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_io_dae_zz.md#裤腰带子)】`kv5 io1 dae5 zz` <sup>[如皋]</sup> 系裤子的带子。  
@@ -1138,8 +1137,8 @@
 1. 【[裤祿裆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_loh_dan.md#裤祿裆)】`kv5 loh dan1` <small>/kʰu5 lɔʔ tɑŋ1/<sup>泰兴</sup></small> 裤裆。<sup>\[泰州\]</sup><sup>\[泰兴\]</sup>  
 1. 【[裤头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_teu.md#裤头)】`kv5 teu2` <sup>[东台]</sup> 短裤。也叫裩子。  
 1. 【[裤头<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_teu_r.md#裤头<sub>儿</sub>)】`kv5 teu2 r` <small>/kʰu5 tʰei˞2/<sup>如皋</sup></small> ① 内裤。<sup>\[如皋\]</sup> ② 贴身短裤。<sup>\[泰州\]</sup>  
-1. 【[裤头子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_teu_zz.md#裤头子)】`kv5 teu2 zz` <sup>[兴化]</sup> 裤权：许褚这一刻忘形了……小褂子也脱了，底下穿一条～……（《火烧赤壁》九）  
-1. 【[裤筒子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_ton_zz.md#裤筒子)】`kv5 ton3 zz` <sup>[兴化]</sup> 裤腿。也作“裤管子”。  
+1. 【[裤头子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_teu_zz.md#裤头子)】`kv5 teu2 zz` <small>/kʰu5 tʰɤ2 t͡sɿ/<sup>兴化</sup></small> 裤衩<sup>\[兴化\]</sup>：许褚这一刻忘形了……小褂子也脱了，底下穿一条～……（《火烧赤壁》九）<sup>\[兴化\]</sup>  
+1. 【[裤筒子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_ton_zz.md#裤筒子)】`kv5 ton3 zz` <small>/kʰu5 tʰoŋ3 t͡sɿ/<sup>兴化</sup></small> 裤腿。\[兴化：也说“裤管子”。\]  
 1. 【[裤子戗吖拾掉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_zz_qian_nga.md#裤子戗吖拾掉)】`kv5 zz qian1 nga sheh8 tio6` <sup>[如皋]</sup> 相互间非恶意的激烈争执，各不相让。  
 1. 【[裤子头<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv_zz_teu_r.md#裤子头<sub>儿</sub>)】`kv5 zz teu2 r` <sup>[如皋]</sup> 内衣短裤。  
 1. 【[𣘍](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/kv.md#𣘍)】`kv5` <sup>[如皋]</sup> 熟铁农具上装柄的筒：钩刀儿～、钉钯～。  

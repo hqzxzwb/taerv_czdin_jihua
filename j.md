@@ -1463,7 +1463,7 @@
 1. 【[焦昂味](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jio_ngan_vei.md#焦昂味)】`jio1 ngan vei6` <small>/t͡ɕiɔ1 ŋɑŋ ʋəɪ1/<sup>泰兴</sup></small> 食品焦味；烟火味。<sup>\[泰兴\]</sup>  
 1. 【[焦人子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jio_ren_zz.md#焦人子)】`jio1 ren zz` <sup>[东台]</sup> 孤单，寂寞，无聊：要常陪老人谈谈家常，免得老人～。  
 1. 【[焦似老太](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jio_sz_lo_tae.md#焦似老太)】`jio1 sz6 lo3 tae5` <sup>[泰州]</sup> 面部比老太海奥消瘦灰黑，用于嘲笑面容干枯黑黄的中青年妇女：这马马儿天生的黑皮，就是怪煞咖，还是个～。  
-1. 【[焦头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jio_teu.md#焦头)】`jio1 teu2` <sup>[兴化]</sup> 见“枯头”。  
+1. 【[焦头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jio_teu.md#焦头)】`jio1 teu2` <small>/t͡ɕiɔ1 tʰɤ2/<sup>兴化</sup></small> 疮疖开始愈合，即将结痂。\[兴化：同“枯头”。\]  
 1. 【[焦头烂额](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jio_teu_laen_ngeh.md#焦头烂额)】`jio1 teu2 laen6 ngeh8` <sup>[如东]</sup> 头额都被烧焦了，比喻非常糟糕，非常狼狈。  
 1. 【[焦心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jio_xien.md#焦心)】`jio1 xien1` <sup>[兴化]</sup> 忧愁、多愁善感：他～重，儿子考上不大学懊恼，考上吖又为他学费、生活费～。  
 1. 【[焦糏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jio_xih.md#焦糏)】`jio1 xih7` <small>/t͡ɕiɔ1 ɕiʔ7/<sup>如皋</sup>, /t͡ɕiɔ1 ɕiʔ/<sup>泰兴</sup></small> ① 元麦、大米炒熟后磨成的粉面，又名米麦麨，色黄味香，加开水调和即可吃，是一种方便食品。<sup>\[如东\]</sup> ② 炒新大麦、元麦仁磨成的粉。<sup>\[如皋\]</sup> ③ 用麦或麦粉炒熟后的干粮。<sup>\[泰兴\]</sup>：乡人云：“六月六，吃口～长块肉。”<sup>\[泰兴\]</sup>  
@@ -1597,7 +1597,7 @@
 1. 【[居住](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jy_chv.md#居住)】`jy1 chv6` <sup>[如东]</sup> 长期生活的一个地方。  
 1. 【[居多](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jy_du.md#居多)】`jy1 du1` <small>/t͡ɕy1 tɤɯ1/<sup>泰兴</sup></small> 占多数<sup>\[泰兴\]</sup>：同意的人～<sup>\[泰兴\]</sup>  
 1. 【[居后](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jy_heu.md#居后)】`jy1 heu6` <sup>[如皋]</sup> 空间或时间上都在后。  
-1. 【[居虎霸下](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jy_hv_ba_xia.md#居虎霸下)】`jy1 hv3 ba5 xia6` <small>/t͡ɕy1 xu3 pa5 ɕia6/<sup>兴化</sup>, /t͡ɕy1 fu3 pa5 ɕia1/<sup>泰县</sup></small> ① 形容盛气凌人的样子<sup>\[兴化\]</sup>：他不过当个民兵营长，老～的训人。<sup>\[兴化\]</sup> ② 盛气凌人<sup>\[泰县\]</sup>：他经常～的训人。<sup>\[泰县\]</sup>  
+1. 【[居虎霸下](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jy_hv_ba_xia.md#居虎霸下)】`jy1 hv3 ba5 xia6` <small>/t͡ɕy1 xu3 pa5 ɕia6/<sup>兴化</sup>, /t͡ɕy1 fu3 pa5 ɕia1/<sup>泰县</sup></small> ① 形容盛气凌人的样子\[兴化：南部少数村镇语。\]：他不过当个民兵营长，老～的训人。<sup>\[兴化\]</sup> ② 盛气凌人<sup>\[泰县\]</sup>：他经常～的训人。<sup>\[泰县\]</sup>  
 1. 【[居因](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jy_ien.md#居因)】`jy1 ien1` <sup>[东台]</sup> 满以为、原以为：天气不好，～你不得来的。  
 1. 【[居家过日子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jy_jia_gu_rih.md#居家过日子)】`jy1 jia1 gu5 rih8 zz` <sup>[如皋]</sup> 平常百姓，家常生活，有勤俭、简朴的意味。  
 1. 【[居家人家](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jy_jia_ren_ga.md#居家人家)】`jy1 jia1 ren2 ga` <sup>[如皋]</sup> 平常百姓家。  
@@ -1608,7 +1608,7 @@
 1. 【[居乡人家](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jy_xian_ren_ga.md#居乡人家)】`jy1 xian1 ren2 ga` <sup>[如皋]</sup> 住在乡村中的人家。与街上人家相对。  
 1. 【[居心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jy_xien.md#居心)】`jy1 xien1` <sup>[如皋]</sup> 打算、想：他家有事，我～去帮忙的，又捱岔掉啊。  
 1. 【[居先](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jy_xin.md#居先)】`jy1 xin1` <sup>[如皋]</sup> 时空位置相对在前。  
-1. 【[拘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jy.md#拘)】`jy1` <small>/t͡ɕy1/<sup>兴化</sup>, /t͡ɕy1/<sup>如皋</sup></small> ① 恭谨，转为敬请和礼让<sup>\[如皋\]</sup>：～座、～行、～酒、～菜。<sup>\[如皋\]</sup> ② 穿在牛鼻中膈下的小木棒或铁环，用来套牛绳。<sup>\[兴化\]</sup> ③ 旧俗，在小孩鼻中带的金属小环。意为拘住孩子不让“走”（死）了。又称“鼻～”。<sup>\[兴化\]</sup> ④ 人一时迷糊发怔的样子（*跔）<sup>\[泰州\]</sup>：他捱领导凶吖发咖～，差点儿捱门槛𢴬个大跟头。<sup>\[泰州\]</sup>｜他这阵子怕的是～啊唻，一盘稳赢的棋竟然弄吖输掉啊。<sup>\[泰州\]</sup>  
+1. 【[拘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jy.md#拘)】`jy1` <small>/t͡ɕy1/<sup>兴化</sup>, /t͡ɕy1/<sup>如皋</sup></small> ① 恭谨，转为敬请和礼让<sup>\[如皋\]</sup>：～座、～行、～酒、～菜。<sup>\[如皋\]</sup> ② 穿在牛鼻中膈下的小木棒或铁环，用来套牛绳。<sup>\[兴化\]</sup> ③ 旧俗，在小孩鼻中带的金属小环。意为拘住孩子不让“走”（死）了。\[兴化：又称“鼻拘”。\] ④ 人一时迷糊发怔的样子（*跔）<sup>\[泰州\]</sup>：他捱领导凶吖发咖～，差点儿捱门槛𢴬个大跟头。<sup>\[泰州\]</sup>｜他这阵子怕的是～啊唻，一盘稳赢的棋竟然弄吖输掉啊。<sup>\[泰州\]</sup>  
 1. 【[拘礼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jy_li.md#拘礼)】`jy1 li3` <small>/t͡ɕy1 lʝ3/<sup>泰兴</sup></small> ① 客气、谦让；拘泥于礼节<sup>\[东台\]</sup>：都是家里人，你不要～！<sup>\[东台\]</sup> ② 拘泥于礼法、礼节。<sup>\[泰兴\]</sup>  
 1. 【[拘<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jy_r.md#拘<sub>儿</sub>)】`jy1 r` <sup>[泰州]</sup> ① 牛拘：小牛大啊唻，要同它戴～唻。 ② 旧时男孩鼻饰，黄金细环，别在鼻中，挂于上唇，旧时家长担心小孩早夭，给小孩戴拘儿，取其“拘住不走”之义：他家这个小伙五房佮咖一个，打小就戴～，一直戴到16岁才除掉。  
 1. 【[椐木](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jy_moh.md#椐木)】`jy1 moh8` <sup>[泰州]</sup> 椐树木料：这张～大橱还是老爹当年结婚打的。  
