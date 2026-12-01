@@ -2733,6 +2733,7 @@
 1. 【[说不上嘴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shuh_beh_shan_zuei.md#说不上嘴)】`shuh7 beh7 shan6 zuei3` <small>/sʊʔ7 pəʔ7 sɑŋ1 t͡suəɪ3/<sup>泰兴</sup></small> 犹言说不出口，不值得说。<sup>\[泰兴\]</sup>  
 1. 【[说壁脚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shuh_bieh_jiah.md#说壁脚)】`shuh7 bieh7 jiah7` <sup>[如东]</sup> 在背后说别人的坏话。  
 1. 【[说㪬话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shuh_chuah_hua.md#说㪬话)】`shuh7 chuah8 hua6` <sup>[东台]</sup> 说话太直，不拐弯，不留后手，让人难以接受。  
+1. 【[说住](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shuh_chv.md#说住)】`shuh7 chv` <small>/sʊʔ7 t͡sʰu/<sup>泰兴</sup></small> 言中<sup>\[泰兴\]</sup>：箇回捱他～啊，真的跑啊错啊<sup>\[泰兴\]</sup>  
 1. 【[说打就挦毛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shuh_da_qieu_qin.md#说打就挦毛)】`shuh7 da3 qieu6 qin2 mo2` <sup>[东台]</sup> 形容不由分说，说了就动手，不加思考，多含贬义。  
 1. 【[说打就动手](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shuh_da_qieu_ton.md#说打就动手)】`shuh7 da3 qieu6 ton6 sheu3` <small>/sʊʔ7 tɑ3 t͡ɕʰiɤɯ1 tʰɔŋ1 ɕiɤɯ3/<sup>泰兴</sup></small> 喻一旦决定，就立即行动，雷厉风行。也说“说打就前跑”。<sup>\[泰兴\]</sup>  
 1. 【[说大话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shuh_da_hua.md#说大话)】`shuh7 da6 hua6` <small>/sʊʔ7 tɑ1 xuɑ1/<sup>泰兴</sup></small> 夸口；吹牛。<sup>\[泰兴\]</sup>  
