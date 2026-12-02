@@ -1,5 +1,6 @@
 # 大伯子
 da6 boh7 zz
+xh:da6 boh zz
 rg:da5 boh7 zz
 + 丈夫的兄长。
   * 兴化方言词典
