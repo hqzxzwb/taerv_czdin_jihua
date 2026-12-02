@@ -964,7 +964,7 @@
 1. 【[清大老早](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_da_lo_zo.md#清大老早)】`qien1 da5 lo3 zo3` <sup>[泰州]</sup> ① 非常早的、清新而安宁的早晨：清大老早的，请你嘴里同我放吖干净点儿，说话不要 ② 带臊子。  
 1. 【[清大八早的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_da_baeh_zo.md#清大八早的)】`qien1 da6 baeh7 zo3 dii` <sup>[如皋]</sup> 叹指很早地。  
 1. 【[清大白日的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_da_poh_rih.md#清大白日的)】`qien1 da6 poh8 rih8 dii` <small>/t͡ɕʰiəŋ1 ta1 pʰɔʔ8 ɻiʔ8 tei/<sup>如皋</sup></small> 光天化日之下<sup>\[如皋\]</sup>：我～看见他进来的，怎吖说他不曾来过？<sup>\[如皋\]</sup>  
-1. 【[清大早起](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_da_zo_qi.md#清大早起)】`qien1 da6 zo3 qi` <sup>[兴化]</sup> 见“大清早起”。  
+1. 【[清大早起](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_da_zo_qi.md#清大早起)】`qien1 da6 zo3 qi` <small>/t͡ɕʰin1 ta6 t͡sɔ3 t͡ɕʰi/<sup>兴化</sup></small> 清晨\[兴化：同“大清早起”。\]  
 1. 【[清大早起的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_da_zo_qi.md#清大早起的)】`qien1 da6 zo3 qi3 dii` <sup>[如皋]</sup> 很早地。  
 1. 【[清沰沰的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_dah_dah_dii.md#清沰沰的)】`qien1 dah7 dah7 dii` <sup>[如皋]</sup> 状液体澄清无色。  
 1. 【[清当当的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_dan_dan_dii.md#清当当的)】`qien1 dan5 dan5 dii` <small>/t͡ɕʰiəŋ1 tã5 tã5 tei/<sup>如皋</sup></small> ① 状家中很空旷。<sup>\[如皋\]</sup> ② 印象清晰<sup>\[如皋\]</sup>：他在世的样子我～记得。<sup>\[如皋\]</sup>  
@@ -1207,8 +1207,7 @@
 1. 【[近理](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_li.md#近理)】`qien6 li3` <sup>[兴化]</sup> 有道理、符合情理：老校长见他说得～，沉吟了一会，即表示同意了。  
 1. 【[近路](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_lv.md#近路)】`qien6 lv6` <sup>[如东]</sup> 距离最短的路。比喻做事简捷爽利，不绕弯子，不搞繁琐：走～。  
 1. 【[近巧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_qio.md#近巧)】`qien6 qio` <sup>[东台]</sup> 路途近一些：现在苏通大桥一通，到上海比过去～多啊。  
-1. 【[近觑眼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_qy_ngaen.md#近觑眼)】`qien6 qy ngaen3` <sup>[兴化]</sup> 近视眼。  
-1. 【[近𥋖眼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_qy_ngaen.md#近𥋖眼)】`qien6 qy1 ngaen3` <sup>[如皋]</sup> 近视眼。  
+1. 【[近𥋖眼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_qy_ngaen.md#近𥋖眼)】`qien6 qy1 ngaen3` <small>/t͡ɕʰin6 t͡ɕʰy ɛ̃3/<sup>兴化</sup>, /t͡ɕʰiəŋ1 t͡ɕʰy1 ŋẽ3/<sup>如皋</sup></small> 近视眼。<sup>\[如皋\]</sup>\[兴化：同“𥋖𥋖眼”。《兴化方言词典》作“近觑眼”。\]  
 1. 【[近身](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_shen.md#近身)】`qien6 shen1` <sup>[兴化]</sup> 接触身体：她又是哭又是跳，就是不让那个男的～。｜爱娘把顾娘子相待甚厚，并提控不进房、不～的事，说了一遍。（《二刻》十五）  
 1. 【[靖海门](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_hae_men.md#靖海门)】`qien6 hae3 men2` <sup>[如皋]</sup> 明代如皋东城门名。  
 1. 【[静堂白日](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_tan_poh_rih.md#静堂白日)】`qien6 tan2 poh8 rih8` <sup>[如东]</sup> 天气晴朗的白天：～的坐啊家里不去劳动。  
@@ -1549,7 +1548,7 @@
 1. 【[缲纽扣<sub>儿</sub>条<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qio_nieu_keu_r.md#缲纽扣<sub>儿</sub>条<sub>儿</sub>)】`qio1 nieu3 keu1 r tio2 r` <sup>[如皋]</sup> 将“斜口”横卷，“缲”成条，供打“桃儿”、做“纽扣儿”用。  
 1. 【[跷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qio.md#跷)】`qio1` <small>/t͡ɕʰiɔ1/<sup>如皋</sup></small> ① 作梗<sup>\[如皋\]</sup>：你做事，他总同你～。<sup>\[如皋\]</sup> ② 舌头僵硬不能活动<sup>\[泰州\]</sup>：你哿是嘴里发咖～，问你话怎吖不说的？<sup>\[泰州\]</sup> ③ 以狡辩而刁难，以貌似正确的借口阻住某件事情不办<sup>\[泰州\]</sup>：不是他～住啊，这件事就通过啊。<sup>\[泰州\]</sup>｜拆迁总体顺利，就是他个人硬～，到现在都不曾搬。<sup>\[泰州\]</sup> ④ 脚向上抬<sup>\[泰州\]</sup>：你把脚～起来跨过去。<sup>\[泰州\]</sup> ⑤ 抬脚搁在他物之上<sup>\[泰州\]</sup>：你把腿子～啊人身上，不好。<sup>\[泰州\]</sup> ⑥ 泛指竖起<sup>\[泰州\]</sup>：提到老王，各个～大拇指。<sup>\[泰州\]</sup>  
 1. 【[跷的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qio_dii.md#跷的)】`qio1 dii` <sup>[如皋]</sup> 波折，不顺。  
-1. 【[跷二郎腿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qio_er_lan_tuei.md#跷二郎腿)】`qio1 er6 lan tuei3` <sup>[兴化]</sup> 坐着的时候，把一条腿搁在另一条腿上的姿势。  
+1. 【[跷二郎腿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qio_er_lan_tuei.md#跷二郎腿)】`qio1 er6 lan tuei3` <small>/t͡ɕʰiɔ1 ɚ6 laŋ tʰəi3/<sup>兴化</sup></small> 坐着的时候，把一条腿搁在另一条腿上的姿势。\[兴化：同“大腿跷二腿”。\]  
 1. 【[跷二郎腿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qio_er_lan_tuei.md#跷二郎腿)】`qio1 er6 lan2 tuei3-ty3` <sup>[如皋]</sup> 坐着，将一条腿搁在另一条腿上，晃着。  
 1. 【[跷夹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qio_gaeh.md#跷夹)】`qio1 gaeh7` <sup>[如东]</sup> 指桑骂槐，暗语伤人。  
 1. 【[跷𠵹头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qio_gan_teu.md#跷𠵹头)】`qio1 gan1 teu2` <small>/t͡ɕʰiɔ1 kã1 tʰei2/<sup>如皋</sup></small> 先反对后顺从的性<sup>\[如皋\]</sup>：他是个～，又不是不做，总要先同你顶下子。<sup>\[如皋\]</sup>  
@@ -1664,13 +1663,13 @@
 1. 【[曲酒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qioh_jieu.md#曲酒)】`qioh7 jieu3` <small>/t͡ɕʰiɔʔ7 t͡ɕiɤɯ3/<sup>泰兴</sup></small> 烧酒。<sup>\[泰兴\]</sup>  
 1. 【[曲里拐弯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qioh_lii_guae_vaen.md#曲里拐弯)】`qioh7 lii guae3 vaen1` 弯弯曲曲。<sup>\[如东\]</sup><sup>\[东台\]</sup>：这根树条～的，不好用。<sup>\[如东\]</sup>｜老巷子～的，非改造不可。<sup>\[东台\]</sup>  
 1. 【[曲势](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qioh_shr.md#曲势)】`qioh7 shr5` <small>/t͡ɕʰiɔʔ7 sɿ5/<sup>泰县</sup></small> （禁忌语）形容人姿势难看<sup>\[泰县\]</sup>：看他那个～，让人受不了。<sup>\[泰县\]</sup>  
-1. 【[局](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qioh.md#局)】`qioh8` <small>/t͡ɕʰyɔʔ8/<sup>兴化</sup></small> ① 行政单位。<sup>\[如东\]</sup>：民政～。<sup>\[如东\]</sup> ② 运气<sup>\[东台\]</sup><sup>\[兴化\]</sup>：呆人有呆～。<sup>\[东台\]</sup>｜他今年走～，刬遇好事。<sup>\[兴化\]</sup>  
-1. 【[局促](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qioh_coh.md#局促)】`qioh8 coh7` <small>/t͡ɕʰyɔʔ8 t͡sʰɔʔ7/<sup>兴化</sup></small> ① 拘谨不自然。<sup>\[东台\]</sup> ② 短促、急促<sup>\[兴化\]</sup>：明吖集中时间太～，怕来不洎。<sup>\[兴化\]</sup>  
+1. 【[局](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qioh.md#局)】`qioh8` <small>/t͡ɕʰiɔʔ8/<sup>兴化</sup></small> ① 行政单位。<sup>\[如东\]</sup>：民政～。<sup>\[如东\]</sup> ② 运气<sup>\[东台\]</sup><sup>\[兴化\]</sup>：呆人有呆～。<sup>\[东台\]</sup>｜他今年走～，刬遇好事。<sup>\[兴化\]</sup>  
+1. 【[局促](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qioh_coh.md#局促)】`qioh8 coh7` <small>/t͡ɕʰiɔʔ8 t͡sʰɔʔ7/<sup>兴化</sup></small> ① 拘谨不自然。<sup>\[东台\]</sup> ② 短促、急促<sup>\[兴化\]</sup>：明吖集中时间太～，怕来不洎。<sup>\[兴化\]</sup>  
 1. 【[局大](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qioh_da.md#局大)】`qioh8 da6` <small>/t͡ɕʰiɔʔ8 ta1/<sup>如皋</sup></small> ① 运气好，幸好。<sup>\[如皋\]</sup> ② 机遇或者机会非常好<sup>\[泰州\]</sup>：你今朝子～，晚来一步报名就结束咖唻。<sup>\[泰州\]</sup>｜这小伙～，20分问答题正好是他头天晚上复习到的。<sup>\[泰州\]</sup>  
 1. 【[局好](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qioh_ho.md#局好)】`qioh8 ho3` <small>/t͡ɕʰiɔʔ8 xɔ3/<sup>如皋</sup></small> ① 运气好，幸好。<sup>\[如皋\]</sup> ② 遇上好机会。<sup>\[如东\]</sup>  
-1. 【[局气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qioh_qi.md#局气)】`qioh8 qi` <small>/t͡ɕʰyɔʔ8 t͡ɕʰi/<sup>兴化</sup>, /t͡ɕʰiɔʔ8 t͡ɕʰʝ/<sup>如皋</sup>, /t͡ɕʰiɔʔ8 t͡ɕʰʝ/<sup>泰兴</sup></small> 运气<sup>\[如皋\]</sup><sup>\[兴化\]</sup><sup>\[泰兴\]</sup>：今朝～好，遇啊好人。<sup>\[如皋\]</sup>｜今吖～大唻！没多晚就钓到一条大花鱼。<sup>\[兴化\]</sup>｜豆腐烧肉，各人碰局<sup>\[泰兴\]</sup>  
+1. 【[局气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qioh_qi.md#局气)】`qioh8 qi` <small>/t͡ɕʰiɔʔ8 t͡ɕʰi/<sup>兴化</sup>, /t͡ɕʰiɔʔ8 t͡ɕʰʝ/<sup>如皋</sup>, /t͡ɕʰiɔʔ8 t͡ɕʰʝ/<sup>泰兴</sup></small> 运气<sup>\[如皋\]</sup><sup>\[兴化\]</sup><sup>\[泰兴\]</sup>：今朝～好，遇啊好人。<sup>\[如皋\]</sup>｜今吖～大唻！没多晚就钓到一条大花鱼。<sup>\[兴化\]</sup>｜豆腐烧肉，各人碰局<sup>\[泰兴\]</sup>  
 1. 【[局气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qioh_qi.md#局气)】`qioh8 qi5` <small>/t͡ɕʰiɔʔ8 t͡sʰɿ5/<sup>泰县</sup></small> ① 运气<sup>\[如东\]</sup><sup>\[东台\]</sup><sup>\[泰州\]</sup>：～好。<sup>\[如东\]</sup>｜今吖～真好，花两块钱就摸到一个大奖。<sup>\[东台\]</sup>｜今朝打牌的～好，回回抓到大王。<sup>\[泰州\]</sup>｜还是老王的～好，今朝晚会的特等奖捱他摸咖去啊。<sup>\[泰州\]</sup> ② 好运气<sup>\[泰县\]</sup>：你这次真～，买啊一张奖券就中吖。<sup>\[泰县\]</sup>  
-1. 【[局运](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qioh_yen.md#局运)】`qioh8 yen6` <small>/t͡ɕʰyɔʔ8 yn6/<sup>兴化</sup></small> ① 碰上的运气。<sup>\[如东\]</sup>：你的～不错。<sup>\[如东\]</sup> ② 运气。<sup>\[兴化\]</sup>  
+1. 【[局运](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qioh_yen.md#局运)】`qioh8 yen6` <small>/t͡ɕʰiɔʔ8 yn6/<sup>兴化</sup></small> ① 碰上的运气。<sup>\[如东\]</sup>：你的～不错。<sup>\[如东\]</sup> ② 运气。<sup>\[兴化\]</sup>  
 1. 【[焗油](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qioh_ieu.md#焗油)】`qioh8 ieu2` <sup>[东台]</sup> 一种染发护发方法。  
 1. 【[穷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qion.md#穷)】`qion2` <small>/t͡ɕʰioŋ2/<sup>兴化</sup></small> ① 无休止地<sup>\[兴化\]</sup>：他一天到晚～祷啯，甚的周正事也不会做。<sup>\[兴化\]</sup>｜他就晓得～吃、～喝，手上一个钱抓不住。<sup>\[兴化\]</sup> ② 用作名词前缀，表示内心愤怒、不满等负面情绪<sup>\[泰州\]</sup>：～天雨就落个不歇。<sup>\[泰州\]</sup>｜～书有甚的读头。<sup>\[泰州\]</sup>｜你哿能不下这个～棋。<sup>\[泰州\]</sup>｜不吃这个～烟唻。<sup>\[泰州\]</sup>｜倒头～戏有甚的看头。<sup>\[泰州\]</sup>｜不开这个～车子。<sup>\[泰州\]</sup>  
 1. 【[穷不过一世，富不过三代](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qion_beh_gu_ieh.md#穷不过一世，富不过三代)】`qion2 beh7 gu5 ieh7 shr5 fv5 beh7 gu5 saen1 tae6` <sup>[东台]</sup> 穷则思变，富则养尊处优，都易转向反面。  
@@ -1845,14 +1844,14 @@
 1. 【[随便](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_pin.md#随便)】`qy2 pin6` <small>/t͡ɕʰy2 pʰiɪ̃1/<sup>泰县</sup></small> 随便<sup>\[泰县\]</sup>：这件事～那个去都行。<sup>\[泰县\]</sup>  
 1. 【[随便哪歇果](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_pin_la_xih.md#随便哪歇果)】`qy2 pin6 la3 xih7 gu3` <sup>[如皋]</sup> 任何时间都行。  
 1. 【[随便哪歇刻<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_pin_la_xih.md#随便哪歇刻<sub>儿</sub>)】`qy2 pin6 la3 xih7 keh9 r` <sup>[如皋]</sup> 任何时间都行。  
-1. 【[𥋖𥋖眼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_qy_ngaen.md#𥋖𥋖眼)】`qy2 qy2 ngaen3` <sup>[兴化]</sup> 近视眼。  
+1. 【[𥋖𥋖眼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_qy_ngaen.md#𥋖𥋖眼)】`qy2 qy2 ngaen3` <small>/t͡ɕʰy2 t͡ɕʰy2 ɛ̃3/<sup>兴化</sup></small> 近视眼。\[兴化：《兴化方言词典》作“觑觑眼”。也称“近𥋖眼”。\]  
 1. 【[取](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy.md#取)】`qy3` <sup>[如皋]</sup> 迷信者认为雷击是提取、捉某种妖怪：一声雷响，树洞里的大蛇捱～啊走啊。  
 1. 【[取到鱼艎板都会说话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_do_y_van.md#取到鱼艎板都会说话)】`qy3 do5 y2 van2 baen3 du1 huei6 shuh7 hua6` <sup>[东台]</sup> 有了成绩本无关的人也能总结经验说现成话。  
 1. 【[取用](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_ion.md#取用)】`qy3 ion` <sup>[东台]</sup> 也作“取容”，有效的容量和实际作用：这厨房不小，蛮有～的/这包太小，没得～。  
 1. 【[取钱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_qin.md#取钱)】`qy3 qin2` <sup>[如东]</sup> 拿钱。例如到银行去～。挣钱：下海～。  
 1. 【[取巧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_qio.md#取巧)】`qy3 qio3` <sup>[如东]</sup> ① 用巧妙的方法获得成功：做这件事要～ ② 用巧妙的手段谋取不正当的利益：投机～。  
 1. 【[取笑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_xio.md#取笑)】`qy3 xio5` <small>/t͡sʰuəɪ3 ɕiɔ5/<sup>泰兴</sup></small> ① 开玩笑。<sup>\[如东\]</sup>：不要～。嘲笑。<sup>\[如东\]</sup> ② 耍笑；开玩笑。<sup>\[泰兴\]</sup>  
-1. 【[取鱼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_y.md#取鱼)】`qy3 y2` <small>/t͡ɕʰy3 y2/<sup>兴化</sup>, /t͡ɕʰy3 y2/<sup>如皋</sup></small> ① 捕鱼。谚语<sup>\[如皋\]</sup>：～不在早市；吃鱼没得～乐。<sup>\[如皋\]</sup> ② 捕鱼<sup>\[兴化\]</sup>：一天，有四个身材结实的渔夫，正在手持钢叉～。（兴文《康王报恩“四义阁”》）‖<sup>\[兴化\]</sup>｜谚曰：吃鱼不如～乐。<sup>\[兴化\]</sup>  
+1. 【[取鱼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_y.md#取鱼)】`qy3 y2` <small>/t͡ɕʰy3 y2/<sup>兴化</sup>, /t͡ɕʰy3 y2/<sup>如皋</sup></small> ① 捕鱼。谚语<sup>\[如皋\]</sup>：～不在早市；吃鱼没得～乐。<sup>\[如皋\]</sup> ② 捕鱼<sup>\[兴化\]</sup>：一天，有四个身材结实的渔夫，正在手持钢叉～。（兴文：《康王报恩“四义阁”》）<sup>\[兴化\]</sup>｜谚曰：吃鱼不如～乐。<sup>\[兴化\]</sup>  
 1. 【[娶嫲嫲<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_ma_ma_r.md#娶嫲嫲<sub>儿</sub>)】`qy3 ma3 ma3 r` <sup>[如皋]</sup> 娶妻。  
 1. 【[娶马马](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_ma_ma.md#娶马马)】`qy3 ma3 ma` <small>/t͡ɕʰy3 ma3 ma/<sup>兴化</sup></small> 娶妻<sup>\[兴化\]</sup><sup>\[泰州\]</sup>：“我不能……叫土地老爷土地奶奶搬家，让房子给我～吧？”（《皮五辣子》一）<sup>\[兴化\]</sup>  
 1. 【[娶女将](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_ny_jian.md#娶女将)】`qy3 ny3 jian5` <sup>[如皋]</sup> 娶妻。  
@@ -1864,7 +1863,7 @@
 1. 【[去啊灯油钱，坐啊黑地里](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_a_den_ieu.md#去啊灯油钱，坐啊黑地里)】`qy5 a den1 ieu2 qin2 cu6 a heh7 ti6 lii` <sup>[东台]</sup> 做了好事没有人知道。  
 1. 【[去个肏薄𪨊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_gu_reh_pah.md#去个肏薄𪨊)】`qy5 gu5 reh8 pah8 son2` <sup>[如皋]</sup> 恨恨地决定不去。  
 1. 【[去货](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_hu.md#去货)】`qy5 hu5` <sup>[如皋]</sup> 贬指死。  
-1. 【[去华](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_hua.md#去华)】`qy5 hua2` <small>/t͡ɕʰy5 xua2/<sup>兴化</sup>, /t͡ɕʰy5 xua2/<sup>如皋</sup>, /t͡ɕʰy5 xua2/<sup>泰县</sup></small> ① 见“去货”。<sup>\[如皋\]</sup> ② 死亡的隐语<sup>\[东台\]</sup>：那人病吖好些年，这一次恐怕要～。<sup>\[东台\]</sup> ③ 死亡的隐语（语气不庄重）<sup>\[兴化\]</sup>：庄东二老头子咋晚～！<sup>\[兴化\]</sup> ④ 死了<sup>\[泰县\]</sup>：这条巷子今吖又～啊一个。<sup>\[泰县\]</sup>  
+1. 【[去华](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_hua.md#去华)】`qy5 hua2` <small>/t͡ɕʰy5 xua2/<sup>兴化</sup>, /t͡ɕʰy5 xua2/<sup>如皋</sup>, /t͡ɕʰy5 xua2/<sup>泰县</sup></small> ① 见“去货”。<sup>\[如皋\]</sup> ② 死亡的隐语<sup>\[东台\]</sup>：那人病吖好些年，这一次恐怕要～。<sup>\[东台\]</sup> ③ 死亡的隐语（语气不庄重）<sup>\[兴化\]</sup>：庄东二老头子咋晚～唈！<sup>\[兴化\]</sup> ④ 死了<sup>\[泰县\]</sup>：这条巷子今吖又～啊一个。<sup>\[泰县\]</sup>  
 1. 【[去你家肏𪨊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_nii_ga_reh.md#去你家肏𪨊)】`qy5 nii3 ga reh8 son2` <sup>[如皋]</sup> 恨恨地决定不去。  
 1. 【[去你个灯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_nii_gu_den.md#去你个灯)】`qy5 nii3 gu5 den1` <sup>[东台]</sup> 相当于滚吧，不跟你搭讪。  
 1. 【[去年子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_nin_zz.md#去年子)】`qy5 nin zz` <sup>[如皋]</sup> 去年。  
@@ -1890,9 +1889,9 @@
 1. 【[聚财](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_cae.md#聚财)】`qy6 cae2` <sup>[兴化]</sup> 形容节俭：这个人不～，有一千用八百，还有二百不过宿。  
 1. 【[聚住块<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_chv_kuae_r.md#聚住块<sub>儿</sub>)】`qy6 chv6 kuae5 r` <sup>[如皋]</sup> 聚集在一起。  
 1. 【[聚花过路黄](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_hua_gu_lv.md#聚花过路黄)】`qy6 hua1 gu5 lv6 huan2` <sup>[如东]</sup> 报春花科植物聚花过路黄，多年生草本。茎浓紫红色，分枝多，下部匍匐节处生不定根，上部斜升。单叶交互对生，枝端密集，广心形，全缘，边缘有绿红色小点。花黄色，单生于枝端叶腋。朔果种子多数。生于路旁。  
-1. 【[聚气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_qi.md#聚气)】`qy6 qi5` <sup>[兴化]</sup> 使热气聚集起米，不致扩散：“……（浴室门）老是敞着……池子里不～，哪里能出汗呢……”（《皮五辣子》一）  
+1. 【[聚气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_qi.md#聚气)】`qy6 qi5` <small>/t͡ɕʰy6 t͡ɕʰi5/<sup>兴化</sup></small> 使热气聚集起来，不致扩散<sup>\[兴化\]</sup>：“……（浴室门）老是敞着……池子里不～，哪里能出汗呢……”（《皮五辣子》一）<sup>\[兴化\]</sup>  
 1. 【[聚钱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_qin.md#聚钱)】`qy6 qin2` <sup>[兴化]</sup> 把节省下来或暂时不用的钱积存起来：～缴学费。  
-1. 【[聚头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_teu.md#聚头)】`qy6 teu2` <small>/t͡ɕʰy6 tʰɤ2/<sup>兴化</sup></small> ① 船上负责在船头瞭望测水、收放错的船工。收入分配份额为1.33。<sup>\[如东\]</sup> ② 聚集、聚合<sup>\[兴化\]</sup>：明朝春游，早上七点在四牌楼～。俗语<sup>\[兴化\]</sup>｜不是冤家不～。<sup>\[兴化\]</sup>  
+1. 【[聚头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_teu.md#聚头)】`qy6 teu2` <small>/t͡ɕʰy6 tʰɤ2/<sup>兴化</sup></small> ① 船上负责在船头瞭望测水、收放错的船工。收入分配份额为1.33。<sup>\[如东\]</sup> ② 聚集、聚合<sup>\[兴化\]</sup>：明朝春游，早上七点在四牌楼～。<sup>\[兴化\]</sup>｜俗语：不是冤家不～。<sup>\[兴化\]</sup>  
 1. 【[遂啊肚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_a_tv.md#遂啊肚)】`qy6 a tv6` <sup>[如皋]</sup> ① 腹内由不适转为正常，大便转为正常。 ② 婴儿由脐㞎转为正常大便。  
 1. 【[遂肚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qy_tv.md#遂肚)】`qy6 tv6` <sup>[如皋]</sup> 常指腹泻后腹中恢复舒适，大便正常。  
 1. 【[瘸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qya.md#瘸)】`qya2` <sup>[兴化]</sup> 用不正当手段取得：这手机是～得来的。  

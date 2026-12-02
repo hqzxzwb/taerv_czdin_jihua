@@ -52,7 +52,7 @@
 1. 【[瘕火](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_hu.md#瘕火)】`ha2 hu3` <sup>[兴化]</sup> 无名火：老周正在发～，骂人哎！  
 1. 【[瘕货](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_hu.md#瘕货)】`ha2 hu5` <sup>[兴化]</sup> 形容愚拙的人：这个～，这些丑事哿能够告诵人嗷？  
 1. 【[瘕话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_hua.md#瘕话)】`ha2 hua6` <sup>[兴化]</sup> 愚蠢可笑的话：他动不动说～，把人弄得莫名其妙。｜“老儿，莫说～。我们出家人，不走回头路”。（《西游记》二十）  
-1. 【[瘕魔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_mu.md#瘕魔)】`ha2 mu2` <sup>[兴化]</sup> 形容人遇事过于认真：他领一次工资，几百块钱数啊又数，真是～。  
+1. 【[瘕魔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_mu.md#瘕魔)】`ha2 mu2` <small>/xa2 mo2/<sup>兴化</sup></small> 形容人遇事过于认真\[兴化：同“迂瘕”。\]：他领一次工资，几百块钱数啊又数，真是～。<sup>\[兴化\]</sup>  
 1. 【[瘕尿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_xy.md#瘕尿)】`ha2 xy1` ① 撒尿。<sup>\[如东\]</sup> ② 比喻说不出好话来。<sup>\[如东\]</sup>：他在下～。<sup>\[如东\]</sup> ③ 傻瓜。<sup>\[如东\]</sup> ④ 呆，笨，反应迟钝。东台词典写“蛤虚”。因为癞蛤蟆在人们印象中形象呆笨、丑陋。<sup>\[东台\]</sup>  
 1. 【[瘕ʲ](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha.md#瘕ʲ)】`ha2` 傻，呆  
 1. 【[蛤蟆乌子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ma_v_zz.md#蛤蟆乌子)】`ha2 ma v1 zz` <small>/xɑ2 mɑ ʋ1 t͡sɿ/<sup>泰兴</sup></small> 成群游动的蝌蚪。<sup>\[泰兴\]</sup>  
@@ -2433,7 +2433,7 @@
 1. 【[湖绸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_cheu.md#湖绸)】`hv2 cheu2` <sup>[泰州]</sup> 湖州所产的一种丝织物，经纬用生丝所制成的强拈丝线，染后表面有明显皱纹，做成衣服坚实耐穿。  
 1. 【[湖桑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_san.md#湖桑)】`hv2 san1` <small>/xu2 saŋ1/<sup>兴化</sup>, /fʋ2 sɑŋ1/<sup>泰兴</sup></small> ① 一种树干不高，叶大而肥的桑树品种，叶用来喂蚕。<sup>\[兴化\]</sup> ② 桑树的一种。叶片肥大鲜嫩，是养蚕的上好饲料。<sup>\[泰兴\]</sup>  
 1. 【[湖心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_xien.md#湖心)】`hv2 xien1` <small>/xu2 ɕin1/<sup>兴化</sup></small> 湖泊的中央<sup>\[兴化\]</sup>：这纵堡湖上，湖边的芦柴稳稳的，～的水面平平的……（马春阳：《双灯照》）<sup>\[兴化\]</sup>  
-1. 【[狐大仙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_da_xin.md#狐大仙)】`hv2 da6 xin1` <small>/xu2 ta ɕiɪ̃1/<sup>兴化</sup></small> 狐仙\[东台：旧时东台城称狐狸为“大仙”。逢年过节人们敬香供奉，祈求～保宅内老小平安。\]\[兴化：迷信的人惧狐、鼬为祟，称之为～\]：“……总以为有个～在跟着你哩！哪晓得你面前居然还用着细探子呢。”（《火烧赤壁》五）<sup>\[兴化\]</sup>  
+1. 【[狐大仙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_da_xin.md#狐大仙)】`hv2 da6 xin1` <small>/xu2 ta ɕiɪ̃1/<sup>兴化</sup></small> 狐仙\[东台：旧时东台城称狐狸为“大仙”。逢年过节人们敬香供奉，祈求～保宅内老小平安。\]\[兴化：迷信的人惧狐、鼬为祟，称之为～。同“大仙”。\]：“……总以为有个～在跟着你哩！哪晓得你面前居然还用着细探子呢。”（《火烧赤壁》五）<sup>\[兴化\]</sup>  
 1. 【[狐狸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_li.md#狐狸)】`hv2 li2` <sup>[如东]</sup> 犬科动物狐狸，也称狐。  
 1. 【[狐狸精](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_li_jien.md#狐狸精)】`hv2 li2 jien1` <small>/fu2 lʝ2 t͡ɕiəŋ1/<sup>如皋</sup>, /fʋ2 lʝ2 t͡ɕiŋ1/<sup>泰兴</sup></small> ① 传说中的狐狸精非常漂亮，比喻打扮妖艳的女人。<sup>\[如东\]</sup> ② 比喻狡猾的人。<sup>\[如东\]</sup> ③ 传说中的妖怪之一，由狐修炼而成。<sup>\[如皋\]</sup> ④ 詈语，专指勾引男人的女人。<sup>\[如皋\]</sup> ⑤ 狐仙、狐妖的俗称。常以喻妖冶淫荡的女子。<sup>\[泰兴\]</sup>  
 1. 【[狐狸精𢪯尾巴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_li_jien_tae.md#狐狸精𢪯尾巴)】`hv2 li2 jien1 tae1 vei3 ba` <sup>[如皋]</sup> 打扮、伪装得再好，总要露出真相。  
@@ -2477,7 +2477,7 @@
 1. 【[胡燕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_in.md#胡燕)】`hv2 in5` <sup>[如东]</sup> 燕科动物金腰燕，身体比家燕略大。  
 1. 【[胡椒粉子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_jio_fen_zz.md#胡椒粉子)】`hv2 jio fen3 zz` <small>/xu2 t͡ɕiɔ fən3 t͡sɿ/<sup>兴化</sup></small> 干辣椒磨成的粉末，可作调味品。<sup>\[兴化\]</sup>  
 1. 【[胡椒末子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_jio_muh_zz.md#胡椒末子)】`hv2 jio muh8 zz` <small>/xu2 t͡ɕiɔ muʔ8 t͡sɿ/<sup>兴化</sup></small> 胡椒种子（未成熟的干后变黑为“黑胡椒”，成熟后去皮谓“白胡椒”）磨成的粉末，市场上称“小胡椒”、“大川”，味辣香，用作调味品。<sup>\[兴化\]</sup>  
-1. 【[胡椒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_jio.md#胡椒)】`hv2 jio1` <small>/fʋ2 t͡ɕiɔ1/<sup>泰兴</sup></small> ① 指辣椒。又称麻椒、麻胡椒、麻人椒。 ② 一种果实灯笼形或长条形的植物，有青椒（菜椒）、辣椒等不同品种。嫩时青绿色，成熟后变红，常做炒菜。<sup>\[东台\]</sup> ③ 辣椒。<sup>\[泰兴\]</sup>  
+1. 【[胡椒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_jio.md#胡椒)】`hv2 jio1` <small>/xu2 t͡ɕiɔ1/<sup>兴化</sup>, /fʋ2 t͡ɕiɔ1/<sup>泰兴</sup></small> ① 指辣椒。又称麻椒、麻胡椒、麻人椒。 ② 一种果实灯笼形或长条形的植物，有青椒（菜椒）、辣椒等不同品种。嫩时青绿色，成熟后变红，常做炒菜。<sup>\[东台\]</sup> ③ 辣椒。<sup>\[泰兴\]</sup>\[兴化：同“大椒”。\]  
 1. 【[胡椒粉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_jio_fen.md#胡椒粉)】`hv2 jio1 fen3` ① 调味品。胡椒树的子实研成粉末，香而辛辣，撒在菜肴中，可以调味。<sup>\[如东\]</sup> ② 白大川黑大川磨成的粉，辛辣，可作调料，也作中药。<sup>\[东台\]</sup>  
 1. 【[胡椒栲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_jio_ko.md#胡椒栲)】`hv2 jio1 ko3` <sup>[如东]</sup> 如东北坎以东有一大片海滩，生长着盐蒿、獐毛、茅草，其中有一棵小树，高约二尺，似蒿，种子黑色，比绿豆略小，味辛辣，群众称为胡椒树。故名此地为胡椒栲。现在北坎垦区境内。胡椒树已绝种。  
 1. 【[胡椒眼<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_jio_ngaen_r.md#胡椒眼<sub>儿</sub>)】`hv2 jio1 ngaen3 r` <sup>[如皋]</sup> 编织品上的六角孔。  

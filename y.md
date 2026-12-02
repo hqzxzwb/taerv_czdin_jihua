@@ -4,17 +4,17 @@
 1. 【[淤泥河](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_ni_hu.md#淤泥河)】`y1 ni2 hu2` <sup>[东台]</sup> 东台城古地名（现中亚城市花园背后），相传唐太宗李世民曾在此遇险，马陷～。  
 1. 【[淤血/瘀血](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_xiuh.md#淤血/瘀血)】`y1 xiuh7` 瘀滞体内某个部位的血液。<sup>\[泰州\]</sup>  
 1. 【[瘀](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y.md#瘀)】`y1` <sup>[泰州]</sup> 思维突然受到干扰后一时处于停滞状态：我刚才捱他打啊个岔，人就捱～住啊，到啊嘴边子的话，还就想不起来唻。｜我这一刻儿脑子～啊，繁体的马字是怎吖写的啊？  
-1. 【[迂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y.md#迂)】`y1` <small>/y1/<sup>兴化</sup>, /y1/<sup>泰兴</sup></small> ① 性格迁腐、固执<sup>\[兴化\]</sup>：“表兄此论甚～。当今之世，讲甚天理……”（《梼杌闲评》三六）<sup>\[兴化\]</sup> ② 由于受强烈刺激而神经紊乱<sup>\[兴化\]</sup>：一个人愁狠了，神就乱了<sup>\[兴化\]</sup>｜神一乱，就～了，就糊了。（扬说《闯昭关》）也说“迂痰”。<sup>\[兴化\]</sup> ③ 迂腐，拘泥陈腐的规则，不切合实际<sup>\[泰州\]</sup>：你就不要～吧，现在带啊身上结婚的人太多啊。<sup>\[泰州\]</sup>｜这个人是个～夫子。<sup>\[泰州\]</sup> ④ 指人坚持原则，不受利诱<sup>\[泰州\]</sup>：他这个人～得狠，管你是甚的人，找他开后门是不可能的事。<sup>\[泰州\]</sup> ⑤ 迂腐，不合事理<sup>\[泰兴\]</sup>：箇个人太～啊了，不好处<sup>\[泰兴\]</sup>  
-1. 【[迂而且赘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_er_qia_zhuei.md#迂而且赘)】`y1 er2 qia3 zhuei5` <sup>[兴化]</sup> 迂腐而又啰唆：“笑话了，也不是买货，还要定准。好，你这个人～哎……”（《武松》六）  
+1. 【[迂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y.md#迂)】`y1` <small>/y1/<sup>兴化</sup>, /y1/<sup>泰兴</sup></small> ① 性格迂腐、固执<sup>\[兴化\]</sup>：“表兄此论甚～。当今之世，讲甚天理……”（《梼杌闲评》三六）<sup>\[兴化\]</sup> ② 由于受强烈刺激而神经紊乱\[兴化：也说“迂痰”。\]：一个人愁很了，神就乱了；神一乱，就～了，就糊了。（扬说：《闯昭关》）<sup>\[兴化\]</sup> ③ 迂腐，拘泥陈腐的规则，不切合实际<sup>\[泰州\]</sup>：你就不要～吧，现在带啊身上结婚的人太多啊。<sup>\[泰州\]</sup>｜这个人是个～夫子。<sup>\[泰州\]</sup> ④ 指人坚持原则，不受利诱<sup>\[泰州\]</sup>：他这个人～得狠，管你是甚的人，找他开后门是不可能的事。<sup>\[泰州\]</sup> ⑤ 迂腐，不合事理<sup>\[泰兴\]</sup>：箇个人太～啊了，不好处<sup>\[泰兴\]</sup>  
+1. 【[迂而且赘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_er_qia_zhuei.md#迂而且赘)】`y1 er qia3 zhuei5` <small>/y1 ɚ t͡ɕʰi3 t͡suəi5/<sup>兴化</sup></small> 迂腐而又啰唆<sup>\[兴化\]</sup>：“笑话了，也不是买货，还要定准。好，你这个人～哎……”（《武松》六）<sup>\[兴化\]</sup>  
 1. 【[迂而赘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_er_zhuei.md#迂而赘)】`y1 er2 zhuei5` <small>/y1 ɚ2 t͡suei5/<sup>如皋</sup>, /y2 ɚ2 t͡suəɪ5/<sup>泰兴</sup></small> ① 古板执拗的脾气。<sup>\[如皋\]</sup> ② 不仅迂腐，而且说话啰唆，贬义。<sup>\[泰州\]</sup> ③ 迁腐而又固执，思维定向。<sup>\[泰兴\]</sup>  
 1. 【[迂夫子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_fv_zz.md#迂夫子)】`y1 fv1 zz3` <small>/y1 fʋ1 t͡sɿ3/<sup>泰兴</sup></small> ① 言行拘泥于旧准则，不能适应时代潮流的读书人，贬义。<sup>\[泰州\]</sup> ② 言行坚持原则，不肯媚俗或者同流合污的人。<sup>\[泰州\]</sup> ③ 迂腐的读书人<sup>\[泰兴\]</sup>  
-1. 【[迂瘕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_ha.md#迂瘕)】`y1 ha2` <sup>[兴化]</sup> 迂腐、守旧，作事过于顶真。也称“瘕魔”。  
-1. 【[迂痰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_taen.md#迂痰)】`y1 taen2` <sup>[兴化]</sup> 见“迂”。  
+1. 【[迂瘕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_ha.md#迂瘕)】`y1 ha2` <small>/y1 xa2/<sup>兴化</sup></small> 迂腐、守旧，作事过于顶真。\[兴化：也称“瘕魔”。\]  
+1. 【[迂痰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_taen.md#迂痰)】`y1 taen2` <small>/y1 tʰɛ̃2/<sup>兴化</sup></small> 由于受强烈刺激而神经紊乱。\[兴化：同“迂”。\]  
 1. 【[余](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y.md#余)】`y2` <sup>[泰州]</sup> 积攒（钱钞、物品等）：太太～啊不少布头子，妈妈把它俫拼吖一条被面单子。｜他上小学就开始～邮票唻。｜你把压岁钱～起来，留啊开学交学费。｜他这几年～啊不少钱。  
-1. 【[余多滞少](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_du_chr_sho.md#余多滞少)】`y2 du1 chr5 sho3` <sup>[兴化]</sup> 指挑拣后剩下的：这筐苹果由你们先拿，～全把我。  
+1. 【[余多滞少](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_du_chr_sho.md#余多滞少)】`y2 du1 chr5 sho3` <small>/y2 to1 t͡sʰɿ5 sɔ3/<sup>兴化</sup></small> 指挑拣后剩下的<sup>\[兴化\]</sup>：这筐苹果由你俫先拿，～全把我。<sup>\[兴化\]</sup>  
 1. 【[余钱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_qin.md#余钱)】`y2 qin2` 攒钱<sup>\[泰州\]</sup>：老两口儿拼命～，准备同儿子买房子。<sup>\[泰州\]</sup>  
 1. 【[余外](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_vae.md#余外)】`y2 vae6` <sup>[兴化]</sup> 除此之外：“上头除掉姑老爷，就是于舅太爷一位，～的人都越不过我的头去。”（《官场现形记》五九）  
-1. 【[余蓄](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_xioh.md#余蓄)】`y2 xioh7` <sup>[兴化]</sup> 积存的钱财：老恒财家手底好，除了放债，做粮行的资金外，还有～……（马春阳《陈大年一家人》）  
+1. 【[余蓄](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_xioh.md#余蓄)】`y2 xioh` <small>/y2 ɕiɔʔ/<sup>兴化</sup></small> 积存的钱财<sup>\[兴化\]</sup>：老恒财家手底好，除了放债，做粮行的资金外，还有～……（马春阳：《陈大年一家人》）<sup>\[兴化\]</sup>  
 1. 【[围袈<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_ga_r.md#围袈<sub>儿</sub>)】`y2 ga1 r` <small>/y2 ka˞1/<sup>如皋</sup></small> ① 系在胸前、腰部的护脏布。<sup>\[如皋\]</sup> ② 小孩用的围嘴。<sup>\[如皋\]</sup>  
 1. 【[围腰<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_io_r.md#围腰<sub>儿</sub>)】`y2 io1 r` <sup>[如皋]</sup> 系在腰部护脏的布兜。  
 1. 【[围裙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_qyen.md#围裙)】`y2 qyen2` <sup>[如皋]</sup> 围裙。  
@@ -40,7 +40,7 @@
 1. 【[鱼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y.md#鱼)】`y2` 鱼  
 1. 【[鱼饼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_bien.md#鱼饼)】`y2 bien3` <sup>[如皋]</sup> 用鱼之肉打成腐，加蛋液葱姜等，手捏出圆状，下滚油炸成的黄色小球饼，食材。  
 1. 【[鱼叉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_cha.md#鱼叉)】`y2 cha1` <small>/y2 t͡sʰɑ1/<sup>泰兴</sup></small> ① 戳鱼的工具。齿长，柄长。有排叉、灯笼叉、飞叉等种。<sup>\[如东\]</sup> ② 捕鱼用的叉。<sup>\[泰兴\]</sup>  
-1. 【[鱼虫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_chon.md#鱼虫)】`y2 chon2` <sup>[兴化]</sup> 水蚤，可作金鱼的饵料。也称“金鱼虫子”。  
+1. 【[鱼虫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_chon.md#鱼虫)】`y2 chon2` <small>/y2 t͡sʰoŋ2/<sup>兴化</sup></small> 水蚤，可作金鱼的饵料。\[兴化：也称“金鱼虫子”。\]  
 1. 【[鱼镩](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_cun.md#鱼镩)】`y2 cun5` <sup>[如皋]</sup> 皆缝麻袋的铁针。  
 1. 【[鱼刺](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_cz.md#鱼刺)】`y2 cz5` <sup>[如皋]</sup> ① 鱼鳍上的硬刺。 ② 鱼卡、鱼骨尖刺。  
 1. 【[鱼斗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_deu.md#鱼斗)】`y2 deu3` <sup>[如东]</sup> 房屋骑木下边的方形木料。有的雕花。  
@@ -54,7 +54,7 @@
 1. 【[鱼浮子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_fv_zz.md#鱼浮子)】`y2 fv2 zz` <sup>[如皋]</sup> 钓鱼线上的浮标，常用鹅、鸭毛莛儿制成。  
 1. 【[鱼腐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_fv.md#鱼腐)】`y2 fv3` <sup>[如皋]</sup> 鱼之肉剁成的糜。见“鱼圆”。  
 1. 【[鱼狗<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_geu_r.md#鱼狗<sub>儿</sub>)】`y2 geu3 r` <sup>[如皋]</sup> 翠鸟。  
-1. 【[鱼拐子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_guae_zz.md#鱼拐子)】`y2 guae3 zz` <small>/y2 kuɛ3 t͡sɿ/<sup>兴化</sup></small> ① 鱼的卵，煮熟后成块状，黄色<sup>\[兴化\]</sup>：“现在鲫鱼不肥，满肚子～。”（马春阳《昏迷再婚迷》）<sup>\[兴化\]</sup> ② 呈块状的鱼籽。<sup>\[泰州\]</sup>  
+1. 【[鱼拐子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_guae_zz.md#鱼拐子)】`y2 guae3 zz` <small>/y2 kuɛ3 t͡sɿ/<sup>兴化</sup></small> ① 鱼的卵，煮熟后成块状，黄色<sup>\[兴化\]</sup>：“现在鲫鱼不肥，满肚子～。”（马春阳：《昏迷再婚迷》）<sup>\[兴化\]</sup> ② 呈块状的鱼籽。<sup>\[泰州\]</sup>  
 1. 【[鱼干<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_gun_r.md#鱼干<sub>儿</sub>)】`y2 gun1 r` <sup>[如皋]</sup> 鱼制成的干货。  
 1. 【[鱼干子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_gun_zz.md#鱼干子)】`y2 gun1 zz` <sup>[兴化]</sup> 未经腌制而晒干的小鱼。  
 1. 【[鱼花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_hua.md#鱼花)】`y2 hua1` <small>/y2 xuɑ1/<sup>泰兴</sup></small> 鱼苗。<sup>\[泰兴\]</sup>：漂～<sup>\[泰兴\]</sup>  
@@ -74,7 +74,7 @@
 1. 【[鱼鸦涎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_nga_saen.md#鱼鸦涎)】`y2 nga1 saen2` <sup>[如东]</sup> 鸬鹚科动物鸬鹚涏。  
 1. 【[鱼鸦翅羽](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_nga_zhr_y.md#鱼鸦翅羽)】`y2 nga1 zhr5 y3` <sup>[如东]</sup> 鸬鹚科动物鸬鹚翅羽。  
 1. 【[鱼脑石](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_no_sheh.md#鱼脑石)】`y2 no3 sheh8` <sup>[如东]</sup> 石首科动物大黄鱼或小黄鱼头骨中的耳石。  
-1. 【[鱼箔子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_pah_zz.md#鱼箔子)】`y2 pah8 zz` <small>/y2 pʰaʔ8 t͡sɿ/<sup>兴化</sup>, /y2 pʰɑʔ8 t͡sɿ/<sup>泰兴</sup></small> ① 由竹笼编成的帘子，用来打簖或在河湖中围拦养鱼。<sup>\[兴化\]</sup> ② 竹编围养或捕鱼用的栅栏。<sup>\[泰兴\]</sup>  
+1. 【[鱼箔子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_pah_zz.md#鱼箔子)】`y2 pah8 zz` <small>/y2 pʰaʔ8 t͡sɿ/<sup>兴化</sup>, /y2 pʰɑʔ8 t͡sɿ/<sup>泰兴</sup></small> ① 由竹篾编成的帘子，用来打簖或在河湖中围拦养鱼。<sup>\[兴化\]</sup> ② 竹编围养或捕鱼用的栅栏。<sup>\[泰兴\]</sup>  
 1. 【[鱼鳔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_pio.md#鱼鳔)】`y2 pio5` <sup>[如东]</sup> 某些鱼类体内可以涨缩的囊状物。里面充满氮、氧、二氧化碳等气体。收缩时鱼下沉，膨涨时鱼上浮。有的鱼类的鳔有辅助听觉或呼吸等作用。大黄鱼、小黄鱼、鮸鱼以及其他鱼鳔，入中药。  
 1. 【[鱼泡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_po.md#鱼泡)】`y2 po5` <small>/y2 pʰɔ5/<sup>兴化</sup>, /y2 pʰɔ5/<sup>如皋</sup></small> 鱼鳔。<sup>\[如皋\]</sup><sup>\[兴化\]</sup>  
 1. 【[鱼白](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_poh.md#鱼白)】`y2 poh8` <sup>[如东]</sup> 鱼的精液。  
@@ -93,8 +93,7 @@
 1. 【[雨住](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_chv.md#雨住)】`y3 chv6` <sup>[如东]</sup> 下雨停止：上午～。  
 1. 【[雨住啊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_chv_a.md#雨住啊)】`y3 chv6 a` <sup>[如皋]</sup> 不下雨了。  
 1. 【[雨沰沰的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_dah_dah_dii.md#雨沰沰的)】`y3 dah7 dah7 dii` <sup>[如皋]</sup> 雨打、雨淋。  
-1. 【[雨沰漺漺](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_dah_shuan_shuan.md#雨沰漺漺)】`y3 dah7 shuan2 shuan2` <sup>[兴化]</sup> 在雨中行走或停留，雨水淋在身上往下流淌：～的不要往外跑。  
-1. 【[雨沰𩆿𩆿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_dah_shuan_shuan.md#雨沰𩆿𩆿)】`y3 dah7 shuan2 shuan2` <sup>[泰州]</sup> 人在大雨之中行走，雨水沿着人的身体向下流淌的样子：这一刻儿～的，你怎吖走法，等雨小点儿再走吧。  
+1. 【[雨沰漺漺/雨沰𩆿𩆿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_dah_shuan_shuan.md#雨沰漺漺/雨沰𩆿𩆿)】`y3 dah7 shuan2 shuan2` <small>/y3 taʔ7 suaŋ2 suaŋ2/<sup>兴化</sup></small> ① 在雨中行走或停留，雨水淋在身上往下流淌<sup>\[兴化\]</sup>：～的不要往外跑。<sup>\[兴化\]</sup> ② 人在大雨之中行走，雨水沿着人的身体向下流淌的样子<sup>\[泰州\]</sup>：这一刻儿～的，你怎吖走法，等雨小点儿再走吧。<sup>\[泰州\]</sup>  
 1. 【[雨沰□□](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_dah_suen_suen.md#雨沰□□)】`y3 dah7 suen2 suen2` <sup>[东台]</sup> 冒雨走路，浑身水淋淋的：外面～的，你还来看我，谢谢！  
 1. 【[雨陡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_deu.md#雨陡)】`y3 deu3` <sup>[如皋]</sup> 雨特别大。  
 1. 【[雨点子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_din_zz.md#雨点子)】`y3 din3 zz` <small>/y3 tĩ3 t͡sɿ/<sup>泰兴</sup></small> 形成雨的水点。<sup>\[泰兴\]</sup>  
@@ -108,7 +107,7 @@
 1. 【[雨落□□](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_lah_suen_suen.md#雨落□□)】`y3 lah8 suen2 suen2` <small>/y3 lɑʔ8 suəŋ2 suəŋ2/<sup>泰兴</sup></small> 雨水不断的样子。<sup>\[泰兴\]</sup>  
 1. 【[雨露](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_lv.md#雨露)】`y3 lv6` <sup>[如东]</sup> ① 雨和露。 ② 比喻恩惠。  
 1. 【[雨披](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_pi.md#雨披)】`y3 pi1` 雨衣  
-1. 【[雨棚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_pon.md#雨棚)】`y3 pon2` <sup>[兴化]</sup> 伸出屋外遮蔽阳光和风雨的设施。用钢筋混凝土浇制，或用竹木、钢管等搭架，上面覆盖帆布、塑料布面成。  
+1. 【[雨棚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_pon.md#雨棚)】`y3 pon2` <small>/y3 pʰoŋ2/<sup>兴化</sup></small> 伸出屋外遮蔽阳光和风雨的设施。用钢筋混凝土浇制，或用竹木、钢管等搭架，上面覆盖帆布、塑料布而成。<sup>\[兴化\]</sup>  
 1. 【[雨如瓢倒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_rv_pio_do.md#雨如瓢倒)】`y3 rv2 pio2 do5` <sup>[如皋]</sup> 雨特别急，短时间中的雨量特别大。  
 1. 【[雨洒洒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_sa_sa.md#雨洒洒)】`y3 sa3 sa3` <sup>[如东]</sup> 小雨下的很密。  
 1. 【[雨伞](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_saen.md#雨伞)】`y3 saen3` <sup>[如东]</sup> 挡雨的伞。用铁、竹做骨架，蒙上布、绸或油纸，即可挡雨。  
@@ -126,7 +125,7 @@
 1. 【[𣢒𣢒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_y.md#𣢒𣢒)】`y5 y5` <sup>[如皋]</sup> 唤猪声。  
 1. 【[与务一切](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_v_ieh_qih.md#与务一切)】`y6 v6 ieh7 qih7` <sup>[东台]</sup> 指与此事务有关的一切开支：我家房子这次装修的木工，瓦工、水电费用，～不过五万元。  
 1. 【[玉边竹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_bin_zhoh.md#玉边竹)】`y6 bin1 zhoh7` <sup>[如皋]</sup> 竹叶有白边的一种观赏竹。  
-1. 【[玉芦秫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_lv_xieh.md#玉芦秫)】`y6 lv2 xieh7` <small>/y6 lu2 ɕiəʔ7/<sup>兴化</sup>, /ɻy1 nu2 ɕiɪʔ7/<sup>泰县</sup></small> 玉米。<sup>\[兴化\]</sup><sup>\[泰县\]</sup><sup>\[泰州\]</sup>  
+1. 【[玉芦秫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_lv_xieh.md#玉芦秫)】`y6 lv2 xieh7` <small>/y6 lu ɕiəʔ7/<sup>兴化</sup>, /ɻy1 nu2 ɕiɪʔ7/<sup>泰县</sup></small> 玉米。<sup>\[兴化\]</sup><sup>\[泰县\]</sup><sup>\[泰州\]</sup>  
 1. 【[玉米](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_mi.md#玉米)】`y6 mi` <small>/y1 mʝ/<sup>泰兴</sup></small> 玉米<sup>\[如东\]</sup>\[泰兴：又音mi1 mi\]  
 1. 【[玉米花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_mi_hua.md#玉米花)】`y6 mi hua1` <small>/y1 mʝ xuɑ1/<sup>泰兴</sup></small> 以玉米爆成的花状食品。<sup>\[泰兴\]</sup>  
 1. 【[玉米苞子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_mi_bo_zz.md#玉米苞子)】`y6 mi3 bo1 zz` <sup>[如东]</sup> 玉米棒子外面的苞衣。  
@@ -145,7 +144,7 @@
 1. 【[玉手镯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_sheu_chuah.md#玉手镯)】`y6 sheu3 chuah8` <sup>[如东]</sup> 手镯的一种。玉制，圆环形，以绿白相间的晕纹为美。  
 1. 【[玉蜀](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_shoh.md#玉蜀)】`y6 shoh` <sup>[东台]</sup> 玉米。也叫玉栖、玉芦栖。  
 1. 【[玉簪花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_zun_hua.md#玉簪花)】`y6 zun1 hua1` <sup>[如东]</sup> 百禾科植物玉簪花，多年生草本。具粗根基。叶根生，成丛。叶片卵形绿色，有光泽。花茎从叶丛中抽出，高约60厘米。花白色，夜间开放，芳香。种子黑色。生长在阴湿地区。  
-1. 【[籰子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_zz.md#籰子)】`y6 zz` <sup>[兴化]</sup> 纺车上绕丝、纱、线等的小竹（木）管：摇～。籰｜《广韵·药韵》王缚切，《说文》收丝者也，亦作籆。  
+1. 【[籰子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_zz.md#籰子)】`y6 zz` <small>/y6 t͡sɿ/<sup>兴化</sup></small> 纺车上绕丝、纱、线等的小竹（木）管\[兴化：籰：《广韵·药韵》王缚切，《说文》收丝者也，亦作篗。\]：摇～。<sup>\[兴化\]</sup>  
 1. 【[纬管<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_gun_r.md#纬管<sub>儿</sub>)】`y6 gun3 r` <sup>[如皋]</sup> 纬纱绽子。  
 1. 【[纬纱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_sha.md#纬纱)】`y6 sha1` <sup>[如皋]</sup> 纬纱。  
 1. 【[芋草](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_co.md#芋草)】`y6 co3` <small>/y1 t͡sʰɔ3/<sup>如皋</sup></small> ① 榨油时称狼尾草。<sup>\[如皋\]</sup> ② 草本植物，叶细长，呈丛生状态，也称芋科桩儿，农村常用作土地分界物，叶枯黄后用于搓绳，扎粽子。<sup>\[东台\]</sup>  
@@ -157,17 +156,17 @@
 1. 【[芋头盒子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_teu_huh_zz.md#芋头盒子)】`y6 teu huh8 zz` <sup>[东台]</sup> 芋头硕大的叶子。  
 1. 【[芋头老头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_teu_lo_teu.md#芋头老头)】`y6 teu lo3 teu` <sup>[如皋]</sup> 芋的原栽块茎，食时口感欠佳。  
 1. 【[芋头伢子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_teu_nga_zz.md#芋头伢子)】`y6 teu nga2 zz` <sup>[如皋]</sup> 见“芋头子儿”。  
-1. 【[芋头子<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_teu_zz_r.md#芋头子<sub>儿</sub>)】`y6 teu zz3 r` <small>/y6 tʰɤ t͡sɿ3 ɚ/<sup>兴化</sup>, /y1 tʰei t͡sɿ˞3/<sup>如皋</sup></small> ① 芋的新生块茎。食时口感好。<sup>\[如皋\]</sup> ② 芋头块茎主体以外从生的小子儿。<sup>\[兴化\]</sup> ③ 指附在大芋头上的小芋头<sup>\[泰州\]</sup>：街上有才上市的芋头子儿，明吖早上你去买点儿家来。<sup>\[泰州\]</sup>  
+1. 【[芋头子<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_teu_zz_r.md#芋头子<sub>儿</sub>)】`y6 teu zz3 r` <small>/y6 tʰɤ2 t͡sɿ3 ɚ/<sup>兴化</sup>, /y1 tʰei t͡sɿ˞3/<sup>如皋</sup></small> ① 芋的新生块茎。食时口感好。<sup>\[如皋\]</sup> ② 芋头块茎主体以外从生的小子儿。<sup>\[兴化\]</sup> ③ 指附在大芋头上的小芋头<sup>\[泰州\]</sup>：街上有才上市的芋头子儿，明吖早上你去买点儿家来。<sup>\[泰州\]</sup>  
 1. 【[芋头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_teu.md#芋头)】`y6 teu2-3` <sup>[泰县]</sup> 芋艿。  
-1. 【[遇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y.md#遇)】`y6` <small>/y6/<sup>兴化</sup>, /y1/<sup>如皋</sup></small> ① 相遇、相见<sup>\[如皋\]</sup><sup>\[兴化\]</sup>：～到，～头。<sup>\[如皋\]</sup> ② 相处、往来<sup>\[如皋\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup>：我俫常～。<sup>\[如皋\]</sup>｜这个人难玩，不大好～。<sup>\[兴化\]</sup>｜你不听人劝告，以后还～不～？（兴化词典此例释“相见”）<sup>\[兴化\]</sup>｜这种人没得～头，你让他今后同旁人～吧。<sup>\[泰州\]</sup>｜大家有话好好说，不要伤吖和气，一个单位的人今后还～不～？<sup>\[泰州\]</sup>  
+1. 【[遇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y.md#遇)】`y6` <small>/y6/<sup>兴化</sup>, /y1/<sup>如皋</sup></small> ① 相遇、相见<sup>\[如皋\]</sup><sup>\[兴化\]</sup>：～到，～头。<sup>\[如皋\]</sup>｜你不听人劝告，以后哿还～？<sup>\[兴化\]</sup> ② 相处、往来<sup>\[如皋\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup>：我俫常～。<sup>\[如皋\]</sup>｜这个人难玩，不大好～。<sup>\[兴化\]</sup>｜这种人没得～头，你让他今后同旁人～吧。<sup>\[泰州\]</sup>｜大家有话好好说，不要伤吖和气，一个单位的人今后还～不～？<sup>\[泰州\]</sup>  
 1. 【[遇到](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_do.md#遇到)】`y6 do` <sup>[兴化]</sup> ① 碰见：我正好在学校门口～他。 ② （东南部分村镇语）被：他～人家一顿骂。  
 1. 【[遇到张果老，不得不烦恼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_do_zhan_gu.md#遇到张果老，不得不烦恼)】`y6 do5 zhan1 gu3 lo3 beh7 deh7 beh7 faen2 no3` <sup>[东台]</sup> 要正视矛盾，解决矛盾。  
 1. 【[遇巧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_qio.md#遇巧)】`y6 qio3` <sup>[如皋]</sup> 碰巧。  
 1. 【[遇<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_r.md#遇<sub>儿</sub>)】`y6 r` <sup>[如东]</sup> 逢喜日或喜事怀孕的孩子。  
-1. 【[遇事](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_shr.md#遇事)】`y6 shr6` <small>/y6 sɿ6/<sup>兴化</sup>, /y1 sɿ1/<sup>如皋</sup></small> ① 相处、往来、共事<sup>\[如皋\]</sup>：这人好～。<sup>\[如皋\]</sup> ② 共事<sup>\[兴化\]</sup>：他比不得黄三太，跟他～，要入神。（扬一《杨香武一盗九龙杯》）<sup>\[兴化\]</sup>  
+1. 【[遇事](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_shr.md#遇事)】`y6 shr6` <small>/y6 sɿ6/<sup>兴化</sup>, /y1 sɿ1/<sup>如皋</sup></small> ① 相处、往来、共事<sup>\[如皋\]</sup>：这人好～。<sup>\[如皋\]</sup> ② 共事<sup>\[兴化\]</sup>：他比不得黄三太，跟他～，要入神。（扬一：《杨香武一盗九龙杯》）<sup>\[兴化\]</sup>  
 1. 【[遇头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_teu.md#遇头)】`y6 teu2` <small>/y6 tʰɤ2/<sup>兴化</sup>, /y1 tʰei2/<sup>如皋</sup></small> ① 相遇。<sup>\[如皋\]</sup> ② 会面、会见<sup>\[兴化\]</sup>：我俫约好，明朝早上在车站～。<sup>\[兴化\]</sup>  
 1. 【[预办](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_baen.md#预办)】`y6 baen` <small>/y6 pɛ̃/<sup>兴化</sup></small> ① 事先做好物质准备<sup>\[泰州\]</sup>：上学要用的东西老早～好啊唻。<sup>\[泰州\]</sup> ② 做好思想准备<sup>\[泰州\]</sup>：今年子～他考不上，复读的学堂都找啊好啊唻。<sup>\[泰州\]</sup>｜晓得他得咖这种病后，我俫就～花两个钱。<sup>\[泰州\]</sup> ③ 准备、打算\[兴化：同“数范”。\]  
-1. 【[预早](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_zo.md#预早)】`y6 zo3` <small>/y6 t͡sɔ3/<sup>兴化</sup>, /y1 t͡sɔ3/<sup>如皋</sup></small> ① 预先，事先。<sup>\[如皋\]</sup> ② 预先，在事情发生或进行之前<sup>\[兴化\]</sup>：开学之前，～儿把伢儿的学费准备齐。<sup>\[兴化\]</sup>  
+1. 【[预早](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y_zo.md#预早)】`y6 zo3` <small>/y6 t͡sɔ3/<sup>兴化</sup>, /y1 t͡sɔ3/<sup>如皋</sup></small> ① 预先，事先。<sup>\[如皋\]</sup> ② 预先，在事情发生或进行之前\[兴化：“早”或轻声。\]：开学之前，～儿把伢儿的学费准备齐。<sup>\[兴化\]</sup>  
 1. 【[驭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/y.md#驭)】`y6` <sup>[如皋]</sup> 令马停止的吆喝声。  
 1. 【[曰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/ya.md#曰)】`ya1` <small>/ya1/<sup>兴化</sup></small> ① 说<sup>\[东台\]</sup>：人不能“当面说好话，背后念子～”。<sup>\[东台\]</sup> ② 叫做<sup>\[东台\]</sup>：台城南50华里，有镇～富安。<sup>\[东台\]</sup> ③ “说”的隐语<sup>\[兴化\]</sup>：止～；不～；跟他～啊子。<sup>\[兴化\]</sup>  
 1. 【[曰撇子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/y/ya_pih_zz.md#曰撇子)】`ya1 pih7 zz` <sup>[兴化]</sup> “白”的隐语：玩～（白吃、白拿）。  

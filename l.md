@@ -1431,7 +1431,7 @@
 1. 【[连牵](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lin_qin.md#连牵)】`lin2 qin1` <sup>[如东]</sup> 连续地进行下去：事情安排啊不～。  
 1. 【[连翘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lin_qio.md#连翘)】`lin2 qio5` <sup>[如东]</sup> 术犀科植物连翘。  
 1. 【[连深](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lin_shen.md#连深)】`lin2 shen1` <sup>[如皋]</sup> 伤及深部：指甲皵咖连吖深。  
-1. 【[连身打连身](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lin_shen_da_lin.md#连身打连身)】`lin2 shen1 da3 lin2 shen` <sup>[兴化]</sup> 见“打连身”。  
+1. 【[连身打连身](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lin_shen_da_lin.md#连身打连身)】`lin2 shen1 da3 lin2 shen` <small>/liɪ̃2 sən1 ta3 liɪ̃2 sən/<sup>兴化</sup></small> 连着外衣睡觉。\[兴化：同“打连身”。\]  
 1. 【[连身打连身](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lin_shen_da_lin.md#连身打连身)】`lin2 shen1 da3 lin2 shen1` <sup>[如皋]</sup> 见“连身睏”。  
 1. 【[连身睏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lin_shen_kuen.md#连身睏)】`lin2 shen1 kuen5` <sup>[如皋]</sup> 和衣而卧。  
 1. 【[连……是……的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lin_shr_dii.md#连……是……的)】`lin2 shr dii` <sup>[东台]</sup> 表示动作连续不断：～跑～跑～｜～划～划～。  

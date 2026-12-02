@@ -908,7 +908,7 @@
 1. 【[正客](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhen_keh.md#正客)】`zhen5 keh7` <small>/t͡səŋ5 kʰəʔ7/<sup>泰兴</sup></small> 主要的宾客。相对于“陪客”。<sup>\[泰兴\]</sup>  
 1. 【[正理](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhen_li.md#正理)】`zhen5 li3` <sup>[如东]</sup> 有道理：他是～。  
 1. 【[正理只一个，歪理十八条](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhen_li_zheh_ieh.md#正理只一个，歪理十八条)】`zhen5 li3 zheh7 ieh7 gu5 vae1 li3 sheh8 baeh7 tio2` <sup>[东台]</sup> 真理只是事物及其规律的客观反映，实践是其唯一的检验标准，而错误的说法可能无限多样。  
-1. 【[正梁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhen_lian.md#正梁)】`zhen5 lian2` <sup>[如东]</sup> 房屋屋顶上的一架大梁，叫做正梁。  
+1. 【[正梁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhen_lian.md#正梁)】`zhen5 lian2` <small>/t͡sən5 liaŋ2/<sup>兴化</sup></small> ① 房屋屋顶上的一架大梁，叫做正梁。<sup>\[如东\]</sup> ② 架在屋架或山墙上面最高处的一根横木。\[兴化：同“大梁”。\]  
 1. 【[正门](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhen_men.md#正门)】`zhen5 men2` <sup>[东台]</sup> 建筑物正面的主要的门。  
 1. 【[正面正式的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhen_min_zhen_sheh.md#正面正式的)】`zhen5 min6 zhen5 sheh7 dii` <sup>[如皋]</sup> 正式的、郑重的。  
 1. 【[正屋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhen_oh.md#正屋)】`zhen5 oh7` <small>/t͡sən5 ɔʔ7/<sup>兴化</sup>, /t͡səŋ5 ɔʔ7/<sup>如皋</sup>, /t͡səŋ5 ɔʔ7/<sup>泰兴</sup></small> ① 一宅平房中最主要的一台居室，即“上房”。<sup>\[如皋\]</sup> ② 牮屋，使倾斜的屋恢复正位。<sup>\[如皋\]</sup> ③ 院落中的主屋，通常坐北朝南<sup>\[兴化\]</sup>：我家有～三间，厢房两间。<sup>\[兴化\]</sup> ④ 位于正中主体部分房屋，相对厢房<sup>\[泰州\]</sup>：老家的房子三间～，东西各有两间厢房。<sup>\[泰州\]</sup> ⑤ 位于正中的主体房屋，与“厢屋”相对。<sup>\[泰兴\]</sup>  
