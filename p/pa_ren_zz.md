@@ -5,6 +5,7 @@ pa5 ren2 zz
 
 # 怕人子
 pa5 ren zz
+xh:pa5 ren2 zz
 + 令人害怕
   * 如皋方言词典
     - 她发起疯来动刀动枪的，真～。

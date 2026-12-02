@@ -354,8 +354,6 @@ def 兴化(cz, pien_ien):
   elif shen not in ['j', 'q', 'x', ''] and gae + yen in ['ien', 'ieh']: # ien->in，ieh->ih
     gae = ''
     yen = 'i' + yen[1:]
-  elif gae == 'i' and yen in ['oh']: # 撮口介音
-    gae = 'y'
   elif shen in ['d', 't', 'l'] and yen in ['i', 'ii']: # i裂化
     yen = 'ei'
   elif shen == 'v': # v、u之别
