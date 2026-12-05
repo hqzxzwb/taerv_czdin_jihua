@@ -9,6 +9,7 @@ TODO jia1 lieu2
 # 姐䗜
 jia3 lieu
 tz:jiah7 lieu
+xh:jia3 lieu2
 + 蝉
   * 如东方言词典
   + 黑蚱蝉

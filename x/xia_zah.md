@@ -5,6 +5,7 @@ xia6 zah
 
 # 下作
 xia6 zah7
+xh:xia6 zah
 + 开始制作、投料等。
   * 如皋方言词典
 + 品行低下。

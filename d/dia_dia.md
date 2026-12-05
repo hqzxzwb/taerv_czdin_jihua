@@ -11,6 +11,7 @@ dia1 dia
 
 # 爹爹
 dia1 dia1
+xh:dia1 dia
 + 祖父
   * 如皋方言词典
     + 或祖父辈
