@@ -43,7 +43,7 @@
 1. 【[脐带<sub>儿</sub>风](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qi_dae_r_fon.md#脐带<sub>儿</sub>风)】`qi2 dae5 r fon1` <sup>[如皋]</sup> 婴儿肚脐眼发炎，是危重病。  
 1. 【[蛴螬](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qi_co.md#蛴螬)】`qi2 co2` <sup>[如东]</sup> 金龟子科昆虫朝鲜黑金龟子。  
 1. 【[骑缝印](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qi_fon_ien.md#骑缝印)】`qi2 fon6 ien5` <sup>[泰州]</sup> 加盖在骑缝处的章，也叫“跨缝章”：签合同不盖～不行，这是老规矩。  
-1. 【[骑缝章](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qi_fon_zhan.md#骑缝章)】`qi2 fon6 zhan1` <sup>[东台]</sup> 盖印在两张纸的交接处，谨防公文造假。  
+1. 【[骑缝章](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qi_fon_zhan.md#骑缝章)】`qi2 fon6 zhan1` <small>/t͡ɕʰi2 foŋ6 t͡saŋ1/<sup>兴化</sup></small> ① 盖印在两张纸的交接处，谨防公文造假。<sup>\[东台\]</sup> ② 在单据或证明文书正本和存根连接处盖的印章。\[兴化：同“跒缝章”。\]  
 1. 【[骑家马<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qi_ga_ma_r.md#骑家马<sub>儿</sub>)】`qi2 ga1 ma3 r` <sup>[兴化]</sup> 儿童语，指小孩骑在大人肩上。  
 1. 【[骑架马](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qi_ga_ma.md#骑架马)】`qi2 ga5 ma3` <sup>[东台]</sup> 一个人（多为小孩）双腿骑在另一人脖子上。也作“骑杠马”。  
 1. 【[骑架马<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qi_ga_ma_r.md#骑架马<sub>儿</sub>)】`qi2 ga5 ma3 r` <sup>[如皋]</sup> 小孩骑着大人肩膀。  
@@ -291,7 +291,7 @@
 1. 【[斜凿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_cah.md#斜凿)】`qia2 cah8` <sup>[如东]</sup> 农具。前端金属制成，六七寸长，口宽而锋利，成一定斜角。装有木柄。用以除草、掘土等。木工工具。铁制，口角一边大一边小，用于铲平木板表面。  
 1. 【[斜插过去](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_chaeh_gu_qy.md#斜插过去)】`qia2 chaeh7 gu5 qy` <sup>[如皋]</sup> 见“抄斜”。  
 1. 【[斜插过去](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_chaeh_gu_qy.md#斜插过去)】`qia2 chaeh7 gu5 qy5` <sup>[如皋]</sup> 抄近路，走斜线，不走角边、弧边。  
-1. 【[斜插花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_chaeh_hua.md#斜插花)】`qia2 chaeh7 hua1` <small>/t͡ɕʰia2 t͡sʰæʔ7 xua1/<sup>兴化</sup>, /t͡ɕʰia2 t͡sʰæʔ7 xua1/<sup>泰县</sup></small> ① 不走直路而走距离比较近的斜路。<sup>\[如东\]</sup>：从这许～过去，要快些。<sup>\[如东\]</sup> ② 不走正路而抄近路走<sup>\[兴化\]</sup>：那任奎之马落荒面走，～败去。（《八窍珠》七一）<sup>\[兴化\]</sup> ③ 抄近路<sup>\[泰县\]</sup>：你不要走大路，就从这许～走，马上就到。<sup>\[泰县\]</sup> ④ 行走时，不走直线而是从旁边的小路斜插通过<sup>\[泰州\]</sup>：你走这块～下去，一刻儿就都到他家唻。<sup>\[泰州\]</sup>｜到总工会啊，你从这块～下去向东拐弯就是的。<sup>\[泰州\]</sup>  
+1. 【[斜插花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_chaeh_hua.md#斜插花)】`qia2 chaeh7 hua1` <small>/t͡ɕʰia2 t͡sʰæʔ7 xua1/<sup>兴化</sup>, /t͡ɕʰia2 t͡sʰæʔ7 xua1/<sup>泰县</sup></small> ① 不走直路而走距离比较近的斜路。<sup>\[如东\]</sup>：从这许～过去，要快些。<sup>\[如东\]</sup> ② 不走正路而抄近路走<sup>\[兴化\]</sup>：那任奎之马落荒而走，～败去。（《八窍珠》七一）<sup>\[兴化\]</sup> ③ 抄近路<sup>\[泰县\]</sup>：你不要走大路，就从这许～走，马上就到。<sup>\[泰县\]</sup> ④ 行走时，不走直线而是从旁边的小路斜插通过<sup>\[泰州\]</sup>：你走这块～下去，一刻儿就都到他家唻。<sup>\[泰州\]</sup>｜到总工会啊，你从这块～下去向东拐弯就是的。<sup>\[泰州\]</sup>  
 1. 【[斜插花子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_chaeh_hua_zz.md#斜插花子)】`qia2 chaeh7 hua1 zz` <sup>[东台]</sup> ① 从歪斜的方向插过去。 ② 非正宗的。  
 1. 【[斜穿过去](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_chun_gu_qy.md#斜穿过去)】`qia2 chun1 gu5 qy` <sup>[如皋]</sup> 抄近路，走斜线。  
 1. 【[斜打斜敲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_da_qia_ko.md#斜打斜敲)】`qia2 da3 qia2 ko1` <sup>[东台]</sup> 办事没谱，不上规矩。  
@@ -303,13 +303,13 @@
 1. 【[斜瓜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_gua.md#斜瓜)】`qia2 gua1` <sup>[兴化]</sup> 南瓜。  
 1. 【[斜教](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_jio.md#斜教)】`qia2 jio5` <sup>[兴化]</sup> 令人奇怪的事：逢我出门就下雨，才～唻！  
 1. 【[斜口](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_keu.md#斜口)】`qia2 keu3` <sup>[如皋]</sup> 绲鞋口用的布条，约六分宽，由整幅布对角剪出。  
-1. 【[斜葵](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_kuei.md#斜葵)】`qia2 kuei2` <small>/t͡ɕʰia2 kʰuəi2/<sup>兴化</sup>, /t͡ɕʰia2 kʰuəɪ2/<sup>泰县</sup></small> 向日葵。<sup>\[兴化\]</sup><sup>\[泰县\]</sup>  
+1. 【[斜葵](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_kuei.md#斜葵)】`qia2 kuei2` <small>/t͡ɕʰia2 kʰuəi2/<sup>兴化</sup>, /t͡ɕʰia2 kʰuəɪ2/<sup>泰县</sup></small> 向日葵。<sup>\[泰县\]</sup>\[兴化：东南乡语。\]  
 1. 【[斜里不刳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_li_beh_kua.md#斜里不刳)】`qia2 li3 beh7 kua2` <sup>[东台]</sup> 同“斜里勺刀”。也说“斜而不刳”。东台词典写“侉”。  
 1. 【[斜里拐东](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_li_guae_don.md#斜里拐东)】`qia2 li3 guae3 don1` <sup>[东台]</sup> 同“斜里勺刀”。  
 1. 【[斜里麻的洋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_li_ma_dii.md#斜里麻的洋)】`qia2 li3 ma2 dii ian2` <sup>[东台]</sup> 同“斜头逆角”。  
 1. 【[斜里𧺕刀](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_li_shah_do.md#斜里𧺕刀)】`qia2 li3 shah8 do1` <sup>[东台]</sup> 品行不端，蛮不讲理的样子。  
 1. 【[斜路](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_lv.md#斜路)】`qia2 lv6` <small>/t͡ɕʰia2 lu1/<sup>如皋</sup>, /t͡ɕʰiɑ2 lu1/<sup>泰兴</sup></small> 因抄斜形成的路。<sup>\[如皋\]</sup>\[泰兴：抄近的路\]  
-1. 【[斜麻刳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_ma_kua.md#斜麻刳)】`qia2 ma2 kua2` <sup>[兴化]</sup> 态度蛮横而又不讲道理的人：人家看他一眼，他就动手打人，真是个～。  
+1. 【[斜麻刳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_ma_kua.md#斜麻刳)】`qia2 ma2 kua2` <small>/t͡ɕʰia2 ma2 kʰua2/<sup>兴化</sup></small> 态度蛮横而又不讲道理的人<sup>\[兴化\]</sup>：人家看他一眼，他就动手打人，真是个～！<sup>\[兴化\]</sup>  
 1. 【[斜门斜势](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_men_qia_shr.md#斜门斜势)】`qia2 men2 qia2 shr5` <sup>[东台]</sup> 同“斜里𧺕刀”。  
 1. 【[斜眉吊眼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_mi_dio_ngaen.md#斜眉吊眼)】`qia2 mi2 dio5 ngaen3` <sup>[东台]</sup> 形容眉眼歪斜，长相难看。  
 1. 【[斜眼<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_ngaen_r.md#斜眼<sub>儿</sub>)】`qia2 ngaen3 r` <sup>[如皋]</sup> 眼球不正。内斜“斗鸡眼”，外斜“羊子眼”，上斜“䁃天儿”。  
@@ -321,10 +321,10 @@
 1. 【[斜斜理](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_qia_li.md#斜斜理)】`qia2 qia2 li3` <small>/t͡ɕʰia2 t͡ɕʰia2 ləi3/<sup>兴化</sup></small> ① 不合情理的歪歪理。<sup>\[东台\]</sup> ② 强辩的、不正当的道理<sup>\[兴化\]</sup>：他的车子撞吖人，还要人家向他赔礼，真是～！<sup>\[兴化\]</sup>  
 1. 【[斜斜<sub>儿</sub>对直](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_qia_r_duei.md#斜斜<sub>儿</sub>对直)】`qia2 qia2 r duei5 cheh8` <small>/t͡ɕʰiɑ2 t͡ɕʰiɑ˞2 təɪ5 t͡sʰəʔ8/<sup>泰兴</sup></small> 谓以邪治邪，用歪理治歪理。<sup>\[泰兴\]</sup>  
 1. 【[斜斜<sub>儿</sub>取直](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_qia_r_qy.md#斜斜<sub>儿</sub>取直)】`qia2 qia2 r qy3 cheh8` <small>/t͡ɕʰia2 t͡ɕʰia2 ɚ t͡ɕʰy3 t͡sʰəʔ8/<sup>泰县</sup></small> 讲歪理<sup>\[泰县\]</sup>：这人说话～，不讲理。<sup>\[泰县\]</sup>  
-1. 【[斜势](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_shr.md#斜势)】`qia2 shr5` <sup>[兴化]</sup> ① 人站立时身体倾斜。 ② 建筑物和地平面不垂直，或其中一部分与主轴不平行：亭子一共有三层……第二层是个～……第三层是个大～……（扬二《四望亭捉马猴》）  
-1. 【[斜头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_teu.md#斜头)】`qia2 teu2` <sup>[兴化]</sup> 蛮横霸道的人：“……到时别怪我不客气，我倒不相信，扳不了你这个～。”（刘春龙《无意插柳》）  
+1. 【[斜势](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_shr.md#斜势)】`qia2 shr5` <small>/t͡ɕʰia2 sɿ5/<sup>兴化</sup></small> ① 人站立时身体倾斜。<sup>\[兴化\]</sup> ② 建筑物和地平面不垂直，或其中一部分与主轴不平行<sup>\[兴化\]</sup>：亭子一共有三层……第二层是个～……第三层是个大～……（扬二：《四望亭捉马猴》）<sup>\[兴化\]</sup>  
+1. 【[斜头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_teu.md#斜头)】`qia2 teu2` <small>/t͡ɕʰia2 tʰɤ2/<sup>兴化</sup></small> 蛮横霸道的人<sup>\[兴化\]</sup>：“……到时别怪我不客气，我倒不相信，扳不了你这个～。”（刘春龙：《无意插柳》）<sup>\[兴化\]</sup>  
 1. 【[斜头<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_teu_r.md#斜头<sub>儿</sub>)】`qia2 teu2 r` <small>/t͡ɕʰiɑ2 tʰəɪ˞2/<sup>泰兴</sup></small> 即邪头。遇事爱讲歪理、邪理，捣乱不休者。<sup>\[泰兴\]</sup>  
-1. 【[斜五斜六](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_v_qia_loh.md#斜五斜六)】`qia2 v3 qia2 loh8` <sup>[兴化]</sup> 指不三不四，痞子一样的人：谚曰：～，吃鱼吃肉｜皈皈真真，饿得狗哼。  
+1. 【[斜五斜六](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_v_qia_loh.md#斜五斜六)】`qia2 v3 qia2 loh8` <small>/t͡ɕʰia2 u3 t͡ɕʰia2 lɔʔ8/<sup>兴化</sup></small> 指不三不四，痞子一样的人。<sup>\[兴化\]</sup>：谚曰：～，吃鱼吃肉；皈皈真真，饿得狗哼。<sup>\[兴化\]</sup>  
 1. 【[斜榫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_xyen.md#斜榫)】`qia2 xyen3` <sup>[如皋]</sup> 与“正榫”相对。如高凳脚用斜榫。  
 1. 【[斜砖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_zhun.md#斜砖)】`qia2 zhun1` <sup>[如皋]</sup> 内山墙收顶时，斜着砌的砖，有紧固作用。  
 1. 【[茄饼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_bien.md#茄饼)】`qia2 bien3` <small>/t͡ɕʰyɑ2 piŋ3/<sup>泰兴</sup></small> 以茄片夹馅作成的饼子。乡人常食之物。<sup>\[泰兴\]</sup>  
@@ -354,8 +354,8 @@
 1. 【[邪舞𧺕刀](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_v_shah_do.md#邪舞𧺕刀)】`qia2 v3 shah8 do1` <sup>[如东]</sup> 横蛮，强硬：这个人～的，不像话。  
 1. 【[且看](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_kun.md#且看)】`qia3 kun5` <sup>[如皋]</sup> 看一看，等一等，再说：～他怎吖做相。  
 1. 【[笡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia.md#笡)】`qia5` <small>/t͡ɕʰia5/<sup>兴化</sup>, /t͡ɕʰia5/<sup>如皋</sup></small> ① 倾斜<sup>\[如皋\]</sup><sup>\[兴化\]</sup>：房子～啊上吖东。<sup>\[如皋\]</sup>｜屋～下来啊。<sup>\[兴化\]</sup> ② 死亡的隐语<sup>\[兴化\]</sup>：老的望下一～，看你靠哪个？<sup>\[兴化\]</sup>  
+1. 【[笡山势](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_shaen_shr.md#笡山势)】`qia5 shaen shr5` <small>/t͡ɕʰia5 sɛ̃ sɿ5/<sup>兴化</sup></small> 形容倾斜的姿势<sup>\[兴化\]</sup>：庙门口四大金刚全是～<sup>\[兴化\]</sup>｜镇江金山宝塔——～。<sup>\[兴化\]</sup>  
 1. 【[笡山坡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_shaen_pu.md#笡山坡)】`qia5 shaen1 pu1` <sup>[泰州]</sup> 斜坡。  
-1. 【[笡山势](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_shaen_shr.md#笡山势)】`qia5 shaen1 shr5` <sup>[兴化]</sup> 形容倾斜的姿势：庙门口四大金刚全是～｜镇江金山宝塔——～。  
 1. 【[笡头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_teu.md#笡头)】`qia5 teu2` 脑袋总是偏向一侧的人。<sup>\[泰州\]</sup>  
 1. 【[趄过来啊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_gu_lae_a.md#趄过来啊)】`qia5 gu5 lae a` <sup>[如皋]</sup> 向自己方向倾斜：房子已经～。  
 1. 【[趄过去啊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_gu_qy_a.md#趄过去啊)】`qia5 gu5 qy a` <sup>[如皋]</sup> 向对方方向倾斜。  
@@ -364,11 +364,11 @@
 1. 【[谢](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia.md#谢)】`qia6` <sup>[东台]</sup> ① 姓氏：～家湾。 ② 花落：这盆花还不曾～。  
 1. 【[谢啊转过来啊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_a_zhun_gu.md#谢啊转过来啊)】`qia6 a zhun5 gu5 lae2 a` <sup>[如皋]</sup> 该谢的都谢遍了。  
 1. 【[谢口](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_keu.md#谢口)】`qia6 keu3` <sup>[如皋]</sup> 事后埋怨。  
-1. 【[谢媒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_mei.md#谢媒)】`qia6 mei2` <small>/t͡ɕʰia6 məi2/<sup>兴化</sup>, /t͡ɕʰiɑ1 məɪ2/<sup>泰兴</sup></small> ① 婚俗，男女成婚后数日内，男家馈赠媒人烟、酒、糕点等礼物，表示谢意。<sup>\[兴化\]</sup> ② 酬谢媒人。<sup>\[泰兴\]</sup>  
+1. 【[谢媒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_mei.md#谢媒)】`qia6 mei2` <small>/ɕia6 məi2/<sup>兴化</sup>, /t͡ɕʰiɑ1 məɪ2/<sup>泰兴</sup></small> ① 婚俗，男女成婚后数日内，男家馈赠媒人烟、酒、糕点等礼物，表示谢意。<sup>\[兴化\]</sup> ② 酬谢媒人。<sup>\[泰兴\]</sup>  
 1. 【[谢媒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_mi.md#谢媒)】`qia6 mi2` <small>/t͡ɕʰia1 mʝ2/<sup>如皋</sup></small> ① 旧时娶妻后生第一胎男婴，于三天内带礼物与红蛋、毛米粥去媒人家致谢。<sup>\[如皋\]</sup> ② 感谢媒人。男女成婚以后，男方馈送媒人礼物以表示感谢之意。<sup>\[泰州\]</sup>  
 1. 【[谢娘带子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_nian_dae_zz.md#谢娘带子)】`qia6 nian2 dae5 zz` <sup>[如东]</sup> 姑娘出嫁时，新郎送给丈母娘一根带子，表示感谢对妻子的抚育之恩。过去是一根红布带子捆在草席上，现在是一条床单。  
 1. 【[谢谢](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_qia.md#谢谢)】`qia6 qia6` <sup>[东台]</sup> 感谢的口语：～你。  
-1. 【[谢生](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_shen.md#谢生)】`qia6 shen1` <sup>[兴化]</sup> 旧俗正月初三日～，从此日起方淘米做饭，也可洗切生菜下锅烹调。  
+1. 【[谢生](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_shen.md#谢生)】`qia6 shen1` <small>/ɕia6 sən1/<sup>兴化</sup></small> 旧俗正月初三日～，从此日起方淘米做饭，也可洗切生菜下锅烹调。<sup>\[兴化\]</sup>  
 1. 【[谢神](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_shen.md#谢神)】`qia6 shen2` <sup>[如皋]</sup> 除夕夜，祭诸神的习俗（致谢一年来保佑家宅平安）。  
 1. 【[谢神饭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_shen_faen.md#谢神饭)】`qia6 shen2 faen6` <sup>[东台]</sup> 农历新年第一顿饭。有感谢神仙义，显得格外庄重神圣。  
 1. 【[谢孝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qia_xio.md#谢孝)】`qia6 xio5` <sup>[如皋]</sup> 古礼，办完丧事，孝子去各亲友家下礼致谢。  

@@ -1567,7 +1567,7 @@
 1. 【[嚜大佯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/moh_da_ian.md#嚜大佯)】`moh8 da ian2` <small>/mɔʔ8 ta iã2/<sup>如皋</sup></small> 蒙骗俩<sup>\[如皋\]</sup>：你不要同我玩～，我懂你的买买儿三。<sup>\[如皋\]</sup>  
 1. 【[嚜打](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/moh_da.md#嚜打)】`moh8 da` <sup>[兴化]</sup> 哄骗：～人｜～老实人。  
 1. 【[嚜打嚜栽](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/moh_da_moh_zae.md#嚜打嚜栽)】`moh8 da3 moh8 zae1` <sup>[泰州]</sup> 采用欺诈方法套出对方不愿说的内容：小赵跑哪许掌得住老钱这个老麻油壶子盘吖，老钱同他几句话一说，～的，就把他的话全套出来啊。  
-1. 【[嚜𠵹诈𠵹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/moh_gan_zha_gan.md#嚜𠵹诈𠵹)】`moh8 gan1 zha5 gan1` <small>/mɔʔ8 kaŋ1 t͡sa5 kaŋ1/<sup>兴化</sup></small> ① 形容诈骗或恐吓。<sup>\[兴化\]</sup> ② 蒙哄诈骗<sup>\[兴化\]</sup>：他惯会～的，你沉不住气就会上他的当。<sup>\[兴化\]</sup>  
+1. 【[嚜𠵹诈𠵹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/moh_gan_zha_gan.md#嚜𠵹诈𠵹)】`moh8 gan1 zha5 gan1` <small>/mɔʔ8 kaŋ1 t͡sa5 kaŋ1/<sup>兴化</sup></small> ① 形容诈骗或恐吓。\[兴化：同“诈𠵹嚜𠵹”。\] ② 蒙哄诈骗<sup>\[兴化\]</sup>：他惯会～的，你沉不住气就会上他的当。<sup>\[兴化\]</sup>  
 1. 【[嚜洋盘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/moh_ian_pun.md#嚜洋盘)】`moh8 ian2 pun2` <sup>[兴化]</sup> 哄骗外行：你少～，这些名堂我俫晓得。  
 1. 【[嚜人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/moh_ren.md#嚜人)】`moh8 ren2` <sup>[泰州]</sup> 以花言巧语或假冒东西来欺诈人：这小伙欢喜～，你当心点儿。  
 1. 【[嚜中嚜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/moh_zhon_moh.md#嚜中嚜)】`moh8 zhon moh8` <sup>[兴化]</sup> 你哄我，我骗他，互相欺骗：现在生意场上～，你要小心，谨防上当。  

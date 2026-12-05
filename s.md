@@ -1,7 +1,7 @@
 # 音序检索
 **[A](./a.md) | [B](./b.md) | [C](./c.md) | [D](./d.md) | [E](./e.md) | [F](./f.md) | [G](./g.md) | [H](./h.md) | [I](./i.md) | [J](./j.md) | [K](./k.md) | [L](./l.md) | [M](./m.md) | [N](./n.md) | [O](./o.md) | [P](./p.md) | [Q](./q.md) | [R](./r.md) | [S](./s.md) | [T](./t.md) | [U](./u.md) | [V](./v.md) | [X](./x.md) | [Y](./y.md) | [Z](./z.md)**  
 ## S
-1. 【[唦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa.md#唦)】`sa` <small>/sa/<sup>兴化</sup></small> ① 语气词<sup>\[兴化\]</sup>：用于祈使句末尾<sup>\[兴化\]</sup>｜你快来～！<sup>\[兴化\]</sup>｜覅急，听我慢慢说一！<sup>\[兴化\]</sup> ② 在句中停顿处，表示比较强烈的语气<sup>\[兴化\]</sup>：快跑～！车子要开啦！<sup>\[兴化\]</sup> ③ 在句末表示疑问语气<sup>\[兴化\]</sup>：他的身世你哿清楚～？<sup>\[兴化\]</sup> ④ 语气词，表示轻微责备<sup>\[泰州\]</sup>：快点ㄦ说～。<sup>\[泰州\]</sup>｜教你不要说，你说咖做甚的～。<sup>\[泰州\]</sup> ⑤ 表示略微疑问<sup>\[泰州\]</sup>：不听你的～，你肯定不高兴，听你的～，就要得罪他。<sup>\[泰州\]</sup>  
+1. 【[唦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa.md#唦)】`sa` <small>/sa/<sup>兴化</sup></small> ① 语气词，用于祈使句末尾\[兴化：《兴化方言词典》“唦”注sa˨˩、sa˨˩˧。\]：你快来～！<sup>\[兴化\]</sup>｜覅急，听我慢慢说～！<sup>\[兴化\]</sup> ② 在句中停顿处，表示比较强烈的语气<sup>\[兴化\]</sup>：快跑～！车子要开啦！<sup>\[兴化\]</sup> ③ 在句末表示疑问语气<sup>\[兴化\]</sup>：他的身世你哿清楚～？<sup>\[兴化\]</sup> ④ 语气词，表示轻微责备<sup>\[泰州\]</sup>：快点ㄦ说～。<sup>\[泰州\]</sup>｜教你不要说，你说咖做甚的～。<sup>\[泰州\]</sup> ⑤ 表示略微疑问<sup>\[泰州\]</sup>：不听你的～，你肯定不高兴，听你的～，就要得罪他。<sup>\[泰州\]</sup>  
 1. 【[生活](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa_hu.md#生活)】`sa1 hu5` <sup>[如皋]</sup> 吴语词，苦头：吃～。  
 1. 【[生活客人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa_hu_keh_ren.md#生活客人)】`sa1 hu5 keh7 ren` <sup>[如皋]</sup> 经常因调皮捣蛋而挨打、吃苦头的少年人。  
 1. 【[洒光摄亮的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa_guan_shih_lian.md#洒光摄亮的)】`sa3 guan1 shih7 lian6 dii` <sup>[如皋]</sup> 见“洒亮的”。  
@@ -13,14 +13,14 @@
 1. 【[洒亮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa_lian.md#洒亮)】`sa3 lian6` ① 明亮，光照非常明亮<sup>\[泰州\]</sup>：这个灯泡儿100支光，地下照得～的。<sup>\[泰州\]</sup> ② 器物光鉴照人的样子<sup>\[泰州\]</sup>：他把钢种锅子擦得～的。<sup>\[泰州\]</sup>｜玻璃擦得～的。<sup>\[泰州\]</sup>  
 1. 【[洒亮的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa_lian_dii.md#洒亮的)】`sa3 lian6 dii` <small>/sa3 liã1 tei/<sup>如皋</sup></small> ① 很亮。<sup>\[如皋\]</sup> ② 很光洁。<sup>\[如皋\]</sup> ③ 很耀眼。<sup>\[如皋\]</sup> ④ 形容非常亮堂、闪光。<sup>\[东台\]</sup>  
 1. 【[洒㞠头子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa_lio_teu_zz.md#洒㞠头子)】`sa3 lio2 teu2 zz` <sup>[东台]</sup> 解小便（多指男孩子）。  
-1. 【[洒白](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa_poh.md#洒白)】`sa3 poh8` <small>/sa3 pʰɔʔ8/<sup>兴化</sup>, /sa3 pʰɔʔ8/<sup>泰县</sup></small> ① 雪白的，常用来形容人的皮肤 ② 形容很白<sup>\[兴化\]</sup>：～如霜。<sup>\[兴化\]</sup> ③ 很白、极白<sup>\[泰县\]</sup>：这张纸～的。<sup>\[泰县\]</sup> ④ 非常白<sup>\[泰州\]</sup>：他把墙上弄石灰粉得～。<sup>\[泰州\]</sup>  
+1. 【[洒白](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa_poh.md#洒白)】`sa3 poh8` <small>/sa3 pʰɔʔ8/<sup>兴化</sup>, /sa3 pʰɔʔ8/<sup>泰县</sup></small> ① 雪白的，常用来形容人的皮肤 ② 形容很白\[兴化：《兴化方言词典》作“撒白”。\]：～如霜。<sup>\[兴化\]</sup> ③ 很白、极白<sup>\[泰县\]</sup>：这张纸～的。<sup>\[泰县\]</sup> ④ 非常白<sup>\[泰州\]</sup>：他把墙上弄石灰粉得～。<sup>\[泰州\]</sup>  
 1. 【[洒白的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa_poh_dii.md#洒白的)】`sa3 poh8 dii` <sup>[东台]</sup> 形容非常白的颜色。  
 1. 【[洒圈网](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa_qiun_van.md#洒圈网)】`sa3 qiun1 van3` <sup>[东台]</sup> 本指大面积捕鱼的手段，［喻］一人向全桌人敬酒。  
-1. 【[洒趣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa_qy.md#洒趣)】`sa3 qy5` <sup>[兴化]</sup> ① 形容心情舒畅。 ② 无拘无束：你在我家覅见外，放～点儿。  
+1. 【[洒趣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa_qy.md#洒趣)】`sa3 qy` <small>/sa3 t͡ɕʰy/<sup>兴化</sup></small> ① 形容心情舒畅。<sup>\[兴化\]</sup> ② 无拘无束<sup>\[兴化\]</sup>：你在我家覅见外，放～点儿。<sup>\[兴化\]</sup>  
 1. 【[洒水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa_shuei.md#洒水)】`sa3 shuei3` <sup>[如东]</sup> 用刷子蘸水向物体上抖落：向黄瓜苗上～。  
 1. 【[洒脱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa_tuh.md#洒脱)】`sa3 tuh7` <small>/sɑ3 tʰʊʔ7/<sup>泰兴</sup></small> ① （言谈、举止）自然，大方。<sup>\[如东\]</sup>：这个伢儿经过大学学习，现在变得相当～。<sup>\[如东\]</sup> ② 言谈举止潇洒，不拘束。<sup>\[东台\]</sup> ③ 自然，不拘束。潇洒。<sup>\[泰兴\]</sup>  
 1. 【[□](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa.md#□)】`sa5` <sup>[泰州]</sup> 敲击有裂缝的陶器时发出的声音：这个缸敲啊有～声，怕的有点ㄦ漏。  
-1. 【[塞](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa.md#塞)】`sa5` <small>/sa5/<sup>兴化</sup>, /sa5/<sup>如皋</sup></small> ① 抲进<sup>\[如皋\]</sup>：望嘴里～棉花。<sup>\[如皋\]</sup> ② 用干的纸筋灰、油石灰、麻丝等物把木桶、木船的缝隙堵塞起来<sup>\[兴化\]</sup>：～桶；～𪳄子；～船板。<sup>\[兴化\]</sup>  
+1. 【[塞](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa.md#塞)】`sa5` <small>/sa5/<sup>兴化</sup>, /sa5/<sup>如皋</sup></small> ① 抲进<sup>\[如皋\]</sup>：望嘴里～棉花。<sup>\[如皋\]</sup> ② 用干的纸筋灰、油石灰、麻丝等物把木桶、木船的缝隙堵塞起来\[兴化：《兴化方言词典》作“撒”。\]：～桶<sup>\[兴化\]</sup>｜～𪳄子<sup>\[兴化\]</sup>｜～船板。<sup>\[兴化\]</sup>  
 1. 【[㗷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae.md#㗷)】`sae` <sup>[兴化]</sup> 表示不耐烦的语气：快点走～！｜别吵～！  
 1. 【[塞包](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae_bo.md#塞包)】`sae1 bo1` <sup>[东台]</sup> 旧时亡人收敛时铺放在棺材底层的元书纸包裹，内装石灰等物吸附水分。后来人们把送走讨厌的东西叫送～。常作为发泄怨气的口头禅。  
 1. 【[揌](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae.md#揌)】`sae1` <small>/sɛ1/<sup>兴化</sup>, /ɕiɛ1/<sup>泰兴</sup></small> ① 填充，填满，塞。 ② 把东西从缝隙中传递过去<sup>\[兴化\]</sup>：他把一封求救的信从板缝里～出去。<sup>\[兴化\]</sup> ③ 递给<sup>\[兴化\]</sup>：外婆～啊一百块线把我。<sup>\[兴化\]</sup> ④ 把东西从缝隙中穿递过去。<sup>\[泰兴\]</sup>  
@@ -431,7 +431,7 @@
 1. 【[锼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/seu.md#锼)】`seu2` <sup>[兴化]</sup> 用钢（或铜）丝锯在木板上抽镂空花：～花板。  
 1. 【[㸺牛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_ngeu.md#㸺牛)】`sha1 ngeu2` <small>/sa1 ŋei2/<sup>如皋</sup>, /sɑ1 ŋəɪ2/<sup>泰兴</sup></small> ① 母牛。<sup>\[如皋\]</sup><sup>\[泰兴\]</sup> ② 母黄牛<sup>\[泰州\]</sup>：这条老～耕田不行唻。<sup>\[泰州\]</sup>  
 1. 【[杉货](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_hu.md#杉货)】`sha1 hu5` <sup>[兴化]</sup> 指竹编的篮子、笿子、淘箩、筛、蒸笼、火把等商品：～店。  
-1. 【[杉揦子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_laeh_zz.md#杉揦子)】`sha1 laeh8 zz` <small>/sa1 læʔ8 t͡sɿ/<sup>兴化</sup>, /sa1 leʔ8 t͡sɿ/<sup>如皋</sup></small> ① 木制的粗大的城门栅。俗说<sup>\[如皋\]</sup>：（你）力气大，到西门城外去扛～。<sup>\[如皋\]</sup> ② 由杉木条做成的栅栏<sup>\[兴化\]</sup>：（李逵）睁圆怪眼，倒竖虎须……便把～撧葱般拔断……（《水浒传》七四）<sup>\[兴化\]</sup>  
+1. 【[杉揦子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_laeh_zz.md#杉揦子)】`sha1 laeh8 zz` <small>/sa1 læʔ7 t͡sɿ/<sup>兴化</sup>, /sa1 leʔ8 t͡sɿ/<sup>如皋</sup></small> ① 木制的粗大的城门栅。俗说<sup>\[如皋\]</sup>：（你）力气大，到西门城外去扛～。<sup>\[如皋\]</sup> ② 由杉木条做成的栅栏\[兴化：《兴化方言词典》作“杉剌子”。\]：（李逵）睁圆怪眼，倒竖虎须……便把杉剌子𪮖葱般拔断……（《水浒传》七四）<sup>\[兴化\]</sup>  
 1. 【[栅揦子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_laeh_zz.md#栅揦子)】`sha1 laeh8 zz` <small>/sɑ1 læʔ8 t͡sɿ/<sup>泰兴</sup></small> ① 用竹片或木条编织起来的围墙。<sup>\[如东\]</sup> ② 栅栏。用竹子或芦苇编成的类似篙笆的东西。<sup>\[泰兴\]</sup>  
 1. 【[沙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha.md#沙)】`sha1` <small>/sa1/<sup>兴化</sup>, /sa1/<sup>泰县</sup></small> ① 形容惊惶失措的样子<sup>\[兴化\]</sup>：财务科长的问题一暴露，同案的几个头头全吓咖～啊。<sup>\[兴化\]</sup> ② 滴漏<sup>\[泰县\]</sup>：袋儿里的米～下来啊。<sup>\[泰县\]</sup> ③ 粒状物从容器中漏掉<sup>\[泰州\]</sup>：箩上有个洞，黄沙都～掉啊。袋子破啊啦，米～～的。<sup>\[泰州\]</sup> ④ 液体向下流淌<sup>\[泰州\]</sup>：感吖冒，清鼻涕～～的，揩啊不歇。<sup>\[泰州\]</sup>  
 1. 【[沙板田](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_baen_tin.md#沙板田)】`sha1 baen3 tin2` <sup>[如皋]</sup> 沙壤中含沙多的田块。易板结，土质差。  
@@ -439,8 +439,8 @@
 1. 【[沙包肚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_bo_dv.md#沙包肚)】`sha1 bo1 dv3` <sup>[如东]</sup> 下腹肥大，称沙包肚。  
 1. 【[沙包小](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_bo_xio.md#沙包小)】`sha1 bo1 xio3` <sup>[泰州]</sup> 旧时对泰州南部地区人的蔑称，因其地势较高，土地多为沙土，故名。  
 1. 【[沙宝佬](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_bo_lo.md#沙宝佬)】`sha1 bo3 lo3` <sup>[泰县]</sup> 指泰县南乡人。  
-1. 【[沙宝<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_bo_r.md#沙宝<sub>儿</sub>)】`sha1 bo3 r` <sup>[兴化]</sup> 旧称兴化东南某些县市的人。也说“沙宝小”。  
-1. 【[沙宝小](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_bo_xio.md#沙宝小)】`sha1 bo3 xio3` <small>/sa1 pɔ3 ɕiɔ3/<sup>兴化</sup>, /sa1 pɔ3 ɕiɔ3/<sup>泰县</sup></small> ① 见“沙宝儿”。<sup>\[兴化\]</sup> ② 下河人指上河人。<sup>\[泰县\]</sup>  
+1. 【[沙宝<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_bo_r.md#沙宝<sub>儿</sub>)】`sha1 bo3 r` <small>/sa1 pɔ3 ɚ/<sup>兴化</sup></small> 旧称兴化东南某些县市的人。\[兴化：也说“沙宝小”。\]  
+1. 【[沙宝小](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_bo_xio.md#沙宝小)】`sha1 bo3 xio3` <small>/sa1 pɔ3 ɕiɔ3/<sup>兴化</sup>, /sa1 pɔ3 ɕiɔ3/<sup>泰县</sup></small> ① 旧称兴化东南某些县市的人。\[兴化：同“沙宝儿”。\] ② 下河人指上河人。<sup>\[泰县\]</sup>  
 1. 【[沙䵘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_chae.md#沙䵘)】`sha1 chae` <sup>[如东]</sup> 不粘：元麦糏一点儿也不黏，吃咖嘴里～的。  
 1. 【[沙虫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_chon.md#沙虫)】`sha1 chon2` <sup>[如东]</sup> 环节动物。身体略呈圆筒形，环节不分明，无刚毛，表面有纵横皱纹，前部有粗长而能伸缩的吻，吻的末端有触手，伸开后的触手呈星形。生活在海底泥沙中。也叫星虫。  
 1. 【[沙船](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_chun.md#沙船)】`sha1 chun2` <sup>[如东]</sup> 渔船的一种。底平，头宽，能在沙滩上停泊。通称帆船。  
@@ -454,7 +454,7 @@
 1. 【[沙垳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_hen.md#沙垳)】`sha1 hen5` <sup>[如东]</sup> 渔民采掘螯等贝类的沙滩，称沙垳。也称垳场。  
 1. 【[沙话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_hua.md#沙话)】`sha1 hua6` <sup>[兴化]</sup> 由于受到恐吓或压力，违背心愿说出犯忌的、暴露隐秘的话：小吴经不起几一盘，～全出来啊。  
 1. 【[沙鸡<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_ji_r.md#沙鸡<sub>儿</sub>)】`sha1 ji1 r` <sup>[如东]</sup> 鸟。外形似鸽，喙短，微曲。翅尖长，飞行极快。灰褐色，有白色环纹。捕食海洋生物。生活在海滩上。  
-1. 【[沙浆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_jian.md#沙浆)】`sha1 jian1` <sup>[兴化]</sup> 见“砂灰”。  
+1. 【[沙浆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_jian.md#沙浆)】`sha1 jian1` <small>/sa1 t͡ɕiaŋ1/<sup>兴化</sup></small> 由一定比例的砂（沙）和胶结材料——水泥、石灰浆等加水和成，是砌砖石用的黏结物质和粉刷墙壁的材料。\[兴化：同“砂灰”。\]  
 1. 【[沙棘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_jieh.md#沙棘)】`sha1 jieh7` <sup>[如东]</sup> 一种酸枣树，耐碱，可以在沿海地区种植。  
 1. 【[沙兰杨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_laen_ian.md#沙兰杨)】`sha1 laen2 ian2` <sup>[如东]</sup> 杨柳科植物沙兰杨，落叶乔木。叶互生，卵状披针形。柔荑花序。耐碱，适宜如东县沿海地区种植。木质松软。  
 1. 【[沙里话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_li_hua.md#沙里话)】`sha1 li3 hua6` <sup>[如东]</sup> 吴语启海话。  
@@ -476,7 +476,7 @@
 1. 【[沙滩](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_taen.md#沙滩)】`sha1 taen1` <sup>[如东]</sup> 海河边缘由沙泥淤积起来的陆地，多指海滩。  
 1. 【[沙滩上盖楼房——不牢靠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_taen_shan_gae.md#沙滩上盖楼房——不牢靠)】`sha1 taen1 shan gae5 leu2 fan2 beh7 lo2 ko5` <sup>[东台]</sup>   
 1. 【[沙田](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_tin.md#沙田)】`sha1 tin2` <sup>[如皋]</sup> ① 江边新垦的田。 ② 含沙量高的田，保水、肥性能差。  
-1. 【[沙陀国](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_tu_goh.md#沙陀国)】`sha1 tu2 goh7` <sup>[兴化]</sup> （戏）嘲讽惧内者。源于京刷《珠帘寨》。剧中人沙陀国王李克用在两位夫人之间左右为难的样子，在民间被视为“惧内”的典型人物。  
+1. 【[沙陀国](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_tu_goh.md#沙陀国)】`sha1 tu2 goh7` <small>/sa1 tʰo2 kɔʔ7/<sup>兴化</sup></small> （戏）嘲讽惧内者。源于京剧《珠帘寨》。剧中人沙陀国王李克用在两位夫人之间左右为难的样子，在民间被视为“惧内”的典型人物。<sup>\[兴化\]</sup>  
 1. 【[沙土国](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_tv_goh.md#沙土国)】`sha1 tv3 goh7` <sup>[泰县]</sup> 怕老婆的人。  
 1. 【[沙土路](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_tv_lv.md#沙土路)】`sha1 tv3 lv6` <sup>[如东]</sup> 沿海地区由沙土铺成的路，称沙土路。透水性好，雨后不泥泞。  
 1. 【[沙尾子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_vei_zz.md#沙尾子)】`sha1 vei3 zz` <sup>[泰县]</sup> 说话不注意，露了底。  
@@ -491,13 +491,13 @@
 1. 【[砂锅<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_gu_r.md#砂锅<sub>儿</sub>)】`sha1 gu1 r` <sup>[如皋]</sup> 浅帮的白砂海洋锅。  
 1. 【[砂䀇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_gv.md#砂䀇)】`sha1 gv1` <sup>[如皋]</sup> ① 高帮的梨形白砂海洋锅。 ② 子宫：～下来啊（子宫下垂）。 ③ 胃：医～（慢慢地吃）。  
 1. 【[砂鼓](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_gv.md#砂鼓)】`sha1 gv3` <sup>[如东]</sup> 小肠滑落到阴囊里，呈鼓状，称砂鼓。  
-1. 【[砂灰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_huei.md#砂灰)】`sha1 huei1` <sup>[兴化]</sup> 由一定比例的砂（沙）和胶结材料——水泥、石灰浆等加水和成，是砌砖石用的黏结物质和粉制墙壁的材料。也叫“灰浆”“沙浆”。  
+1. 【[砂灰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_huei.md#砂灰)】`sha1 huei1` <small>/sa1 xuəi1/<sup>兴化</sup></small> 由一定比例的砂（沙）和胶结材料——水泥、石灰浆等加水和成，是砌砖石用的黏结物质和粉刷墙壁的材料。\[兴化：也叫“灰浆”“沙浆”。\]  
 1. 【[砂礓](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_jian.md#砂礓)】`sha1 jian1` <small>/sɑ1 t͡ɕiɑŋ1/<sup>泰兴</sup></small> 小而坚硬的砂粒。<sup>\[泰兴\]</sup>  
 1. 【[砂礓石子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_jian_sheh_zz.md#砂礓石子)】`sha1 jian1 sheh8 zz` <small>/sɑ1 t͡ɕiɑŋ1 səʔ8 t͡sɿ/<sup>泰兴</sup></small> 很小的砂石块<sup>\[泰兴\]</sup>：把～拣掉<sup>\[泰兴\]</sup>  
 1. 【[砂礓](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_jian.md#砂礓)】`sha1 jian3` 土壤中生成的石灰质结核体，多为碳酸钙与土粒结合而成，表面粗糙，不透水，一般呈颗粒状，稍大者呈块状<sup>\[泰州\]</sup>：你淘的米，里头的～都不曾拣得干净。<sup>\[泰州\]</sup>  
-1. 【[砂礓<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_jian_r.md#砂礓<sub>儿</sub>)】`sha1 jian3 r` <small>/sa1 t͡ɕiaŋ3 ɚ/<sup>兴化</sup>, /sa1 t͡ɕia˞3/<sup>如皋</sup></small> ① 夹在粮食里的沙粒等杂物。<sup>\[东台\]</sup> ② 混在粮食、鞋内的石、砖、瓷、玻璃等的小颗粒。<sup>\[如皋\]</sup> ③ 沙土中的细小石块、杂在米中的砂粒。<sup>\[兴化\]</sup>  
+1. 【[砂礓<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_jian_r.md#砂礓<sub>儿</sub>)】`sha1 jian3 r` <small>/sa1 t͡ɕiaŋ3 ɚ/<sup>兴化</sup>, /sa1 t͡ɕia˞3/<sup>如皋</sup></small> ① 夹在粮食里的沙粒等杂物。<sup>\[东台\]</sup> ② 混在粮食、鞋内的石、砖、瓷、玻璃等的小颗粒。<sup>\[如皋\]</sup> ③ 沙土中的细小石块、杂在米中的砂粒。\[兴化：东南部分村镇也说“砂码礓儿”。\]  
 1. 【[砂码礓](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_ma_jian.md#砂码礓)】`sha1 ma jian3` <sup>[泰州]</sup> 石灰质的碎石颗粒：你淘的甚的米？淘箩里头的～都不曾拣得清。  
-1. 【[砂码礓<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_ma_jian_r.md#砂码礓<sub>儿</sub>)】`sha1 ma3 jian3 r` <sup>[兴化]</sup> 见“砂礓儿”。  
+1. 【[砂码礓<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_ma_jian_r.md#砂码礓<sub>儿</sub>)】`sha1 ma3 jian3 r` <small>/sa1 ma3 t͡ɕiaŋ3 ɚ/<sup>兴化</sup></small> 沙土中的细小石块、杂在米中的砂粒。\[兴化：兴化东南部分村镇用语。同“砂礓儿”。\]  
 1. 【[砂囊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_nan.md#砂囊)】`sha1 nan2` <sup>[如皋]</sup> 禽胃。  
 1. 【[砂石](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_sheh.md#砂石)】`sha1 sheh8` <sup>[如皋]</sup> 一种水层岩。  
 1. 【[砂石路](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_sheh_lv.md#砂石路)】`sha1 sheh8 lv6` <sup>[如东]</sup> 路面由细砂石子铺成的公路，称砂石路。也称晴雨路。  
@@ -516,7 +516,7 @@
 1. 【[髿髿的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_sha_dii.md#髿髿的)】`sha1 sha1 dii` <sup>[泰州]</sup> ① 粉状、颗粒状的物体自然坠落的样子：袋子破啊唻，肚里的粉面～。｜你慢慢儿走，装得太满唻，弄得箩里黄豆～。 ② 鼻涕、口水、眼泪自然向下流淌的样子：她家伢儿没得人带，成天弄得鼻涕～。｜口水～。｜眼泪～。  
 1. 【[鲨鱼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_y.md#鲨鱼)】`sha1 y2` <sup>[如东]</sup> 皱唇鲨科白斑星鲨鱼，又名鲛鱼，体细长，长约60厘米。  
 1. 【[鲨鱼白](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_y_poh.md#鲨鱼白)】`sha1 y2 poh8` <sup>[如东]</sup> 皱唇鲨科白斑星鲨鱼鳔。  
-1. 【[啥杲子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_go_zz.md#啥杲子)】`sha2 go3 zz` <sup>[兴化]</sup> 什么东西：你手里拿的～？｜今朝吃～？  
+1. 【[啥杲子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_go_zz.md#啥杲子)】`sha2 go3 zz` <small>/sa2 kɔ3 t͡sɿ/<sup>兴化</sup></small> 什么东西\[兴化：东南乡语。\]：你手里拿的～？<sup>\[兴化\]</sup>｜今朝吃～？<sup>\[兴化\]</sup>  
 1. 【[蛇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha.md#蛇)】`sha2` 蛇。  
 1. 【[蛇虫百脚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_chon_boh_jiah.md#蛇虫百脚)】`sha2 chon2 boh7 jiah7` <small>/sa2 t͡sʰoŋ2 pɔʔ7 t͡ɕiaʔ7/<sup>兴化</sup>, /sɑ2 t͡sʰɔŋ2 pɔʔ7 t͡ɕiɑʔ7/<sup>泰兴</sup></small> ① 泛指毒虫。<sup>\[如东\]</sup><sup>\[泰兴\]</sup>：这个地方～的，细伢儿不要在这许耍子。<sup>\[如东\]</sup> ② 泛指各种毒虫。<sup>\[兴化\]</sup> ③ 泛指各种在地上爬行的毒蛇、毒虫<sup>\[泰州\]</sup>：夏天晚上在草窠里走，要当心蛇虫百脚！<sup>\[泰州\]</sup>  
 1. 【[蛇床子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_chuan_zz.md#蛇床子)】`sha2 chuan2 zz` <sup>[如东]</sup> 伞科植物蛇床，一年生草本。高约80厘米。茎直立，有纵棱。根生叶卵形，3回羽状分裂，裂片线状披针形。复伞形花序顶生或腋生。花白色。双悬果椭圆形。果实入中药。生长在草丛或田间、路旁。  
@@ -545,15 +545,15 @@
 1. 【[嗄翅<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_zhr_r.md#嗄翅<sub>儿</sub>)】`sha5 zhr5 r` <sup>[如皋]</sup> 原指昆虫振翅发声嘶哑。后即发声嘶哑、嗄喉咙。  
 1. 【[沙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha.md#沙)】`sha5` <small>/sa5/<sup>如皋</sup>, /sɑ5/<sup>泰兴</sup>, /sa5/<sup>泰县</sup></small> （菜）受虫咬而多孔<sup>\[如皋\]</sup><sup>\[泰县\]</sup><sup>\[东台\]</sup><sup>\[泰兴\]</sup>\[如东：（如东方言词典注音sā）\]：青菜～啊<sup>\[如皋\]</sup>｜这个菜～啊，买家去不好吃<sup>\[泰县\]</sup>｜菜～啊<sup>\[东台\]</sup>  
 1. 【[舍](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha.md#舍)】`sha5` <sup>[东台]</sup> 原指田头小草房，后用作地名：六里～｜王家～｜西～。  
-1. 【[舍<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_r.md#舍<sub>儿</sub>)】`sha5 r` <small>/sa5 ɚ/<sup>兴化</sup>, /sa5 ɚ/<sup>泰县</sup></small> ① 见“舍子”。<sup>\[兴化\]</sup> ② 野外的小屋。<sup>\[泰县\]</sup>  
-1. 【[舍子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_zz.md#舍子)】`sha5 zz` <small>/sa5 t͡sɿ/<sup>兴化</sup></small> ① 位于村庄以外的小屋。<sup>\[兴化\]</sup> ② 较小的村落<sup>\[兴化\]</sup>：张家～；李家～。也说“舍儿”。<sup>\[兴化\]</sup> ③ 镶于正屋旁的厢屋<sup>\[泰州\]</sup>：他在旁边的空地上搭咖间～放东西。<sup>\[泰州\]</sup>  
+1. 【[舍<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_r.md#舍<sub>儿</sub>)】`sha5 r` <small>/sa5 ɚ/<sup>兴化</sup>, /sa5 ɚ/<sup>泰县</sup></small> ① 位于村庄以外的小屋。<sup>\[兴化\]</sup> ② 较小的村落。<sup>\[兴化\]</sup> ③ 野外的小屋。<sup>\[泰县\]</sup>  
+1. 【[舍子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_zz.md#舍子)】`sha5 zz` <small>/sa5 t͡sɿ/<sup>兴化</sup></small> ① 位于村庄以外的小屋。<sup>\[兴化\]</sup> ② 较小的村落<sup>\[兴化\]</sup>：张家～<sup>\[兴化\]</sup>｜李家～。<sup>\[兴化\]</sup> ③ 镶于正屋旁的厢屋<sup>\[泰州\]</sup>：他在旁边的空地上搭咖间～放东西。<sup>\[泰州\]</sup>  
 1. 【[赦不掉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_beh_tio.md#赦不掉)】`sha5 beh7 tio6` <small>/sɑ5 pəʔ7 tʰiɔ1/<sup>泰兴</sup></small> 逃脱不了。<sup>\[泰兴\]</sup>  
-1. 【[赦数](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_shv.md#赦数)】`sha5 shv5` <small>/sa5 su5/<sup>兴化</sup>, /sa5 su5/<sup>如皋</sup>, /sɑ5 su5/<sup>泰兴</sup>, /sa5 su5/<sup>泰县</sup></small> 分寸、节制<sup>\[如皋\]</sup><sup>\[兴化\]</sup><sup>\[泰县\]</sup><sup>\[泰州\]</sup>\[泰兴：又说ha5 shv5\]：他说话没～<sup>\[如皋\]</sup>｜耍子啊没～啊。<sup>\[如皋\]</sup>｜这个人说话没～。<sup>\[兴化\]</sup>｜你这个人说话没得点儿～。<sup>\[泰县\]</sup>｜不要没～，箇桩事不能弄<sup>\[泰兴\]</sup>｜救灾的钱你都敢拿出来发福利，你真是没得～唻。<sup>\[泰州\]</sup>｜总共不过考啊300多分，他就说能上清华，你说他说话哿有个～。<sup>\[泰州\]</sup>  
+1. 【[赦数](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_shv.md#赦数)】`sha5 shv5` <small>/sa5 su/<sup>兴化</sup>, /sa5 su5/<sup>如皋</sup>, /sɑ5 su5/<sup>泰兴</sup>, /sa5 su5/<sup>泰县</sup></small> 分寸、节制<sup>\[如皋\]</sup><sup>\[兴化\]</sup><sup>\[泰县\]</sup><sup>\[泰州\]</sup>\[泰兴：又说ha5 shv5\]：他说话没～<sup>\[如皋\]</sup>｜耍子啊没～啊。<sup>\[如皋\]</sup>｜这个人说话没～。<sup>\[兴化\]</sup>｜你这个人说话没得点儿～。<sup>\[泰县\]</sup>｜不要没～，箇桩事不能弄<sup>\[泰兴\]</sup>｜救灾的钱你都敢拿出来发福利，你真是没得～唻。<sup>\[泰州\]</sup>｜总共不过考啊300多分，他就说能上清华，你说他说话哿有个～。<sup>\[泰州\]</sup>  
 1. 【[□](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha.md#□)】`sha6` <sup>[如皋]</sup> 信口说，毫不谨慎：他的嘴～，把秘密～出去啊。  
 1. 【[射](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha.md#射)】`sha6` <small>/sa1/<sup>如皋</sup>, /sɑ1/<sup>泰兴</sup></small> ① 发射<sup>\[如皋\]</sup><sup>\[泰兴\]</sup>：～箭<sup>\[如皋\]</sup>｜～箭<sup>\[泰兴\]</sup> ② 掉落速度快<sup>\[如皋\]</sup>：钱走袋儿里～掉啊。<sup>\[如皋\]</sup>  
 1. 【[射宝箭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_bo_jin.md#射宝箭)】`sha6 bo3 jin5` <sup>[泰州]</sup> 20世纪五六十年代儿童游戏之一，用拇指和食指捏住纸折叠的箭向前猛掷（动作类似投掷标枪），射得远者为胜，胜者没收败者纸箭。亦有射得远者只要将己纸箭投于射得不远者的纸箭附近（两或三捺奓），胜者没收对方纸箭。  
 1. 【[射箭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_jin.md#射箭)】`sha6 jin5` <sup>[如皋]</sup> 本指张弓射箭，比喻速度极快。  
-1. 【[射㞠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_lio.md#射㞠)】`sha6 lio2` <small>/sa1 niɔ2/<sup>泰县</sup></small> ① （禁忌语）解小便<sup>\[泰县\]</sup> ② 詈语，骂人小便。<sup>\[泰州\]</sup>  
+1. 【[射㞠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_lio.md#射㞠)】`sha6 lio2` <small>/sa6 liɔ2/<sup>兴化</sup>, /sa1 niɔ2/<sup>泰县</sup></small> （詈语）解小便<sup>\[泰县\]</sup><sup>\[泰州\]</sup>\[兴化：《兴化方言词典》作“撒尿”。\]  
 1. 【[射动](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_ton.md#射动)】`sha6 ton` <sup>[如东]</sup> 飞快地跑动：他俫跑起来～。  
 1. 【[射血条子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sha_xiuh_tio_zz.md#射血条子)】`sha6 xiuh7 tio2 zz` <sup>[如皋]</sup> 詈语。指排泄小便。  
 1. 【[筛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shae.md#筛)】`shae1` <small>/sɛ1/<sup>如皋</sup></small> 用筛子筛，筛选。<sup>\[如皋\]</sup><sup>\[如东\]</sup>：～选。<sup>\[如东\]</sup>  
@@ -977,7 +977,7 @@
 1. 【[上条规](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shan_tio_guei.md#上条规)】`shan6 tio2 guei1` <sup>[如东]</sup> 上规矩：处理问题要～。  
 1. 【[上道<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shan_to_r.md#上道<sub>儿</sub>)】`shan6 to6 r` <sup>[如皋]</sup> 见“上相”。  
 1. 【[上道子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shan_to_zz.md#上道子)】`shan6 to6 zz` <sup>[东台]</sup> 上规矩、讲道理。  
-1. 【[上岸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shan_un.md#上岸)】`shan6 un6` <small>/saŋ6 ũ6/<sup>兴化</sup>, /sã1 ʊ̃1/<sup>如皋</sup>, /sɑŋ1 ʊ̃1/<sup>泰兴</sup></small> ① 从船上、水中到陆地上。<sup>\[如皋\]</sup> ② 喻脱离、不在其中。<sup>\[如皋\]</sup> ③ 庄稼离田上场。<sup>\[如皋\]</sup> ④ 从海里或河里上来。比喻结束。<sup>\[如东\]</sup>：我俫已经～。<sup>\[如东\]</sup> ⑤ （喻）赌徒输光了所带的赌资<sup>\[兴化\]</sup>：郭荡子～。<sup>\[兴化\]</sup> ⑥ 由水上、船上到岸上<sup>\[泰兴\]</sup> ⑦ 喻指离开是非圈儿<sup>\[泰兴\]</sup>：他只图自家～，把别人拖下水<sup>\[泰兴\]</sup> ⑧ 脱离危险，到达安全地带<sup>\[泰州\]</sup>：他家夫妻两个工资不高，家里日子过得紧巴巴的，一直到三个子女都工作才～。<sup>\[泰州\]</sup>｜他终于把所有问题都通纪委说咖清楚啊，现在人已经上吖岸。<sup>\[泰州\]</sup>  
+1. 【[上岸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shan_un.md#上岸)】`shan6 un6` <small>/saŋ6 ũ6/<sup>兴化</sup>, /sã1 ʊ̃1/<sup>如皋</sup>, /sɑŋ1 ʊ̃1/<sup>泰兴</sup></small> ① 从船上、水中到陆地上。<sup>\[如皋\]</sup> ② 喻脱离、不在其中。<sup>\[如皋\]</sup> ③ 庄稼离田上场。<sup>\[如皋\]</sup> ④ 从海里或河里上来。比喻结束。<sup>\[如东\]</sup>：我俫已经～。<sup>\[如东\]</sup> ⑤ （喻）赌徒输光了所带的赌资<sup>\[兴化\]</sup>：郭荡子～。<sup>\[兴化\]</sup> ⑥ 由水上、船上到岸上<sup>\[泰兴\]</sup>\[兴化：同“下船”。\] ⑦ 喻指离开是非圈儿<sup>\[泰兴\]</sup>：他只图自家～，把别人拖下水<sup>\[泰兴\]</sup> ⑧ 脱离危险，到达安全地带<sup>\[泰州\]</sup>：他家夫妻两个工资不高，家里日子过得紧巴巴的，一直到三个子女都工作才～。<sup>\[泰州\]</sup>｜他终于把所有问题都通纪委说咖清楚啊，现在人已经上吖岸。<sup>\[泰州\]</sup>  
 1. 【[上坞](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shan_v.md#上坞)】`shan6 v5` <sup>[如东]</sup> 船只进坞维修，叫做上坞。也叫进坞。  
 1. 【[上黄子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shan_van_zz.md#上黄子)】`shan6 van2 zz` <sup>[如皋]</sup> 做酱时酵母菌发霉的过程。  
 1. 【[上网](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shan_van.md#上网)】`shan6 van3` <sup>[如东]</sup> 指鱼往网上撞或往网内钻：今朝的鱼不～，所以产量低。  
@@ -1186,7 +1186,7 @@
 1. 【[拾脚<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sheh_jiah_r.md#拾脚<sub>儿</sub>)】`sheh8 jiah7 r` <sup>[如东]</sup> 收拾剩下来的东西。  
 1. 【[拾漏子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sheh_leu_zz.md#拾漏子)】`sheh8 leu6 zz` <small>/səʔ8 lɤ6 t͡sɿ/<sup>兴化</sup>, /səʔ8 lei1 t͡sɿ/<sup>如皋</sup></small> ① 修理屋面，使不漏雨。<sup>\[如皋\]</sup> ② 瓦工修补屋面上漏雨部分，又称“拿漏”。<sup>\[兴化\]</sup> ③ 钻空子，挑剔别人言语或文章中毛病<sup>\[兴化\]</sup>：人家发言，他专门在下面～。<sup>\[兴化\]</sup>  
 1. 【[拾篾子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sheh_mih_zz.md#拾篾子)】`sheh8 mih8 zz` <sup>[如皋]</sup> 篾匠编织过程之一，装纬篾，拾经篾。  
-1. 【[拾屋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sheh_oh.md#拾屋)】`sheh8 oh7` <small>/səʔ8 ɔʔ7/<sup>兴化</sup></small> ① 泥瓦匠在屋上检拾漏雨的地方。<sup>\[兴化\]</sup> ② 整理屋面，指一种瓦工活儿，负责清理屋面杂草、垃圾以及修补漏雨地方<sup>\[泰州\]</sup>：喊个瓦匠来～。<sup>\[泰州\]</sup>  
+1. 【[拾屋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sheh_oh.md#拾屋)】`sheh8 oh7` <small>/səʔ8 ɔʔ7/<sup>兴化</sup></small> ① 泥瓦匠在屋上检拾漏雨的地方。\[兴化：同“拿漏”。\] ② 整理屋面，指一种瓦工活儿，负责清理屋面杂草、垃圾以及修补漏雨地方<sup>\[泰州\]</sup>：喊个瓦匠来～。<sup>\[泰州\]</sup>  
 1. 【[拾皮袄](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sheh_pi_ngo.md#拾皮袄)】`sheh8 pi2 ngo3` <sup>[如皋]</sup> 见“拾狗皮”。  
 1. 【[拾便宜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sheh_pin_i.md#拾便宜)】`sheh8 pin2 i` <sup>[如皋]</sup> 专拣廉价货买。  
 1. 【[拾缺子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sheh_qiuh_zz.md#拾缺子)】`sheh8 qiuh7 zz` <sup>[东台]</sup> 找毛病；找破绽。  

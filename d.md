@@ -1,7 +1,7 @@
 # 音序检索
 **[A](./a.md) | [B](./b.md) | [C](./c.md) | [D](./d.md) | [E](./e.md) | [F](./f.md) | [G](./g.md) | [H](./h.md) | [I](./i.md) | [J](./j.md) | [K](./k.md) | [L](./l.md) | [M](./m.md) | [N](./n.md) | [O](./o.md) | [P](./p.md) | [Q](./q.md) | [R](./r.md) | [S](./s.md) | [T](./t.md) | [U](./u.md) | [V](./v.md) | [X](./x.md) | [Y](./y.md) | [Z](./z.md)**  
 ## D
-1. 【[咑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da.md#咑)】`da` <sup>[兴化]</sup> 语气词，用于疑问句末：这东西是你的～？｜这话是你说的～？  
+1. 【[咑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da.md#咑)】`da` <small>/ta/<sup>兴化</sup></small> 语气词，用于疑问句末\[兴化：《兴化方言词典》注ta˨˩。\]：这挂车子是你的～？<sup>\[兴化\]</sup>｜这话是你说的～？<sup>\[兴化\]</sup>  
 1. 【[咑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da.md#咑)】`da2` <sup>[如皋]</sup> 象声词：啲啲咑咑（di2 di2 da2 da2），吴咑吴咑（v2 da2 v2 da2）。  
 1. 【[打](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da.md#打)】`da3` <small>/ta3/<sup>兴化</sup>, /ta3/<sup>如皋</sup>, /tɑ3/<sup>泰兴</sup>, /ta3/<sup>泰县</sup></small> ① 击打<sup>\[如东\]</sup><sup>\[泰兴\]</sup>：～人。<sup>\[如东\]</sup>｜～腰鼓<sup>\[泰兴\]</sup> ② 跌坏、摔坏<sup>\[通用\]</sup><sup>\[如东\]</sup><sup>\[如东\]</sup>：杯儿～掉啊。（杯子摔坏了。）<sup>\[通用\]</sup>｜花瓶～掉啊。<sup>\[如东\]</sup>｜他把木箱～掉啊。<sup>\[如东\]</sup> ③ 洗、擦（肥皂）<sup>\[兴化\]</sup>：拿洋碱把手巾～～。<sup>\[兴化\]</sup>｜拿香皂把身上～～。<sup>\[兴化\]</sup> ④ 量词。铅笔十二支叫一打；火柴十盒叫一打。<sup>\[泰兴\]</sup>：今天买lei一～新筷子。<sup>\[泰兴\]</sup>  
 1. 【[打啊春，赤脚奔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_a_chuen_cheh.md#打啊春，赤脚奔)】`da3 a chuen1 cheh7 jiah7 ben1` <sup>[东台]</sup> 立春后天气转暖，夸张可以赤脚走路了。  
@@ -534,7 +534,7 @@
 1. 【[大冻不开](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_don_beh_kae.md#大冻不开)】`da6 don5 beh7 kae1` <small>/tɑ1 tɔŋ5 pəʔ7 kʰɛ1/<sup>泰兴</sup></small> 谓天寒地冻，冰天雪地，相当寒冷。<sup>\[泰兴\]</sup>：箇几天～的，要注意保暖。<sup>\[泰兴\]</sup>  
 1. 【[大𬊯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_duh.md#大𬊯)】`da6 duh7` <sup>[如皋]</sup> 见“满𬊯”。  
 1. 【[大肚子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_dv_zz.md#大肚子)】`da6 dv3 zz` <small>/ta1 tu3 t͡sɿ/<sup>如皋</sup>, /tɑ1 tu3 t͡sɿ/<sup>泰兴</sup></small> ① 人的肚皮十分肥胖。<sup>\[如东\]</sup> ② 比喻妇女已经怀孕了。<sup>\[如东\]</sup>：她挺吖个～。<sup>\[如东\]</sup> ③ 指孕妇。<sup>\[如皋\]</sup><sup>\[泰兴\]</sup> ④ 脂肪堆积，腹部隆起。<sup>\[如皋\]</sup> ⑤ 食量大。<sup>\[如皋\]</sup> ⑥ 怀孕七八个月的妇女<sup>\[泰州\]</sup>：老王，你家～来找你唻。<sup>\[泰州\]</sup>  
-1. 【[大而化之](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_er_hua_zhr.md#大而化之)】`da6 er hua5 zhr1` <small>/ta6 ɚ xua5 t͡sɿ1/<sup>兴化</sup>, /tɑ1 ɚ xuɑ5 t͡sɿ1/<sup>泰兴</sup></small> ① 形容随随便便，漫不经心的样子<sup>\[兴化\]</sup>：黑巧子～，只管自己高兴……（马春阳《门》）<sup>\[兴化\]</sup> ② 做事马虎，不细心；待人接物不讲究，大大咧咧。<sup>\[泰兴\]</sup> ③ 因未引起应有重视而导致事情失误。<sup>\[泰州\]</sup>  
+1. 【[大而化之](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_er_hua_zhr.md#大而化之)】`da6 er hua5 zhr1` <small>/ta6 ɚ xua5 t͡sɿ1/<sup>兴化</sup>, /tɑ1 ɚ xuɑ5 t͡sɿ1/<sup>泰兴</sup></small> ① 形容随随便便，漫不经心的样子<sup>\[兴化\]</sup>：黑巧子～，只管自己高兴……（马春阳：《门》）<sup>\[兴化\]</sup> ② 做事马虎，不细心；待人接物不讲究，大大咧咧。<sup>\[泰兴\]</sup> ③ 因未引起应有重视而导致事情失误。<sup>\[泰州\]</sup>  
 1. 【[大而化之](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_er_hua_zhr.md#大而化之)】`da6 er2 hua5 zhr1` <sup>[东台]</sup> 不细致，大大咧咧。  
 1. 【[大耳朵](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_er_du.md#大耳朵)】`da6 er3 du` <sup>[东台]</sup> ① ［喻］指一般化不入神。 ② ［喻］欠债不按时还。  
 1. 【[大耳桌子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_er_zhuah_zz.md#大耳桌子)】`da6 er3 zhuah7 zz` <sup>[兴化]</sup> 一种八仙桌的款式，桌面之下，桌腿两侧共有八个像耳朵形状的装饰板。  
@@ -590,8 +590,8 @@
 1. 【[大侯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_heu.md#大侯)】`da6 heu` 大儿子  
 1. 【[大后年](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_heu_nin.md#大后年)】`da6 heu6 nin2` <sup>[如东]</sup> 往后第四年，称大后年。  
 1. 【[大后天](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_heu_tin.md#大后天)】`da6 heu6 tin1` <sup>[如东]</sup> 往后第四天，称大后天。也称大后到、大后朝。  
-1. 【[大后朝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_heu_zho.md#大后朝)】`da6 heu6 zho` <sup>[兴化]</sup> 明天的后天。也说“外后朝”。  
-1. 【[大好佬](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_ho_lo.md#大好佬)】`da6 ho3 lo3` <small>/ta6 xɔ3 lɔ3/<sup>兴化</sup>, /ta1 xɔ3 lɔ3/<sup>如皋</sup></small> ① 有钱有势的人。<sup>\[如东\]</sup>：～来啊。<sup>\[如东\]</sup> ② 大老板。<sup>\[如东\]</sup>：他是～。<sup>\[如东\]</sup> ③ 好汉、大人物、有体面。<sup>\[如皋\]</sup> ④ （嘲讽语）品性很差的人。<sup>\[东台\]</sup> ⑤ （讽）指喜欢吹牛、出风头的人或不讲信用的人<sup>\[兴化\]</sup>：他是有名的～。<sup>\[兴化\]</sup>｜“……谅你不过靠着东家骗碗饭吃，也不是什么大好老，就这样的大模大样，瞧不起人……”（《官场现形记》四五）。<sup>\[兴化\]</sup> ⑥ 反语，指表面道貌岸然，内里品德恶劣的人<sup>\[泰州\]</sup>：这人～一个，在原单位是个捱人嫌吖滞啊的人。<sup>\[泰州\]</sup>  
+1. 【[大后朝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_heu_zho.md#大后朝)】`da6 heu6 zho` <small>/ta6 xɤ6 t͡sɔ/<sup>兴化</sup></small> 大后天。\[兴化：也说“外后朝”。\]  
+1. 【[大好佬](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_ho_lo.md#大好佬)】`da6 ho3 lo3` <small>/ta6 xɔ3 lɔ3/<sup>兴化</sup>, /ta1 xɔ3 lɔ3/<sup>如皋</sup></small> ① 有钱有势的人。<sup>\[如东\]</sup>：～来啊。<sup>\[如东\]</sup> ② 大老板。<sup>\[如东\]</sup>：他是～。<sup>\[如东\]</sup> ③ 好汉、大人物、有体面。<sup>\[如皋\]</sup> ④ （嘲讽语）品性很差的人。<sup>\[东台\]</sup> ⑤ （讽）指喜欢吹牛、出风头的人或不讲信用的人\[兴化：也作“大好老”。\]：他是有名的～。<sup>\[兴化\]</sup>｜“……谅你不过靠着东家骗碗饭吃，也不是什么大好老，就这样的大模大样，瞧不起人……”（《官场现形记》四五）。<sup>\[兴化\]</sup> ⑥ 反语，指表面道貌岸然，内里品德恶劣的人<sup>\[泰州\]</sup>：这人～一个，在原单位是个捱人嫌吖滞啊的人。<sup>\[泰州\]</sup>  
 1. 【[大号](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_ho.md#大号)】`da6 ho6` <sup>[如东]</sup> ① 学名，构成方式是姓加名。 ② 号码最大的一种。  
 1. 【[大红](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_hon.md#大红)】`da6 hon2` <sup>[如皋]</sup> 指口径较大的大碗，旧时多用红釉边、红花纹，故名。与二红、三红相对。  
 1. 【[大红大绿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_hon_da_loh.md#大红大绿)】`da6 hon2 da6 loh8` <small>/ta6 xoŋ2 ta6 lɔʔ8/<sup>兴化</sup>, /tɑ1 xɔŋ2 tɑ1 lɔʔ8/<sup>泰兴</sup></small> ① 形容颜色鲜艳。<sup>\[兴化\]</sup><sup>\[泰兴\]</sup>：～的衣裳我从来不穿。<sup>\[泰兴\]</sup> ② （喻）清白，没有污点<sup>\[兴化\]</sup>：“……老娘当初嫁到你家的时辰，顶刮刮一个～，白璧无瑕的黄花女儿……”（《广陵潮》六九）<sup>\[兴化\]</sup>  
@@ -604,7 +604,7 @@
 1. 【[大滑头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_huaeh_teu.md#大滑头)】`da6 huaeh8 teu2` <sup>[泰州]</sup> 社会经验丰富，行事狡诈，欺骗性强的人：这小伙是个～，发现情况不对，马上改口说不晓得。  
 1. 【[大黄鱼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_huan_y.md#大黄鱼)】`da6 huan2 y2` <sup>[如东]</sup> 石首科动物大黄鱼，也称金鱼。  
 1. 【[大惚𪨊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_hueh_son.md#大惚𪨊)】`da6 hueh7 son2` <sup>[东台]</sup> （詈语）大坏蛋。  
-1. 【[大荤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_huen.md#大荤)】`da6 huen1` <small>/ta6 xuən1/<sup>兴化</sup>, /ta1 xuəŋ1/<sup>如皋</sup></small> ① 旧时店家、作坊等固定的荤期，每月的初二、十六大荤，初八、二十三小荤。<sup>\[如皋\]</sup> ② 以荤食为主的上谱儿的正菜。<sup>\[如皋\]</sup> ③ 泛指鸡、鸭、猪肉之类脂肪较多的辈菜<sup>\[兴化\]</sup>：你的病才好，千万要忌～。<sup>\[兴化\]</sup> ④ 相对“小荤”，多指肥腻多油的家畜肉<sup>\[泰州\]</sup>：他这些时忌嘴，不能吃～。<sup>\[泰州\]</sup>  
+1. 【[大荤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_huen.md#大荤)】`da6 huen1` <small>/ta6 xuən1/<sup>兴化</sup>, /ta1 xuəŋ1/<sup>如皋</sup></small> ① 旧时店家、作坊等固定的荤期，每月的初二、十六大荤，初八、二十三小荤。<sup>\[如皋\]</sup> ② 以荤食为主的上谱儿的正菜。<sup>\[如皋\]</sup> ③ 泛指鸡、鸭、猪肉之类脂肪较多的荤菜<sup>\[兴化\]</sup>：你的病才好，千万要忌～。<sup>\[兴化\]</sup> ④ 相对“小荤”，多指肥腻多油的家畜肉<sup>\[泰州\]</sup>：他这些时忌嘴，不能吃～。<sup>\[泰州\]</sup>  
 1. 【[大寒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_hun.md#大寒)】`da6 hun2` 二十四节气之一。一般在阳历1月20或21日。  
 1. 【[大寒里](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_hun_lii.md#大寒里)】`da6 hun2 lii` <sup>[如皋]</sup> 多在阳历的1月21-23间交大寒，约有15天。旧俗“太岁不在家，百无禁忌”。民间多在此期舂粪池、落葬、嫁娶。  
 1. 【[大寒里的太岁——不问事](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_hun_lii_dii.md#大寒里的太岁——不问事)】`da6 hun2 lii dii tae5 xy5 beh7 ven6 shr6` <sup>[东台]</sup>   
@@ -634,7 +634,7 @@
 1. 【[大烟条子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_in_tio_zz.md#大烟条子)】`da6 in1 tio2 zz` <sup>[如东]</sup> 说大话、吹牛皮的人：箇个人是～。  
 1. 【[大盐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_in.md#大盐)】`da6 in2` <small>/ta6 iɪ̃2/<sup>兴化</sup></small> ① 未经加工的原盐，呈颗粒状。\[兴化：同“子儿盐”。\] ② 盐\[兴化：又特指未经加工，颗粒较大的盐。\]：听吖你的话，～还卖馊啊唻。<sup>\[兴化\]</sup>  
 1. 【[大月](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_iuh.md#大月)】`da6 iuh8` <sup>[如东]</sup> ① 公历31日的月份。 ② 阴历三十日的月份。  
-1. 【[大远](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_iun.md#大远)】`da6 iun3` <sup>[兴化]</sup> 距离很远：“我们～的走到这里，汗都自干了……”（《广陵潮》四二）  
+1. 【[大远](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_iun.md#大远)】`da6 iun3` <small>/ta6 yũ3/<sup>兴化</sup></small> 距离很远\[兴化：也说“大老远”。\]：“我们～的走到这里，汗都自干了……”（《广陵潮》四二）<sup>\[兴化\]</sup>  
 1. 【[大鸡伏小鸡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_ji_pv_xio.md#大鸡伏小鸡)】`da6 ji1 pv6 xio3 ji1` <sup>[如皋]</sup> 大菜名，大盆装一只白煨整鸡，镶十只煮熟去壳的鸡蛋。  
 1. 【[大几](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_ji.md#大几)】`da6 ji3` <sup>[东台]</sup> 用在整十的数字后面，表示超过这个数（通常大于五）：三十～的人吖，还是个光棍堂。  
 1. 【[大家人家](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_jia_ren_ga.md#大家人家)】`da6 jia1 ren2 ga` <sup>[如皋]</sup> 家庭大、富有声望的人家。  
@@ -680,7 +680,7 @@
 1. 【[大老官](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_lo_gun.md#大老官)】`da6 lo3 gun1` <small>/ta6 lɔ3 kũ1/<sup>兴化</sup>, /tɑ1 lɔ3 kʊ̃1/<sup>泰兴</sup></small> 旧时对有势有钱人的称呼。或指有身份、有地位的人。<sup>\[如东\]</sup><sup>\[东台\]</sup><sup>\[泰兴\]</sup>\[兴化：《兴化方言词典》作“大老倌”。可用于讽刺喜欢吹牛，充好汉的人\]：假充～。<sup>\[兴化\]</sup>  
 1. 【[大老槐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_lo_huae.md#大老槐)】`da6 lo3 huae2` <small>/ta1 nɔ3 xue2/<sup>泰县</sup></small> ① 指庞然大物<sup>\[东台\]</sup>：车上装吖个甚的～？原来是个立式空调机。<sup>\[东台\]</sup> ② 最大的物体。<sup>\[泰县\]</sup>  
 1. 【[大老爷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_lo_i.md#大老爷)】`da6 lo3 i` <sup>[兴化]</sup> 疟疾。民间称打疟疾为“做～。”  
-1. 【[大老远](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_lo_iun.md#大老远)】`da6 lo3 iun3` <sup>[兴化]</sup> 距离很远。  
+1. 【[大老远](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_lo_iun.md#大老远)】`da6 lo3 iun3` <small>/ta6 lɔ3 yũ3/<sup>兴化</sup></small> 距离很远。\[兴化：同“大远”。\]  
 1. 【[大老弟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_lo_ti.md#大老弟)】`da6 lo3 ti6` <sup>[东台]</sup> 对年岁小于自己者的昵称。  
 1. 【[大老相](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_lo_xian.md#大老相)】`da6 lo3 xian5` <sup>[如东]</sup> 装着非常有知识、非常有能力的人：他是个～。  
 1. 【[大弄](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_lon.md#大弄)】`da6 lon6` <small>/ta6 loŋ6/<sup>兴化</sup></small> 形容放手大干<sup>\[兴化\]</sup><sup>\[泰州\]</sup>：本以为你小打小敲就算了，不想你这样～！<sup>\[兴化\]</sup>｜“……小人只是这里剪径，做些小买卖，那里敢～……”（《水浒传》七三）<sup>\[兴化\]</sup>｜小打小闹没得意思，要弄就要～。<sup>\[泰州\]</sup>  
@@ -853,7 +853,7 @@
 1. 【[大腿庰<sub>儿</sub>里](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_ty_bon_r.md#大腿庰<sub>儿</sub>里)】`da6 ty3 bon5 r lii` <sup>[如皋]</sup> 腹股沟。  
 1. 【[大腿丫<sub>儿</sub>里](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_ty_nga_r.md#大腿丫<sub>儿</sub>里)】`da6 ty3 nga1 r lii` <sup>[如皋]</sup> 腹股沟，隐指生殖器。  
 1. 【[大腿上的𣝗子——臖起来啊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_ty_shan_dii.md#大腿上的𣝗子——臖起来啊)】`da6 ty3 shan6 dii veh8 zz xien5 qi3 lae2 a` <sup>[东台]</sup>   
-1. 【[大瓦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_va.md#大瓦)】`da6 va3` <sup>[兴化]</sup> 即平瓦。‖也称“洋瓦”。  
+1. 【[大瓦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_va.md#大瓦)】`da6 va3` <small>/ta6 ua3/<sup>兴化</sup></small> 即平瓦。\[兴化：也称“洋瓦”。\]  
 1. 【[大外教](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_vae_jio.md#大外教)】`da6 vae6 jio5` <sup>[如皋]</sup> 完全的外行。  
 1. 【[大网](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_van.md#大网)】`da6 van3` <sup>[如东]</sup> 一种捕鱼网具。圆锥形，网口约7丈，网身约20丈。苎麻线结成，网眼较大。作业时，将网放人海洋中，以船拖带，主要捕捞大黄鱼和小黄鱼。  
 1. 【[大苇莺](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da_vei_ien.md#大苇莺)】`da6 vei3 ien1` <sup>[如东]</sup> 鸟。也叫柴狼。体长约167毫米。背面羽毛浅棕色，腹面带黄白色，眉纹浅黄色。多在水边芦苇纵中或灌木丛中活动。食昆虫。鸣声动听。属益鸟。  
@@ -1609,7 +1609,7 @@
 1. 【[底会](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/di_huei.md#底会)】`di3 huei6` <small>/tʝ3 xuei1/<sup>如皋</sup></small> ① 请会中，最后得会。<sup>\[如东\]</sup> ② “请会”中最后得会费，息最高。<sup>\[如皋\]</sup>  
 1. 【[底窠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/di_ku.md#底窠)】`di3 ku1` <sup>[如东]</sup> 垫在房屋柱子下面的木墩或石墩，叫底窠。  
 1. 【[底码](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/di_ma.md#底码)】`di3 ma3` <small>/t͡ɕʝ3 mɑ3/<sup>泰兴</sup></small> 犹头绪；事情的来龙去脉、发展趋向。<sup>\[泰兴\]</sup>  
-1. 【[底屋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/di_oh.md#底屋)】`di3 oh7` <sup>[兴化]</sup> 正屋对面的房子。一般朝北、朝西。  
+1. 【[底屋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/di_oh.md#底屋)】`di3 oh7` <small>/təi3 ɔʔ7/<sup>兴化</sup></small> 正屋对面的房子。一般朝北、朝西。\[兴化：同“下屋”。\]  
 1. 【[底盘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/di_pun.md#底盘)】`di3 pun2` <sup>[兴化]</sup> 器物的底座。  
 1. 【[底气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/di_qi.md#底气)】`di3 qi5` <small>/tʝ3 t͡ɕʰʝ5/<sup>如皋</sup></small> ① 积郁的怒气，常会引发<sup>\[如皋\]</sup>：他今朝来的时候就有～，你再一闹，他就发咖火啦。<sup>\[如皋\]</sup> ② 女性下身气味。旧时男女青年定亲之前，媒人要向男方父母事先说明有无，如果隐瞒，男方有权退亲。亦有男方在定亲前，进行暗访有无以后再行决定。<sup>\[泰州\]</sup>  
 1. 【[底亲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/di_qien.md#底亲)】`di3 qien1` <sup>[如皋]</sup> 指新结亲时原来就是亲戚。  
@@ -1625,10 +1625,10 @@
 1. 【[抵命](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/di_mien.md#抵命)】`di3 mien6` <sup>[如东]</sup> 偿命：打死人是要～的。  
 1. 【[抵敌](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/di_tieh.md#抵敌)】`di3 tieh8` <sup>[如皋]</sup> 与别人相比，以争机益：你不要～他。他跟你就是不同。  
 1. 【[蒂棒<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/di_pan_r.md#蒂棒<sub>儿</sub>)】`di5 pan6 r` <sup>[如皋]</sup> 花和瓜果与枝、茎相连的部分：苹果～、枇杷～。  
-1. 【[嗲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dia.md#嗲)】`dia` <sup>[兴化]</sup> ① 语气词，“的啊”的合音。在句末表疑问：这本书是哪个～？这话哿是他说～？ ② 语气词，“的啊”的合音。在句末表示加重语气：这些脚鱼是野生～！｜这本书是小毛～。  
+1. 【[嗲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dia.md#嗲)】`dia` <small>/tia/<sup>兴化</sup></small> ① 语气词，“的啊”的合音。在句末表疑问\[兴化：《兴化方言词典》注tia˨˩。\]：这本书是哪个～？<sup>\[兴化\]</sup>｜这话哿是他说～？<sup>\[兴化\]</sup> ② 语气词，“的啊”的合音。在句末表示加重语气\[兴化：《兴化方言词典》注tia˨˩。\]：这些脚鱼是野生～！<sup>\[兴化\]</sup>｜这本书是小毛～！<sup>\[兴化\]</sup>  
 1. 【[爹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dia.md#爹)】`dia1` 父亲，爸爸（指称）  
 1. 【[爹爹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dia_dia.md#爹爹)】`dia1 dia` <small>/tiɑ1 tiɑ/<sup>泰兴</sup>, /tia1 tia/<sup>泰县</sup></small> ① 父亲。<sup>\[如东\]</sup><sup>\[泰兴\]</sup> ② 祖父。<sup>\[如东\]</sup><sup>\[泰县\]</sup> ③ 老处女，老尼姑。<sup>\[泰县\]</sup>  
-1. 【[爹爹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dia_dia.md#爹爹)】`dia1 dia1` <small>/tia1 tia1/<sup>兴化</sup>, /tia1 tia1/<sup>如皋</sup></small> ① 祖父<sup>\[兴化\]</sup><sup>\[泰州\]</sup>\[如皋：或祖父辈\] ② 指称丈夫。<sup>\[如皋\]</sup> ③ 对祖父或父亲的面称。<sup>\[东台\]</sup> ④ 对老年男子的尊称。<sup>\[东台\]</sup><sup>\[兴化\]</sup>：张～；王～。<sup>\[兴化\]</sup>  
+1. 【[爹爹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dia_dia.md#爹爹)】`dia1 dia1` <small>/tia1 tia/<sup>兴化</sup>, /tia1 tia1/<sup>如皋</sup></small> ① 祖父<sup>\[兴化\]</sup><sup>\[泰州\]</sup>\[如皋：或祖父辈\] ② 指称丈夫。<sup>\[如皋\]</sup> ③ 对祖父或父亲的面称。<sup>\[东台\]</sup> ④ 对老年男子的尊称。<sup>\[东台\]</sup><sup>\[兴化\]</sup>：张～；王～。<sup>\[兴化\]</sup>  
 1. 【[嗲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dia.md#嗲)】`dia3` <small>/tia3/<sup>如皋</sup>, /tia3/<sup>泰县</sup></small> ① 娇声、娇态<sup>\[如皋\]</sup>：发～。<sup>\[如皋\]</sup> ② 形容撒娇的声音或姿态。<sup>\[东台\]</sup> ③ 好<sup>\[泰县\]</sup>：这东西～。<sup>\[泰县\]</sup>  
 1. 【[嗲声嗲气的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dia_shen_dia_qi.md#嗲声嗲气的)】`dia3 shen1 dia3 qi5 dii` <sup>[如皋]</sup> 娇声娇气的。  
 1. 【[䊞](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dieh.md#䊞)】`dieh7` <sup>[如皋]</sup> 粘住、粘合：用牛皮胶～扯吆儿（空竹）；用树胶～姐䗜（知了）。  
@@ -1836,7 +1836,7 @@
 1. 【[奀奀<sub>儿</sub>𰍧𰍨<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dih_dih_r_nia.md#奀奀<sub>儿</sub>𰍧𰍨<sub>儿</sub>)】`dih7 dih7 r nia nia r` <sup>[如皋]</sup> 状很少、很小，一点点。（“奀”见《新华字典》1998年版。“𰍧𰍨”见《如皋方言检字·用字据》）  
 1. 【[奀奀<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dih_dih_r.md#奀奀<sub>儿</sub>)】`dih7 dih8 r` <sup>[泰县]</sup> 一点点：这个碗～小。  
 1. 【[奀点<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dih_din_r.md#奀点<sub>儿</sub>)】`dih7 din3 r` <sup>[如东]</sup> 很少很少。  
-1. 【[奀尕尕子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dih_ga_ga_zz.md#奀尕尕子)】`dih7 ga2 ga2 zz` <sup>[兴化]</sup> 小，一点点。  
+1. 【[奀尕尕子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dih_ga_ga_zz.md#奀尕尕子)】`dih7 ga2 ga2 zz` <small>/tiɪʔ7 ka2 ka2 t͡sɿ/<sup>兴化</sup></small> 小，一点点。\[兴化：同“尕尕子”。《兴化方言词典》作“滴尕尕子”。\]  
 1. 【[玷辱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dih_roh.md#玷辱)】`dih7 roh` <small>/tiʔ7 ɻɔʔ/<sup>泰兴</sup></small> 丢人，丢架子；蒙受耻辱。<sup>\[泰兴\]</sup>  
 1. 【[碟子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dih_zz.md#碟子)】`dih7 zz` <sup>[如东]</sup> 盘子的一种。瓷制，一般质地精致，饰有花纹。口径较小，底平，盘浅。有多种规格。  
 1. 【[碟子里盛水——一眼看到底](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/dih_zz_li_shen.md#碟子里盛水——一眼看到底)】`dih7 zz li3 shen2 shuei3 ieh7 ngaen3 kun5 do5 di3` <sup>[东台]</sup>   

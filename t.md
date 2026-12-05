@@ -4,8 +4,7 @@
 1. 【[他](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/ta.md#他)】`ta1` 他，第三人称。  
 1. 【[他的根本，我的家乡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/ta_dii_gen_ben.md#他的根本，我的家乡)】`ta1 dii gen1 ben3 ngu3 dii jia1 xian1` <sup>[东台]</sup> 喻指我对他的底细十分清楚。  
 1. 【[……他的皮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/ta_dii_pi.md#……他的皮)】`ta1 dii pi2` <sup>[泰州]</sup> 用在动词后，表示发泄对第三者的强烈不满情绪：这小伙下回再同你老卵的话，就夯～。｜他要是还把车子停吖你家门口，挡住你的路，你就同我骂～。  
-1. 【[他的他](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/ta_dii_ta.md#他的他)】`ta1 dii ta1` ① 还是老样子。（也作“他对他”或“他的个他”）<sup>\[东台\]</sup>：对他教育一年效果不大，还是～！<sup>\[东台\]</sup> ② 他还是他，比喻没有发生变化<sup>\[泰州\]</sup>：公司里换吖一个领导，还是～，一直到现在还不曾扭转亏损的局面。<sup>\[泰州\]</sup>｜请吖个老师帮他补课，弄吖个把月，到临了成绩还是～。<sup>\[泰州\]</sup>  
-1. 【[他对他](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/ta_duei_ta.md#他对他)】`ta1 duei5 ta1` <sup>[兴化]</sup> ① 说明没有变化。（另见“他的他”）：谚曰：烧饼两块钱一个，还是～。 ② 两两相抵，无大差别：为省一张车票，送司机两包烟，～。  
+1. 【[他的他](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/ta_dii_ta.md#他的他)】`ta1 dii ta1` <small>/tʰa1 təi tʰa1/<sup>兴化</sup></small> ① 还是老样子。\[兴化：《兴化方言词典》作“他对他”，注tʰa˧˨˦-˧˧ təi˥˧ tʰa˧˨˦。\]\[东台：也作“他对他”或“他的个他”。\]：对他教育一年效果不大，还是～！<sup>\[东台\]</sup>｜谚曰：烧饼两个钱个，还是～。<sup>\[兴化\]</sup> ② 他还是他，比喻没有发生变化<sup>\[泰州\]</sup>：公司里换吖一个领导，还是～，一直到现在还不曾扭转亏损的局面。<sup>\[泰州\]</sup>｜请吖个老师帮他补课，弄吖个把月，到临了成绩还是～。<sup>\[泰州\]</sup> ③ 两两相抵，无大差别\[兴化：《兴化方言词典》作“他对他”，注tʰa˧˨˦-˧˧ təi˥˧ tʰa˧˨˦。\]：为省一张车票，送司机两包烟，～。<sup>\[兴化\]</sup>  
 1. 【[他家家里](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/ta_ga_ga_lii.md#他家家里)】`ta1 ga1 ga1 lii` <sup>[如皋]</sup> 他家里。  
 1. 【[他俫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/ta_lae.md#他俫)】`ta1 lae` <small>/tʰa1 lɛ/<sup>兴化</sup></small> ① 他们，第三人称复数 ② 他们。<sup>\[如东\]</sup><sup>\[东台\]</sup> ③ 代词，即他们。称自己和对方以外的若干人。<sup>\[兴化\]</sup>  
 1. 【[他请我吃冬酒，我请他吃年酒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/ta_qien_ngu_qieh.md#他请我吃冬酒，我请他吃年酒)】`ta1 qien3 ngu3 qieh7 don1 jieu3 ngu3 qien3 ta1 qieh7 nin2 jieu3` <small>/tʰɑ1 t͡ɕʰiŋ3 ŋɤɯ3 t͡ɕʰiəʔ7 tɔŋ1 t͡ɕiɤɯ3 ŋɤɯ3 t͡ɕʰiŋ3 tʰɑ1 t͡ɕʰiəʔ7 nĩ2 t͡ɕiɤɯ3/<sup>泰兴</sup></small> 冬酒，冬至时请客的酒，年酒为过年时请客的酒。冬，冬至也。冬至大似年，旧时冬至时乡间很隆重，祭祖，相互拜礼，犹若今天的年。本指有一报一还之意，有时含贬义。<sup>\[泰兴\]</sup>  
@@ -536,7 +535,7 @@
 1. 【[烫疤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tan_ba.md#烫疤)】`tan5 ba1` <sup>[如皋]</sup> ① 和尚求戒时在头顶上用火绒烫疤。其仪程庄严繁杂，完成九个疤后成为和尚（比丘僧）。 ② 灸治或烫伤留下的疤痕。  
 1. 【[烫钯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tan_ba.md#烫钯)】`tan5 ba1` <sup>[如皋]</sup> 修补铸铁锅。用小坩锅现熔铁水在铁锅的破洞上烫一串的小钯以补好。  
 1. 【[烫发](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tan_faeh.md#烫发)】`tan5 faeh7` <sup>[如东]</sup> 用热能或药水使头发卷曲美观。  
-1. 【[烫饭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tan_faen.md#烫饭)】`tan5 faen6` <small>/tʰaŋ5 fɛ̃6/<sup>兴化</sup>, /tʰã5 fẽ1/<sup>如皋</sup></small> ① 米饭加水后煮成稀饭。<sup>\[兴化\]</sup> ② 见“烫饭粥”。<sup>\[如皋\]</sup> ③ 将煮熟的米饭重新加水煮成的稀饭<sup>\[泰州\]</sup>：晚上就把中上的饭烫吖子吃～吧。<sup>\[泰州\]</sup>  
+1. 【[烫饭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tan_faen.md#烫饭)】`tan5 faen6` <small>/tʰaŋ5 fɛ̃6/<sup>兴化</sup>, /tʰã5 fẽ1/<sup>如皋</sup></small> ① 米饭加水后煮成稀饭。\[兴化：同“茶泡饭”②。\] ② 见“烫饭粥”。<sup>\[如皋\]</sup> ③ 将煮熟的米饭重新加水煮成的稀饭<sup>\[泰州\]</sup>：晚上就把中上的饭烫吖子吃～吧。<sup>\[泰州\]</sup>  
 1. 【[烫饭粥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tan_faen_zhoh.md#烫饭粥)】`tan5 faen6 zhoh7` <small>/tʰã5 fẽ1 t͡sɔʔ7/<sup>如皋</sup></small> ① 饭改成稀饭。<sup>\[如皋\]</sup> ② 将剩饭加水煮沸。<sup>\[东台\]</sup>  
 1. 【[烫酵](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tan_go.md#烫酵)】`tan5 go5` <sup>[如皋]</sup> 用沸水拌和面粉，糯米粉等，备做烧饼、䬧子等食品用。  
 1. 【[烫干丝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tan_gun_sz.md#烫干丝)】`tan5 gun1 sz1` <small>/tʰaŋ5 kũ1 sɿ1/<sup>兴化</sup></small> ① 豆腐干或百页切成的细丝，用开水烫软，加作料、卤汁拌匀后佐茶。<sup>\[兴化\]</sup> ② 泰州著名特色早茶菜名，将“大干子”切成丝状，以滚水烫熟后，加入姜丝、香菜、肴肉丝、花生米、麻油以及特制酱油后，搅拌凉吃，是泰州早茶最重要的佐菜。<sup>\[泰州\]</sup>  
@@ -2060,7 +2059,7 @@
 1. 【[推牌九](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tuei_pae_jieu.md#推牌九)】`tuei1 pae2 jieu3` <sup>[兴化]</sup> 利用骨牌赌博。  
 1. 【[推避](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tuei_pi.md#推避)】`tuei1 pi6` <sup>[兴化]</sup> 推托、避让：苦差事他躲得远远的，有好事他从来不～。｜小再冬受过一番连累，凡事也就～不敢向前。（《醒世姻缘传》九四）  
 1. 【[推三谎冒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tuei_saen_huan_mo.md#推三谎冒)】`tuei1 saen1 huan3 mo6` <sup>[如东]</sup> 制造理由，骗取信任：这个人～的，不可相信。  
-1. 【[推三阻四](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tuei_saen_zv_sz.md#推三阻四)】`tuei1 saen1 zv3 sz5` <sup>[兴化]</sup> 用各种借口推托。  
+1. 【[推三阻四](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tuei_saen_zv_sz.md#推三阻四)】`tuei1 saen1 zv3 sz5` <small>/tʰəi1 sɛ̃1 t͡su3 sɿ5/<sup>兴化</sup></small> 用各种借口推托。\[兴化：同“拿三做四”。\]  
 1. 【[推沙鱼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tuei_sha_y.md#推沙鱼)】`tuei1 sha1 y2` <sup>[如东]</sup> 鰕虎鱼科动物黄鳍刺鰕虎鱼，体长约15厘米。头大。口大。眼生于头顶上方。鳞较大。侧线淡黄色。第二背鳍条13-15根。腹鳍、臀鳍和尾鳍下缘均呈黄色。尾钝圆。栖息在近海成淡水中，或进入河口。是如东常见鱼种。冬季肉质肥美，鲜嫩。二月散子后，身体消瘦。民谣：“腊月推沙鱼汤赛羊汤。”“正月推沙二月蛇，丢在路边无人拿。”  
 1. 【[推杉木鼓<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tuei_shaen_moh_gv.md#推杉木鼓<sub>儿</sub>)】`tuei1 shaen1 moh8 gv3 r` <sup>[如东]</sup> 将圆形杉木推来推去。比喻互相推诿。  
 1. 【[推死人过街](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tuei_sz_ren_gu.md#推死人过街)】`tuei1 sz3 ren2 gu5 gae1` <sup>[兴化]</sup> ① 旧时地保将路倒者尸体偷运出自己辖区，将责任推给别人。 ② （借）推托、推脱责任：他俫碰到难题就～，让别人去挠头。  

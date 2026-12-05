@@ -10,7 +10,7 @@
 1. 【[惹的大穷祸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/ra_dii_da_qion.md#惹的大穷祸)】`ra3 dii da6 qion2 hu6` <sup>[东台]</sup> 祸事惹出非常大的麻烦：他放水钱大多收不回，真是～。  
 1. 【[惹惯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/ra_guaen.md#惹惯)】`ra3 guaen5` <sup>[如皋]</sup> 指孩子讨人喜爱。  
 1. 【[惹鬼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/ra_guei.md#惹鬼)】`ra3 guei3` ① 招来麻烦。出现麻烦问题。<sup>\[如东\]</sup>：咋得是箇架子的噢，～唻。<sup>\[如东\]</sup> ② 出乎意外的口头禅，或遇上不想遇见的人或事；今天一出门，我就碰上个痞子，真是～！<sup>\[东台\]</sup>  
-1. 【[惹闲事](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/ra_haen_shr.md#惹闲事)】`ra3 haen2 shr6` <sup>[兴化]</sup> 找麻烦：“第三件，把前院截断……咱并不要这前院子～。”（《岐路灯》七六）  
+1. 【[惹闲事](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/ra_haen_shr.md#惹闲事)】`ra3 haen2 shr` <small>/la3 xɛ̃2 sɿ/<sup>兴化</sup></small> 找麻烦<sup>\[兴化\]</sup>：“第三件，把前院截断……咱并不要这前院子～。”（《岐路灯》七六）<sup>\[兴化\]</sup>  
 1. 【[惹祸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/ra_hu.md#惹祸)】`ra3 hu6` <small>/ɻa3 xʊ1/<sup>如皋</sup></small> ① 生事引起麻烦、祸端。<sup>\[如皋\]</sup> ② 因不小心引起麻烦或事故。<sup>\[如东\]</sup>  
 1. 【[惹祸精](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/ra_hu_jien.md#惹祸精)】`ra3 hu6 jien1` <small>/ɻa3 xʊ1 t͡ɕiəŋ1/<sup>如皋</sup></small> 经常引起麻烦、祸端的人。<sup>\[如皋\]</sup><sup>\[东台\]</sup>  
 1. 【[惹坏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/ra_huae.md#惹坏)】`ra3 huae6` <sup>[如皋]</sup> 容易变坏：周围环境不好，～。  
@@ -42,7 +42,7 @@
 1. 【[惹腥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/ra_xien.md#惹腥)】`ra3 xien1` <sup>[东台]</sup> ① 犹言“现世”、出丑：让我儿子当厂长，也真～。 ② 多指女性卖弄风骚。  
 1. 【[惹嫌](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/ra_xin.md#惹嫌)】`ra3 xin2` <small>/ɻa3 ɕĩ2/<sup>如皋</sup>, /ɻɑ3 ɕĩ2/<sup>泰兴</sup></small> ① 可恶。就是“讨嫌”“犯嫌”。<sup>\[如皋\]</sup> ② 讨厌。<sup>\[如皋\]</sup> ③ 令人嫌<sup>\[泰兴\]</sup>  
 1. 【[惹笑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/ra_xio.md#惹笑)】`ra3 xio5` <small>/ɻa3 ɕiɔ5/<sup>如皋</sup></small> ① 引人发笑 ② 容易发笑的个性<sup>\[如皋\]</sup>：这伢儿～，你一引，他就笑啊漷起来啊。<sup>\[如皋\]</sup> ③ 可笑；你说这种话，～吧。<sup>\[如皋\]</sup> ④ 喜爱笑。出洋相。<sup>\[如东\]</sup>  
-1. 【[惹脏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/ra_zan.md#惹脏)】`ra3 zan1` <small>/la3 t͡saŋ1/<sup>兴化</sup></small> ① 指白色或其他浅色衣物沾上灰尘、油渍等比较显，眼。<sup>\[兴化\]</sup> ② 某些工种操作时容易弄脏身体或衣服。<sup>\[兴化\]</sup> ③ 浅色衣服容易沾灰发黑<sup>\[泰州\]</sup>：他这个人的脑油重，穿白颜色的衣裳～。<sup>\[泰州\]</sup>  
+1. 【[惹脏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/ra_zan.md#惹脏)】`ra3 zan1` <small>/la3 t͡saŋ1/<sup>兴化</sup></small> ① 指白色或其他浅色衣物沾上灰尘、油渍等比较显眼。<sup>\[兴化\]</sup> ② 某些工种操作时容易弄脏身体或衣服。<sup>\[兴化\]</sup> ③ 浅色衣服容易沾灰发黑<sup>\[泰州\]</sup>：他这个人的脑油重，穿白颜色的衣裳～。<sup>\[泰州\]</sup>  
 1. 【[惹喠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/ra_zhon.md#惹喠)】`ra3 zhon3` 馋嘴，贪吃  
 1. 【[□](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/ra.md#□)】`ra6` <sup>[如皋]</sup> 弱、差、次、不中用。  
 1. 【[弱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rah.md#弱)】`rah8` <sup>[如皋]</sup> （也说ya2，yah8）示弱，输：这伢儿不～；你不要～啊把啊他！  

@@ -466,7 +466,7 @@
 1. 【[外后年子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_heu_nin_zz.md#外后年子)】`vae6 heu6 nin2 zz` <sup>[东台]</sup> 大后年，即明年的后年。  
 1. 【[外后日](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_heu_rih.md#外后日)】`vae6 heu6 rih` <sup>[兴化]</sup> 即大后天，紧接着后天的一天：“费你的心去打听打听，仁昌典方六房里～可请的有成老爹……”（《儒林外史》四七）也说“外后朝子”。  
 1. 【[外后天](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_heu_tin.md#外后天)】`vae6 heu6 tin1` <sup>[如东]</sup> 往后第四天。也称外后朝、大后天。  
-1. 【[外后朝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_heu_zho.md#外后朝)】`vae6 heu6 zho` <small>/ʋɛ1 xəɪ1 t͡sɔ/<sup>泰兴</sup>, /ʋe1 xɤɯ1 t͡sɔ/<sup>泰县</sup></small> 大后天<sup>\[泰兴\]</sup>\[东台：也叫“大后啊子”\]\[泰县：俗讹作“万后朝”\]：我～到泰州去。<sup>\[泰县\]</sup>  
+1. 【[外后朝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_heu_zho.md#外后朝)】`vae6 heu6 zho` <small>/uɛ6 xɤ6 t͡sɔ/<sup>兴化</sup>, /ʋɛ1 xəɪ1 t͡sɔ/<sup>泰兴</sup>, /ʋe1 xɤɯ1 t͡sɔ/<sup>泰县</sup></small> 大后天<sup>\[泰兴\]</sup>\[东台：也叫“大后啊子”\]\[泰县：俗讹作“万后朝”\]\[兴化：同“大后朝”。\]：我～到泰州去。<sup>\[泰县\]</sup>  
 1. 【[外号](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_ho.md#外号)】`vae6 ho6` <sup>[如东]</sup> 绰号。也称浑名：王志月的外号叫包打听。  
 1. 【[外花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_hua.md#外花)】`vae6 hua1` <sup>[如皋]</sup> 秤杆上外侧的秤星。  
 1. 【[外教](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_jio.md#外教)】`vae6 jio5` <small>/uɛ6 t͡ɕiɔ5/<sup>兴化</sup>, /ʋɛ1 t͡ɕiɔ5/<sup>泰兴</sup></small> 外行。<sup>\[如东\]</sup><sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰兴\]</sup>\[泰州：相对“内教”\]：不要说～话。<sup>\[如东\]</sup>｜谈养鸭，你是～。<sup>\[兴化\]</sup>｜他烧饭是个大～。<sup>\[泰州\]</sup>｜催生婆儿摸屁股，大～<sup>\[泰兴\]</sup>  

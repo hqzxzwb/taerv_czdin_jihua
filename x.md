@@ -282,16 +282,15 @@
 1. 【[荠菜<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_cae_r.md#荠菜<sub>儿</sub>)】`xi6 cae5 r` <sup>[如皋]</sup> 荠菜。  
 1. 【[㗿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia.md#㗿)】`xia1` <sup>[泰州]</sup> 严厉驳斥：老张不买他的账，当场就～啊他。｜这种东西把不得穷脸，你不～他啊子不行。  
 1. 【[些](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia.md#些)】`xia1` <small>/ɕia1/<sup>兴化</sup>, /ɕia1/<sup>如皋</sup>, /ɕiɑ1/<sup>泰兴</sup>, /ɕia1/<sup>泰县</sup></small> ① 表复数的前缀<sup>\[通用\]</sup>：～人/人们<sup>\[通用\]</sup>｜～伢儿/孩子们<sup>\[通用\]</sup> ② 表示不确定的数量<sup>\[东台\]</sup>：我晒的干咸菜把～他带家去弄吖吃。<sup>\[东台\]</sup>  
-1. 【[些些子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_xia_zz.md#些些子)】`xia1-2 xia1-2 zz` <sup>[兴化]</sup> 形容很少，只有一点：这次东西带得少，只有～。  
 1. 【[虾](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia.md#虾)】`xia1` <sup>[如东]</sup> 节肢动物。种类很多。身体长，分头胸部和腹部，体外有角质的软壳，薄而透明，腹部由多数环节构成，头部有长短角各一对。胸部的脚，第一对最大，末端的形状像钳子。生活在水中，会跳跃，捕食小虫。其肉鲜美，营养丰富。  
-1. 【[虾不动，水不响](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_beh_ton_shuei.md#虾不动，水不响)】`xia1 beh7 ton6 shuei3 beh7 xian3` <small>/ɕia1 pəʔ7 tʰoŋ6 suəi3 pəʔ7 ɕiaŋ3/<sup>兴化</sup></small> ① （喻）形容毫无动静<sup>\[兴化\]</sup>：他说中上候客，到这晚～的，搞甚的名堂啊？<sup>\[兴化\]</sup> ② 形容毫无动静。<sup>\[兴化\]</sup>  
-1. 【[虾饼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_bien.md#虾饼)】`xia1 bien3` <small>/ɕia1 piəŋ3/<sup>如皋</sup></small> ① 用虾肉糜或鱼肉糜炸成的黄色小饼。<sup>\[如皋\]</sup> ② 食品。虾仁剁碎，拌和面粉及调料，做成饼，煎熟，肉嫩味鲜，营养丰富，是一种特色菜肴。<sup>\[如东\]</sup>  
+1. 【[虾不动，水不响](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_beh_ton_shuei.md#虾不动，水不响)】`xia1 beh7 ton6 shuei3 beh7 xian3` <small>/ɕia1 pəʔ7 tʰoŋ6 suəi3 pəʔ7 ɕiaŋ3/<sup>兴化</sup></small> （喻）形容毫无动静<sup>\[兴化\]</sup>：他说中上候客，到这晚～的，搞甚的名堂啊？<sup>\[兴化\]</sup>  
+1. 【[虾饼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_bien.md#虾饼)】`xia1 bien3` <small>/ɕia1 piɪ̃3/<sup>兴化</sup>, /ɕia1 piəŋ3/<sup>如皋</sup></small> ① 用虾肉糜或鱼肉糜炸成的黄色小饼。<sup>\[如皋\]</sup> ② 食品。虾仁剁碎，拌和面粉及调料，做成饼，煎熟，肉嫩味鲜，营养丰富，是一种特色菜肴。<sup>\[如东\]</sup> ③ 用虾肉做成的扁形小饼。\[兴化：扁形的“虾圆”。\]  
 1. 【[虾糍](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_cz.md#虾糍)】`xia1 cz2` ① 用面粉发酵后放入油锅炸成的扁圆形点心（旧时因上面加池塘里的虾，摊点上多称虾池）。<sup>\[东台\]</sup> ② 一种地方风味小吃。将小麦粉发酵成糊加入小虾、碎葱、盐等调匀，一手用勺将糊贴于发烫锅边，一手用筷子将糊扯成不规则形状的长饼、拨入滚油中炸熟即成。<sup>\[泰州\]</sup>  
 1. 【[虾糍<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_cz_r.md#虾糍<sub>儿</sub>)】`xia1 cz2 r` <sup>[如皋]</sup> 掺了虾的厚面液经油炸成的片状食品。  
 1. 【[虾儿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_er.md#虾儿)】`xia1 er2` <sup>[如皋]</sup> 虾仁。  
 1. 【[虾蚣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_gon.md#虾蚣)】`xia1 gon1` <sup>[如东]</sup> 虾蛄科动物口虾蛄，头部与腹部的前4节愈合，背面头胸甲与胸节明显。腹部7节，分界明显，较头胸两部大而宽。头部前端有大形的具柄的复眼1对，触角2对。第1对内肢顶端分为3个鞭状肢，第2对的外肢为鳞片状。胸部有5对附肢，其末端为锐钩状，以捕挟食物。胸部6节，前5节的附属肢具鳃，第6节腹肢发达，与尾节组成尾扇。虾蛄雌雄异体，雄者胸部末节生有交接器。生活在近海浅水中。肉质鲜美。  
 1. 【[虾油](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_ieu.md#虾油)】`xia1 ieu2` <sup>[如东]</sup> 调味品。春季将麻虾放入缸中，经过暑天曝晒发酵、加工提炼制成，其味鲜美。  
-1. 【[虾圆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_iun.md#虾圆)】`xia1 iun2` <small>/ɕia1 yũ2/<sup>兴化</sup></small> ① 虾肉加调料做成圆子，肉嫩味鲜，营养丰富。<sup>\[如东\]</sup> ② 用虾肉切碎做成的小丸子。扁形的称“虾饼”。<sup>\[兴化\]</sup>  
+1. 【[虾圆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_iun.md#虾圆)】`xia1 iun2` <small>/ɕia1 yũ2/<sup>兴化</sup></small> ① 虾肉加调料做成圆子，肉嫩味鲜，营养丰富。<sup>\[如东\]</sup> ② 用虾肉切碎做成的小丸子。\[兴化：扁形的称“虾饼”。\]  
 1. 【[虾壳子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_kah_zz.md#虾壳子)】`xia1 kah7 zz` <sup>[如东]</sup> ① 制作虾仁时脱下来的虾壳，研碎可作调味品。 ② 虾壳非常薄，没有肉。比喻身体虚弱：王二瘦啊像～。  
 1. 【[虾糠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_kan.md#虾糠)】`xia1 kan1` <sup>[兴化]</sup> 制作虾米时落下的虾壳、虾芒，用来做汤料，取其味鲜。  
 1. 【[虾芒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_man.md#虾芒)】`xia1 man2` <sup>[如东]</sup> 虾的触须。  
@@ -304,16 +303,17 @@
 1. 【[虾籽](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_zz.md#虾籽)】`xia1 zz3` <sup>[如东]</sup> 虾的卵，干制后橙黄色，可做调味品，其味鲜香，营养丰富。  
 1. 【[虾籽面](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_zz_min.md#虾籽面)】`xia1 zz3 min6` <sup>[如东]</sup> 面条煮熟后，加虾籽，汤清，味鲜。  
 1. 【[□佬<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_lo_r.md#□佬<sub>儿</sub>)】`xia2 lo3 r` <sup>[如皋]</sup> 见识少且愚昧不化的人。  
+1. 【[□□子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_xia_zz.md#□□子)】`xia2 xia2 zz` <small>/ɕia2 ɕia2 t͡sɿ/<sup>兴化</sup></small> 形容很少，只有一点<sup>\[兴化\]</sup>：这次东西带得少，只有～。<sup>\[兴化\]</sup>  
 1. 【[暇意](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_i.md#暇意)】`xia2 i5` <sup>[东台]</sup> 适意；舒服、惬意。  
 1. 【[暇呔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_tae.md#暇呔)】`xia2 tae3` <sup>[东台]</sup> 舒适、怡然自得的感觉。  
-1. 【[细<sub>伢</sub>子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_zz.md#细<sub>伢</sub>子)】`xia2 zz` <sup>[兴化]</sup> （西北部村镇语） “xi5 nga2 zz”的合音，小孩子：这个～太调皮。  
+1. 【[细<sub>伢</sub>子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_zz.md#细<sub>伢</sub>子)】`xia2 zz` <small>/ɕia2 t͡sɿ/<sup>兴化</sup></small> “xi5 nga2 zz”的合音，小孩子\[兴化：西北部村镇语。\]：这个～太调皮。<sup>\[兴化\]</sup>  
 1. 【[蝦蚂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_ma.md#蝦蚂)】`xia2 ma3` <sup>[如皋]</sup> 神话中的三足蛤蟆。  
 1. 【[蝦蚂灯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_ma_den.md#蝦蚂灯)】`xia2 ma3 den1` <sup>[如皋]</sup> 三脚蛤蟆形的提灯。旧时灯节上常见。  
-1. 【[霞光](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_guan.md#霞光)】`xia2 guan1` <sup>[兴化]</sup> 有意思、有情趣：这次抽奖蛮有～的。｜昨儿的晚会一个名角没得，真是没～。  
+1. 【[霞光](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_guan.md#霞光)】`xia2 guan` <small>/ɕia2 kuaŋ/<sup>兴化</sup></small> 有意思、有情趣<sup>\[兴化\]</sup>：这次抽奖蛮有～的。<sup>\[兴化\]</sup>｜昨儿的晚会一个名角没得，真是没～。<sup>\[兴化\]</sup>  
 1. 【[霞天膏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_tin_go.md#霞天膏)】`xia2 tin1 go1` <sup>[如东]</sup> 牛科动物黄牛肉经熬炼而成之膏，入中药。  
 1. 【[写字](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_cz.md#写字)】`xia3 cz6` ① 写字 ② 做作业  
 1. 【[写字不要描，耕田不要摇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_cz_beh_io.md#写字不要描，耕田不要摇)】`xia3 cz6 beh7 io5 mio2 gen1 tin2 beh7 io5 io2` <small>/ɕiɑ3 t͡sʰɿ1 pəʔ7 iɔ5 miɔ2 kəŋ1 tʰĩ2 pəʔ7 iɔ5 iɔ2/<sup>泰兴</sup></small> 写字、耕田的经验总结。“描”、“摇”的效果会适得其反。<sup>\[泰兴\]</sup>  
-1. 【[写仿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_fan.md#写仿)】`xia3 fan3` <small>/ɕia3 faŋ3/<sup>兴化</sup>, /ɕia3 fɑŋ3/<sup>泰县</sup></small> ① 练习毛笔字的一种方法。以母体字为样本，上面复盖仿纸，照样临，称写仿。也叫描红。<sup>\[如东\]</sup> ② 照着字贴在习字本上练习写字（多指毛笔）。<sup>\[兴化\]</sup> ③ 特指描红。<sup>\[兴化\]</sup> ④ 练习毛笔字。<sup>\[泰县\]</sup>  
+1. 【[写仿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_fan.md#写仿)】`xia3 fan3` <small>/ɕia3 faŋ3/<sup>兴化</sup>, /ɕia3 fɑŋ3/<sup>泰县</sup></small> ① 练习毛笔字的一种方法。以母体字为样本，上面复盖仿纸，照样临，称写仿。也叫描红。<sup>\[如东\]</sup> ② 照着字帖在习字本上练习写字（多指毛笔）。<sup>\[兴化\]</sup> ③ 特指描红。<sup>\[兴化\]</sup> ④ 练习毛笔字。<sup>\[泰县\]</sup>  
 1. 【[写口喻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_keu_y.md#写口喻)】`xia3 keu3 y` <small>/ɕiɑ3 kʰəɪ3 y/<sup>泰兴</sup></small> 旧时男女双方定亲的程序之一。主要内容是用纸写上女方的生辰八字，字数必须成双，用红纸包起来，由媒人送交男方去合婚，类似于今天的定婚书。<sup>\[泰兴\]</sup>  
 1. 【[写难字](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_naen_cz.md#写难字)】`xia3 naen2 cz6` <sup>[如皋]</sup> 为难：我不叫你～，你能做就做，不能做就丢下来。  
 1. 【[写细字<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_xi_cz_r.md#写细字<sub>儿</sub>)】`xia3 xi5 cz6 r` <sup>[如皋]</sup> 耐心细致地做思想工作。见“玩软功”。  
@@ -328,14 +328,14 @@
 1. 【[泻肚子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_dv_zz.md#泻肚子)】`xia5 dv3 zz` ① 因肠炎、受寒等原因而拉肚子。<sup>\[如东\]</sup> ② 腹泻。<sup>\[东台\]</sup>  
 1. 【[泻缸<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_gan_r.md#泻缸<sub>儿</sub>)】`xia5 gan1 r` <sup>[如东]</sup> ① 蜡烛的余油往下淌。 ② 液体从容器口上一点一点地向外流出来。 ③ 比喻东西一点一点地往下掉。  
 1. 【[泻沟帮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_geu_ban.md#泻沟帮)】`xia5 geu1 ban1` <small>/ɕia5 kei1 pã1/<sup>如皋</sup></small> ① 倒河塘。<sup>\[如皋\]</sup> ② 见“倒河塘”。<sup>\[如皋\]</sup> ③ 沟帮坍塌。<sup>\[如东\]</sup> ④ 挖沟帮子。如东词典写“塝”。<sup>\[如东\]</sup>  
-1. 【[泻意](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_i.md#泻意)】`xia5 i5` <small>/ɕia5 i5/<sup>兴化</sup></small> ① 快活满足，舒服。<sup>\[如东\]</sup>：坐这种轿车非常～。<sup>\[如东\]</sup> ② 舒适。<sup>\[兴化\]</sup> ③ 高兴。反之“不～。”<sup>\[兴化\]</sup> ④ 称心，畅意，一种生理心理上极其舒适的感觉<sup>\[泰州\]</sup>：儿子考上吖研究生，他又提啊处长，老李这些时心里～。<sup>\[泰州\]</sup> ⑤ 指工作轻松<sup>\[泰州\]</sup>：这个工作～煞咖唻。<sup>\[泰州\]</sup>  
+1. 【[泻意](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_i.md#泻意)】`xia5 i5` <small>/ɕia5 i/<sup>兴化</sup></small> ① 快活满足，舒服。<sup>\[如东\]</sup>：坐这种轿车非常～。<sup>\[如东\]</sup> ② 舒适。<sup>\[兴化\]</sup> ③ 高兴。\[兴化：反之“不～。”\] ④ 称心，畅意，一种生理心理上极其舒适的感觉<sup>\[泰州\]</sup>：儿子考上吖研究生，他又提啊处长，老李这些时心里～。<sup>\[泰州\]</sup> ⑤ 指工作轻松<sup>\[泰州\]</sup>：这个工作～煞咖唻。<sup>\[泰州\]</sup>  
 1. 【[泻坎子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_kun_zz.md#泻坎子)】`xia5 kun3 zz` <small>/ɕia5 kʰʊ̃3 t͡sɿ/<sup>如皋</sup></small> ① 即“倒河塘”。<sup>\[如皋\]</sup> ② 见“倒河塘”。<sup>\[如皋\]</sup> ③ 坎子坍塌。<sup>\[如东\]</sup> ④ 挖坎子。<sup>\[如东\]</sup>  
 1. 【[泻马<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_ma_r.md#泻马<sub>儿</sub>)】`xia5 ma r` <sup>[如皋]</sup> 惬意。  
 1. 【[下](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia.md#下)】`xia6` <small>/ɕia6/<sup>兴化</sup>, /ɕiɑ1/<sup>泰兴</sup></small> ① 方向。<sup>\[如东\]</sup>：～方。<sup>\[如东\]</sup> ② 生。<sup>\[如东\]</sup>：～小猪。<sup>\[如东\]</sup> ③ 去。<sup>\[如东\]</sup>：～田。<sup>\[如东\]</sup> ④ 用水煮面条、水饺、馄饨等食品<sup>\[如东\]</sup><sup>\[泰兴\]</sup>：～面条儿。<sup>\[如东\]</sup>｜～面<sup>\[泰兴\]</sup> ⑤ 批驳、嘲讽、羞辱<sup>\[东台\]</sup>：他说话不实，我当场就～他，叫他难堪。<sup>\[东台\]</sup> ⑥ 指责<sup>\[兴化\]</sup>：他再犯嫌莫怪我～他。<sup>\[兴化\]</sup> ⑦ “吃”的隐语<sup>\[兴化\]</sup>：到餐馆～他一顿。<sup>\[兴化\]</sup>  
 1. 【[下啊山](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_a_shaen.md#下啊山)】`xia6 a shaen1` <sup>[东台]</sup> ［喻］问题解决了。  
 1. 【[下坝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_ba.md#下坝)】`xia6 ba5` <sup>[如皋]</sup> ① 相对位置在下游的坝。谚：上坝不开，～不流。 ② 比喻下方、下级。  
 1. 【[下摆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_bae.md#下摆)】`xia6 bae3` 衣服、裙子前后幅的下端。<sup>\[泰州\]</sup>  
-1. 【[下不去](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_beh_qy.md#下不去)】`xia6 beh qy5` <small>/ɕia6 pəʔ t͡ɕʰy5/<sup>兴化</sup></small> ① 难堪<sup>\[兴化\]</sup>：（黄老将军）出言不逊，太叫都督～了。（《火烧赤壁》六）<sup>\[兴化\]</sup>｜萧让晓得金大坚的嘴臭……回头弄句把～的话，不成体统。（扬说《戴宗巧计请萧让》）<sup>\[兴化\]</sup> ② 场面上或者情面上过不去而显得难堪<sup>\[泰州\]</sup>：老周不客气的弄吖他两句，教他当场就～。<sup>\[泰州\]</sup>  
+1. 【[下不去](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_beh_qy.md#下不去)】`xia6 beh qy5` <small>/ɕia5 pəʔ t͡ɕʰy5/<sup>兴化</sup></small> ① 难堪<sup>\[兴化\]</sup>：（黄老将军）出言不逊，太叫都督～了。（《火烧赤壁》六）<sup>\[兴化\]</sup>｜萧让晓得金大坚的嘴臭……回头弄句把～的话，不成体统。（扬说：《戴宗巧计请萧让》）<sup>\[兴化\]</sup> ② 场面上或者情面上过不去而显得难堪<sup>\[泰州\]</sup>：老周不客气的弄吖他两句，教他当场就～。<sup>\[泰州\]</sup>  
 1. 【[下本钱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_ben_qin.md#下本钱)】`xia6 ben3 qin2` <small>/ɕia1 pəŋ3 t͡ɕʰĩ2/<sup>如皋</sup>, /ɕiɑ1 pəŋ3 t͡ɕʰĩ2/<sup>泰兴</sup></small> ① 商业的、教育的、智力的、感情的投资。<sup>\[如皋\]</sup> ② 放进本钱，进行投资。也说“下本子”。<sup>\[泰兴\]</sup>  
 1. 【[下本子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_ben_zz.md#下本子)】`xia6 ben3 zz` <small>/ɕiɑ1 pəŋ3 t͡sɿ/<sup>泰兴</sup></small> 同“下本钱”。<sup>\[泰兴\]</sup>  
 1. 【[下半礼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_bun_li.md#下半礼)】`xia6 bun5 li3` <sup>[如皋]</sup> 行单跪礼。  
@@ -344,8 +344,8 @@
 1. 【[下叉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_cha.md#下叉)】`xia6 cha1` <sup>[兴化]</sup> （贬）下手、采取行动：这批货你再不吃，他就～啦！  
 1. 【[下池](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_chr.md#下池)】`xia6 chr2` <sup>[兴化]</sup> ① 浴室中为人助浴：喊人～。 ② 助浴工人：～的小伙开头还在割头发……（《皮五辣子》一）  
 1. 【[下池沤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_chr_ngeu.md#下池沤)】`xia6 chr2 ngeu5` <sup>[如皋]</sup> 放进粪池中沤肥料。  
-1. 【[下床气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_chuan_qi.md#下床气)】`xia6 chuan2 qi5` <small>/ɕia6 t͡sʰuaŋ2 t͡ɕʰi5/<sup>兴化</sup></small> ① 睡醒后无缘无故地发脾气。<sup>\[东台\]</sup> ② 形容人起身后心情不好，容易动怒<sup>\[兴化\]</sup>：都督今天～大呢……你们大家要留神。（《火烧赤壁》六）<sup>\[兴化\]</sup>  
-1. 【[下船](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_chun.md#下船)】`xia6 chun2` <sup>[兴化]</sup> ① 从船上到岸上，也说“上岸”。 ② 登舟，从岸上到船上：早上六点～，下午两点到岸。  
+1. 【[下床气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_chuan_qi.md#下床气)】`xia6 chuan2 qi5` <small>/ɕia6 t͡sʰuaŋ t͡ɕʰi5/<sup>兴化</sup></small> ① 睡醒后无缘无故地发脾气。<sup>\[东台\]</sup> ② 形容人起身后心情不好，容易动怒<sup>\[兴化\]</sup>：都督今天～大呢……你们大家要留神。（《火烧赤壁》六）<sup>\[兴化\]</sup>  
+1. 【[下船](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_chun.md#下船)】`xia6 chun2` <small>/ɕia6 t͡sʰũ2/<sup>兴化</sup></small> ① 从船上到岸上\[兴化：也说“上岸”。\] ② 登舟，从岸上到船上<sup>\[兴化\]</sup>：早上六点～，下午两点到岸。<sup>\[兴化\]</sup>  
 1. 【[下处](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_chv.md#下处)】`xia6 chv` <small>/ɕiɑ1 t͡sʰu/<sup>泰兴</sup></small> 住处；供人临时歇宿的地方。乡人常称客栈（旅馆）为下处。<sup>\[泰兴\]</sup>  
 1. 【[下处](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_chv.md#下处)】`xia6 chv5` <small>/ɕia1 t͡sʰu5/<sup>如皋</sup></small> ① 旅馆，客栈的旧称。<sup>\[如皋\]</sup> ② 临时住宿处。<sup>\[如皋\]</sup> ③ 旅馆。<sup>\[如东\]</sup>  
 1. 【[下操](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_co.md#下操)】`xia6 co1` <small>/ɕiɑ1 t͡sʰɔ1/<sup>泰兴</sup></small> 出操，操练。乡人有“日本人下操，班鬼”语。<sup>\[泰兴\]</sup>  
@@ -353,7 +353,7 @@
 1. 【[下次](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_cz.md#下次)】`xia6 cz5` <sup>[如皋]</sup> 下回。  
 1. 【[下大礼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_da_li.md#下大礼)】`xia6 da6 li3` <sup>[如皋]</sup> ① 行跪拜礼。 ② 行三跪九叩首之礼。  
 1. 【[下裆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_dan.md#下裆)】`xia6 dan1` <small>/ɕia1 tã1/<sup>如皋</sup></small> ① 裤腿相夹处。见“胯塴”。<sup>\[如皋\]</sup> ② 胯下。<sup>\[如皋\]</sup>  
-1. 【[下得去](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_deh_qy.md#下得去)】`xia6 deh qy5` <small>/ɕia6 təʔ t͡ɕʰy5/<sup>兴化</sup></small> ① 能够摆脱窘境<sup>\[兴化\]</sup>：“……我索性一不做，二不休，闹他一场，看晋芳怎样～”（《广陵潮》九三）<sup>\[兴化\]</sup> ② 和“下不去”对举，表两种可能情况<sup>\[兴化\]</sup>：他不问你～，下不去，想到就说。<sup>\[兴化\]</sup> ③ 场面上或情面上过得去<sup>\[泰州\]</sup>：你少喝点儿，表示个意思，大家的面上都～。<sup>\[泰州\]</sup>  
+1. 【[下得去](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_deh_qy.md#下得去)】`xia6 deh qy5` <small>/ɕia5 təʔ t͡ɕʰy5/<sup>兴化</sup></small> ① 能够摆脱窘境\[兴化：和“下不去”对举，表两种可能情况。\]：“……我索性一不做，二不休，闹他一场，看晋芳怎样～！”（《广陵潮》九三）<sup>\[兴化\]</sup>｜他不问你～，下不去，想到就说。<sup>\[兴化\]</sup> ② 场面上或情面上过得去<sup>\[泰州\]</sup>：你少喝点儿，表示个意思，大家的面上都～。<sup>\[泰州\]</sup>  
 1. 【[下等人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_den_ren.md#下等人)】`xia6 den ren2` <small>/ɕiɑ1 təŋ ɻəŋ2/<sup>泰兴</sup></small> 品行不好的人；地位低下的人。<sup>\[泰兴\]</sup>  
 1. 【[下朝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_do.md#下朝)】`xia6 do` <sup>[如皋]</sup> 见“下二回”，如皋南乡话。  
 1. 【[下簖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_dun.md#下簖)】`xia6 dun5` <sup>[如东]</sup> 在河道的某一段按下簖网。  
@@ -383,8 +383,8 @@
 1. 【[下回](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_huei.md#下回)】`xia6 huei2` <small>/ɕia1 xuei2/<sup>如皋</sup>, /ɕiɑ1 xuəɪ/<sup>泰兴</sup></small> 下次，下一次<sup>\[泰兴\]</sup><sup>\[如皋\]</sup>  
 1. 【[下回子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_huei_zz.md#下回子)】`xia6 huei2 zz` <sup>[泰州]</sup> 下一次。  
 1. 【[下馄饨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_huen_den.md#下馄饨)】`xia6 huen2 den` <sup>[如东]</sup> ① 把馄饨放入锅里煮熟。 ② 比喻人落水淹死了。  
-1. 【[下户](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_hv.md#下户)】`xia6 hv6` <sup>[兴化]</sup> 住户人家：到～门上收钱。｜“……小老儿关大门，一概不开销了，请你大和尚另找～吧……”（扬一《通天河》）  
-1. 【[下药子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_iah_zz.md#下药子)】`xia6 iah8 zz` <sup>[兴化]</sup> （喻）下本钱谋利：这个人心黑，寻他办事不～不行。  
+1. 【[下户](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_hv.md#下户)】`xia6 hv6` <small>/ɕia6 xu6/<sup>兴化</sup></small> 住户人家<sup>\[兴化\]</sup>：到～门上收钱。<sup>\[兴化\]</sup>｜“……小老儿关大门，一概不开销了，请你大和尚另找～吧……”（扬一：《通天河》）<sup>\[兴化\]</sup>  
+1. 【[下药子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_iah_zz.md#下药子)】`xia6 iah8 zz` <small>/ɕia6 iaʔ8 t͡sɿ/<sup>兴化</sup></small> （喻）下本钱谋利<sup>\[兴化\]</sup>：这个人心黑，找他办事不～不行。<sup>\[兴化\]</sup>  
 1. 【[下阴间](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_ien_jiaen.md#下阴间)】`xia6 ien1 jiaen1` <sup>[如皋]</sup> 灵魂下到地府中。詈语。咒其死。  
 1. 【[下油锅](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_ieu_gu.md#下油锅)】`xia6 ieu2 gu1` <small>/ɕia1 yʊ2 kʊ1/<sup>如皋</sup>, /ɕiɑ1 iɤɯ2 kɤɯ1/<sup>泰兴</sup></small> ① 詈语。指在世做尽坏事，死后在阴间被滚油煎。<sup>\[如皋\]</sup> ② 把人放在沸腾的油锅里煎煮。这是一种酷刑。<sup>\[如东\]</sup>：你这吖心狠，要～。<sup>\[如东\]</sup> ③ 古时的一种酷刑。骂人语，喻坏透了，没得好死。<sup>\[泰兴\]</sup>：做箇种缺德事要～唻。<sup>\[泰兴\]</sup>  
 1. 【[下言不道](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_in_beh_to.md#下言不道)】`xia6 in2 beh7 to6` <sup>[泰州]</sup> 下面的话就不说了，因为前面所说的话中已经包含下面所要表达的意思，所以下面的话就不说了：晓得你的意思唻，如果不自己的话，～，你就要停发大家的工资，哿是的啊？  
@@ -393,13 +393,13 @@
 1. 【[下家](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_jia.md#下家)】`xia6 jia1` <small>/ɕia6 t͡ɕia1/<sup>兴化</sup>, /ɕiɑ1 t͡ɕiɑ1/<sup>泰兴</sup>, /ɕia1 t͡ɕia1/<sup>泰县</sup></small> ① 后一家，特指牌桌上靠右手的一家。<sup>\[兴化\]</sup> ② 旧称妓院<sup>\[兴化\]</sup>：开～的。<sup>\[兴化\]</sup> ③ 妓院。<sup>\[泰县\]</sup> ④ 下一家。<sup>\[泰县\]</sup> ⑤ 打牌、饮酒等坐在本人下一座位的人。<sup>\[泰兴\]</sup> ⑥ 坐在自己右手边的人。<sup>\[如东\]</sup> ⑦ 主谋人。<sup>\[如东\]</sup>：你要交出～。<sup>\[如东\]</sup> ⑧ 窝家。<sup>\[如东\]</sup>：这许是他俫的～。<sup>\[如东\]</sup>  
 1. 【[下脚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_jiah.md#下脚)】`xia6 jiah` <small>/ɕiɑ1 t͡ɕiɑʔ/<sup>泰兴</sup></small> 见“下水”。<sup>\[泰兴\]</sup>  
 1. 【[下脚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_jiah.md#下脚)】`xia6 jiah7` <small>/ɕia6 t͡ɕiaʔ7/<sup>兴化</sup>, /ɕia1 t͡ɕiaʔ7/<sup>如皋</sup></small> ① 胸料。<sup>\[如皋\]</sup> ② 立足之处<sup>\[如皋\]</sup>：满院子的鸡屎，教人没处～。<sup>\[如皋\]</sup> ③ 原料加工以后剩余的零碎残料。<sup>\[如东\]</sup> ④ 走动时把脚落下去<sup>\[兴化\]</sup>：这地方太脏，简直没处～。<sup>\[兴化\]</sup> ⑤ 原材料加工后剩下的边角碎料。<sup>\[兴化\]</sup> ⑥ 原料加工、利用以后残留的渣滓或边角料<sup>\[泰州\]</sup>：整角铁没得咖唻，你把这些～角铁焊吖起来用吧。<sup>\[泰州\]</sup> ⑦ 供人食用的猪的五脏部分<sup>\[泰州\]</sup>：猪～。<sup>\[泰州\]</sup>  
-1. 【[下脚子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_jiah_zz.md#下脚子)】`xia6 jiah7 zz` <sup>[兴化]</sup> 挑剩或卖剩的东西：一篮子苹果全是～，拣不起来。也说“脚子货”。  
+1. 【[下脚子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_jiah_zz.md#下脚子)】`xia6 jiah7 zz` <small>/ɕia6 t͡ɕiaʔ7 t͡sɿ/<sup>兴化</sup></small> 挑剩或卖剩的东西\[兴化：也说“脚子货”。\]：一篮子苹果全是～，拣不起来。<sup>\[兴化\]</sup>  
 1. 【[下劲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_jien.md#下劲)】`xia6 jien5` ① 使劲的，努力的 ② 使劲。<sup>\[如东\]</sup>：～挖。<sup>\[如东\]</sup>  
 1. 【[下酒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_jieu.md#下酒)】`xia6 jieu3` <small>/ɕiɑ1 t͡ɕiɤɯ3/<sup>泰兴</sup></small> 佐酒，与酒搭配。<sup>\[如东\]</sup><sup>\[泰兴\]</sup><sup>\[泰州\]</sup>：炒两个菜～。<sup>\[如东\]</sup>｜弄点儿花生米子～。<sup>\[泰州\]</sup>  
 1. 【[下酒菜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_jieu_cae.md#下酒菜)】`xia6 jieu3 cae5` <small>/ɕiɑ1 t͡ɕiɤɯ3 t͡ɕʰiɛ5/<sup>泰兴</sup></small> 佐酒的菜肴<sup>\[如东\]</sup><sup>\[东台\]</sup><sup>\[泰兴\]</sup>：这盆炝虾儿是～。<sup>\[如东\]</sup>  
 1. 【[下嘴边<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_jy_bin_r.md#下嘴边<sub>儿</sub>)】`xia6 jy3 bin1 r` <sup>[如皋]</sup> 下嘴唇。  
 1. 【[下卡子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_ka_zz.md#下卡子)】`xia6 ka3 zz` <sup>[如皋]</sup> 将卡具放入河中捕鱼鳖等。  
-1. 【[下槛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_kaen.md#下槛)】`xia6 kaen3` <small>/ɕia6 kʰɛ̃3/<sup>兴化</sup>, /ɕiɑ1 kʰɛ̃3/<sup>泰兴</sup></small> ① 闼子门房檐下的和挨地面的横木，其上有槽，可以上下门板，上谓上槛，下谓～<sup>\[兴化\]</sup>：他左腿直立，右腿一悬，对准～拎起来就是一脚……（扬一《李逵劫法场》）<sup>\[兴化\]</sup> ② 门槛，门下边的横木。<sup>\[泰兴\]</sup>  
+1. 【[下槛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_kaen.md#下槛)】`xia6 kaen3` <small>/ɕia6 kʰɛ̃3/<sup>兴化</sup>, /ɕiɑ1 kʰɛ̃3/<sup>泰兴</sup></small> ① 闼子门房檐下的和挨地面的横木，其上有槽，可以上下门板，上谓上槛，下谓～<sup>\[兴化\]</sup>：他左腿直立，右腿一悬，对准～拎起来就是一脚……（扬一：《李逵劫法场》）<sup>\[兴化\]</sup> ② 门槛，门下边的横木。<sup>\[泰兴\]</sup>  
 1. 【[下硍](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_ken.md#下硍)】`xia6 ken5` <sup>[如皋]</sup> 去污力强：皂荚洗头又～又清爽。  
 1. 【[下扣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_keu.md#下扣)】`xia6 keu1` <sup>[如东]</sup> 海洋捕捞作业的一种方法。把绳索埋在沙圻上做固定鱼网的襻子，叫做下扣。  
 1. 【[下口](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_keu.md#下口)】`xia6 keu3` <small>/ɕia6 kʰɤ3/<sup>兴化</sup>, /ɕia1 kʰei3/<sup>如皋</sup>, /ɕiɑ1 kʰəɪ3/<sup>泰兴</sup></small> ① 咬人。尤其指狗咬人。<sup>\[如皋\]</sup><sup>\[兴化\]</sup><sup>\[泰兴\]</sup>：狗子～。<sup>\[如皋\]</sup>｜老陈家的狗会～。<sup>\[兴化\]</sup> ② 下面<sup>\[兴化\]</sup>：把香肠挂啊咸肉的～。<sup>\[兴化\]</sup> ③ 右侧<sup>\[兴化\]</sup>：把船靠啊～。<sup>\[兴化\]</sup>  
@@ -417,7 +417,7 @@
 1. 【[下露水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_lv_shuei.md#下露水)】`xia6 lv6 shuei` <small>/ɕiɑ1 lu1 suəɪ/<sup>泰兴</sup></small> 夜晚气温降低后空气中的水汽凝结成水珠，附于地表物上，称为下露水。<sup>\[泰兴\]</sup>  
 1. 【[下马威](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_ma_vei.md#下马威)】`xia6 ma3 vei1` <sup>[泰州]</sup> 比喻从一开始就向对方显示威力。  
 1. 【[下面](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_min.md#下面)】`xia6 min6` 下面条  
-1. 【[下屋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_oh.md#下屋)】`xia6 oh7` <sup>[兴化]</sup> 正屋对面的房子。一般朝北、朝西。‖也称“底屋”。  
+1. 【[下屋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_oh.md#下屋)】`xia6 oh7` <small>/ɕia6 ɔʔ7/<sup>兴化</sup></small> 正屋对面的房子。一般朝北、朝西。\[兴化：也称“底屋”。\]  
 1. 【[下扒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_pa.md#下扒)】`xia6 pa2` <sup>[兴化]</sup> （贬）动手：你再不做，旁人就～啦。  
 1. 【[下铺气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_pv_qi.md#下铺气)】`xia6 pv5 qi5` <sup>[如皋]</sup> 小孩刚起床时常有不适感，因而哭闹。  
 1. 【[下戗子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_qian_zz.md#下戗子)】`xia6 qian5 zz` <sup>[如皋]</sup> 旧时卖酒人给酒中羼水过量，为了冒充好酒。给酒中加某种材料（如皂荚水）。扬酒花时，泡泡儿大小均匀，经久不灭，以表示酒好。  
@@ -449,7 +449,7 @@
 1. 【[下水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_shuei.md#下水)】`xia6 shuei` <small>/ɕiɑ1 suəɪ/<sup>泰兴</sup></small> 也称“下脚”。动物的头尾，内脏。<sup>\[泰兴\]</sup>  
 1. 【[下水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_shuei.md#下水)】`xia6 shuei3` <sup>[如东]</sup> ① 下游。 ② 面对水流过来的方向，自己的右边，称下水：他在～作业。 ③ 牲畜的内脏，有时专指猪的肚子和肠子。  
 1. 【[下水道](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_shuei_to.md#下水道)】`xia6 shuei3 to6` <sup>[如东]</sup> 房屋里排除雨水和污水的管道。  
-1. 【[下台](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_tae.md#下台)】`xia6 tae2` <sup>[兴化]</sup> 和尚的焰口结束：焰口～！｜前庄放焰口的和尚吃过～斋粥以后……（兴文《夺墓陈》）  
+1. 【[下台](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_tae.md#下台)】`xia6 tae2` <small>/ɕia6 tʰɛ2/<sup>兴化</sup></small> 和尚的焰口结束<sup>\[兴化\]</sup>：焰口～！<sup>\[兴化\]</sup>｜前庄放焰口的和尚吃过～斋粥以后……（兴文：《夺墓陈》）<sup>\[兴化\]</sup>  
 1. 【[下摊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_taen.md#下摊)】`xia6 taen1` <sup>[兴化]</sup> 见“脚汤脚水”。  
 1. 【[下塘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_tan.md#下塘)】`xia6 tan2` <sup>[如东]</sup> ① 在河水中抛下麦麸等物，引诱鱼儿游过来觅食，以便钩钓，叫做下塘：你要多～，才不会落空。 ② 比喻投资：这点儿钱还不够～。  
 1. 【[下趟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_tan.md#下趟)】`xia6 tan5` <small>/ɕia1 tʰã5/<sup>如皋</sup></small> ① 下次。<sup>\[如皋\]</sup><sup>\[如东\]</sup>：～再说。<sup>\[如东\]</sup> ② 插秧手的位置称一趟。从团岸踏进田间称～，即开始插秧了。<sup>\[如皋\]</sup>  
@@ -468,21 +468,21 @@
 1. 【[下文](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_ven.md#下文)】`xia6 ven2` <small>/ɕiɑ1 ʋəŋ2/<sup>泰兴</sup></small> 比喻事情的发展或结果。<sup>\[泰兴\]</sup>：箇件事拖啊好几个月，到现在还没得～。<sup>\[泰兴\]</sup>  
 1. 【[下下处](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_xia_chv.md#下下处)】`xia6 xia6 chv5` <sup>[如皋]</sup> 住旅馆、住客栈。  
 1. 【[下下<sub>儿</sub>昼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_xia_r_zheu.md#下下<sub>儿</sub>昼)】`xia6 xia6 r zheu5` <sup>[如皋]</sup> 炎夏，待烈日西斜之后再……。  
-1. 【[下下午](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_xia_v.md#下下午)】`xia6 xia6 v3` <sup>[兴化]</sup> 近黄昏时分。也称“下晚儿”。  
+1. 【[下下午](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_xia_v.md#下下午)】`xia6 xia6 v3` <small>/ɕia6 ɕia6 u3/<sup>兴化</sup></small> 近黄昏时分。\[兴化：也称“下晚儿”。\]  
 1. 【[下乡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_xian.md#下乡)】`xia6 xian1` <small>/ɕiɑ1 ɕiɑŋ1/<sup>泰兴</sup></small> 到农村去，到乡下去。<sup>\[泰兴\]</sup>  
 1. 【[下小秧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_xio_ian.md#下小秧)】`xia6 xio3 ian1` <sup>[如东]</sup> 培育秧苗。  
 1. 【[下余](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_y.md#下余)】`xia6 y2` <sup>[兴化]</sup> 除此以外、剩下的：这个三百三，是今日晚上在本衙用的，～一百七，另有用项……（《武松》三）  
 1. 【[下语](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_y.md#下语)】`xia6 y3` <sup>[兴化]</sup> 后面的话：～不找，你心中有数。  
 1. 【[下作](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_zah.md#下作)】`xia6 zah` <small>/ɕiɑ1 t͡sɑʔ/<sup>泰兴</sup></small> 卑鄙下流。《红楼梦》第30回：“下作小娼妇儿！好好的爷们，都叫你们教坏了！”<sup>\[泰兴\]</sup>  
-1. 【[下作](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_zah.md#下作)】`xia6 zah7` <small>/ɕia6 t͡saʔ7/<sup>兴化</sup>, /ɕia1 t͡saʔ7/<sup>如皋</sup></small> ① 开始制作、投料等。<sup>\[如皋\]</sup> ② 品行低下。<sup>\[如皋\]</sup> ③ 收工。<sup>\[如东\]</sup>：现在～。<sup>\[如东\]</sup> ④ 不道德、不文明的举动。<sup>\[如东\]</sup> ⑤ 下贱、下流<sup>\[兴化\]</sup>：“你老人家把俺们看的～了。这不过是个毛虫，值什么……”（《岐路灯》三三）<sup>\[兴化\]</sup>｜她好好的营业员不当，要去当“三陪”，你说哿～。<sup>\[兴化\]</sup> ⑥ 卑鄙，下流，行为龌龊<sup>\[泰州\]</sup>：只有他这种人才做这些不要脸的～事。<sup>\[泰州\]</sup>  
+1. 【[下作](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_zah.md#下作)】`xia6 zah7` <small>/ɕia6 t͡saʔ/<sup>兴化</sup>, /ɕia1 t͡saʔ7/<sup>如皋</sup></small> ① 开始制作、投料等。<sup>\[如皋\]</sup> ② 品行低下。<sup>\[如皋\]</sup> ③ 收工。<sup>\[如东\]</sup>：现在～。<sup>\[如东\]</sup> ④ 不道德、不文明的举动。<sup>\[如东\]</sup> ⑤ 下贱、下流<sup>\[兴化\]</sup>：“你老人家把俺们看的～了。这不过是个毛虫，值什么……”（《岐路灯》三三）<sup>\[兴化\]</sup>｜她好好的营业员不当，要去当“三陪”，你说哿～。<sup>\[兴化\]</sup> ⑥ 卑鄙，下流，行为龌龊<sup>\[泰州\]</sup>：只有他这种人才做这些不要脸的～事。<sup>\[泰州\]</sup>  
 1. 【[下作货](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_zah_hu.md#下作货)】`xia6 zah7 hu5` <sup>[如皋]</sup> 詈语。指品质低下。主要指淫乱的女人。  
 1. 【[下葬](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_zan.md#下葬)】`xia6 zan5` <sup>[如东]</sup> 将死者的棺材或骨灰盒放入坟墓，叫做下葬。  
-1. 【[下着](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_zhah.md#下着)】`xia6 zhah7` <sup>[兴化]</sup> 弈棋走子儿。（喻）安排和准备：原来春儿看见可成浪费，预先～，悄地埋藏这许多东西……（《警世通言》三一）｜也说“下着子”。  
-1. 【[下着子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_zhah_zz.md#下着子)】`xia6 zhah7 zz` <sup>[兴化]</sup> 见“下着”。  
+1. 【[下着](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_zhah.md#下着)】`xia6 zhah7` <small>/ɕia6 t͡saʔ7/<sup>兴化</sup></small> ① 弈棋走子儿<sup>\[兴化\]</sup> ② （喻）安排和准备<sup>\[兴化\]</sup>：原来春儿看见可成浪费，预先～，悄地埋藏这许多东西……（《警世通言》三一）<sup>\[兴化\]</sup>  
+1. 【[下着子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_zhah_zz.md#下着子)】`xia6 zhah7 zz` <small>/ɕia6 t͡saʔ7 t͡sɿ/<sup>兴化</sup></small> ① 弈棋走子儿<sup>\[兴化\]</sup> ② （喻）安排和准备<sup>\[兴化\]</sup>  
 1. 【[下朝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_zho.md#下朝)】`xia6 zho1` <small>/ɕiɑ1 t͡sɔ1/<sup>泰兴</sup></small> 改天，下一天，下次。<sup>\[泰兴\]</sup>  
 1. 【[下种](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_zhon.md#下种)】`xia6 zhon3` <sup>[如东]</sup> 把种子撒在田里，叫做下种。  
 1. 【[下庄](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_zhuan.md#下庄)】`xia6 zhuan1` 从庄家位置上下来，不再担任庄家<sup>\[泰州\]</sup>：他今朝手气好，连成吖五牌都不曾～。<sup>\[泰州\]</sup>  
-1. 【[下注](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_zhv.md#下注)】`xia6 zhv5` <small>/ɕia6 t͡su5/<sup>兴化</sup></small> ① 下赌注；主动出击<sup>\[东台\]</sup>：对不诚信的人我会当面～。<sup>\[东台\]</sup> ② 投放赌注。（喻）花本钱去做某件事<sup>\[兴化\]</sup>：舍不得～就得不到回报。<sup>\[兴化\]</sup>  
+1. 【[下注](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_zhv.md#下注)】`xia6 zhv5` <small>/ɕia6 t͡su5/<sup>兴化</sup></small> ① 下赌注；主动出击<sup>\[东台\]</sup>：对不诚信的人我会当面～。<sup>\[东台\]</sup> ② 投放赌注<sup>\[兴化\]</sup> ③ （喻）花本钱去做某件事<sup>\[兴化\]</sup>：舍不得～就得不到回报。<sup>\[兴化\]</sup>  
 1. 【[下遭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_zo.md#下遭)】`xia6 zo1` <sup>[东台]</sup> 下次：～请各位早点来。  
 1. 【[夏布](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_bv.md#夏布)】`xia6 bv5` <small>/ɕia1 pu5/<sup>如皋</sup>, /ɕiɑ1 pu5/<sup>泰兴</sup></small> ① 本地用传统方式纺织的苎麻布。亦有人称ha6 bv5。<sup>\[如皋\]</sup> ② 用传统方式织出的苎麻布，眼大透凉。<sup>\[如东\]</sup> ③ 用苎麻纤维织成的布，产于江西、湖南、广东、四川等地，透气离身，适于制作夏装。<sup>\[泰州\]</sup> ④ 用苎麻纤维织成的布，凉爽而透气，宜于制夏装，故名。<sup>\[泰兴\]</sup>  
 1. 【[夏布帐子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xia_bv_zhan_zz.md#夏布帐子)】`xia6 bv5 zhan5 zz` <small>/ɕiɑ1 pu5 t͡sɑŋ5 t͡sɿ/<sup>泰兴</sup></small> 用夏布制成的蚊帐。防蚊又透气。<sup>\[泰兴\]</sup>  

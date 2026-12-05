@@ -1,14 +1,13 @@
 # 音序检索
 **[A](./a.md) | [B](./b.md) | [C](./c.md) | [D](./d.md) | [E](./e.md) | [F](./f.md) | [G](./g.md) | [H](./h.md) | [I](./i.md) | [J](./j.md) | [K](./k.md) | [L](./l.md) | [M](./m.md) | [N](./n.md) | [O](./o.md) | [P](./p.md) | [Q](./q.md) | [R](./r.md) | [S](./s.md) | [T](./t.md) | [U](./u.md) | [V](./v.md) | [X](./x.md) | [Y](./y.md) | [Z](./z.md)**  
 ## H
-1. 【[哈](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha.md#哈)】`ha1` <sup>[兴化]</sup> 油脂或含油过多的食品如猪油、咸肉等因日久变质，产生臭、辣味。  
-1. 【[哈巴郎当](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ba_lan_dan.md#哈巴郎当)】`ha1 ba lan2 dan1` <sup>[兴化]</sup> 通通、全部：到超市一转，买啊几样东西，身上的钱～全用光吖。  
+1. 【[哈](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha.md#哈)】`ha1` <small>/xa1/<sup>兴化</sup></small> 油脂或含油过多的食品如猪油、咸肉等因日久变质，产生臭、辣味。\[兴化：《兴化方言词典》作“𦤬”。\]  
 1. 【[哈巴狗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ba_geu.md#哈巴狗)】`ha1 ba1 geu3` <sup>[如东]</sup> ① 一种体型较小的家犬，经常跟随主人一起活动。 ② 比喻善于吹捧主人的人。  
 1. 【[哈巴狗<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ba_geu_r.md#哈巴狗<sub>儿</sub>)】`ha1 ba1 geu3 r` <sup>[泰州]</sup> 比喻谄媚讨好的人：这家伙是条～，成天跟吖在领导后头拍马屁。  
 1. 【[哈不郎当](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_beh_lan_dan.md#哈不郎当)】`ha1 beh lan2 dan1` <sup>[泰州]</sup> 全部。  
 1. 【[哈不郎当](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_beh_lan_dan.md#哈不郎当)】`ha1 beh7 lan2 dan1` <sup>[东台]</sup> 拢共，合在一起：这个月的收入～头两万块钱。  
 1. 【[哈而糊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_er_hv.md#哈而糊)】`ha1 er hv2` <sup>[如东]</sup> 糊里糊涂：出门办事不能～。  
-1. 【[哈而糊之](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_er_hv_zhr.md#哈而糊之)】`ha1 er hv2 zhr` <sup>[兴化]</sup> 形容人糊里糊涂的：他一天到晚～的，除啊喝酒就是睡觉。  
+1. 【[哈而糊之](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_er_hv_zhr.md#哈而糊之)】`ha1 er hv2 zhr1` <small>/xa1 ɚ xu2 t͡sɿ1/<sup>兴化</sup></small> 形容人糊里糊涂的<sup>\[兴化\]</sup>：他一天到晚～的，除啊喝酒就是睡觉。<sup>\[兴化\]</sup>  
 1. 【[哈痒痒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ian_ian.md#哈痒痒)】`ha1 ian3 ian` <small>/xɑ1 iɑŋ3 iɑŋ/<sup>泰兴</sup></small> 搔以使痒<sup>\[泰兴\]</sup>  
 1. 【[哈鸡鸡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ji_ji.md#哈鸡鸡)】`ha1 ji1 ji` <small>/xɑ1 t͡ɕʝ1 t͡ɕʝ/<sup>泰兴</sup></small> 哈痒痒。<sup>\[泰兴\]</sup>  
 1. 【[虾荒蟹熟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_huan_hae_shoh.md#虾荒蟹熟)】`ha1 huan1 hae3 shoh8` <sup>[东台]</sup> （农谚）一般虾多是灾年，蟹多是丰年。  
@@ -20,18 +19,18 @@
 1. 【[虾<sub>儿</sub>油](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_r_ieu.md#虾<sub>儿</sub>油)】`ha1 r ieu2` <sup>[如皋]</sup> 用海虾制成的酱油。  
 1. 【[虾<sub>儿</sub>笼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_r_lon.md#虾<sub>儿</sub>笼)】`ha1 r lon2` <sup>[泰县]</sup> 篾制的捕虾的工具。  
 1. 【[虾<sub>儿</sub>笼<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_r_lon_r.md#虾<sub>儿</sub>笼<sub>儿</sub>)】`ha1 r lon2 r` <sup>[如皋]</sup> 捕虾的竹笼，口部有倒须，笼内放饵，用线将多个笼子系好，乘船放入河中，一定时间后再乘船收笼取虾。  
-1. 【[虾<sub>儿</sub>笼子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_r_lon_zz.md#虾<sub>儿</sub>笼子)】`ha1 r lon2 zz` <sup>[兴化]</sup> 笼制的捕虾工具，里边设饵，虾进去之后便出不来。  
+1. 【[虾<sub>儿</sub>笼子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_r_lon_zz.md#虾<sub>儿</sub>笼子)】`ha1 r lon2 zz` <small>/xa1 ɚ loŋ2 t͡sɿ/<sup>兴化</sup></small> 篾制的捕虾工具，里边设饵，虾进去之后便出不来。<sup>\[兴化\]</sup>  
 1. 【[虾<sub>儿</sub>罗汉<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_r_lu_hun.md#虾<sub>儿</sub>罗汉<sub>儿</sub>)】`ha1 r lu2 hun5 r` <sup>[如皋]</sup> ① 比喻小而杂。 ② 比喻不管大小多少全都……。  
 1. 【[虾<sub>儿</sub>芒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_r_man.md#虾<sub>儿</sub>芒)】`ha1 r man2` <sup>[如皋]</sup> 虾的触须（剪去时则与胸部附肢统称）。  
-1. 【[虾<sub>儿</sub>𨁝跳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_r_peh_tio.md#虾<sub>儿</sub>𨁝跳)】`ha1 r peh8 tio5` <small>/xa1 ɚ pʰəʔ8 tʰiɔ5/<sup>兴化</sup>, /xɑ˞1 pʰəʔ8 tʰiɔ5/<sup>泰兴</sup>, /xa1 ɚ pʰəʔ8 tʰiɔ5/<sup>泰县</sup></small> ① 犹“雀跃”。形容高兴、热情或活泼的样子。<sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰县\]</sup>：新姑爷上门，老两口忙得～的。<sup>\[兴化\]</sup>｜他见到他爸爸就～的。<sup>\[泰县\]</sup> ② 刚起水的虾活蹦乱跳的样子，比喻干得热火朝天的样子<sup>\[泰州\]</sup>：小李结婚的那天，几个朋友跑过来～的帮忙。<sup>\[泰州\]</sup>｜下午要开表彰大会，大家～的忙吖一早上。<sup>\[泰州\]</sup> ③ 比喻非常高兴、蹦蹦跳跳的样子。<sup>\[泰兴\]</sup>  
-1. 【[虾<sub>儿</sub>埲灶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_r_pon_zo.md#虾<sub>儿</sub>埲灶)】`ha1 r pon6 zo5` <sup>[兴化]</sup> 虾在热锅中活蹦乱跳。（喻）形容张惶无措的样子：他一遇事就像～，全乱吖套。  
+1. 【[虾<sub>儿</sub>𨁝跳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_r_peh_tio.md#虾<sub>儿</sub>𨁝跳)】`ha1 r peh8 tio5` <small>/xa1 ɚ pʰəʔ8 tʰiɔ5/<sup>兴化</sup>, /xɑ˞1 pʰəʔ8 tʰiɔ5/<sup>泰兴</sup>, /xa1 ɚ pʰəʔ8 tʰiɔ5/<sup>泰县</sup></small> ① 犹“雀跃”。形容高兴、热情或活泼的样子。<sup>\[东台\]</sup><sup>\[泰县\]</sup>：他见到他爸爸就～的。<sup>\[泰县\]</sup> ② 形容非常热情的样子\[兴化：《兴化方言词典》作“虾儿饽跳”。\]：新姑爷上门，老两口忙得～的。<sup>\[兴化\]</sup> ③ 刚起水的虾活蹦乱跳的样子，比喻干得热火朝天的样子<sup>\[泰州\]</sup>：小李结婚的那天，几个朋友跑过来～的帮忙。<sup>\[泰州\]</sup>｜下午要开表彰大会，大家～的忙吖一早上。<sup>\[泰州\]</sup> ④ 比喻非常高兴、蹦蹦跳跳的样子。<sup>\[泰兴\]</sup>  
+1. 【[虾<sub>儿</sub>埲灶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_r_pon_zo.md#虾<sub>儿</sub>埲灶)】`ha1 r pon6 zo5` <small>/xa1 ɚ pʰoŋ6 t͡sɔ5/<sup>兴化</sup></small> （喻）形容张惶无措的样子<sup>\[兴化\]</sup>：他一遇事就像～，全乱吖套。<sup>\[兴化\]</sup>  
 1. 【[虾<sub>儿</sub>钳䶠的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_r_qin_ngaen.md#虾<sub>儿</sub>钳䶠的)】`ha1 r qin2 ngaen2 dii` <sup>[如皋]</sup> 轻度骚扰、取闹：他欢喜～，一刻儿就碰你下子。  
 1. 【[虾<sub>儿</sub>罾子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_r_zen_zz.md#虾<sub>儿</sub>罾子)】`ha1 r zen1 zz` <sup>[如皋]</sup> 捕虾的小扳罾。方网边长约1米。  
 1. 【[虾<sub>儿</sub>眨眼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_r_zhaeh_ngaen.md#虾<sub>儿</sub>眨眼)】`ha1 r zhaeh7 ngaen3` <sup>[兴化]</sup> 谓时间极为短促：他睡觉是～，一刻儿就醒。  
 1. 【[虾<sub>儿</sub>眨眼睛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_r_zhaeh_ngaen.md#虾<sub>儿</sub>眨眼睛)】`ha1 r zhaeh7 ngaen3 jien` <sup>[如皋]</sup> ① 比喻时间极短。 ② 刚入睡就醒了。  
 1. 【[虾子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_zz.md#虾子)】`ha1 zz` <small>/xɑ1 t͡sɿ/<sup>泰兴</sup></small> 虾<sup>\[泰兴\]</sup>  
 1. 【[蝦蟆乌<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ma_v_r.md#蝦蟆乌<sub>儿</sub>)】`ha1 ma2 v1 r` <sup>[泰县]</sup> ① 腮腺炎。 ② 蝌蚪。  
-1. 【[颬](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha.md#颬)】`ha1` <small>/xa1/<sup>兴化</sup>, /xɑ1/<sup>泰兴</sup></small> 张口呼气。《广韵·麻韵》许加切，又呼嫁切“～，吐气，又风貌。”<sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>：大冷天，气～在玻璃上就凝成吖水珠。<sup>\[兴化\]</sup>｜起初盆内潮润，继而攒聚露珠，犹如～气一般。（《三侠五义》十六）<sup>\[兴化\]</sup>｜天冷，你把手放吖最边上～啊子。<sup>\[泰州\]</sup>  
+1. 【[颬/哈](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha.md#颬/哈)】`ha1` <small>/xa1/<sup>兴化</sup>, /xɑ1/<sup>泰兴</sup></small> 张口呼气。《广韵·麻韵》许加切，又呼嫁切：“～，吐气，又风貌。”<sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>：大冷天，气～在玻璃上就凝成吖水珠。<sup>\[兴化\]</sup>｜起初盆内潮润，继而攒聚露珠，犹如～气一般。（《三侠五义》十六）<sup>\[兴化\]</sup>｜天冷，你把手放吖最边上～啊子。<sup>\[泰州\]</sup>  
 1. 【[颬胳肢](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_geh_zeh.md#颬胳肢)】`ha1 geh8 zeh` <sup>[东台]</sup> 把手伸进别人胳肢窝，逗人作痒发笑。  
 1. 【[颬呵](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_hu.md#颬呵)】`ha1 hu1` <small>/xa1 xʊ1/<sup>如皋</sup>, /xa1 xo1/<sup>泰县</sup></small> ① 哈欠。<sup>\[如皋\]</sup> ② 即哈欠（见“打颬呵”）。<sup>\[东台\]</sup> ③ 呵欠。<sup>\[泰县\]</sup>  
 1. 【[颬呵来啊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_hu_lae_a.md#颬呵来啊)】`ha1 hu1 lae2 a` <sup>[如皋]</sup> 表示要睡觉了。  
@@ -45,27 +44,28 @@
 1. 【[𨉣腰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_io.md#𨉣腰)】`ha1 io1` <small>/xa1 iɔ1/<sup>兴化</sup></small> ① 弯腰。𨉣，《集韵·麻韵》虚加切，身伛貌。俗写成“哈腰”<sup>\[兴化\]</sup>：点头～。<sup>\[兴化\]</sup>｜“……你看那边岸上那一人拿着千里眼镜儿，哈着腰儿瞧的，神情儿真是活的一般……”（《三侠五义》三五）<sup>\[兴化\]</sup> ② 身体向前弯下<sup>\[泰州\]</sup>：他才五十多岁的人，就有点儿～唻。<sup>\[泰州\]</sup>  
 1. 【[㗇气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_qi.md#㗇气)】`ha2 qi5` <sup>[如皋]</sup> 喘息。见“吭”。  
 1. 【[㗇ʲ](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha.md#㗇ʲ)】`ha2` <sup>[如皋]</sup> 喘息（形声借字）：～气、热得只～。  
-1. 【[瘕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha.md#瘕)】`ha2` <sup>[兴化]</sup> ① 过迂：迂～；书～子。 ② 智力低下，反映迟钝者：二～子；胡大～子。  
-1. 【[瘕𬥐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_bae.md#瘕𬥐)】`ha2 bae1` <sup>[兴化]</sup> 形容人傻乎乎的：这个～专门说呆话，叫人哭笑不得。也说“瘕爹”。  
+1. 【[瘕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha.md#瘕)】`ha2` <small>/xa2/<sup>兴化</sup></small> ① 过迂<sup>\[兴化\]</sup>：迂～<sup>\[兴化\]</sup>｜书～子。<sup>\[兴化\]</sup> ② 智力低下，反映迟钝者<sup>\[兴化\]</sup>：二～子<sup>\[兴化\]</sup>｜胡大～子。<sup>\[兴化\]</sup>  
+1. 【[瘕𬥐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_bae.md#瘕𬥐)】`ha2 bae1` <small>/xa2 pɛ1/<sup>兴化</sup></small> 形容人傻乎乎的\[兴化：也说“瘕爹”。\]：这个～专门说呆话，叫人哭笑不得。<sup>\[兴化\]</sup>  
 1. 【[瘕大](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_da.md#瘕大)】`ha2 da` <sup>[如东]</sup> ① 傻乎乎的：我看这个人有些～。 ② 马虎，呆板：办事不能～。  
-1. 【[瘕爹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_dia.md#瘕爹)】`ha2 dia1` <sup>[兴化]</sup> 形容人傻乎乎的。  
-1. 【[瘕火](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_hu.md#瘕火)】`ha2 hu3` <sup>[兴化]</sup> 无名火：老周正在发～，骂人哎！  
+1. 【[瘕爹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_dia.md#瘕爹)】`ha2 dia1` <small>/xa2 tia1/<sup>兴化</sup></small> 形容人傻乎乎的。\[兴化：同“瘕𬥐”。\]  
+1. 【[瘕火](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_hu.md#瘕火)】`ha2 hu3` <small>/xa2 xo3/<sup>兴化</sup></small> 无名火<sup>\[兴化\]</sup>：老周正在发～，骂人哎！<sup>\[兴化\]</sup>  
 1. 【[瘕货](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_hu.md#瘕货)】`ha2 hu5` <sup>[兴化]</sup> 形容愚拙的人：这个～，这些丑事哿能够告诵人嗷？  
-1. 【[瘕话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_hua.md#瘕话)】`ha2 hua6` <sup>[兴化]</sup> 愚蠢可笑的话：他动不动说～，把人弄得莫名其妙。｜“老儿，莫说～。我们出家人，不走回头路”。（《西游记》二十）  
+1. 【[瘕话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_hua.md#瘕话)】`ha2 hua6` <small>/xa2 xua6/<sup>兴化</sup></small> 愚蠢可笑的话<sup>\[兴化\]</sup>：他动不动说～，把人弄得莫名其妙。<sup>\[兴化\]</sup>｜“老儿，莫说～。我们出家人，不走回头路”。（《西游记》二十）<sup>\[兴化\]</sup>  
 1. 【[瘕魔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_mu.md#瘕魔)】`ha2 mu2` <small>/xa2 mo2/<sup>兴化</sup></small> 形容人遇事过于认真\[兴化：同“迂瘕”。\]：他领一次工资，几百块钱数啊又数，真是～。<sup>\[兴化\]</sup>  
 1. 【[瘕尿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_xy.md#瘕尿)】`ha2 xy1` ① 撒尿。<sup>\[如东\]</sup> ② 比喻说不出好话来。<sup>\[如东\]</sup>：他在下～。<sup>\[如东\]</sup> ③ 傻瓜。<sup>\[如东\]</sup> ④ 呆，笨，反应迟钝。东台词典写“蛤虚”。因为癞蛤蟆在人们印象中形象呆笨、丑陋。<sup>\[东台\]</sup>  
 1. 【[瘕ʲ](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha.md#瘕ʲ)】`ha2` 傻，呆  
 1. 【[蛤蟆乌子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ma_v_zz.md#蛤蟆乌子)】`ha2 ma v1 zz` <small>/xɑ2 mɑ ʋ1 t͡sɿ/<sup>泰兴</sup></small> 成群游动的蝌蚪。<sup>\[泰兴\]</sup>  
 1. 【[蝦蟆痈](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ma_ion.md#蝦蟆痈)】`ha2 ma ion5` <sup>[如东]</sup> 腮腺炎。  
-1. 【[蝦蟆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ma.md#蝦蟆)】`ha2 ma2` <small>/xa2 ma2/<sup>兴化</sup>, /xa2 ma2/<sup>如皋</sup></small> ① 蟾蜍。<sup>\[如皋\]</sup> ② 蟾蜍，俗称癞宝。<sup>\[东台\]</sup> ③ 蟾蜍的俗称。<sup>\[兴化\]</sup>  
+1. 【[蝦蟆/蛤蟆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ma.md#蝦蟆/蛤蟆)】`ha2 ma2` <small>/xa2 ma2/<sup>兴化</sup>, /xa2 ma2/<sup>如皋</sup></small> ① 蟾蜍。<sup>\[如皋\]</sup> ② 蟾蜍，俗称癞宝。<sup>\[东台\]</sup> ③ 蟾蜍的俗称。<sup>\[兴化\]</sup>  
 1. 【[蝦蟆草](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ma_co.md#蝦蟆草)】`ha2 ma2 co3` <sup>[如东]</sup> 蔷薇科植物委陵菜。  
 1. 【[蝦蟆劲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ma_jien.md#蝦蟆劲)】`ha2 ma2 jien5` <sup>[如东]</sup> 比喻还有些力气：他还真有点儿～哎！  
 1. 【[蝦蟆禁忌](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ma_jien_qi.md#蝦蟆禁忌)】`ha2 ma2 jien5 qi6` <sup>[如东]</sup> 有些威严：他还有点儿～。  
-1. 【[蝦蟆酥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ma_sv.md#蝦蟆酥)】`ha2 ma2 sv1` <sup>[兴化]</sup> 一种脆饼。旧名“炕饼儿”。  
-1. 【[蝦蟆乌<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ma_v_r.md#蝦蟆乌<sub>儿</sub>)】`ha2 ma2 v1 r` <small>/xa2 ma2 u1 ɚ/<sup>兴化</sup>, /xa2 ma2 ʋu˞1/<sup>如皋</sup></small> ① 蝌蚪。<sup>\[如东\]</sup><sup>\[如皋\]</sup><sup>\[东台\]</sup><sup>\[兴化\]</sup> ② 腮腺炎<sup>\[东台\]</sup>  
+1. 【[蝦蟆酥/蛤蟆酥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ma_sv.md#蝦蟆酥/蛤蟆酥)】`ha2 ma2 sv1` <small>/xa2 ma2 su1/<sup>兴化</sup></small> 一种脆饼。\[兴化：旧名“炕饼儿”。\]  
+1. 【[蝦蟆乌<sub>儿</sub>/蛤蟆乌儿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ma_v_r.md#蝦蟆乌<sub>儿</sub>/蛤蟆乌儿)】`ha2 ma2 v1 r` <small>/xa2 ma2 u1 ɚ/<sup>兴化</sup>, /xa2 ma2 ʋu˞1/<sup>如皋</sup></small> ① 蝌蚪。<sup>\[如东\]</sup><sup>\[如皋\]</sup><sup>\[东台\]</sup><sup>\[兴化\]</sup> ② 腮腺炎<sup>\[东台\]</sup>  
 1. 【[蝦蟆乌<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ma_v_r.md#蝦蟆乌<sub>儿</sub>)】`ha2 ma2 v1 r, xia2 ma2 v1 r, ha1 ma2 v1 r` 蝌蚪  
 1. 【[还](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha.md#还)】`ha2` <sup>[东台]</sup> ① “还hae2”的口语音。 ② 勉强过得去：菜～可以。 ③ 居然：他～真的来了。  
 1. 【[还不曾会跑就想吖溜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_beh_cen_huei.md#还不曾会跑就想吖溜)】`ha2 beh cen2 huei6 po2 qieu6 xian3 nga lieu1` <small>/xɑ2 pəʔ t͡sʰəŋ2 xuəɪ1 pʰɔ2 t͡ɕʰiɤɯ1 ɕiɑŋ3 ŋa ləɪ1/<sup>泰兴</sup></small> 喻毫无基础、本领，就想办大事。溜，大步快走。<sup>\[泰兴\]</sup>  
+1. 【[哈巴郎当](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ba_lan_dan.md#哈巴郎当)】`ha3 ba lan2 dan1` <small>/xa3 pa laŋ2 taŋ1/<sup>兴化</sup>, /xa3 pa nɑŋ2 tɑŋ1/<sup>泰县</sup></small> ① 通通、全部<sup>\[兴化\]</sup>：到超市一转，买啊几样东西，身上的钱～全用光吖。<sup>\[兴化\]</sup> ② 总共<sup>\[泰县\]</sup>：我～就这几角钱。<sup>\[泰县\]</sup>  
 1. 【[哈巴郎当](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ba_lan_dan.md#哈巴郎当)】`ha3 ba lan2 dan1` <sup>[泰县]</sup> 总共：我～就这几角钱。  
 1. 【[哈喇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_la.md#哈喇)】`ha3 la` <sup>[泰州]</sup> 蒙古语音译，指事情搞大了：他家小伙结婚本来只打算请四五桌人，哪晓得把人一排，～啊唻，没得20桌弄不下来。｜我俫厂里发年终奖，就是个人发1000块，3000多个人发咖子，也～啊唻。  
 1. 【[哈马郎当](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ma_lan_dan.md#哈马郎当)】`ha3 ma lan2 dan1` <small>/xɑ3 mɑ lɑŋ2 tɑŋ1/<sup>泰兴</sup></small> 总共，合计。<sup>\[泰兴\]</sup>  
@@ -87,7 +87,7 @@
 1. 【[下巴𫖡<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ba_kah_r.md#下巴𫖡<sub>儿</sub>)】`ha6 ba1 kah7 r` <small>/xa1 pa1 kʰa˞7/<sup>如皋</sup></small> 下颌骨。<sup>\[如东\]</sup><sup>\[如皋\]</sup>  
 1. 【[下巴𫖡<sub>儿</sub>只兜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ba_kah_r.md#下巴𫖡<sub>儿</sub>只兜)】`ha6 ba1 kah7 r zheh7 deu1` <sup>[如皋]</sup> 见“牙巴骨儿只兜”。  
 1. 【[下八监](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_baeh_jiaen.md#下八监)】`ha6 baeh7 jiaen1` <sup>[东台]</sup> 原意是指被投入大牢，（詈语）去了不该去的地方。  
-1. 【[下半<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_bun_r.md#下半<sub>儿</sub>)】`ha6 bun5 r` <sup>[兴化]</sup> 下午：他～上班老打瞌睡。  
+1. 【[下半<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_bun_r.md#下半<sub>儿</sub>)】`ha6 bun r` <small>/xa6 pũ ɚ/<sup>兴化</sup></small> 下午<sup>\[兴化\]</sup>：他～上班老打瞌睡。<sup>\[兴化\]</sup>  
 1. 【[下半生](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_bun_shen.md#下半生)】`ha6 bun5 shen1` <sup>[如东]</sup> 后半生：儿女孝顺，～不愁。  
 1. 【[下半世](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_bun_shr.md#下半世)】`ha6 bun5 shr5` <sup>[如东]</sup> 后半生：有啊养老保险，～不愁啊。  
 1. 【[下车](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_cha.md#下车)】`ha6 cha1` 下车  
@@ -95,7 +95,7 @@
 1. 【[下风](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_fon.md#下风)】`ha6 fon1` <sup>[如东]</sup> ① 风刮过去的方向：鱼放吖～，这许就闻不到腥气味。 ② 比喻处于下位：在比赛中，她处于～。  
 1. 【[下海](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_hae.md#下海)】`ha6 hae3` <sup>[兴化]</sup> ① 俗称到东台、大丰等东部海滨地区去。 ② （喻）指堕落到难以救药的地步：这个小伙吃喝嫖赌，～唈！  
 1. 【[下河洗澡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_hu_xi_zo.md#下河洗澡)】`ha6 hu2 xi3 zo3` <sup>[如皋]</sup> 下河游水。  
-1. 【[下戽子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_hv_zz.md#下戽子)】`ha6 hv5 zz` <sup>[兴化]</sup> 钱物被人私下占有：上级拨来的救灾款，早捱个别人～啊。  
+1. 【[下戽子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_hv_zz.md#下戽子)】`ha6 hv5 zz` <small>/xa6 xu5 t͡sɿ/<sup>兴化</sup></small> 钱物被人私下占有<sup>\[兴化\]</sup>：上级拨来的救灾款，早被个别人～啊。<sup>\[兴化\]</sup>  
 1. 【[下秧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ian.md#下秧)】`ha6 ian1` <sup>[兴化]</sup> 把经过浸泡、催芽的稻种播到秧池里。  
 1. 【[下槛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_kaen.md#下槛)】`ha6 kaen3` <sup>[如东]</sup> ① 俯槛。 ② 砌墙脚。也叫捉槛。  
 1. 【[下口](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_keu.md#下口)】`ha6 keu3` <sup>[如皋]</sup> 下面。相对于上面（上口）而言。  
@@ -112,12 +112,12 @@
 1. 【[下手把子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_sheu_ba_zz.md#下手把子)】`ha6 sheu3 ba3 zz` <sup>[如东]</sup> 助手：他是王师傅的～。  
 1. 【[下苫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_shin.md#下苫)】`ha6 shin1` <sup>[如东]</sup> 蓑衣。  
 1. 【[下托](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_tah.md#下托)】`ha6 tah7` <sup>[如东]</sup> 帆船明板下边的木条，呈弧形。  
-1. 【[下汤锅](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_tan_gu.md#下汤锅)】`ha6 tan1 gu1` <small>/xa6 tʰaŋ1 ko1/<sup>兴化</sup></small> ① （喻）完蛋<sup>\[兴化\]</sup>：“……（你）不存好良心，如果让老板晓得，连我一起一”。（《皮辣子》二）<sup>\[兴化\]</sup> ② 将杀死的牲畜投进屠宰场的汤锅，比喻死亡<sup>\[泰州\]</sup>：你不想想，你要是动刀杀咖人，自己也要～。<sup>\[泰州\]</sup> ③ 比喻承受极其严重后果<sup>\[泰州\]</sup>：把他弄吖急咖，他同你上纪委去，大家一起～。<sup>\[泰州\]</sup>  
+1. 【[下汤锅](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_tan_gu.md#下汤锅)】`ha6 tan1 gu1` <small>/xa6 tʰaŋ1 ko1/<sup>兴化</sup></small> ① （喻）完蛋<sup>\[兴化\]</sup>：“……（你）不存好良心，如果让老板晓得，连我一起～”。（《皮五辣子》二）<sup>\[兴化\]</sup> ② 将杀死的牲畜投进屠宰场的汤锅，比喻死亡<sup>\[泰州\]</sup>：你不想想，你要是动刀杀咖人，自己也要～。<sup>\[泰州\]</sup> ③ 比喻承受极其严重后果<sup>\[泰州\]</sup>：把他弄吖急咖，他同你上纪委去，大家一起～。<sup>\[泰州\]</sup>  
 1. 【[下头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_teu.md#下头)】`ha6 teu` ① 下方，下面 ② 指靠近海边的地势较低的地区  
 1. 【[下田](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_tin.md#下田)】`ha6 tin2` <small>/xa6 tʰiɪ̃2/<sup>兴化</sup>, /xa1 tʰiɪ̃2/<sup>泰县</sup></small> ① 到田里<sup>\[泰县\]</sup> ② 专指送灵柩到茔地下葬<sup>\[兴化\]</sup>：棺材～。<sup>\[兴化\]</sup>  
-1. 【[下肚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_tv.md#下肚)】`ha6 tv6` <sup>[兴化]</sup> 将饮食吃下去：他己经三天没得饮食～啊。｜他三杯酒～就要犯糊。  
+1. 【[下肚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_tv.md#下肚)】`ha6 tv6` <small>/xa6 tʰu6/<sup>兴化</sup></small> 将饮食吃下去<sup>\[兴化\]</sup>：他已经三天没得饮食～啊。<sup>\[兴化\]</sup>｜他三杯酒～就要犯糊。<sup>\[兴化\]</sup>  
 1. 【[下岸日子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_un_rih_zz.md#下岸日子)】`ha6 un6 rih8 zz` <sup>[如东]</sup> 阴历每月初五日、二十日，海潮水位开始下降，称下岸日子。也叫下岸潮。小汛开始。  
-1. 【[下晚<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_vaen_r.md#下晚<sub>儿</sub>)】`ha6 vaen3 r` <sup>[兴化]</sup> 黄昏前的段时间：你～家来，我有事情寻你。  
+1. 【[下晚<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_vaen_r.md#下晚<sub>儿</sub>)】`ha6 vaen3 r` <small>/xa6 uɛ̃3 ɚ/<sup>兴化</sup></small> 黄昏前的一段时间\[兴化：也说“下下午”。\]：你～家来，我有事情找你。<sup>\[兴化\]</sup>  
 1. 【[下小猪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_xio_zhv.md#下小猪)】`ha6 xio3 zhv1` <small>/xa1 ɕiɔ3 t͡su1/<sup>泰县</sup></small> ① 母猪分娩。<sup>\[如东\]</sup> ② 生猪仔。<sup>\[泰县\]</sup> ③ 指人酒醉后呕吐。<sup>\[泰县\]</sup>  
 1. 【[下子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_zz.md#下子)】`ha6 zz` <small>/xa1 t͡sɿ/<sup>如皋</sup></small> 一次，一下<sup>\[如东\]</sup><sup>\[如皋\]</sup>：他请你去～。<sup>\[如东\]</sup>｜来～、吃～、耍子～。<sup>\[如皋\]</sup>  
 1. 【[夏布](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_bv.md#夏布)】`ha6 bv5` <sup>[如皋]</sup> 本地用传统方式纺织的苎麻布。如皋北乡现仍有此音。  
@@ -294,6 +294,7 @@
 1. 【[瞎讲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/haeh_gan.md#瞎讲)】`haeh7 gan3` <sup>[如东]</sup> 无根据地随便乱说：请你不要～。  
 1. 【[瞎搞](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/haeh_go.md#瞎搞)】`haeh7 go3` <sup>[如东]</sup> ① 胡乱办事。 ② 纠缠不休。  
 1. 【[瞎搞事](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/haeh_go_shr.md#瞎搞事)】`haeh7 go3 shr6` <sup>[如皋]</sup> 见“瞎缠”。  
+1. 【[瞎火](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/haeh_hu.md#瞎火)】`haeh7 hu3` <small>/xæʔ7 xo3/<sup>兴化</sup></small> 失效的子弹\[兴化：同“哑火”。\]  
 1. 【[瞎火<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/haeh_hu_r.md#瞎火<sub>儿</sub>)】`haeh7 hu3 r` <sup>[如皋]</sup> 打不响的子弹，放不响的炮仗。  
 1. 【[瞎话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/haeh_hua.md#瞎话)】`haeh7 hua6` ① 没有根据的话。<sup>\[如东\]</sup>：她说的都是～。<sup>\[如东\]</sup> ② 没有事实根据的话<sup>\[泰州\]</sup>：人不能说～。<sup>\[泰州\]</sup>  
 1. 【[瞎来](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/haeh_lae.md#瞎来)】`haeh7 lae2` <small>/xæʔ7 lɛ2/<sup>兴化</sup></small> ① 胡来。<sup>\[如东\]</sup>：不要～。<sup>\[如东\]</sup> ② 不依规矩行事<sup>\[兴化\]</sup>：“这钱哩……多退少补……不会～的。”（钱国怀《儿子中专毕业》）<sup>\[兴化\]</sup>｜“你这人真是～！我们的官是拿银子捐来的，又不是卖身……”（《官场现形记》八）<sup>\[兴化\]</sup> ③ 盲目轻率地做某事<sup>\[泰州\]</sup>：这小伙有点儿～，上来就动手打人。<sup>\[泰州\]</sup>  
@@ -1927,7 +1928,7 @@
 1. 【[灰灰孙子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huei_huei_suen_zz.md#灰灰孙子)】`huei1 huei1 suen1 zz` <sup>[泰县]</sup> 辈份最小的人。  
 1. 【[灰灰条<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huei_huei_tio_r.md#灰灰条<sub>儿</sub>)】`huei1 huei1 tio2 r` <small>/xuəɪ1 xuəɪ1 tʰiɔ2 ɚ/<sup>泰县</sup></small> ① 灰灰菜。<sup>\[泰县\]</sup> ② “灰条”的生动形式，俗称灰菜，藜科一年生草本植物，生于田间、池边、路旁，幼苗和嫩茎叶可以食用，味道鲜美。<sup>\[泰州\]</sup>  
 1. 【[灰换](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huei_hun.md#灰换)】`huei1 hun6` <sup>[兴化]</sup> 旧时，进城镇向住户购买灰肥的农民，口中吆喝～！  
-1. 【[灰浆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huei_jian.md#灰浆)】`huei1 jian1` <sup>[兴化]</sup> 见“砂灰”。  
+1. 【[灰浆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huei_jian.md#灰浆)】`huei1 jian1` <small>/xuəi1 t͡ɕiaŋ1/<sup>兴化</sup></small> 由一定比例的砂（沙）和胶结材料——水泥、石灰浆等加水和成，是砌砖石用的黏结物质和粉刷墙壁的材料。\[兴化：同“砂灰”。\]  
 1. 【[灰鹡鸰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huei_jieh_lien.md#灰鹡鸰)】`huei1 jieh7 lien2` <sup>[如东]</sup> 鸟。体长约180毫米。夏天喉有黑色，冬天下体全黄。飞行时呈波浪式前进。栖息时尾部不停上下摆动。多吃昆虫，属益鸟。  
 1. 【[灰毛鼠浪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huei_mo_chv_lan.md#灰毛鼠浪)】`huei1 mo2 chv3 lan` <sup>[兴化]</sup> ① 沾满尘土，不洁：家里～的，也不掸掸。｜身上弄得～的。 ② 形容颜色不鲜艳：这种布一落色，～的。  
 1. 【[灰毛鼠狼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huei_mo_chv_lan.md#灰毛鼠狼)】`huei1 mo2 chv3 lan2` <sup>[泰州]</sup> ① 比喻浑身沾满灰尘的样子：你才在家里掸过尘，身上块块～的，快点儿弄水冲吖子。｜他从窑上家来，～，脸不洗，脚不洗就上吖床。 ② 比喻物体不光鲜的样子：这件衣裳的颜色～的，你们姑娘穿不合适。｜这张～的桌子，送把我都不要。  

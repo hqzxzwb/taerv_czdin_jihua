@@ -15,9 +15,9 @@
 1. 【[拉大网](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_da_van.md#拉大网)】`la1 da6 van3` <sup>[兴化]</sup> 一种捕鱼方法。  
 1. 【[拉倒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_do.md#拉倒)】`la1 do3` <small>/lɑ1 tɔ3/<sup>泰兴</sup></small> ① 算了。作罢。<sup>\[如东\]</sup><sup>\[东台\]</sup>\[泰兴：又音 lah8 do3\]：不来～。<sup>\[东台\]</sup> ② 罢了，表示“不再说了”<sup>\[泰州\]</sup>：你～把，不要在这块再吹唻，家去吃倒头饭去吧。<sup>\[泰州\]</sup> ③ 算了，表示“不再计较”<sup>\[泰州\]</sup>：给我个面子，这件事就～唻。<sup>\[泰州\]</sup> ④ 完蛋，表示“不再存在”<sup>\[泰州\]</sup>：照你这吖说，他读研究生的事情是～唻。<sup>\[泰州\]</sup>  
 1. 【[拉肚子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_dv_zz.md#拉肚子)】`la1 dv3 zz` 腹泻  
-1. 【[拉寡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_gua.md#拉寡)】`la1 gua` <small>/la1 kua/<sup>兴化</sup></small> 谈家常<sup>\[东台\]</sup><sup>\[兴化\]</sup>：……她乘空跑出来，想再去同左邻右舍～。（马春阳《访亲》）<sup>\[兴化\]</sup>  
-1. 【[拉瓜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_gua.md#拉瓜)】`la1 gua` <small>/la1 kua/<sup>兴化</sup>, /la1 kua/<sup>如皋</sup>, /lɑ1 kuɑ/<sup>泰兴</sup></small> ① 不整齐。（原文作“拉刮”，音不合）<sup>\[如东\]</sup>：身上的衣裳～啊，多难相吖。<sup>\[如东\]</sup> ② 不利索、不整饰<sup>\[如皋\]</sup>：张家嫲嫲儿～死啊，整天蓬头撒兮、拖鞋𨃚脚的，还到处跑。<sup>\[如皋\]</sup> ③ （形容词）不干净，凌乱，他不会收拾，蛮～的。<sup>\[东台\]</sup> ④ 不洁<sup>\[兴化\]</sup>：～邋遢。<sup>\[兴化\]</sup> ⑤ 不整洁；不整齐美观。<sup>\[泰兴\]</sup>  
-1. 【[拉瓜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_gua.md#拉瓜)】`la1 gua1` <sup>[兴化]</sup> 南瓜的种，果实圆筒形，结头稍晚，淀粉含量亦较高。  
+1. 【[拉寡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_gua.md#拉寡)】`la1 gua` <small>/la1 kua/<sup>兴化</sup></small> 谈家常<sup>\[东台\]</sup>\[兴化：《兴化方言词典》作“拉呱”。\]：……她乘空跑出来，想再去同左邻右舍拉呱拉呱。（马春阳：《访亲》）<sup>\[兴化\]</sup>  
+1. 【[拉瓜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_gua.md#拉瓜)】`la1 gua` <small>/la1 kua/<sup>兴化</sup>, /la1 kua/<sup>如皋</sup>, /lɑ1 kuɑ/<sup>泰兴</sup></small> ① 不整齐。（原文作“拉刮”，音不合）<sup>\[如东\]</sup>：身上的衣裳～啊，多难相吖。<sup>\[如东\]</sup> ② 不利索、不整饰<sup>\[如皋\]</sup>：张家嫲嫲儿～死啊，整天蓬头撒兮、拖鞋𨃚脚的，还到处跑。<sup>\[如皋\]</sup> ③ （形容词）不干净，凌乱，他不会收拾，蛮～的。<sup>\[东台\]</sup> ④ 不洁\[兴化：《兴化方言词典》作“拉呱”。\]：～邋遢。<sup>\[兴化\]</sup> ⑤ 不整洁；不整齐美观。<sup>\[泰兴\]</sup>  
+1. 【[拉瓜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_gua.md#拉瓜)】`la1 gua1` <small>/la1 kua1/<sup>兴化</sup></small> 南瓜的一种，果实圆筒形，结实稍晚，淀粉含量亦较高。\[兴化：《兴化方言词典》“瓜”注kua˨˩˧。\]  
 1. 【[拉寡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_gua.md#拉寡)】`la1 gua3` <small>/la1 kua3/<sup>如皋</sup></small> ① 闲谈。<sup>\[如东\]</sup> ② 闲扯，漫无目标地聊天，即便不相识也没关系。<sup>\[如皋\]</sup>  
 1. 【[拉和](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_hu.md#拉和)】`la1 hu2` <sup>[泰州]</sup> 与因积怨而不相往来的交恶双方都很友好，并有一定影响的第三方出面，通过宴请之类形式，化解交恶双方积怨，恢复正常交往：这两个人原来话都不说，后来支书出来～，现在关系还算说得过去。  
 1. 【[拉机](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ji.md#拉机)】`la1 ji1` 拉链。  
@@ -34,25 +34,25 @@
 1. 【[拉磨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_mu.md#拉磨)】`la1 mu6` <small>/la1 mʊ1/<sup>如皋</sup></small> ① 拉动磨盘转动。<sup>\[如皋\]</sup> ② 见“牵磨”。<sup>\[如皋\]</sup>  
 1. 【[拉伢<sub>儿</sub>㞎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_nga_r_ba.md#拉伢<sub>儿</sub>㞎)】`la1 nga2 r ba3` <sup>[如皋]</sup> 见“拉㞎”。  
 1. 【[拉伢<sub>儿</sub>尿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_nga_r_xy.md#拉伢<sub>儿</sub>尿)】`la1 nga2 r xy1` <sup>[如皋]</sup> 见“拉尿”。  
-1. 【[拉硬劝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ngen_qiun.md#拉硬劝)】`la1 ngen6 qiun5` <small>/la1 ən6 t͡ɕʰyũ5/<sup>兴化</sup>, /la1 ŋəŋ1 t͡ɕʰyʊ̃5/<sup>如皋</sup>, /lɑ1 ŋəŋ1 t͡ɕʰyʊ̃5/<sup>泰兴</sup></small> ① 以调解为名，实为帮一方打压另一方。<sup>\[如皋\]</sup> ② 表面劝阻双方打架，实际上控制一方，好让另一方动手。<sup>\[东台\]</sup> ③ 明为劝和，暗中却偏护一方，拉偏架<sup>\[兴化\]</sup>：他说你是～的，动不动拉架的和打架的打起来就是这个原因。（扬一《李逵劫法场》）<sup>\[兴化\]</sup> ④ 拉架时有意偏袒一方<sup>\[泰州\]</sup>：望得出来，这家伙明显的是～。<sup>\[泰州\]</sup> ⑤ 劝架时暗中偏袒一方，或故意挡住一方让另一方出气。<sup>\[泰兴\]</sup>  
+1. 【[拉硬劝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ngen_qiun.md#拉硬劝)】`la1 ngen6 qiun5` <small>/la1 ən6 t͡ɕʰyũ5/<sup>兴化</sup>, /la1 ŋəŋ1 t͡ɕʰyʊ̃5/<sup>如皋</sup>, /lɑ1 ŋəŋ1 t͡ɕʰyʊ̃5/<sup>泰兴</sup></small> ① 以调解为名，实为帮一方打压另一方。<sup>\[如皋\]</sup> ② 表面劝阻双方打架，实际上控制一方，好让另一方动手。<sup>\[东台\]</sup> ③ 明为劝和，暗中却偏护一方，拉偏架<sup>\[兴化\]</sup>：他说你是～的，动不动拉架的和打架的打起来就是这个原因。（扬一：《李逵劫法场》）<sup>\[兴化\]</sup> ④ 拉架时有意偏袒一方<sup>\[泰州\]</sup>：望得出来，这家伙明显的是～。<sup>\[泰州\]</sup> ⑤ 劝架时暗中偏袒一方，或故意挡住一方让另一方出气。<sup>\[泰兴\]</sup>  
 1. 【[拉皮条](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_pi_tio.md#拉皮条)】`la1 pi2 tio2` <sup>[泰州]</sup> 比喻撮合男女双方不正当的性关系。  
 1. 【[拉纤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_qin.md#拉纤)】`la1 qin5` <sup>[兴化]</sup> 把纤绳放在背上拉。  
 1. 【[拉桥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_qio.md#拉桥)】`la1 qio2` <sup>[如皋]</sup> 为船过闸桥而拆卸桥面并收取管理费的过程。  
 1. 【[拉桥班](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_qio_baen.md#拉桥班)】`la1 qio2 baen1` <sup>[如皋]</sup> 旧时管理闸桥拆装的一班人。  
-1. 【[拉劝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_qiun.md#拉劝)】`la1 qiun5` <small>/la1 t͡ɕʰyũ5/<sup>兴化</sup>, /la1 t͡ɕʰyʊ̃5/<sup>如皋</sup></small> 拉架，连拉带劝，以平息争吵或打斗。<sup>\[如东\]</sup><sup>\[如皋\]</sup><sup>\[东台\]</sup><sup>\[泰州\]</sup>\[兴化：“拉”又读laeh8。\]：看到他俫动起手来，老王赶紧上去～。<sup>\[泰州\]</sup>  
+1. 【[拉劝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_qiun.md#拉劝)】`la1 qiun5` <small>/la1 t͡ɕʰyũ5/<sup>兴化</sup>, /la1 t͡ɕʰyʊ̃5/<sup>如皋</sup></small> 拉架，连拉带劝，以平息争吵或打斗。<sup>\[如东\]</sup><sup>\[如皋\]</sup><sup>\[东台\]</sup><sup>\[泰州\]</sup>\[兴化：“拉”又读[læʔ˦]。\]：看到他俫动起手来，老王赶紧上去～。<sup>\[泰州\]</sup>  
 1. 【[拉<sub>儿</sub>兵](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_r_bien.md#拉<sub>儿</sub>兵)】`la1 r bien1` <sup>[兴化]</sup> ① 旧指军容不整的兵油子。 ② （喻）衣履不整的人：他一天到晚拖鞋靸袜，蓬头垢面的，像个～。  
 1. 【[拉索](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_sah.md#拉索)】`la1 sah7` <sup>[泰县]</sup> 两条船在浅水滩上取鱼。  
 1. 【[拉生意](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_shen_i.md#拉生意)】`la1 shen1 i` <sup>[如皋]</sup> 找生意。  
 1. 【[拉扇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_shin.md#拉扇)】`la1 shin5` <sup>[如皋]</sup> 旧时一种大型吊扇。人力控动一片布页，来回扇风。  
-1. 【[拉屎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_shr.md#拉屎)】`la1 shr3` <sup>[兴化]</sup> ① （借）作风拖拉，做事不干脆：他做点事就像～。 ② 形容质量太差的产品：～货。  
-1. 【[拉屎端尿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_shr_dun_suei.md#拉屎端尿)】`la1 shr3 dun1 suei1` <sup>[兴化]</sup> 帮助婴幼儿、重病人或年老体衰的人排泄：“……我就怕中风，死了倒罢，如瘫痪下来……谁替我～……”（马春阳《昏迷再婚迷》）  
+1. 【[拉屎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_shr.md#拉屎)】`la1 shr3` <small>/la1 sɿ3/<sup>兴化</sup></small> ① 作风拖拉，做事不干脆<sup>\[兴化\]</sup>：他做点事就像～。<sup>\[兴化\]</sup> ② 形容质量太差的产品<sup>\[兴化\]</sup>：～货。<sup>\[兴化\]</sup>  
+1. 【[拉屎端尿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_shr_dun_suei.md#拉屎端尿)】`la1 shr3 dun1 suei1` <small>/la1 sɿ3 tũ1 suəi1/<sup>兴化</sup></small> 帮助婴幼儿、重病人或年老体衰的人排泄<sup>\[兴化\]</sup>：“……我就怕中风，死了倒罢，如瘫痪下来……谁替我～……”（马春阳：《昏迷再婚迷》）<sup>\[兴化\]</sup>  
 1. 【[拉屎羊子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_shr_ian_zz.md#拉屎羊子)】`la1 shr3 ian2 zz` <sup>[东台]</sup> 形容拖拖拉拉的样子。  
 1. 【[拉屎接尿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_shr_jih_xy.md#拉屎接尿)】`la1 shr3 jih7 xy1` <sup>[如皋]</sup> 见“端尿端㞎”。  
 1. 【[拉沓](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_taeh.md#拉沓)】`la1 taeh8` <sup>[如东]</sup> 马马虎虎，松松懈懈。  
 1. 【[拉藤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ten.md#拉藤)】`la1 ten2` <sup>[如皋]</sup> 把瓜、豆等的枯老藤蔓拉掉以清茌口。  
-1. 【[拉兔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_tv.md#拉兔)】`la1 tv5` <sup>[兴化]</sup> 形容农履过于肥大，显得不整洁、不利索：看他拖拖撒撒的像个～。  
-1. 【[拉渡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_tv.md#拉渡)】`la1 tv6` <small>/la1 tʰu6/<sup>兴化</sup></small> ① 设在人流较少的河流上的渡船，不用艄公，而在船两头用绳索连接两岸的小木桩，过渡者登舟后抽拉绳索，即将船曳向对岸。也称“缆渡”。<sup>\[兴化\]</sup> ② 旧时泰州下河地区偏僻渡口所设无艄公的渡船，渡船头、尾各有一绳，系于河的两岸木桩或者树干之上，行人上船以后抓住向后拉绳，渡船向前移动，到达对岸，以其渡船手“拉”过河，故名。<sup>\[泰州\]</sup>  
-1. 【[拉弯子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_vaen_zz.md#拉弯子)】`la1 vaen1 zz` <sup>[兴化]</sup> 调解、劝和。又说“圆弯子”。  
+1. 【[拉兔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_tv.md#拉兔)】`la1 tv5` <small>/la1 tʰu5/<sup>兴化</sup></small> 形容衣履过于肥大，显得不整洁、不利索<sup>\[兴化\]</sup>：看他拖拖撒撒的像个～。<sup>\[兴化\]</sup>  
+1. 【[拉渡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_tv.md#拉渡)】`la1 tv6` <small>/la1 tʰu6/<sup>兴化</sup></small> ① 设在人流较少的河流上的渡船，不用艄公，而在船两头用绳索连接两岸的小木桩，过渡者登舟后抽拉绳索，即将船曳向对岸。\[兴化：也称“缆渡”。\] ② 旧时泰州下河地区偏僻渡口所设无艄公的渡船，渡船头、尾各有一绳，系于河的两岸木桩或者树干之上，行人上船以后抓住向后拉绳，渡船向前移动，到达对岸，以其渡船手“拉”过河，故名。<sup>\[泰州\]</sup>  
+1. 【[拉弯子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_vaen_zz.md#拉弯子)】`la1 vaen1 zz` <small>/la1 uɛ̃1 t͡sɿ/<sup>兴化</sup></small> 调解、劝和。\[兴化：《兴化方言词典》“弯”注uɛ˧˨˦。又说“圆弯子”。\]  
 1. 【[拉网](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_van.md#拉网)】`la1 van3` <small>/la1 ʋã3/<sup>如皋</sup></small> ① 一种捕鱼网具。长约1丈，高约5尺。网眼较小。网纲上装着竹竿，网袋口上装着锡砣。作业时，渔人用绳索拉着网纲在港汊里拖，把鱼虾兜进网袋。这种网具，称拉网。<sup>\[如东\]</sup> ② 一种小渔网，一张网有许多小兜，用绳背动，沿河底兜鱼。<sup>\[如皋\]</sup> ③ 拉动渔网。<sup>\[如皋\]</sup>  
 1. 【[拉线](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_xin.md#拉线)】`la1 xin5` <sup>[如东]</sup> 在两物之间拉一根绳索，或测量长度，或度量水平。  
 1. 【[拉尿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_xy.md#拉尿)】`la1 xy1` <small>/la1 ɕy1/<sup>如皋</sup>, /na1 ɕy1/<sup>泰县</sup></small> ① 照料不能自理者小便。<sup>\[如皋\]</sup> ② 端尿<sup>\[泰县\]</sup>：把伢儿～。<sup>\[泰县\]</sup>  
@@ -81,32 +81,31 @@
 1. 【[漓尿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_xy.md#漓尿)】`la2 xy1` <small>/la2 ɕy1/<sup>如皋</sup></small> ① 尿床。<sup>\[如东\]</sup> ② 尿床，排尿失禁。<sup>\[如皋\]</sup>  
 1. 【[漓尿宝<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_xy_bo_r.md#漓尿宝<sub>儿</sub>)】`la2 xy1 bo3 r` <small>/la2 ɕy1 pɔ˞3/<sup>如皋</sup></small> ① 尿床的小孩。<sup>\[如东\]</sup> ② 嘲笑用语。指经常尿床的人，主要指小孩。<sup>\[如皋\]</sup> ③ 大蓑蛾的幼虫，藏在用叶、柄裹成的长椎形茧中，挂在树枝上。<sup>\[如皋\]</sup>  
 1. 【[哪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la.md#哪)】`la3` <small>/na3/<sup>泰县</sup></small> ① 疑问代词 ② 难道，哪里<sup>\[泰县\]</sup>：这事～是我做的？<sup>\[泰县\]</sup>  
-1. 【[哪啊咑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_a_da.md#哪啊咑)】`la3 a da3` <sup>[兴化]</sup> （兴化东部乡镇口语）问哪儿去了：冯二家小伙～？  
+1. 【[哪啊咑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_a_da.md#哪啊咑)】`la3 a5 da6` <small>/la3 a5 ta6/<sup>兴化</sup></small> 问哪儿去了\[兴化：兴化东部乡镇口语。\]：冯二家小伙～？<sup>\[兴化\]</sup>  
 1. 【[哪把](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ba.md#哪把)】`la3 ba3` <sup>[兴化]</sup> 费力、费时：这吖多的菜～一吃吤！｜这吖多的东西～一搬㖸！  
 1. 【[哪百年的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_boh_nin_dii.md#哪百年的)】`la3 boh7 nin2 dii` <sup>[泰州]</sup> ① 意谓过时：先结婚，后养伢儿，你说的这是～话，现在带啊身上去领结婚证的吓煞人唻！ ② 意谓“无可查考”：我也不晓得同他是～亲，我家老的都不曾听说过。  
 1. 【[哪百年上](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_boh_nin_shan.md#哪百年上)】`la3 boh7 nin2 shan` <sup>[如皋]</sup> 年代久远。  
 1. 【[哪百年子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_boh_nin_zz.md#哪百年子)】`la3 boh7 nin2 zz` <small>/lɑ3 pɔʔ7 nĩ2 t͡sɿ/<sup>泰兴</sup></small> ① 对时间太久的夸张说法<sup>\[东台\]</sup>：那是～的事，哪个记得？<sup>\[东台\]</sup> ② 极言久前，或极言永远不能实现<sup>\[泰兴\]</sup>：他说的不晓得是～的事<sup>\[泰兴\]</sup>｜到～才轮到我哦<sup>\[泰兴\]</sup>  
 1. 【[哪对过](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_duei_gu.md#哪对过)】`la3 duei5 gu5` <sup>[如东]</sup> ① 什么地方：东西放吖～？ ② 什么地方的对面。  
-1. 【[哪家](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ga.md#哪家)】`la3 ga` <sup>[兴化]</sup> 问谁人、谁家：这是～的规矩？｜这是～的小大爷？  
+1. 【[哪家](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ga.md#哪家)】`la3 ga` <small>/la3 ka/<sup>兴化</sup></small> 问谁人、谁家\[兴化：《兴化方言词典》“家”注ka˥˧。\]：这是～的规矩？<sup>\[兴化\]</sup>｜这是～的小大爷？<sup>\[兴化\]</sup>  
 1. 【[哪家的伢<sub>儿</sub>哪家抱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ga_dii_nga.md#哪家的伢<sub>儿</sub>哪家抱)】`la3 ga dii nga2 r la3 ga po6` <small>/lɑ3 kɑ təɪ ŋɑ˞2 lɑ3 kɑ pʰɔ1/<sup>泰兴</sup></small> 喻各人、各家的事自己办好，各人自扫门前雪。<sup>\[泰兴\]</sup>  
 1. 【[哪个](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_gu.md#哪个)】`la3 gu5, la3 gu5-3` 谁  
-1. 【[哪个](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_gu.md#哪个)】`la3 gu5` <small>/la3 kɤ5/<sup>兴化</sup>, /la3 kʊ5/<sup>如皋</sup>, /lɑ3 kɤɯ/<sup>泰兴</sup>, /na3 ko/<sup>泰县</sup></small> 哪一个；谁<sup>\[如皋\]</sup><sup>\[如东\]</sup><sup>\[兴化\]</sup><sup>\[泰兴\]</sup><sup>\[泰县\]</sup>：你说的是～？<sup>\[如东\]</sup>｜这是～说的？<sup>\[兴化\]</sup>｜到啊庄上，认不得～？<sup>\[兴化\]</sup>｜他是～？<sup>\[泰县\]</sup>  
+1. 【[哪个](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_gu.md#哪个)】`la3 gu5` <small>/la3 kɤ5/<sup>兴化</sup>, /la3 kʊ5/<sup>如皋</sup>, /lɑ3 kɤɯ/<sup>泰兴</sup>, /na3 ko/<sup>泰县</sup></small> 哪一个；谁<sup>\[如皋\]</sup><sup>\[如东\]</sup><sup>\[兴化\]</sup><sup>\[泰兴\]</sup><sup>\[泰县\]</sup>：你说的是～？<sup>\[如东\]</sup>｜这是～说的？<sup>\[兴化\]</sup>｜到啊庄上，认不得～？（虚指或任指）<sup>\[兴化\]</sup>｜他是～？<sup>\[泰县\]</sup>  
 1. 【[哪个晓得啋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_gu_xio_deh.md#哪个晓得啋)】`la3 gu5 xio3 deh7 cae` <sup>[如皋]</sup> 叹息语，哪个知道会这样呢：他才在这许好好儿的，家去就死啊，～！  
-1. 【[哪下](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ha.md#哪下)】`la3 ha5` <sup>[兴化]</sup> 疑问，相当于哪儿、哪里：这位先生是～的？他上～去啊？  
-1. 【[哪许](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_hae.md#哪许)】`la3 hae` <small>/lɑ3 xɛ/<sup>泰兴</sup>, /na3 xe/<sup>泰县</sup></small> 什么地方，哪里，哪儿<sup>\[如东\]</sup><sup>\[如东\]</sup><sup>\[泰县\]</sup>\[东台：也叫“哪块”。口语懒音la3 ae。\]\[泰兴：又音la3 hae3，la3 kae\]：～有水？<sup>\[如东\]</sup>｜泰州在～？<sup>\[泰县\]</sup>  
+1. 【[哪下](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ha.md#哪下)】`la3 ha6` <small>/la3 xa5/<sup>兴化</sup></small> 疑问，相当于哪儿、哪里\[兴化：《兴化方言词典》作“哪哈”。\]：这位先生是～的？<sup>\[兴化\]</sup>｜他上～去啊？<sup>\[兴化\]</sup>  
+1. 【[哪许](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_hae.md#哪许)】`la3 hae` <small>/la3 xɛ/<sup>兴化</sup>, /lɑ3 xɛ/<sup>泰兴</sup>, /na3 xe/<sup>泰县</sup></small> 什么地方，哪里，哪儿<sup>\[如东\]</sup><sup>\[如东\]</sup><sup>\[泰县\]</sup>\[兴化：《兴化方言词典》东南部分乡镇语作“哪咍”，“咍”注xɛ˨˩。\]\[东台：也叫“哪块”。口语懒音la3 ae。\]\[泰兴：又音la3 hae3，la3 kae\]：～有水？<sup>\[如东\]</sup>｜泰州在～？<sup>\[泰县\]</sup>｜你家住啊～？<sup>\[兴化\]</sup>  
 1. 【[哪许沉船哪许捞锅腔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_hae_chen_chun.md#哪许沉船哪许捞锅腔)】`la3 hae chen2 chun2 la3 hae lo2 gu1 qian1` <sup>[东台]</sup> 哪里跌倒或者受损就在哪里补救。  
 1. 【[哪许点<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_hae_din_r.md#哪许点<sub>儿</sub>)】`la3 hae din3 r` <sup>[如皋]</sup> 哪里。  
-1. 【[哪许说哪许了](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_hae_shuh_la.md#哪许说哪许了)】`la3 hae shuh7 la3 hae lio3` <sup>[兴化]</sup> 要求对谈话内容不外传，也不必深究：这件事我俫两个人晓得就好啊，～。  
+1. 【[哪许说哪许了](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_hae_shuh_la.md#哪许说哪许了)】`la3 hae shuh7 la3 hae lio3` <small>/la3 xɛ suʔ7 la3 xɛ liɔ3/<sup>兴化</sup></small> 要求对谈话内容不外传，也不必深究\[兴化：《兴化方言词典》立目作“哪说哪了”。\]：这件事我俫两个人晓得就好啊，～。<sup>\[兴化\]</sup>  
 1. 【[哪许说哪许散](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_hae_shuh_la.md#哪许说哪许散)】`la3 hae shuh7 la3 hae saen5` <small>/lɑ3 xɛ sʊʔ7 lɑ3 xɛ ɕiɛ̃5/<sup>泰兴</sup></small> 谓说了就结束了，不再传言。多指不可或不宜告人的话。<sup>\[泰兴\]</sup>  
 1. 【[哪许说哪许消](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_hae_shuh_la.md#哪许说哪许消)】`la3 hae shuh7 la3 hae xio1` <sup>[如皋]</sup> 不管在哪里说过，说过就算了，作为未曾说。  
 1. 【[哪许通吖哪许](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_hae_ton_nga.md#哪许通吖哪许)】`la3 hae1 ton5 nga la3 hae1` <sup>[东台]</sup> 指事情的来龙去脉及各种关系：我刚来，还不晓得～。  
-1. 【[哪许](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_hae.md#哪许)】`la3 hae5` <sup>[兴化]</sup> ① 疑问，相当于哪儿、哪里：问方所｜你上～去？｜你走～来的？｜你～不舒服？ ② 虚指或任指：他想到～说到～。 ③ 通过反诘达到否定：他～是大学生啊？连高中也不曾毕业。  
 1. 【[哪样](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ian.md#哪样)】`la3 ian6` <sup>[如东]</sup> 哪一样。  
 1. 【[哪一出](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ieh_chueh.md#哪一出)】`la3 ieh7 chueh7` <small>/na3 iɪʔ7 t͡ɕʰyəʔ7/<sup>泰县</sup></small> 什么原因<sup>\[泰县\]</sup>：你吵的～？<sup>\[泰县\]</sup>  
-1. 【[哪一家](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ieh_jia.md#哪一家)】`la3 ieh7 jia1` <small>/la3 iəʔ7 t͡ɕia1/<sup>兴化</sup>, /na3 iɪʔ7 t͡ɕia1/<sup>泰县</sup></small> 问缘由。常表示责问、反诘<sup>\[如东\]</sup><sup>\[兴化\]</sup><sup>\[泰县\]</sup>：你哭的～；瞎说的～。<sup>\[如东\]</sup>｜先来的捱打，后来的捱骂，不来的就罢，这是～的规矩？<sup>\[兴化\]</sup>｜当差的心里话，孙先生好玩，跟我们吵的～？（扬一《火烧博望坡》）<sup>\[兴化\]</sup>｜你吵的～？<sup>\[泰县\]</sup>  
-1. 【[哪一码](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ieh_ma.md#哪一码)】`la3 ieh7 ma3` <sup>[兴化]</sup> 问事由：“罢了，查的～。他又不是那一码，你要挡他做什呀？”（扬二《混城》）  
+1. 【[哪一家](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ieh_jia.md#哪一家)】`la3 ieh7 jia1` <small>/la3 iəʔ t͡ɕia1/<sup>兴化</sup>, /na3 iɪʔ7 t͡ɕia1/<sup>泰县</sup></small> 问缘由。常表示责问、反诘<sup>\[如东\]</sup><sup>\[兴化\]</sup><sup>\[泰县\]</sup>：你哭的～；瞎说的～。<sup>\[如东\]</sup>｜先来的捱打，后来的捱骂，不来的就罢，这是～的规矩？<sup>\[兴化\]</sup>｜当差的心里话，孙先生好玩，跟我们吵的～？（扬一：《火烧博望坡》）<sup>\[兴化\]</sup>｜你吵的～？<sup>\[泰县\]</sup>  
+1. 【[哪一码](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ieh_ma.md#哪一码)】`la3 ieh7 ma3` <small>/la3 iəʔ7 ma3/<sup>兴化</sup></small> 问事由<sup>\[兴化\]</sup>：“罢了，查的～。他又不是那一码，你要挡他做什呀？”（扬二：《混城》）<sup>\[兴化\]</sup>  
 1. 【[哪一马对哪一车](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ieh_ma_dy.md#哪一马对哪一车)】`la3 ieh7 ma3 dy5 la3 ieh7 jy1` <sup>[东台]</sup> 搞不清头绪，全乱套了。  
-1. 【[哪一门](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ieh_men.md#哪一门)】`la3 ieh7 men2` <small>/la3 iəʔ7 mən2/<sup>兴化</sup></small> ① 用于反诘句，什么、什么道理<sup>\[兴化\]</sup>：有责任我自己负，要他急的～？<sup>\[兴化\]</sup> ② 哪一家的，通过疑问表示否定<sup>\[泰州\]</sup>：人家又不是说的你，你生的～的气？<sup>\[泰州\]</sup>｜他是你的～亲啊，我怎吖不曾听你说过的？<sup>\[泰州\]</sup>  
+1. 【[哪一门](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ieh_men.md#哪一门)】`la3 ieh7 men2` <small>/la3 iəʔ7 mən2/<sup>兴化</sup></small> ① 用于反诘句，什么、什么道理<sup>\[兴化\]</sup>：……有责任我自己负，要他急的～？<sup>\[兴化\]</sup> ② 哪一家的，通过疑问表示否定<sup>\[泰州\]</sup>：人家又不是说的你，你生的～的气？<sup>\[泰州\]</sup>｜他是你的～亲啊，我怎吖不曾听你说过的？<sup>\[泰州\]</sup>  
 1. 【[哪有猫<sub>儿</sub>不吃腥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ieu_mo_r.md#哪有猫<sub>儿</sub>不吃腥)】`la3 ieu3 mo2 r beh7 qieh7 xien1` <sup>[东台]</sup> 讽喻某类人物必然干出某类坏事。  
 1. 【[哪有闲钱补笊篱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ieu_xiaen_qin.md#哪有闲钱补笊篱)】`la3 ieu3 xiaen2 qin2 bv3 zho3 lei` <small>/lɑ3 iɤɯ3 ɕiɛ̃2 t͡ɕʰĩ2 pu3 t͡sɔ3 ləɪ/<sup>泰兴</sup></small> 比喻无钱办某件不重要的事情。<sup>\[泰兴\]</sup>  
 1. 【[哪月](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_iuh.md#哪月)】`la3 iuh8` <sup>[如东]</sup> 哪一月。  
@@ -114,11 +113,11 @@
 1. 【[哪境](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_jien.md#哪境)】`la3 jien` 哪边  
 1. 【[哪刻<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_keh_r.md#哪刻<sub>儿</sub>)】`la3 keh9 r` <small>/la3 kʰə˞9/<sup>如皋</sup></small> 什么时候。<sup>\[如皋\]</sup><sup>\[如东\]</sup>：我俫～动身？<sup>\[如东\]</sup>  
 1. 【[哪块](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_kuae.md#哪块)】`la3 kuae` <small>/na3 kʰue/<sup>泰县</sup></small> ① 哪里。<sup>\[泰县\]</sup> ② 不是<sup>\[泰县\]</sup>：我～上他家去。<sup>\[泰县\]</sup>  
-1. 【[哪块](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_kuae.md#哪块)】`la3 kuae5` <small>/la3 kʰuɛ5/<sup>兴化</sup></small> 什么地方，哪里。<sup>\[如东\]</sup><sup>\[兴化\]</sup>：你家住啊～？<sup>\[兴化\]</sup>  
+1. 【[哪块](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_kuae.md#哪块)】`la3 kuae5` <small>/la3 kʰuɛ5/<sup>兴化</sup></small> 什么地方，哪里。<sup>\[如东\]</sup>\[兴化：也说“哪一块？”。\]：你上～去？<sup>\[兴化\]</sup>｜你走～来的？<sup>\[兴化\]</sup>｜你～不舒服？<sup>\[兴化\]</sup>｜他想到～说到～。（虚指或任指）<sup>\[兴化\]</sup>｜他～是大学生啊？连高中也不曾毕业。（通过反诘达到否定）<sup>\[兴化\]</sup>  
 1. 【[哪块料](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_kuae_lio.md#哪块料)】`la3 kuae5 lio6` <sup>[如东]</sup> 什么东西：不是～。  
-1. 【[哪麻亮<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ma_lian_r.md#哪麻亮<sub>儿</sub>)】`la3 ma2 lian6 r` <sup>[兴化]</sup> （南乡语）哪儿：你住啊～？  
+1. 【[哪麻□<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ma_lian_r.md#哪麻□<sub>儿</sub>)】`la3 ma lian3 r` <small>/la3 ma liaŋ3 ɚ/<sup>兴化</sup></small> 哪儿\[兴化：南乡语。《兴化方言词典》作“哪麻亮儿”。\]：你住啊～？<sup>\[兴化\]</sup>  
 1. 【[哪码](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ma.md#哪码)】`la3 ma3` <small>/na3 ma3/<sup>泰县</sup></small> 哪里<sup>\[泰县\]</sup>：这事～通～。<sup>\[泰县\]</sup>  
-1. 【[哪码对哪码](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ma_duei_la.md#哪码对哪码)】`la3 ma3 duei5 la3 ma3` <sup>[兴化]</sup> 把不相干的人和事拉在一起：不好了，不晓得～了！姑娘头都闹大了。（《武松》八）  
+1. 【[哪码对哪码](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ma_duei_la.md#哪码对哪码)】`la3 ma3 duei5 la3 ma3` <small>/la3 ma3 təi5 la3 ma3/<sup>兴化</sup></small> 把不相干的人和事扯在一起<sup>\[兴化\]</sup>：不好了，不晓得～了！姑娘头都闹大了。（《武松》八）<sup>\[兴化\]</sup>  
 1. 【[哪么些](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_meh_xia.md#哪么些)】`la3 meh xia1` <small>/na3 məʔ ɕia1/<sup>泰县</sup></small> 有多少<sup>\[泰县\]</sup>：共有～？<sup>\[泰县\]</sup>  
 1. 【[哪门子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_men_zz.md#哪门子)】`la3 men2 zz` <sup>[兴化]</sup> 什么，用于反诘句，表示没来由：不年不节的，聚的～餐？｜我跟他八杆子打不到一块，叙的～亲戚？  
 1. 【[哪年子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_nin_zz.md#哪年子)】`la3 nin zz` <sup>[如皋]</sup> 哪一年。  
@@ -134,7 +133,7 @@
 1. 【[哪歇个](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_xih_gu.md#哪歇个)】`la3 xih7 gu` <small>/la3 ɕiʔ7 kʊ/<sup>如皋</sup>, /lɑ3 ɕiʔ kɤɯ/<sup>泰兴</sup>, /na3 iɪʔ7 ko5/<sup>泰县</sup></small> 什么时候。<sup>\[如皋\]</sup><sup>\[泰县\]</sup><sup>\[泰兴\]</sup>：你～去王家的？<sup>\[泰县\]</sup>  
 1. 【[哪歇刻<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_xih_keh_r.md#哪歇刻<sub>儿</sub>)】`la3 xih7 keh9 r` <sup>[如皋]</sup> 什么时候？  
 1. 【[哪晓得](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_xio_deh.md#哪晓得)】`la3 xio3 deh7` <sup>[如皋]</sup> 难以预测：他才在这许耍子的，家去就死啊，～啋！  
-1. 【[哪早晚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_zo_vaen.md#哪早晚)】`la3 zo3 vaen3` <small>/la3 t͡sɔ3 uɛ̃3/<sup>兴化</sup>, /na3 t͡sɔ3 ʋɛ̃3/<sup>泰县</sup></small> 什么时候<sup>\[兴化\]</sup><sup>\[泰县\]</sup>：上海来的班车～到？<sup>\[兴化\]</sup>｜～他要来的？<sup>\[泰县\]</sup>  
+1. 【[哪早晚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_zo_vaen.md#哪早晚)】`la3 zo3 vaen3` <small>/la3 t͡sɔ uɛ̃3/<sup>兴化</sup>, /na3 t͡sɔ3 ʋɛ̃3/<sup>泰县</sup></small> 什么时候<sup>\[兴化\]</sup><sup>\[泰县\]</sup>：上海来的班车～到？<sup>\[兴化\]</sup>｜～他要来的？<sup>\[泰县\]</sup>  
 1. 【[喇叭花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ba_hua.md#喇叭花)】`la3 ba hua1` <small>/lɑ3 pɑ xuɑ1/<sup>泰兴</sup></small> 牵牛花的别名。花似喇叭，故称。<sup>\[泰兴\]</sup>  
 1. 【[喇叭头子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ba_teu_zz.md#喇叭头子)】`la3 ba teu2 zz` <small>/la3 pa tʰɤ2 t͡sɿ/<sup>兴化</sup>, /na3 pa tʰɤɯ2 t͡se/<sup>泰县</sup></small> ① 扬声器的俗称。<sup>\[兴化\]</sup> ② 广播喇叭。<sup>\[泰县\]</sup>  
 1. 【[喇叭筒子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/la_ba_ton_zz.md#喇叭筒子)】`la3 ba ton3 zz` <small>/lɑ3 pɑ tʰɔŋ3 t͡sɿ/<sup>泰兴</sup></small> 话筒的俗称。<sup>\[泰兴\]</sup>  
@@ -468,7 +467,7 @@
 1. 【[爁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/laen.md#爁)】`laen3` <small>/lẽ3/<sup>如皋</sup></small> 碰到火即被燃着<sup>\[如皋\]</sup>：他的头发捱蜡烛火～掉啊一块。<sup>\[如皋\]</sup>  
 1. 【[爁火](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/laen_hu.md#爁火)】`laen3 hu3` <small>/lẽ3 xʊ3/<sup>如皋</sup></small> 容易被火燃着<sup>\[如皋\]</sup>：木头朽啊，烧锅也不～。<sup>\[如皋\]</sup>  
 1. 【[缆头<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/laen_teu_r.md#缆头<sub>儿</sub>)】`laen3 teu2 r` <sup>[如东]</sup> 破碎的布条儿：布～。  
-1. 【[缆渡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/laen_tv.md#缆渡)】`laen3 tv6` <sup>[兴化]</sup> 设在人流较少的河流上的渡船，不用艄公，而在船两头用绳索连接两岸的小木桩，过渡者登舟后抽拉绳索，即将船曳向对岸。  
+1. 【[缆渡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/laen_tv.md#缆渡)】`laen3 tv6` <small>/lɛ̃3 tʰu6/<sup>兴化</sup></small> 设在人流较少的河流上的渡船，不用艄公，而在船两头用绳索连接两岸的小木桩，过渡者登舟后抽拉绳索，即将船曳向对岸。\[兴化：同“拉渡”。\]  
 1. 【[罱篙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/laen_go.md#罱篙)】`laen3 go1` <sup>[兴化]</sup> 罱子上的两根长竹手柄：赵峰心里明白……便不由分说，伸手拿过罱篙子，自动地干起来。（马春阳：《老孙收徒》）  
 1. 【[罱河泥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/laen_hu_ni.md#罱河泥)】`laen3 hu2 ni2` <sup>[如东]</sup> 捞取河泥的一种方法。用罱子将河泥夹到船上，再用锨将河泥攉到岸上去，作农田肥料。  
 1. 【[罱泥匠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/laen_ni_qian.md#罱泥匠)】`laen3 ni qian` <small>/lɛ̃3 nʝ t͡ɕʰiɑŋ/<sup>泰兴</sup></small> 罱泥的人。乡人云：“一碗先生两碗匠，吃不死的罱泥匠。”<sup>\[泰兴\]</sup>  
@@ -1245,9 +1244,9 @@
 1. 【[轮到/临到](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lien_do.md#轮到/临到)】`lien2 do5` 这个星期的学习～你发言。<sup>\[泰州\]</sup>  
 1. 【[轮饭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lien_faen.md#轮饭)】`lien2 faen6` <sup>[如皋]</sup> 旧时，给塾师、上人、军人等轮流供应饮食的习俗。  
 1. 【[轮吖来](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lien_nga_lae.md#轮吖来)】`lien2 nga lae2` <sup>[如皋]</sup> 轮流做、轮值。  
+1. 【[邻居家边](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lien_jy_jia_bin.md#邻居家边)】`lien2 jy jia1 bin1` <small>/liɪ̃2 t͡ɕy t͡ɕia1 piɪ̃1/<sup>兴化</sup></small> 居住地接近的人家\[兴化：也说“家边邻居”。\]：～的，早不见晚就见，何必闹得不愉快。<sup>\[兴化\]</sup>  
 1. 【[邻居](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lien_jy.md#邻居)】`lien2 jy1` <sup>[如东]</sup> 与自己家庭相近的住户：左右～。  
 1. 【[邻居好，赛金宝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lien_jy_ho_sae.md#邻居好，赛金宝)】`lien2 jy1 ho3 sae5 jien1 bo3` <sup>[东台]</sup> 邻居和睦友好比金子都可贵。  
-1. 【[邻居家边](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lien_jy_jia_bin.md#邻居家边)】`lien2 jy1 jia1 bin1` <sup>[兴化]</sup> 居住地接近的人家：～的，早不见晚就见，何必闹得不愉快。也说“家边邻居”。  
 1. 【[邻里](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lien_li.md#邻里)】`lien2 li3` <sup>[如东]</sup> ① 里是明代的行政单位，相当于村。表示家庭所住的乡里。 ② 同一乡里的人。  
 1. 【[邻舍](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lien_sha.md#邻舍)】`lien2 sha` 邻居<sup>\[泰州\]</sup>：他同门口的～家处得不丑。<sup>\[泰州\]</sup>  
 1. 【[邻舍](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lien_sha.md#邻舍)】`lien2 sha5` <small>/liəŋ2 sa5/<sup>如皋</sup></small> 邻居。<sup>\[如东\]</sup><sup>\[如皋\]</sup>：左右～。<sup>\[如东\]</sup>  
