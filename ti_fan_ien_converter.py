@@ -315,7 +315,7 @@ def 兴化(cz, pien_ien):
     yen = 'u'
   elif shen in ['d', 't', 'n', 'l'] and gae == 'u' and yen == 'ei':
     gae = ''
-  elif shen in ['j', 'q', 'x'] and gae == 'y' and yen == 'en':
+  elif shen in ['j', 'q', 'x'] and gae == 'y' and yen in ['en', 'a']:
     shen = shih_jin_hua[shen]
     gae = 'u'
   elif shen == 'r' and gae == '' and yen in ['in', 'ih']: # 日母脱落
