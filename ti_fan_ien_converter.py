@@ -343,7 +343,7 @@ def 兴化(cz, pien_ien):
 
   if cz == '啊' and pien_ien == 'a' or cz == '吖' and pien_ien == 'nga' or cz == '咖' and pien_ien == 'ga': # 啊的高化
     yen = 'eh'
-  elif shen == 'ng': # ng脱落
+  elif shen == 'ng' and (gae or yen): # ng脱落
     shen = ''
 
   if cz == '拚' and shen + gae + yen == 'pun' and tio in ['', '1']:

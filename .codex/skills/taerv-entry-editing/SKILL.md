@@ -7,7 +7,7 @@ description: Use when editing or adding dictionary entries in the taerv_czdin_ji
 
 Use this skill when modifying this repository's dictionary entry files.
 
-For identifying characters in scanned sources through OCR, doubtful-character lookup, or candidate glyph comparison, use [taerv-character-identification](../taerv-character-identification/SKILL.md).
+For identifying characters in scanned sources through OCR or doubtful-character lookup, use [taerv-character-identification](../taerv-character-identification/SKILL.md).
 
 ## Editing principle
 
