@@ -250,8 +250,9 @@
 1. 【[亚亚五](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_ia_v.md#亚亚五)】`ia5 ia5 v3` <sup>[如东]</sup> 糊里糊涂：不能～。  
 1. 【[亚麻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_ma.md#亚麻)】`ia5 ma2` <sup>[如东]</sup> 亚麻科植物亚麻，又名胡麻，一年生草本。高约90厘米。茎直立，基部稍木质化，分枝少。叶互生，无柄，叶片线形，全缘。花多数，蓝白或白色，生于分枝顶端及上部叶腋内。蒴果球形。种子卵形，棕色。栽培。  
 1. 【[讶口](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_keu.md#讶口)】`ia5 keu3` <small>/ia5 kʰɤ3/<sup>兴化</sup>, /iɑ5 kʰəɪ3/<sup>泰兴</sup></small> ① 口吻<sup>\[兴化\]</sup>：这种～真叫人受不了。<sup>\[兴化\]</sup> ② 口气，口吻。<sup>\[泰兴\]</sup>：听他的～，恐怕不是箇回事。<sup>\[泰兴\]</sup>  
+1. 【[呀呀唔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_ia_v.md#呀呀唔)】`ia6 ia6 v1` <small>/ia6 ia6 u1/<sup>兴化</sup></small> 形容随随便便，不负责任。\[兴化：同“呀子唔”。\]  
 1. 【[呀子乌<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_zz_v_r.md#呀子乌<sub>儿</sub>)】`ia6 zz v1 r` <sup>[东台]</sup> （詈语）含有随便、马虎、质量差、素质差等义。也作“耶耶乎”，见鲁迅语“做个公民实在弗容易，大家切莫耶耶乎！”  
-1. 【[呀子唔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_zz_v.md#呀子唔)】`ia6 zz v3` <sup>[兴化]</sup> 形容随随便便，不负责任：他是一头～，说的话当不得真。也说“呀呀唔。”  
+1. 【[呀子唔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_zz_v.md#呀子唔)】`ia6 zz v1` <small>/ia6 t͡sɿ u1/<sup>兴化</sup></small> 形容随随便便，不负责任\[兴化：也说“呀呀唔”。\]：他是一头～，说的话当不得真。<sup>\[兴化\]</sup>  
 1. 【[夜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia.md#夜)】`ia6` <small>/ia1/<sup>如皋</sup>, /iɑ1/<sup>泰兴</sup></small> ① 入夜<sup>\[泰兴\]</sup><sup>\[如皋\]</sup>：外头～啊。<sup>\[如皋\]</sup>｜外头～得早。<sup>\[如皋\]</sup> ② 春节之前十天，每一天都称为“夜”，如腊月二十称“二十夜”<sup>\[泰兴\]</sup><sup>\[泰州\]</sup>：我俫工地上二十七～就放假唻。<sup>\[泰州\]</sup>  
 1. 【[夜啊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_a.md#夜啊)】`ia6 a` <sup>[如皋]</sup> 天暗了，天黑了。  
 1. 【[夜邦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_ban.md#夜邦)】`ia6 ban1` <sup>[泰县]</sup> 夜里开的固定航线的客船。  
@@ -273,7 +274,7 @@
 1. 【[夜皇帝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_huan_di.md#夜皇帝)】`ia6 huan2 di` <sup>[如皋]</sup> 夜间不要睡觉，精神饱满，思维敏捷的人。  
 1. 【[夜壶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_hv.md#夜壶)】`ia6 hv2` <sup>[如东]</sup> 尿壶。  
 1. 【[夜莺](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_ien.md#夜莺)】`ia6 ien1` <sup>[如东]</sup> 鸟。体长约35厘米。全体羽毛淡灰色脑后有两条白色长翎。昼伏夜出，在水田、沼泽地区活动，捕食小鱼、昆虫等。也叫夜雁。  
-1. 【[夜游子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_ieu_zz.md#夜游子)】`ia6 ieu2 zz` <sup>[兴化]</sup> ① 夜间工作：熬～。 ② 泛指夜间进行的：玩～｜“昨夜，某人家赌钱，头二十个人赌～……”（《武松》二）  
+1. 【[夜游子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_ieu_zz.md#夜游子)】`ia6 ieu2 zz` <small>/ia6 iɤ2 t͡sɿ/<sup>兴化</sup></small> ① 夜间工作<sup>\[兴化\]</sup>：熬～。<sup>\[兴化\]</sup> ② 泛指夜间进行的<sup>\[兴化\]</sup>：玩～。<sup>\[兴化\]</sup>｜“昨夜，某人家赌钱，头二十个人赌～……”（《武松》二）<sup>\[兴化\]</sup>  
 1. 【[夜经](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_jien.md#夜经)】`ia6 jien1` <sup>[如东]</sup> 人死后第三天晚上，举行关殓仪式，请和尚、道土或尼姑念经，这种祭祀活动称夜经。  
 1. 【[夜来香](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_lae_xian.md#夜来香)】`ia6 lae2 xian1` <sup>[如东]</sup> 柳叶菜科植物红萼月，二年生草本。高约1米。茎直立，基部有红色长毛。叶互生，长椭圆状披针形，边缘有细锯齿。花黄色，单生于叶腋间。蒴果圆筒形。庭园中栽培。  
 1. 【[夜里](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_lii.md#夜里)】`ia6 lii` <small>/ia1 tei/<sup>如皋</sup></small> 夜里。<sup>\[如皋\]</sup><sup>\[如东\]</sup>  
@@ -284,12 +285,12 @@
 1. 【[夜摸星](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_mah_xien.md#夜摸星)】`ia6 mah8 xien1` <sup>[东台]</sup> 习惯日不做夜摸索，或白天拖拉，夜间才出进度的人。  
 1. 【[夜摸子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_mah_zz.md#夜摸子)】`ia6 mah8 zz` <small>/ia6 maʔ8 t͡sɿ/<sup>兴化</sup>, /ia1 mɑʔ8 t͡se/<sup>泰县</sup></small> 惯于夜间做事、活动的人。<sup>\[如东\]</sup><sup>\[泰县\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup>：他家老二是个～。<sup>\[泰县\]</sup>｜他是个～，天一黑劲头就来啊。<sup>\[兴化\]</sup>  
 1. 【[夜明砂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_mien_sha.md#夜明砂)】`ia6 mien2 sha1` <sup>[如东]</sup> 蝙蝠科动物蝙蝠的干燥粪便。  
-1. 【[夜猫子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_mo_zz.md#夜猫子)】`ia6 mo2 zz` <sup>[兴化]</sup> ① 猫头鹰。 ② （喻）喜欢晚睡的人：中文系学生是个～，每晚在系图书馆夜读，天亮才回来。（汪曾祺《鸡毛》）  
+1. 【[夜猫子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_mo_zz.md#夜猫子)】`ia6 mo2 zz` <small>/ia6 mɔ2 t͡sɿ/<sup>兴化</sup></small> ① 猫头鹰。<sup>\[兴化\]</sup> ② （喻）喜欢晚睡的人<sup>\[兴化\]</sup>：中文系学生是个～，每晚在系图书馆夜读，天亮才回来。（汪曾祺：《鸡毛》）<sup>\[兴化\]</sup>  
 1. 【[夜猫子进屋——来者不善](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_mo_zz_jien.md#夜猫子进屋——来者不善)】`ia6 mo2 zz jien5 oh7 lae2 zhae3 beh7 shin6` <sup>[东台]</sup>   
 1. 【[夜薄咖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_pah_ga.md#夜薄咖)】`ia6 pah8 ga` <sup>[东台]</sup> 形容太慢了，叫人等到夜也等不到个头绪：这个机器旧啊，靠它出产品，还等吖～！  
-1. 【[夜上](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_shan.md#夜上)】`ia6 shan` <small>/ia6 saŋ/<sup>兴化</sup>, /ia1 sã/<sup>如皋</sup></small> ① 夜晚 ② 夜晚<sup>\[如皋\]</sup>\[兴化：也说“夜头”\]  
-1. 【[夜头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_teu.md#夜头)】`ia6 teu` <sup>[兴化]</sup> 夜晚。  
-1. 【[夜头早晚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_teu_zo_vaen.md#夜头早晚)】`ia6 teu zo3 vaen3` <sup>[兴化]</sup> 或早或晚，也指从日落到次日天明这段时间：～的门户当心。｜“二来老伯～……要个茶水也便宜。”（《岐路灯》九九）  
+1. 【[夜上](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_shan.md#夜上)】`ia6 shan` <small>/ia6 saŋ6/<sup>兴化</sup>, /ia1 sã/<sup>如皋</sup></small> ① 夜晚 ② 夜晚<sup>\[如皋\]</sup>\[兴化：部分农村语。也说“夜头”。\]  
+1. 【[夜头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_teu.md#夜头)】`ia6 teu` <small>/ia6 tʰɤ/<sup>兴化</sup></small> 夜晚。\[兴化：同“夜上”。\]  
+1. 【[夜头早晚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_teu_zo_vaen.md#夜头早晚)】`ia6 teu zo3 vaen3` <small>/ia6 tʰɤ t͡sɔ3 uɛ̃3/<sup>兴化</sup></small> 或早或晚，也指从日落到次日天明这段时间\[兴化：《兴化方言词典》“晚”注 [uɛ˨˩˧]。\]：～的门户当心。<sup>\[兴化\]</sup>｜“……二来老伯～……要个茶水也便宜。”（《岐路灯》九九）<sup>\[兴化\]</sup>  
 1. 【[夜头夜晚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_teu_ia_vaen.md#夜头夜晚)】`ia6 teu2 ia6 vaen3` <sup>[如东]</sup> 夜里：～的，不要一个人在外头跑。  
 1. 【[夜天长](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_tin_chan.md#夜天长)】`ia6 tin1 chan2` <sup>[如皋]</sup> 秋分后昼短夜长，天黑得较早。  
 1. 【[夜天短](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/i/ia_tin_dun.md#夜天短)】`ia6 tin1 dun3` <sup>[如皋]</sup> 春分后昼长夜短，天黑得较晚。  

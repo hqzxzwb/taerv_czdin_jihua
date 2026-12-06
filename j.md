@@ -221,7 +221,6 @@
 1. 【[加托](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jia_tah.md#加托)】`jia1 tah7` <small>/t͡ɕia1 tʰɑʔ7/<sup>泰县</sup></small> 加重别人的责任<sup>\[泰县\]</sup>：这些话全是～人时。<sup>\[泰县\]</sup>  
 1. 【[嘉奖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jia_jian.md#嘉奖)】`jia1 jian3` <sup>[如东]</sup> 称赞和奖励。  
 1. 【[家兵家将](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jia_bien_jia_jian.md#家兵家将)】`jia1 bien1 jia1 jian5` <small>/t͡ɕia1 piɪ̃1 t͡ɕia1 t͡ɕiaŋ5/<sup>兴化</sup></small> ① （喻）全是家里人<sup>\[兴化\]</sup>：这点儿活计～的就全包了。<sup>\[兴化\]</sup> ② 封建时代地主豪强或者官僚豢养的私人武装，比喻家庭内部的人<sup>\[泰州\]</sup>：老李家家里摆啊两桌麻将，～杀家窝儿。<sup>\[泰州\]</sup>  
-1. 【[家兵家将](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jia_bien_jia_jian.md#家兵家将)】`jia1 bien1 jia1 jian5` <sup>[泰州]</sup> 封建时代地主豪强或者官僚豢养的私人武装，比喻家庭内部的人：老李家家里摆啊两桌麻将，～杀家窝儿。  
 1. 【[家边邻居](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jia_bin_lien_jy.md#家边邻居)】`jia1 bin1 lien2 jy1` <sup>[兴化]</sup> 见“邻居家边”。  
 1. 【[家产](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jia_chaen.md#家产)】`jia1 chaen3` <sup>[如东]</sup> 家庭财产。  
 1. 【[家长里短](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jia_chan_li_dun.md#家长里短)】`jia1 chan2 li3 dun3` <small>/t͡ɕia1 t͡sʰaŋ2 ləi3 tũ3/<sup>兴化</sup></small> ① 指家庭日常琐事和邻里间的故事<sup>\[兴化\]</sup>：她每次回娘家，总要跟妈妈～的谈上半夜。<sup>\[兴化\]</sup> ② 家庭街坊间的日常琐事<sup>\[泰州\]</sup>：老姊妹两个在做块儿～的越说越高兴。<sup>\[泰州\]</sup>  

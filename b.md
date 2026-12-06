@@ -185,26 +185,25 @@
 1. 【[摆理](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_li.md#摆理)】`bae3 li3` <sup>[兴化]</sup> 闹纠纷的一方或双方，向别人诉说理由：陈家小两口斗嘴，丈母娘一到争吖～。  
 1. 【[摆脸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_lin.md#摆脸)】`bae3 lin3` <sup>[如皋]</sup> 脸挂下来给人看。  
 1. 【[摆脸色](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_lin_seh.md#摆脸色)】`bae3 lin3 seh7` <small>/pɛ3 lĩ3 səʔ7/<sup>如皋</sup></small> ① 见“摆脸”。<sup>\[如皋\]</sup> ② 脸上故意显示冷漠之类表情以表示冷淡、生气<sup>\[泰州\]</sup>：又是哪个惹啊她，一进门就望吖她～。<sup>\[泰州\]</sup>  
-1. 【[摆老](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_lo.md#摆老)】`bae3 lo3` <small>/pɛ3 lɔ3/<sup>兴化</sup>, /pɛ3 lɔ3/<sup>如皋</sup>, /pɛ3 lɔ3/<sup>泰兴</sup></small> ① 见“摆方子”。<sup>\[如皋\]</sup> ② 自吹自插。<sup>\[兴化\]</sup> ③ 作没有把握的许诺<sup>\[兴化\]</sup>：这件事不一定成功，你覅忙～。<sup>\[兴化\]</sup> ④ 摆老资格。<sup>\[泰兴\]</sup>  
+1. 【[摆老](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_lo.md#摆老)】`bae3 lo3` <small>/pɛ3 lɔ3/<sup>兴化</sup>, /pɛ3 lɔ3/<sup>如皋</sup>, /pɛ3 lɔ3/<sup>泰兴</sup></small> ① 见“摆方子”。<sup>\[如皋\]</sup> ② 自吹自擂。<sup>\[兴化\]</sup> ③ 作没有把握的许诺<sup>\[兴化\]</sup>：这件事不一定成功，你覅忙～。<sup>\[兴化\]</sup> ④ 摆老资格。<sup>\[泰兴\]</sup>  
 1. 【[摆老贤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_lo_xin.md#摆老贤)】`bae3 lo3 xin2` <sup>[如皋]</sup> 见“摆方子”。  
 1. 【[摆老资格](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_lo_zz_geh.md#摆老资格)】`bae3 lo3 zz1 geh7` <small>/pɛ3 lɔ3 t͡sɿ1 kəʔ7/<sup>泰兴</sup></small> 以阅历多或地位高、年龄大而摆架子。<sup>\[泰兴\]</sup>  
 1. 【[摆弄](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_lon.md#摆弄)】`bae3 lon6` <sup>[兴化]</sup> 从事某项工作：他～电脑内行，我不行。  
 1. 【[摆麻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_ma.md#摆麻)】`bae3 ma2` <small>/pɛ3 ma2/<sup>如皋</sup></small> ① 出风头、摆威风、高傲的样子<sup>\[如皋\]</sup> ② 以实力或故弄实力来吹嘘炫耀。<sup>\[如皋\]</sup>  
 1. 【[摆门面](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_men_min.md#摆门面)】`bae3 men2 min6` <sup>[如东]</sup> 讲究排场，粉饰外表。  
-1. 【[摆明](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_mien.md#摆明)】`bae3 mien2` <sup>[兴化]</sup> 眼前容易看得清楚的事：这种无理的官司，～吖打不赢。｜刘备松了八团子的劲儿，～了不好……如其好……孙权不留他么？（扬一《风雏理事》）  
+1. 【[摆明](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_mien.md#摆明)】`bae3 mien2` <small>/pɛ3 miɪ̃2/<sup>兴化</sup></small> 眼前容易看得清楚的事<sup>\[兴化\]</sup>：这种无理的官司，～吖打不赢。<sup>\[兴化\]</sup>｜刘备松了八团子的劲儿，～了不好……如其好……孙权不留他么？（扬一：《凤雏理事》）<sup>\[兴化\]</sup>  
 1. 【[摆明摆叫的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_mien_bae_jio.md#摆明摆叫的)】`bae3 mien2 bae3 jio5 dii` <sup>[如皋]</sup> 公开的，明显的公布出来。  
 1. 【[摆明的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_mien_dii.md#摆明的)】`bae3 mien2 dii` <sup>[如皋]</sup> 公开的。  
 1. 【[摆排场](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_pae_chan.md#摆排场)】`bae3 pae2 chan` <sup>[如东]</sup> 摆阵势，讲阔气：他就喜欢～。  
-1. 【[摆㗘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_pah.md#摆㗘)】`bae3 pah7` <small>/pɛ3 pʰaʔ7/<sup>兴化</sup>, /pɛ3 pʰaʔ7/<sup>如皋</sup>, /pe3 pʰɑʔ7/<sup>泰县</sup></small> ① 吹牛，说大话。<sup>\[如皋\]</sup> ② 吹牛。<sup>\[如皋\]</sup> ③ 谈天、讲故事<sup>\[兴化\]</sup>：以前夏天乘凉，最喜欢听韩老爹～。<sup>\[兴化\]</sup> ④ 贫嘴，谈山海经<sup>\[泰县\]</sup>：这家伙是个～大王。<sup>\[泰县\]</sup>  
+1. 【[摆㗘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_pah.md#摆㗘)】`bae3 pah7` <small>/pɛ3 pʰaʔ7/<sup>兴化</sup>, /pɛ3 pʰaʔ7/<sup>如皋</sup>, /pe3 pʰɑʔ7/<sup>泰县</sup></small> ① 吹牛，说大话。<sup>\[如皋\]</sup> ② 吹牛。<sup>\[如皋\]</sup> ③ 谈天、讲故事\[兴化：《兴化方言词典》作“摆泊”。东南乡语。\]：以前夏天乘凉，最喜欢听韩老爹～。<sup>\[兴化\]</sup> ④ 贫嘴，谈山海经<sup>\[泰县\]</sup>：这家伙是个～大王。<sup>\[泰县\]</sup>  
 1. 【[摆平](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_pien.md#摆平)】`bae3 pien2` <sup>[兴化]</sup> 惩治、收拾：他再来惹事，就让人把他～。  
 1. 【[摆谱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_pv.md#摆谱)】`bae3 pv3` <sup>[泰州]</sup> 拿架子，以表示傲慢、轻视他人：你就不要～唻，这块的人个个比你官大。  
 1. 【[摆谱<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_pv_r.md#摆谱<sub>儿</sub>)】`bae3 pv3 r` <small>/pɛ3 pʰu3 ɚ/<sup>兴化</sup></small> ① 讲名位，摆排场。<sup>\[如东\]</sup> ② 讲究排场、显示阔气、摆架子<sup>\[兴化\]</sup>：才当个小科长，就欢喜在乡亲面前～。<sup>\[兴化\]</sup>  
-1. 【[摆席](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_qieh.md#摆席)】`bae3 qieh8` <sup>[兴化]</sup> 设宴时铺设席面：“二小姐，快要～子，姨太太请你进去。”（《四杰传》十八）  
 1. 【[摆饰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_sheh.md#摆饰)】`bae3 sheh7` <sup>[如东]</sup> 按照规范摆放物品。  
-1. 【[摆胜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_shen.md#摆胜)】`bae3 shen5` <small>/pɛ3 sən5/<sup>兴化</sup>, /pɛ3 səŋ5/<sup>泰兴</sup>, /pe3 səŋ5/<sup>泰县</sup></small> 炫耀<sup>\[兴化\]</sup><sup>\[泰县\]</sup><sup>\[泰州\]</sup>\[泰兴：自我夸耀了不起。\]：他在小报上登过一首短诗，老拿出来～。<sup>\[兴化\]</sup>｜……方元绿举起老鼠般的小火轮，全庄～……（马春阳《姐妹姻缘船迷传》）<sup>\[兴化\]</sup>｜你不要～。<sup>\[泰县\]</sup>｜就是小伙出咖国，也不要在人家面前～。<sup>\[泰州\]</sup>  
+1. 【[摆胜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_shen.md#摆胜)】`bae3 shen5` <small>/pɛ3 sən5/<sup>兴化</sup>, /pɛ3 səŋ5/<sup>泰兴</sup>, /pe3 səŋ5/<sup>泰县</sup></small> 炫耀<sup>\[兴化\]</sup><sup>\[泰县\]</sup><sup>\[泰州\]</sup>\[泰兴：自我夸耀了不起。\]：他在小报上登过一首短诗，老拿出来～。<sup>\[兴化\]</sup>｜……方元绿举起老鼠般的小火轮，全庄～……（马春阳：《姐妹姻缘船迷传》）<sup>\[兴化\]</sup>｜你不要～。<sup>\[泰县\]</sup>｜就是小伙出咖国，也不要在人家面前～。<sup>\[泰州\]</sup>  
 1. 【[摆胜方子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_shen_fan_zz.md#摆胜方子)】`bae3 shen5 fan1 zz` <sup>[东台]</sup> 吹嘘，炫耀自己。  
 1. 【[摆屎摊<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_shr_taen_r.md#摆屎摊<sub>儿</sub>)】`bae3 shr3 taen1 r` <sup>[泰州]</sup> 戏称儿童蹲在地上大便时，屙下一摊后移动位置再屙下一摊的行为。  
-1. 【[摆屎摊子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_shr_taen_zz.md#摆屎摊子)】`bae3 shr3 taen1 zz` <sup>[兴化]</sup> （讽）将大便拉在地上：……房间里这股臭味不能闻，再一看，原来这些员外在地板上～。（扬二《朱元璋贩卖乌梅》）  
+1. 【[摆屎摊子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_shr_taen_zz.md#摆屎摊子)】`bae3 shr3 taen1 zz` <small>/pɛ3 sɿ3 tʰɛ̃1 t͡sɿ/<sup>兴化</sup></small> （讽）将大便拉在地上<sup>\[兴化\]</sup>：……房间里这股臭味不能闻，再一看，原来这些员外在地板上～。（扬二：《朱元璋贩卖乌梅》）<sup>\[兴化\]</sup>  
 1. 【[摆甩](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_shuae.md#摆甩)】`bae3 shuae3` <sup>[东台]</sup> 为出风头而摆排场。  
 1. 【[摆水碗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_shuei_un.md#摆水碗)】`bae3 shuei3 un3` <sup>[如皋]</sup> 人将死，以碗盛清水，上搁一只筷，置室外，表示灵魂过奈何桥下阴间，不作游魂为祟。  
 1. 【[摆摊子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_taen_zz.md#摆摊子)】`bae3 taen1 zz` <small>/pɛ3 tʰɛ̃1 t͡sɿ/<sup>泰兴</sup></small> 在街边或市场上陈列货物出售。<sup>\[泰兴\]</sup>  
@@ -213,26 +212,27 @@
 1. 【[摆渡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_tv.md#摆渡)】`bae3 tv6` <small>/pɛ3 tʰu1/<sup>泰兴</sup></small> ① 用船载运人或物过河。<sup>\[如东\]</sup> ② 以船渡人过江河。<sup>\[泰兴\]</sup>  
 1. 【[摆瓦片<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_va_pin_r.md#摆瓦片<sub>儿</sub>)】`bae3 va3 pin5 r` <sup>[如皋]</sup> 投掷瓦片儿。  
 1. 【[摆箱子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_xian_zz.md#摆箱子)】`bae3 xian1 zz` <sup>[东台]</sup> 同“摆小”。  
+1. 【[摆席](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_xieh.md#摆席)】`bae3 xieh8` <small>/pɛ3 ɕiəʔ8/<sup>兴化</sup></small> 设宴时铺设席面<sup>\[兴化\]</sup>：“二小姐，快要～子，姨太太请你进去。”（《四杰传》十八）<sup>\[兴化\]</sup>  
 1. 【[摆小](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_xio.md#摆小)】`bae3 xio3` <sup>[东台]</sup> 骂小孩的话。也作昵称。  
 1. 【[摆桌子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_zhuah_zz.md#摆桌子)】`bae3 zhuah7 zz` <sup>[兴化]</sup> 设酒席、宴请：菜弄好啊，～吧！｜说着，胡三公子同了支剑峰、浦墨卿进来，～，同吃了饭。（《儒林外史》十八）  
 1. 【[摆子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_zz.md#摆子)】`bae3 zz` <small>/pɛ3 t͡sɿ/<sup>兴化</sup>, /pɛ3 t͡sɿ/<sup>泰兴</sup>, /pe3 t͡se/<sup>泰县</sup></small> ① 忽好忽丑、不好掌握的青少年<sup>\[兴化\]</sup>：这个～，要收拾咖！<sup>\[兴化\]</sup> ② （禁忌语）家伙<sup>\[泰县\]</sup>：你这个～，不听话。<sup>\[泰县\]</sup> ③ 疟疾。<sup>\[泰州\]</sup><sup>\[泰兴\]</sup>：他这两天打～，在家里休息。<sup>\[泰州\]</sup>｜打～。<sup>\[泰兴\]</sup> ④ 詈词，用于詈骂少年男子，取其“不停活动”之义<sup>\[泰州\]</sup>：小～不晓得跑啊哪块去啊。<sup>\[泰州\]</sup>｜这个细～哿有好事做，在学堂同人家打架。<sup>\[泰州\]</sup>  
 1. 【[摆子打昏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_zz_da_huen.md#摆子打昏)】`bae3 zz da3 huen1` <sup>[泰州]</sup> 因为打摆子身体发热而烧昏头脑，造成大脑糊涂，用来骂人健忘，詈词：自己放的东西都不晓得，你哿是摆子打啊昏吖。  
-1. 【[摆子病](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_zz_pien.md#摆子病)】`bae3 zz pien6` <small>/pɛ3 t͡sɿ pʰiɪ̃6/<sup>兴化</sup></small> ① 见“打摆子”。<sup>\[东台\]</sup> ② 疟疾。（喻）工作有冷热病。<sup>\[兴化\]</sup> ③ 情绪不正常。<sup>\[兴化\]</sup>  
+1. 【[摆子病](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_zz_pien.md#摆子病)】`bae3 zz pien6` <small>/pɛ3 t͡sɿ pʰiɪ̃6/<sup>兴化</sup></small> ① 见“打摆子”。<sup>\[东台\]</sup> ② 疟疾。<sup>\[兴化\]</sup> ③ （喻）工作有冷热病。<sup>\[兴化\]</sup> ④ （喻）情绪不正常。<sup>\[兴化\]</sup>  
 1. 【[拜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae.md#拜)】`bae5` <small>/pɛ5/<sup>泰兴</sup></small> 认干亲。“拜啊他/她家”即“认他/她为干爸/干娘”。<sup>\[泰兴\]</sup>  
 1. 【[拜布](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_bv.md#拜布)】`bae5 bv5` <sup>[东台]</sup> 请客送礼，打招呼，拜托。  
-1. 【[拜材头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_cae_teu.md#拜材头)】`bae5 cae2 teu2` <sup>[兴化]</sup> 背在灵堂向棺材跪拜：钱典史连忙跪倒，同～的一样，叩了三个头……（《官场现形记》三）  
+1. 【[拜材头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_cae_teu.md#拜材头)】`bae5 cae2 teu2` <small>/pɛ5 t͡sʰɛ2 tʰɤ2/<sup>兴化</sup></small> 在灵堂向棺材跪拜<sup>\[兴化\]</sup>：钱典史连忙跪倒，同～的一样，叩了三个头……（《官场现形记》三）<sup>\[兴化\]</sup>  
 1. 【[拜斗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_deu.md#拜斗)】`bae5 deu3` <small>/pɛ5 tɤ3/<sup>兴化</sup></small> ① 一种禳灾、祈福的迷信活动<sup>\[兴化\]</sup>：孩子大病好了，到四神观～谢神。<sup>\[兴化\]</sup>｜原来吴月娘……每月吃斋三次，逢七～焚香……。（《金瓶梅词话》二一）<sup>\[兴化\]</sup> ② 拜北斗七星，道教祈祷仪式之一，民间用以禳灾祈福。<sup>\[泰州\]</sup>  
 1. 【[拜伏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_foh.md#拜伏)】`bae5 foh8` <small>/pɛ5 fɔʔ8/<sup>泰兴</sup></small> 佩服之极。也作“拜服”。<sup>\[泰兴\]</sup>  
 1. 【[拜蟹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_hae.md#拜蟹)】`bae5 hae3` <sup>[如东]</sup> 方蟹科动物拜蟹，也叫毛脚蟛蜞。全体被坚硬的甲壳。头胸甲长约4厘米，长方形，淡灰色。眼具短柄，能活动。螫足1对，长而大，步足4对，生长刚毛。腹部退化，雄者呈三角形，雌者圆形。生活在沙滩上，穴居。可食。为如东常见蟹种。  
-1. 【[拜匣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_haeh.md#拜匣)】`bae5 haeh8` <sup>[兴化]</sup> 见“拜盒”。  
-1. 【[拜盒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_huh.md#拜盒)】`bae5 huh8` <small>/pɛ5 xuʔ8/<sup>兴化</sup>, /pɛ5 xʊʔ8/<sup>泰兴</sup></small> ① 旧时婚丧喜庆投送请柬、拜帖的木制器皿。<sup>\[东台\]</sup> ② 旧时盛放礼品或柬帖的长方形木匣。也称“拜匣”。<sup>\[兴化\]</sup> ③ 旧时送节礼、圆礼等用的担盒，有提梁，一般由人抬。<sup>\[兴化\]</sup> ④ 旧时拜见客人装礼单、请柬的精制的小盒。<sup>\[泰兴\]</sup>  
+1. 【[拜匣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_haeh.md#拜匣)】`bae5 haeh8` <small>/pɛ5 xæʔ8/<sup>兴化</sup></small> 旧时盛放礼品或柬帖的长方形木匣。\[兴化：同“拜盒”。\]  
+1. 【[拜盒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_huh.md#拜盒)】`bae5 huh8` <small>/pɛ5 xuʔ8/<sup>兴化</sup>, /pɛ5 xʊʔ8/<sup>泰兴</sup></small> ① 旧时婚丧喜庆投送请柬、拜帖的木制器皿。<sup>\[东台\]</sup> ② 旧时盛放礼品或柬帖的长方形木匣。\[兴化：也称“拜匣”。\] ③ 旧时拜见客人装礼单、请柬的精制的小盒。<sup>\[泰兴\]</sup>  
 1. 【[拜家堂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_jia_tan.md#拜家堂)】`bae5 jia1 tan` <small>/pɛ5 t͡ɕiɑ1 tʰɑŋ/<sup>泰兴</sup></small> 旧时婚礼中的一种仪式。指新郎新娘参拜天地后拜家主神位。<sup>\[泰兴\]</sup>  
 1. 【[拜寿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_sheu.md#拜寿)】`bae5 sheu6` <sup>[如东]</sup> 祝贺寿辰。  
 1. 【[拜托](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_tah.md#拜托)】`bae5 tah7` <sup>[如东]</sup> 请人为自己负责某种事情。  
 1. 【[拜垫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_tin.md#拜垫)】`bae5 tin6` <small>/pɛ5 tʰĩ1/<sup>如皋</sup>, /pɛ5 tʰĩ/<sup>泰兴</sup></small> ① 跪拜时垫在膝下的软垫。由布、草等做成。<sup>\[如皋\]</sup> ② 跪拜神灵祖先用的蒲团。<sup>\[东台\]</sup> ③ 行磕头礼时垫在膝部下的圆形厚垫子。<sup>\[泰州\]</sup> ④ 跪拜用的垫子。<sup>\[泰兴\]</sup>  
-1. 【[拜垫子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_tin_zz.md#拜垫子)】`bae5 tin6 zz` <sup>[兴化]</sup> 供下跪时垫膝用的垫子，用香蒲编成或用布缝成外皮，内铺稻草或絮棉而成：（皮五辣子）鞋子穿起来，拔起米，站在～上。（《皮五辣子》二）  
+1. 【[拜垫子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_tin_zz.md#拜垫子)】`bae5 tin6 zz` <small>/pɛ5 tʰiɪ̃6 t͡sɿ/<sup>兴化</sup></small> 供下跪时垫膝用的垫子，用香蒲编成或用布缝成外皮，内铺稻草或絮棉而成<sup>\[兴化\]</sup>：（皮五辣子）鞋子穿起来，拔起来，站在～上。（《皮五辣子》二）<sup>\[兴化\]</sup>  
 1. 【[拜读](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_toh.md#拜读)】`bae5 toh8` <sup>[如东]</sup> 恭敬地阅读对方的著作。  
-1. 【[拜香](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_xian.md#拜香)】`bae5 xian1` <sup>[兴化]</sup> 旧时，父母为患病的小孩许愿，愈后逢迎神赛会即磕～还愿。届时，手持香凳，插安息香，自庙中出脚跑遍全城，逢庙宇、桥梁、巷口即磕头作揖，有的“披枷戴锁”，数步一回头，数步叩首。（见《兴化市志·民俗》）  
+1. 【[拜香](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_xian.md#拜香)】`bae5 xian1` <small>/pɛ5 ɕiaŋ1/<sup>兴化</sup></small> 旧时，父母为患病的小孩许愿，愈后逢迎神赛会即磕～还愿。届时，手持香凳，插安息香，自庙中出脚跑遍全城，逢庙宇、桥梁、巷口即磕头作揖，有的“披枷戴锁”，数步一回头，数步一叩首。\[兴化：见《兴化市志·民俗》。\]  
 1. 【[拜烛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_zhoh.md#拜烛)】`bae5 zhoh7` <sup>[东台]</sup> 旧时点天灯所用的小蜡蚀。  
 1. 【[拜烛<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_zhoh_r.md#拜烛<sub>儿</sub>)】`bae5 zhoh7 r` <sup>[如皋]</sup> 拜神敬祖时用的小红烛。  
 1. 【[覅缠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/b/bae_chin.md#覅缠)】`bae5 chin6` <sup>[东台]</sup> ［带责怪口气］不要搞错；不要磨蹭，耽误时间。  

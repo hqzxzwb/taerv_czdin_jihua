@@ -87,7 +87,7 @@
 1. 【[拿子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/na_zz.md#拿子)】`na2 zz` <small>/la2 t͡sɿ/<sup>兴化</sup>, /na2 t͡sɿ/<sup>如皋</sup></small> ① 夹具。<sup>\[如皋\]</sup> ② 刁难别人、制服别人的借口或手段<sup>\[东台\]</sup>：这个老板～真大！<sup>\[东台\]</sup> ③ 架子<sup>\[兴化\]</sup>：玩～（摆架子）<sup>\[兴化\]</sup>｜～不小。<sup>\[兴化\]</sup>  
 1. 【[那摩文](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/na_mu_ven.md#那摩文)】`na5 mu ven2` <sup>[东台]</sup> number one的变音。原指工头，现多指头一个、第一名：谈到唱歌，他竖起大拇指说，小王在全班是～！  
 1. 【[奶子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_zz.md#奶子)】`nae1 zz` <sup>[如东]</sup> 乳房。  
-1. 【[褦襶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_dae.md#褦襶)】`nae1 dae` <sup>[兴化]</sup> ① 粗笨、不利索：出门旅游，他带上多少吃的、穿的、用的，路都走不动，真～。 ② 不晓事、不合时宜：几个人当中就数他～，开口就捱人家叉住。｜晋，程晓《嘲热客》｜“闭门避署卧，出入不相过，只今～子，触热到人家。”《吴下方言考》｜“～，不解事而笨也，吴谚呼笨人为～。”  
+1. 【[褦襶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_dae.md#褦襶)】`nae1 dae` <small>/lɛ1 tɛ/<sup>兴化</sup></small> ① 粗笨、不利索<sup>\[兴化\]</sup>：出门旅游，他带上多少吃的、穿的、用的，路都走不动，真～。<sup>\[兴化\]</sup> ② 不晓事、不合时宜<sup>\[兴化\]</sup>：几个人当中就数他～，一开口就捱人家叉住。<sup>\[兴化\]</sup>  
 1. 【[奶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae.md#奶)】`nae3` <small>/nɛ3/<sup>泰兴</sup></small> 乳<sup>\[泰兴\]</sup>\[如东：也说nae1。\]  
 1. 【[奶膊子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_bah_zz.md#奶膊子)】`nae3 bah7 zz` <sup>[兴化]</sup> 从乳房到腋窝部分：这件衫子太露，～撂出来一大半。  
 1. 【[奶膀](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_ban.md#奶膀)】`nae3 ban` <small>/nɛ3 pɑŋ/<sup>泰兴</sup></small> ① 乳房，因部位靠膀，故名<sup>\[泰州\]</sup>：他一撉儿打啊这小伙～上。<sup>\[泰州\]</sup> ② 乳房的别称。乳房部位。<sup>\[泰兴\]</sup>  
@@ -100,11 +100,11 @@
 1. 【[奶糕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_go.md#奶糕)】`nae3 go1` <sup>[兴化]</sup> 由米粉、蔗糖等蒸成的糕，可冲成糊状，用来喂养婴幼儿。  
 1. 【[奶货<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_hu_r.md#奶货<sub>儿</sub>)】`nae3 hu5 r` <sup>[如皋]</sup> 婴儿。  
 1. 【[奶货<sub>儿</sub>伢<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_hu_r_nga.md#奶货<sub>儿</sub>伢<sub>儿</sub>)】`nae3 hu5 r nga2 r` <sup>[如皋]</sup> 婴儿。  
+1. 【[奶花香](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_hua_xian.md#奶花香)】`nae3 hua xian1` <small>/lɛ3 xua ɕiaŋ1/<sup>兴化</sup></small> 吃奶的孩子身上发出的香甜带腥的气味。<sup>\[兴化\]</sup>  
 1. 【[奶花<sub>儿</sub>香](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_hua_r_xian.md#奶花<sub>儿</sub>香)】`nae3 hua1 r xian1` <sup>[如皋]</sup> 婴儿及其衣物上的乳香味。  
-1. 【[奶花香](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_hua_xian.md#奶花香)】`nae3 hua1 xian1` <sup>[兴化]</sup> 吃奶的孩子身上发出的香甜带腥的气味。  
 1. 【[奶黄](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_huan.md#奶黄)】`nae3 huan2` 出生不足月的婴儿<sup>\[泰州\]</sup>：她家里有个细～，不能离人。<sup>\[泰州\]</sup>  
-1. 【[奶黄子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_huan_zz.md#奶黄子)】`nae3 huan2 zz` <sup>[兴化]</sup> 见“奶含子”。  
-1. 【[奶含子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_hun_zz.md#奶含子)】`nae3 hun2 zz` <small>/lɛ3 xũ2 t͡sɿ/<sup>兴化</sup>, /nɛ3 xʊ̃2 t͡sɿ/<sup>泰兴</sup></small> ① 尚在吃奶的孩子<sup>\[兴化\]</sup>：又上班，又带～，真不容易。也说“奶黄子”。<sup>\[兴化\]</sup> ② 婴儿，吃奶的孩子。<sup>\[泰兴\]</sup>  
+1. 【[奶黄子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_huan_zz.md#奶黄子)】`nae3 huan2 zz` <small>/lɛ3 xuaŋ2 t͡sɿ/<sup>兴化</sup></small> 尚在吃奶的孩子\[兴化：同“奶含子”。\]  
+1. 【[奶含子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_hun_zz.md#奶含子)】`nae3 hun2 zz` <small>/lɛ3 xũ2 t͡sɿ/<sup>兴化</sup>, /nɛ3 xʊ̃2 t͡sɿ/<sup>泰兴</sup></small> ① 尚在吃奶的孩子\[兴化：也说“奶黄子”。\]：又上班，又带～，真不容易。<sup>\[兴化\]</sup> ② 婴儿，吃奶的孩子。<sup>\[泰兴\]</sup>  
 1. 【[奶唤伢<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_hun_nga_r.md#奶唤伢<sub>儿</sub>)】`nae3 hun5 nga2 r` <sup>[泰县]</sup> 吃奶的幼儿。  
 1. 【[奶虎<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_hv_r.md#奶虎<sub>儿</sub>)】`nae3 hv3 r` <sup>[如东]</sup> 比喻长得健壮的婴儿。  
 1. 【[奶虎<sub>儿</sub>气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_hv_r_qi.md#奶虎<sub>儿</sub>气)】`nae3 hv3 r qi5` <sup>[如东]</sup> 婴儿吸食母乳，因而身上散发着一种奶香味儿，称奶虎儿气。  
@@ -117,7 +117,7 @@
 1. 【[奶妈妈](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_ma_ma.md#奶妈妈)】`nae3 ma1 ma` <sup>[如皋]</sup> 奶妈，乳母。  
 1. 【[奶名](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_mien.md#奶名)】`nae3 mien2` <sup>[如东]</sup> 婴儿出生后取的名字，只有名不加姓。也称小名：狗儿、虎儿。  
 1. 【[奶奶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_nae.md#奶奶)】`nae3 nae` <small>/nɛ3 nɛ/<sup>如皋</sup></small> ① 祖母。<sup>\[如皋\]</sup><sup>\[泰州\]</sup><sup>\[如东\]</sup> ② 称老板娘。<sup>\[如皋\]</sup> ③ 称家庭主妇。<sup>\[如皋\]</sup> ④ 妻子，老婆。<sup>\[泰州\]</sup> ⑤ 泛指已婚的妇女<sup>\[泰州\]</sup>：你是男的，怎吖就喜欢同些～搬淡话的？<sup>\[泰州\]</sup>  
-1. 【[奶奶𠛵](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_nae_hen.md#奶奶𠛵)】`nae3 nae hen1` <small>/lɛ3 lɛ xən1/<sup>兴化</sup>, /nɛ3 nɛ xəŋ1/<sup>泰兴</sup>, /ne3 ne xəŋ1/<sup>泰县</sup></small> ① 一种甜瓜，比香瓜稍大。<sup>\[东台\]</sup> ② 一种又软又面的甜瓜，没牙的老人也吃得动，故名<sup>\[兴化\]</sup>：这时正是各种瓜果下来的时候，牛角酥、～……瓜香果味，飘满一街。（汪曾祺《故里三陈》）<sup>\[兴化\]</sup> ③ 香瓜。<sup>\[泰县\]</sup> ④ 瓜名，特指下河产的一种甜瓜，表皮黄色间有深绿色的竖纹，体积约为普通香瓜二倍左右，肉厚味甜，绵软如泥，入口即化，无牙或者缺牙的老年妇女亦可直接啃食，故名。<sup>\[泰州\]</sup> ⑤ 一种又甜又鲜的小香瓜，成熟后很适宜老人品尝。<sup>\[泰兴\]</sup>  
+1. 【[奶奶𠛵](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_nae_hen.md#奶奶𠛵)】`nae3 nae hen1` <small>/lɛ3 lɛ xən1/<sup>兴化</sup>, /nɛ3 nɛ xəŋ1/<sup>泰兴</sup>, /ne3 ne xəŋ1/<sup>泰县</sup></small> ① 一种甜瓜，比香瓜稍大。<sup>\[东台\]</sup> ② 一种又软又面的甜瓜，没牙的老人也吃得动，故名\[兴化：《兴化方言词典》作“奶奶哼”。\]：这时正是各种瓜果下来的时候，牛角酥、奶奶哼……瓜香果味，飘满一街。（汪曾祺：《故里三陈》）<sup>\[兴化\]</sup> ③ 香瓜。<sup>\[泰县\]</sup> ④ 瓜名，特指下河产的一种甜瓜，表皮黄色间有深绿色的竖纹，体积约为普通香瓜二倍左右，肉厚味甜，绵软如泥，入口即化，无牙或者缺牙的老年妇女亦可直接啃食，故名。<sup>\[泰州\]</sup> ⑤ 一种又甜又鲜的小香瓜，成熟后很适宜老人品尝。<sup>\[泰兴\]</sup>  
 1. 【[奶奶经](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_nae_jien.md#奶奶经)】`nae3 nae jien1` <sup>[兴化]</sup> 中老年妇女见面时的谈资、笑料：几个娘儿们先谈了几句～，谈呀谈的，才转到正文上来。  
 1. 【[奶奶老爹无大小](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_nae_lo_dia.md#奶奶老爹无大小)】`nae3 nae lo3 dia v2 da6 xio3` <small>/nɛ3 nɛ lɔ3 tiɑ ʋ2 tɑ1 ɕiɔ3/<sup>泰兴</sup></small> 谓对年龄大的老者要尊敬，叫人一声“奶奶”、“老爹”是应该的。（不必拘泥实际辈分）<sup>\[泰兴\]</sup>  
 1. 【[奶奶庙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/n/nae_nae_mio.md#奶奶庙)】`nae3 nae mio6` <sup>[如皋]</sup> 又名“娘娘庙”，在如皋泰山西。  

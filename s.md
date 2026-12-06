@@ -21,20 +21,20 @@
 1. 【[洒脱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa_tuh.md#洒脱)】`sa3 tuh7` <small>/sɑ3 tʰʊʔ7/<sup>泰兴</sup></small> ① （言谈、举止）自然，大方。<sup>\[如东\]</sup>：这个伢儿经过大学学习，现在变得相当～。<sup>\[如东\]</sup> ② 言谈举止潇洒，不拘束。<sup>\[东台\]</sup> ③ 自然，不拘束。潇洒。<sup>\[泰兴\]</sup>  
 1. 【[□](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa.md#□)】`sa5` <sup>[泰州]</sup> 敲击有裂缝的陶器时发出的声音：这个缸敲啊有～声，怕的有点ㄦ漏。  
 1. 【[塞](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sa.md#塞)】`sa5` <small>/sa5/<sup>兴化</sup>, /sa5/<sup>如皋</sup></small> ① 抲进<sup>\[如皋\]</sup>：望嘴里～棉花。<sup>\[如皋\]</sup> ② 用干的纸筋灰、油石灰、麻丝等物把木桶、木船的缝隙堵塞起来\[兴化：《兴化方言词典》作“撒”。\]：～桶<sup>\[兴化\]</sup>｜～𪳄子<sup>\[兴化\]</sup>｜～船板。<sup>\[兴化\]</sup>  
-1. 【[㗷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae.md#㗷)】`sae` <sup>[兴化]</sup> 表示不耐烦的语气：快点走～！｜别吵～！  
+1. 【[㗷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae.md#㗷)】`sae` <small>/sɛ/<sup>兴化</sup></small> 表示不耐烦的语气\[兴化：《兴化方言词典》作“啥”，注sɛ˨˩˧。\]：快点走～！<sup>\[兴化\]</sup>｜覅吵～！<sup>\[兴化\]</sup>  
 1. 【[塞包](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae_bo.md#塞包)】`sae1 bo1` <sup>[东台]</sup> 旧时亡人收敛时铺放在棺材底层的元书纸包裹，内装石灰等物吸附水分。后来人们把送走讨厌的东西叫送～。常作为发泄怨气的口头禅。  
-1. 【[揌](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae.md#揌)】`sae1` <small>/sɛ1/<sup>兴化</sup>, /ɕiɛ1/<sup>泰兴</sup></small> ① 填充，填满，塞。 ② 把东西从缝隙中传递过去<sup>\[兴化\]</sup>：他把一封求救的信从板缝里～出去。<sup>\[兴化\]</sup> ③ 递给<sup>\[兴化\]</sup>：外婆～啊一百块线把我。<sup>\[兴化\]</sup> ④ 把东西从缝隙中穿递过去。<sup>\[泰兴\]</sup>  
+1. 【[揌](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae.md#揌)】`sae1` <small>/sɛ1/<sup>兴化</sup>, /ɕiɛ1/<sup>泰兴</sup></small> ① 填充，填满，塞。 ② 把东西从缝隙中传递过去<sup>\[兴化\]</sup>：他把一封求救的信从板缝里～出去。<sup>\[兴化\]</sup> ③ 递给<sup>\[兴化\]</sup>：外婆～啊二百块钱把我。<sup>\[兴化\]</sup> ④ 把东西从缝隙中穿递过去。<sup>\[泰兴\]</sup>  
 1. 【[揌肩包<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae_jin_bo_r.md#揌肩包<sub>儿</sub>)】`sae1 jin1 bo1 r` <sup>[如皋]</sup> 为稳定停在棺内的私人而揌在头、肩处的三合土纸包儿，个数与死者年龄同。  
 1. 【[揌钱包<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae_qin_bo_r.md#揌钱包<sub>儿</sub>)】`sae1 qin2 bo1 r` <sup>[如皋]</sup> 份外送礼金、贿赂。是一种不正当的行为。  
-1. 【[腮巴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae_ba.md#腮巴)】`sae1 ba` <sup>[兴化]</sup> 即腮帮子，两颊的下半部。  
+1. 【[腮巴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae_ba.md#腮巴)】`sae1 ba` <small>/sɛ1 pa/<sup>兴化</sup></small> 即腮帮子，两颊的下半部。<sup>\[兴化\]</sup>  
 1. 【[腮巴子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae_ba_zz.md#腮巴子)】`sae1 ba1 zz` <sup>[如皋]</sup> 脸颊外侧：他～上满是胡子。  
 1. 【[腮帮<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae_ban_r.md#腮帮<sub>儿</sub>)】`sae1 ban1 r` <sup>[如东]</sup> 面部颧骨以下部分。  
 1. 【[腮帮子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae_ban_zz.md#腮帮子)】`sae1 ban1 zz` <small>/sɛ1 pã1 t͡sɿ/<sup>如皋</sup></small> 脸颊内侧\[如皋：见“颌腮”。\]：～上有啊疳疮，疼得没魂。<sup>\[如皋\]</sup>  
 1. 【[腮肉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae_roh.md#腮肉)】`sae1 roh8` <sup>[如皋]</sup> ① 咀嚼肌。 ② 猪头肉中腮部的精肉团。  
-1. 【[赛如](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae_rv.md#赛如)】`sae5 rv` <small>/sɛ5 lu/<sup>兴化</sup>, /sɛ5 ɻu/<sup>如皋</sup></small> ① 如同<sup>\[如皋\]</sup>：伢儿吃咖，～我吃咖。他到场就～我到场。<sup>\[如皋\]</sup> ② 见“煞如”。<sup>\[如皋\]</sup> ③ 胜过、超过<sup>\[兴化\]</sup>：大顾虽说是个庄子，～小集镇。<sup>\[兴化\]</sup> ④ 犹如、就像<sup>\[兴化\]</sup>：“‘阁王好见，小鬼难当’。他们这些人～就是些小鬼，你同他们缠些什么……”（《官场现形记》三五）也作“胜如”。<sup>\[兴化\]</sup> ⑤ 如同，就像<sup>\[泰州\]</sup>：我家爸爸成天只顾忙他单位上的事，家里的事都不问，这个家里有他～没得他。<sup>\[泰州\]</sup>  
+1. 【[赛如](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae_rv.md#赛如)】`sae5 rv` <small>/sɛ5 lu/<sup>兴化</sup>, /sɛ5 ɻu/<sup>如皋</sup></small> ① 如同<sup>\[如皋\]</sup>：伢儿吃咖，～我吃咖。他到场就～我到场。<sup>\[如皋\]</sup> ② 见“煞如”。<sup>\[如皋\]</sup> ③ 胜过、超过<sup>\[兴化\]</sup>：大顾虽说是个庄子，～小集镇。<sup>\[兴化\]</sup> ④ 犹如、就像<sup>\[兴化\]</sup>：“‘阎王好见，小鬼难当’。他们这些人～就是些小鬼，你同他们缠些什么……”（《官场现形记》三五）<sup>\[兴化\]</sup> ⑤ 如同，就像<sup>\[泰州\]</sup>：我家爸爸成天只顾忙他单位上的事，家里的事都不问，这个家里有他～没得他。<sup>\[泰州\]</sup>  
 1. 【[赛如](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae_rv.md#赛如)】`sae5 rv2` <sup>[如皋]</sup> 见“强如”。  
 1. 【[赛赛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae_sae.md#赛赛)】`sae5 sae5` <sup>[兴化]</sup> （讽）称女孩子泼辣、好动，大大咧咧的：他家不是养的姑娘，倒像养吖个～。  
-1. 【[赛小伙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae_xio_hu.md#赛小伙)】`sae5 xio3 hu` <small>/sɛ5 ɕiɔ3 xo/<sup>兴化</sup></small> ① 形容小姑娘大方泼辣<sup>\[东台\]</sup>：那几个丫头凶呢，真是～！<sup>\[东台\]</sup> ② 谓女孩比男孩好动、能干<sup>\[兴化\]</sup>：你别看我家是个丫头，其实是个～。<sup>\[兴化\]</sup> ③ 谑指女孩子变得像男孩子一样顽皮，或者年轻妇女就像年轻男性一样强壮、泼辣<sup>\[泰州\]</sup>：这丫头是～，一打到架就同你玩命。<sup>\[泰州\]</sup>  
+1. 【[赛小伙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sae_xio_hu.md#赛小伙)】`sae5 xio3 hu` <small>/sɛ5 ɕiɔ3 xo/<sup>兴化</sup></small> ① 形容小姑娘大方泼辣<sup>\[东台\]</sup>：那几个丫头凶呢，真是～！<sup>\[东台\]</sup> ② 谓女孩比男孩好动、能干<sup>\[兴化\]</sup>：你覅看我家是个丫头，其实是个～。<sup>\[兴化\]</sup> ③ 谑指女孩子变得像男孩子一样顽皮，或者年轻妇女就像年轻男性一样强壮、泼辣<sup>\[泰州\]</sup>：这丫头是～，一打到架就同你玩命。<sup>\[泰州\]</sup>  
 1. 【[撒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/saeh.md#撒)】`saeh7` <small>/seʔ7/<sup>如皋</sup></small> ① 散洒<sup>\[如皋\]</sup>：耕田～种。<sup>\[如皋\]</sup> ② 溢漏<sup>\[如皋\]</sup>：泼泼～～。<sup>\[如皋\]</sup> ③ （泰州词典作𣽤，反切不合）<sup>\[泰州\]</sup> ④ 细雨零落<sup>\[泰州\]</sup>：～毛雨<sup>\[泰州\]</sup>｜毛雨～～<sup>\[泰州\]</sup>  
 1. 【[撒村](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/saeh_cuen.md#撒村)】`saeh7 cuen1` 说下流话<sup>\[泰州\]</sup>：这个人说咖说的，嘴里就～唻。<sup>\[泰州\]</sup>  
 1. 【[撒刁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/saeh_dio.md#撒刁)】`saeh7 dio1` <sup>[东台]</sup> 撒娇，受人宠爱故意作态。  
@@ -571,7 +571,7 @@
 1. 【[柴笆门](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shae_ba_men.md#柴笆门)】`shae2 ba men2` <sup>[兴化]</sup> ① 用柴笆扎成的简陋的门。 ② （借）指贫家小户：她是走～出来的。  
 1. 【[柴笆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shae_ba.md#柴笆)】`shae2 ba1` <sup>[兴化]</sup> 用芦柴编的篱笆。  
 1. 【[柴草](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shae_co.md#柴草)】`shae2 co3` <sup>[兴化]</sup> 整齐成捆的芦苇茎叶。  
-1. 【[柴骨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shae_gueh.md#柴骨)】`shae2 gueh7` <sup>[兴化]</sup> ① 消瘦。 ② 由于骨骼小而显瘦：他生得～。  
+1. 【[柴骨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shae_gueh.md#柴骨)】`shae2 gueh` <small>/t͡sʰɛ2 kuəʔ/<sup>兴化</sup></small> ① 消瘦。<sup>\[兴化\]</sup> ② 由于骨骼小而显瘦<sup>\[兴化\]</sup>：他生得～。<sup>\[兴化\]</sup>  
 1. 【[柴油](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shae_ieu.md#柴油)】`shae2 ieu2` <sup>[如东]</sup> 从石油中分馏出来的做燃料的轻油，挥发性比润滑油高，比煤油低。  
 1. 【[柴米夫妻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shae_mi_fv_qi.md#柴米夫妻)】`shae2 mi3 fv1 qi1` <sup>[如皋]</sup> 平静生活，白头到老的夫妻，患难夫妻。  
 1. 【[柴米油盐酱醋茶，开门七件事](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shae_mi_ieu_in.md#柴米油盐酱醋茶，开门七件事)】`shae2 mi3 ieu2 in2 jian5 cv5 cha2 kae1 men2 qieh7 qin6 shr6` <sup>[如皋]</sup> 日常生活必须物资。  
@@ -2246,7 +2246,7 @@
 1. 【[䵘色](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_seh.md#䵘色)】`shua3 seh7` <sup>[兴化]</sup> 因惊恐或过于劳累而面部变色：他一听说老朋友出事，脸吓咖～。  
 1. 【[䵘汤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_tan.md#䵘汤)】`shua3 tan1` <sup>[兴化]</sup> 原来稠厚的汤，因淀粉下沉而变稀。  
 1. 【[耍](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua.md#耍)】`shua3` <small>/sua3/<sup>兴化</sup>, /ɕya3/<sup>泰县</sup></small> ① 玩耍<sup>\[兴化\]</sup>：有空来～～。<sup>\[兴化\]</sup> ② 捉弄<sup>\[兴化\]</sup><sup>\[泰州\]</sup>：你想～我啊？<sup>\[兴化\]</sup> ③ 骗<sup>\[泰县\]</sup>：覅～人家姑娘。<sup>\[泰县\]</sup>  
-1. 【[耍把戏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_ba_xi.md#耍把戏)】`shua3 ba3 xi` <sup>[兴化]</sup> （喻）施展诡诈手段：你暗中～，覅以为旁人不晓得！  
+1. 【[耍把戏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_ba_xi.md#耍把戏)】`shua3 ba3 xi5` <small>/sua3 pa3 ɕi5/<sup>兴化</sup></small> （喻）施展诡诈手段<sup>\[兴化\]</sup>：你暗中～，覅以为旁人不晓得！<sup>\[兴化\]</sup>  
 1. 【[耍刁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_dio.md#耍刁)】`shua3 dio1` <sup>[如东]</sup> ① 指小孩顽皮：婷婷放学回来就跟妈妈～。 ② 出坏主意：赵三儿这个人会～，你要注意。  
 1. 【[耍下子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_ha_zz.md#耍下子)】`shua3 ha zz` <sup>[东台]</sup> ① 玩一下。 ② 请客吃饭的谦词：后朝我生日，可舍得到我家～？  
 1. 【[耍孩儿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_hae_er.md#耍孩儿)】`shua3 hae2 er` <sup>[兴化]</sup> ① 曲牌名。 ② 旧时迎神赛会队伍中的童男童女。 ③ 戏谓小两口：一对～。  
@@ -2256,7 +2256,7 @@
 1. 【[耍话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_hua.md#耍话)】`shua3 hua6` 不可当真的话<sup>\[泰州\]</sup>：他同你说的这些～，你就不必当真唻。<sup>\[泰州\]</sup>  
 1. 【[耍滑头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_huaeh_teu.md#耍滑头)】`shua3 huaeh8 teu2` <small>/suɑ3 xuæʔ8 tʰəɪ2/<sup>泰兴</sup></small> 使用手段使自己省力或免负责任。<sup>\[如东\]</sup><sup>\[泰兴\]</sup>：他在下～，你要当心。<sup>\[如东\]</sup>  
 1. 【[耍会<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_huei_r.md#耍会<sub>儿</sub>)】`shua3 huei6 r` 呆会儿，过一会儿。  
-1. 【[耍油扣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_ieu_keu.md#耍油扣)】`shua3 ieu2 keu5` <sup>[兴化]</sup> 虚言应付：我跟他追索欠款，他一再～。  
+1. 【[耍游扣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_ieu_keu.md#耍游扣)】`shua3 ieu2 keu1` <small>/sua3 iɤ2 kʰɤ1/<sup>兴化</sup></small> 虚言应付\[兴化：《兴化方言词典》作“耍油扣”。\]：我跟他追索欠款，他一再～。<sup>\[兴化\]</sup>  
 1. 【[耍友](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_ieu.md#耍友)】`shua3 ieu3` <small>/sua3 yʊ3/<sup>如皋</sup></small> ① 爱玩耍的人。<sup>\[如皋\]</sup> ② 玩耍的朋友。<sup>\[如皋\]</sup> ③ 一起玩耍的朋友。<sup>\[如东\]</sup>：这是我的几个～。<sup>\[如东\]</sup>  
 1. 【[耍刻<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_keh_r.md#耍刻<sub>儿</sub>)】`shua3 keh9 r` <sup>[如皋]</sup> 见“耍子刻儿”。  
 1. 【[耍赖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_lae.md#耍赖)】`shua3 lae6` <sup>[如皋]</sup> 刁钻耍赖皮。  
@@ -2269,7 +2269,7 @@
 1. 【[耍心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_xien.md#耍心)】`shua3 xien` <small>/suɑ3 ɕiŋ/<sup>泰兴</sup></small> 玩心<sup>\[泰兴\]</sup>  
 1. 【[耍心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_xien.md#耍心)】`shua3 xien1` <sup>[如东]</sup> 贪玩的思想或念头。  
 1. 【[耍心重](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_xien_chon.md#耍心重)】`shua3 xien1 chon6` <small>/sua3 ɕiəŋ1 t͡sʰɔŋ1/<sup>如皋</sup></small> ① 玩心重，贪玩 ② 贪玩。<sup>\[如皋\]</sup> ③ 非常贪玩。<sup>\[如东\]</sup>：这个伢儿～。<sup>\[如东\]</sup>  
-1. 【[耍子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_zz.md#耍子)】`shua3 zz` <small>/sua3 t͡sɿ/<sup>兴化</sup>, /sua3 t͡sɿ/<sup>如皋</sup>, /suɑ3 t͡sɿ/<sup>泰兴</sup>, /ɕya3 t͡se/<sup>泰县</sup></small> 玩，玩乐<sup>\[如皋\]</sup><sup>\[泰兴\]</sup><sup>\[泰县\]</sup><sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[如东\]</sup>：来～。<sup>\[泰县\]</sup>｜陡！量你到的那城，且与你斗三百合～。<sup>\[东台\]</sup>｜他放学不家去，在外头～。<sup>\[兴化\]</sup>｜“是他！是他！把他长长的绳儿拴在柱科上～！”（《西游记》三四）<sup>\[兴化\]</sup>｜你来～。<sup>\[如东\]</sup>  
+1. 【[耍子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_zz.md#耍子)】`shua3 zz` <small>/sua3 t͡sɿ/<sup>兴化</sup>, /sua3 t͡sɿ/<sup>如皋</sup>, /suɑ3 t͡sɿ/<sup>泰兴</sup>, /ɕya3 t͡se/<sup>泰县</sup></small> 玩，玩乐<sup>\[如皋\]</sup><sup>\[泰兴\]</sup><sup>\[泰县\]</sup><sup>\[东台\]</sup><sup>\[如东\]</sup>\[兴化：东南乡语。\]：来～。<sup>\[泰县\]</sup>｜陡！量你到的那城，且与你斗三百合～。<sup>\[东台\]</sup>｜他放学不家去，在外头～。<sup>\[兴化\]</sup>｜“是他！是他！把他长长的绳儿拴在柱科上～！”（《西游记》三四）<sup>\[兴化\]</sup>｜你来～。<sup>\[如东\]</sup>  
 1. 【[耍子刻<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_zz_keh_r.md#耍子刻<sub>儿</sub>)】`shua3 zz keh9 r` <small>/sua3 t͡sɿ kʰə˞9/<sup>如皋</sup></small> ① 玩一会儿。<sup>\[如皋\]</sup> ② 挽留用语。<sup>\[如皋\]</sup> ③ 逗留一会儿。比喻耽搁一会儿。<sup>\[如东\]</sup>：我在这里～就家来。<sup>\[如东\]</sup>  
 1. 【[刷当](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_dan.md#刷当)】`shua5 dan1` <sup>[东台]</sup> 妥帖、恰当。  
 1. 【[刷净](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/shua_qien.md#刷净)】`shua5 qien` <sup>[兴化]</sup> 清爽、洁净：老朱家里蛮～的。  
@@ -3187,9 +3187,9 @@
 1. 【[潠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/suen.md#潠)】`suen5` <sup>[如东]</sup> 形容东西很多很多：今天市场的虾儿～啊！  
 1. 【[逊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/suen.md#逊)】`suen5` <sup>[如东]</sup> ① 肮脏，难看：多长时间不洗衣服，～吖！ ② 吝啬：～精。 ③ 相貌丑陋：这个人长得～。  
 1. 【[逊精](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/suen_jien.md#逊精)】`suen5 jien` <sup>[如东]</sup> 小气：他这个人～。  
-1. 【[糂饭/酸饭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sun_faen.md#糂饭/酸饭)】`sun1 faen6` 用青菜或茼蒿之类蔬菜与米和在一起煮成的饭。<sup>\[泰州\]</sup>  
+1. 【[糂饭/酸饭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sun_faen.md#糂饭/酸饭)】`sun1 faen6` <small>/sũ1 fɛ̃6/<sup>兴化</sup></small> ① 用青菜或茼蒿之类蔬菜与米和在一起煮成的饭。<sup>\[泰州\]</sup> ② 青菜末和大米煮成的饭。\[兴化：东南乡。同“菜饭”。\]  
 1. 【[糂面/酸面](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sun_min.md#糂面/酸面)】`sun1 min6` 用青菜或者茼蒿之类蔬菜与面条混煮成的食物。<sup>\[泰州\]</sup>  
-1. 【[糂粥/酸粥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sun_zhoh.md#糂粥/酸粥)】`sun1 zhoh7` 用青菜或茼蒿之类蔬菜与米和在一起煮成的粥。<sup>\[泰州\]</sup>  
+1. 【[糂粥/酸粥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sun_zhoh.md#糂粥/酸粥)】`sun1 zhoh7` <small>/sũ1 t͡sɔʔ7/<sup>兴化</sup></small> ① 用青菜或茼蒿之类蔬菜与米和在一起煮成的粥。<sup>\[泰州\]</sup> ② 青菜和大米等煮成的稀饭。\[兴化：东南乡。同“菜粥”。\]  
 1. 【[酸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sun.md#酸)】`sun1` ① 肌肉隐隐胀痛的感觉<sup>\[泰州\]</sup>：上吖一趟泰山，腿子都爬啊～吖。<sup>\[泰州\]</sup> ② 产生嫉妒的情绪<sup>\[泰州\]</sup>：你一同她开玩笑，老王又要～唻。<sup>\[泰州\]</sup> ③ 人之话语阴阳怪气<sup>\[泰州\]</sup>：他说话太～，单位上没得一个人同他啰唆。<sup>\[泰州\]</sup>  
 1. 【[酸巴拉西的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sun_ba_la_xi.md#酸巴拉西的)】`sun1 ba la1 xi1 dii` <sup>[如皋]</sup> 有酸味，不适口。  
 1. 【[酸巴拉哈](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/sun_ba_la_ha.md#酸巴拉哈)】`sun1 ba1 la1 ha` <sup>[如东]</sup> 一种酸味：豆腐～的，不好吃。  

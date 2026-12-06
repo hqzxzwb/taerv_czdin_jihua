@@ -66,7 +66,6 @@
 1. 【[还](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha.md#还)】`ha2` <sup>[东台]</sup> ① “还hae2”的口语音。 ② 勉强过得去：菜～可以。 ③ 居然：他～真的来了。  
 1. 【[还不曾会跑就想吖溜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_beh_cen_huei.md#还不曾会跑就想吖溜)】`ha2 beh cen2 huei6 po2 qieu6 xian3 nga lieu1` <small>/xɑ2 pəʔ t͡sʰəŋ2 xuəɪ1 pʰɔ2 t͡ɕʰiɤɯ1 ɕiɑŋ3 ŋa ləɪ1/<sup>泰兴</sup></small> 喻毫无基础、本领，就想办大事。溜，大步快走。<sup>\[泰兴\]</sup>  
 1. 【[哈巴郎当](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ba_lan_dan.md#哈巴郎当)】`ha3 ba lan2 dan1` <small>/xa3 pa laŋ2 taŋ1/<sup>兴化</sup>, /xa3 pa nɑŋ2 tɑŋ1/<sup>泰县</sup></small> ① 通通、全部<sup>\[兴化\]</sup>：到超市一转，买啊几样东西，身上的钱～全用光吖。<sup>\[兴化\]</sup> ② 总共<sup>\[泰县\]</sup>：我～就这几角钱。<sup>\[泰县\]</sup>  
-1. 【[哈巴郎当](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ba_lan_dan.md#哈巴郎当)】`ha3 ba lan2 dan1` <sup>[泰县]</sup> 总共：我～就这几角钱。  
 1. 【[哈喇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_la.md#哈喇)】`ha3 la` <sup>[泰州]</sup> 蒙古语音译，指事情搞大了：他家小伙结婚本来只打算请四五桌人，哪晓得把人一排，～啊唻，没得20桌弄不下来。｜我俫厂里发年终奖，就是个人发1000块，3000多个人发咖子，也～啊唻。  
 1. 【[哈马郎当](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha_ma_lan_dan.md#哈马郎当)】`ha3 ma lan2 dan1` <small>/xɑ3 mɑ lɑŋ2 tɑŋ1/<sup>泰兴</sup></small> 总共，合计。<sup>\[泰兴\]</sup>  
 1. 【[𤹉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ha.md#𤹉)】`ha3` <sup>[如皋]</sup> （借字）胡涂，不精明。  
@@ -1351,7 +1350,7 @@
 1. 【[花子拭巾](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_zz_sheh_jien.md#花子拭巾)】`hua zz sheh7 jien1` <sup>[泰州]</sup> 花子用的拭巾，比喻身上穿的衣服邋遢破烂的样子：你也同老孙买两件衣裳，成天～的，要捱人家说的。  
 1. 【[划糕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_go.md#划糕)】`hua1 go1` <sup>[东台]</sup> 将糯米粉蒸成糕。（因米粉上糕箱时需用木尺划故名）  
 1. 【[花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua.md#花)】`hua1` <small>/xua1/<sup>兴化</sup>, /xua1/<sup>如皋</sup></small> ① 种子植物有性繁殖的器官。由花瓣、花萼、花托、花蕊组成，有各种颜色和气味。<sup>\[如东\]</sup> ② 把物体纵向破开。<sup>\[如东\]</sup>：把杉木板～开来。<sup>\[如东\]</sup> ③ 注意力散乱，不集中<sup>\[如皋\]</sup>：耍子啊～啊心。<sup>\[如皋\]</sup> ④ 疏松<sup>\[如皋\]</sup>：萝卜～啊心。<sup>\[如皋\]</sup> ⑤ 秤星。<sup>\[如皋\]</sup> ⑥ 布、绸等织物被磨损<sup>\[兴化\]</sup>：毯子～动吖。<sup>\[兴化\]</sup>  
-1. 【[花斑黏淤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_baen_nin_y.md#花斑黏淤)】`hua1 baen1 nin2 y1` <sup>[兴化]</sup> 由于物体上附着了许多污渍，表面上显得斑斑点点的：广告牌捱风吹雨淋，弄得～的。  
+1. 【[花斑黏淤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_baen_nin_y.md#花斑黏淤)】`hua1 baen1 nin2 y` <small>/xua1 pɛ̃1 liɪ̃2 y/<sup>兴化</sup></small> 由于物体上附着了许多污渍，表面上显得斑斑点点的\[兴化：《兴化方言词典》作“花斑粘淤”。\]：广告牌被风吹雨淋，弄得～的。<sup>\[兴化\]</sup>  
 1. 【[花斑乌龟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_baen_v_guei.md#花斑乌龟)】`hua1 baen1 v1 guei1` <sup>[泰州]</sup> 表面布满污垢的样子：你脸上弄得～的，快点儿洗啊子。｜自打学咖油画，没得一件衣裳不是～的。  
 1. 【[花板子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_baen_zz.md#花板子)】`hua1 baen3 zz` <sup>[兴化]</sup> 生铁浇注或在铁板上镌刻花纹的板子，用做装饰品。也指雕刻或镂有花样的木板，用于建筑物或木器的装饰。  
 1. 【[花饼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_bien.md#花饼)】`hua1 bien3` <sup>[如东]</sup> ① 棉籽饼。也叫棉仁饼。 ② 比喻女人：你不要在外面吃～。  
@@ -1359,7 +1358,7 @@
 1. 【[花匾](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_bin.md#花匾)】`hua1 bin3` <sup>[泰县]</sup> 春节时贴在堂屋二梁上的红色大型刻纸。  
 1. 【[花菜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_cae.md#花菜)】`hua1 cae5` <small>/xua1 t͡sʰɛ5/<sup>兴化</sup></small> ① 二年生草本植物，叶子大，花作块状，黄白色。是蔬菜。也叫花椰菜。<sup>\[如东\]</sup> ② 甘蓝的变种，即花椰菜。<sup>\[兴化\]</sup>  
 1. 【[花凿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_cah.md#花凿)】`hua1 cah8` <sup>[如东]</sup> 工具。铁制，有平口、斜口等各种规格、形状。用以雕花。  
-1. 【[花痴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_chr.md#花痴)】`hua1 chr1` <sup>[兴化]</sup> ① 因对某异性的相思而精神失常。 ② 指患有这种相思病的人。也称“花邪疯”。  
+1. 【[花痴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_chr.md#花痴)】`hua1 chr1` <small>/xua1 t͡sʰɿ1/<sup>兴化</sup></small> ① 因对某异性的相思而精神失常。<sup>\[兴化\]</sup> ② 指患有这种相思病的人。<sup>\[兴化\]</sup>  
 1. 【[花痴呆子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_chr_dae_zz.md#花痴呆子)】`hua1 chr1 dae1 zz` <sup>[如东]</sup> 因追求异性而神经失常的人。  
 1. 【[花船](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_chun.md#花船)】`hua1 chun2` <sup>[东台]</sup> 一种三人说唱表演。用彩布蒙在竹篾丝扎的船上，一位女演员站在中间，船外左右各有一位男演员手持竹篙，撑“船”前行，边走边唱。  
 1. 【[花□](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_co.md#花□)】`hua1 co1` <sup>[如皋]</sup> 色彩纷杂刺目而不淡雅。  
@@ -1375,8 +1374,8 @@
 1. 【[花蟹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_hae.md#花蟹)】`hua1 hae3` 花蟹，一种小海蟹。  
 1. 【[花蟹<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_hae_r.md#花蟹<sub>儿</sub>)】`hua1 hae3 r` <sup>[如东]</sup> 蝤蛑科动物花蟹。  
 1. 【[花行](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_han.md#花行)】`hua1 han2` <sup>[如皋]</sup> 经营棉花的商行。  
+1. 【[花花肠子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_hua_chan_zz.md#花花肠子)】`hua1 hua chan2 zz` <small>/xua1 xua t͡sʰaŋ2 t͡sɿ/<sup>兴化</sup></small> （喻）狡猾、诡诈的心机<sup>\[兴化\]</sup>：这家伙～多唻。<sup>\[兴化\]</sup>  
 1. 【[花花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_hua.md#花花)】`hua1 hua1` <small>/xua1 xua1/<sup>泰县</sup></small> 钱很多<sup>\[泰县\]</sup>：他钞票～的。<sup>\[泰县\]</sup>  
-1. 【[花花肠子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_hua_chan_zz.md#花花肠子)】`hua1 hua1 chan2 zz` <sup>[兴化]</sup> （喻）狡猾、诡诈的心机：这家伙～多啊。  
 1. 【[花花档<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_hua_dan_r.md#花花档<sub>儿</sub>)】`hua1 hua1 dan5 r` <small>/xua1 xua1 tɑŋ5 ɚ/<sup>泰县</sup></small> 不规则的空隙<sup>\[泰县\]</sup>：那个地方有许多～。<sup>\[泰县\]</sup>  
 1. 【[花花朵朵](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_hua_du_du.md#花花朵朵)】`hua1 hua1 du3 du3` <sup>[泰州]</sup> 谐音“话多”，闲言碎语很多：你是男的，出差最好不要带女的去，不要弄得～的。｜这个工程虽然没得几个钱，也要招标，免得～的。  
 1. 【[花花朵朵的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_hua_du_du.md#花花朵朵的)】`hua1 hua1 du3 du3 dii` <sup>[如皋]</sup> 比喻有关某人或某事的传闻纷杂。  
@@ -1393,11 +1392,11 @@
 1. 【[花鸡眼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_ji_ngaen.md#花鸡眼)】`hua1 ji1 ngaen3` <sup>[如东]</sup> 比喻眼睛发花，把东西看错了：我输就输在～上。  
 1. 【[花家疯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_jia_fon.md#花家疯)】`hua1 jia1 fon1` <sup>[东台]</sup> 因感情不遂，神经失常，轻者到处乱说乱唱，重者甚至裸奔，女性占多。也作“花嫁疯”。  
 1. 【[花雀<sub>儿</sub>疯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_jiah_r_fon.md#花雀<sub>儿</sub>疯)】`hua1 jiah7 r fon1` <small>/xua1 t͡ɕia˞7 fɔŋ1/<sup>如皋</sup>, /xua1 t͡ɕiɑʔ7 ɚ foŋ1/<sup>泰县</sup></small> ① 失恋、单相思引起的精神病。<sup>\[如皋\]</sup> ② 因失恋患的痴呆症。<sup>\[泰县\]</sup>  
-1. 【[花娇货](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_jio_hu.md#花娇货)】`hua1 jio1 hu5` <sup>[兴化]</sup> 指外表好看，但实用价值不大的东西：这种～，买家来有甚的用？  
+1. 【[花娇货](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_jio_hu.md#花娇货)】`hua1 jio hu5` <small>/xua1 t͡ɕiɔ xo5/<sup>兴化</sup></small> 指外表好看，但实用价值不大的东西<sup>\[兴化\]</sup>：这种～，买家来有甚的用？<sup>\[兴化\]</sup>  
 1. 【[花椒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_jio.md#花椒)】`hua1 jio1` <sup>[如东]</sup> 芸香科植物花椒，灌木或小乔木，高约6米。  
 1. 【[花椒胡椒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_jio_hv_jio.md#花椒胡椒)】`hua1 jio1 hv2 jio1` <sup>[如东]</sup> 斑斑点点，很不整洁：这块布上弄吖～的，还不去洗洗。  
 1. 【[花椒盐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_jio_in.md#花椒盐)】`hua1 jio1 in2` <sup>[如皋]</sup> 盐中加花椒炒过，作调味品。  
-1. 【[花椒卷<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_jio_jiun_r.md#花椒卷<sub>儿</sub>)】`hua1 jio1 jiun3 r` <small>/xua1 t͡ɕiɔ1 t͡ɕyũ3 ɚ/<sup>兴化</sup>, /xua1 t͡ɕiɔ1 t͡ɕyʊ˞3/<sup>如皋</sup></small> ① 擦花椒盐和素袖卷成团、笼蒸的发面点心。<sup>\[如皋\]</sup> ② 一种面食，多卷成螺旋状，其中酒有糖或葱花、焦盐等。<sup>\[兴化\]</sup> ③ 泰州点心之一，沾有加工过的花椒细末的花卷。<sup>\[泰州\]</sup>  
+1. 【[花椒卷<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_jio_jiun_r.md#花椒卷<sub>儿</sub>)】`hua1 jio1 jiun3 r` <small>/xua1 t͡ɕiɔ t͡ɕyũ3 ɚ/<sup>兴化</sup>, /xua1 t͡ɕiɔ1 t͡ɕyʊ˞3/<sup>如皋</sup></small> ① 擦花椒盐和素袖卷成团、笼蒸的发面点心。<sup>\[如皋\]</sup> ② 一种面食，多卷成螺旋状，其中撒有糖或葱花、焦盐等。<sup>\[兴化\]</sup> ③ 泰州点心之一，沾有加工过的花椒细末的花卷。<sup>\[泰州\]</sup>  
 1. 【[花焦糊焦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_jio_hv_jio.md#花焦糊焦)】`hua1 jio1 hv2 jio1` <small>/xua1 t͡ɕiɔ1 fu2 t͡ɕiɔ1/<sup>泰县</sup></small> 不整洁<sup>\[泰县\]</sup>：你把本子弄吖～的。<sup>\[泰县\]</sup>  
 1. 【[花卷/花𩜇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_jiun.md#花卷/花𩜇)】`hua1 jiun3` <sup>[泰州]</sup> 一种面食，将面制成厚片，放上椒盐、麻酱、葱油之类，卷成馒头形状，蒸熟即可食用，以其卷起似花，故名。  
 1. 【[花卷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_jiun.md#花卷)】`hua1 jiun3` <small>/xuɑ1 t͡ɕyʊ̃3/<sup>泰兴</sup></small> 一种蒸熟即吃的面食，多卷成螺旋状。<sup>\[泰兴\]</sup>  
@@ -1406,28 +1405,28 @@
 1. 【[花靠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_ko.md#花靠)】`hua1 ko` <sup>[东台]</sup> 即花招，花样。古语词，《金瓶梅》中常用此词。  
 1. 【[花篮<sub>儿</sub>笿<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_laen_r_lah.md#花篮<sub>儿</sub>笿<sub>儿</sub>)】`hua1 laen2 r lah8 r` <sup>[如皋]</sup> 花篮形的篮子。  
 1. 【[花篮<sub>儿</sub>桶<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_laen_r_ton.md#花篮<sub>儿</sub>桶<sub>儿</sub>)】`hua1 laen2 r ton3 r` <sup>[如皋]</sup> 白铁皮等制成的倒圆台式的提桶。  
-1. 【[花乐天宫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_lah_tin_gon.md#花乐天宫)】`hua1 lah8 tin1 gon1` <sup>[如皋]</sup> 形容环境富丽堂皇或嬉戏玩乐无度。  
+1. 【[花乐天宫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_lah_tin_gon.md#花乐天宫)】`hua1 lah8 tin1 gon1` <small>/xua1 laʔ tʰiɪ̃1 koŋ1/<sup>兴化</sup>, /xua1 laʔ8 tʰĩ1 kɔŋ1/<sup>如皋</sup></small> ① 形容环境富丽堂皇或嬉戏玩乐无度。<sup>\[如皋\]</sup> ② 形容建筑物的装璜或装饰富丽堂皇\[兴化：《兴化方言词典》作“化乐天宫”。\]：周老二做生意发咖财，把家里装璜得～的。<sup>\[兴化\]</sup> ③ 佛教所指化乐天的宫殿。<sup>\[泰州\]</sup> ④ 居室富丽堂皇的样子<sup>\[泰州\]</sup>：他把新房子装修得～似的。<sup>\[泰州\]</sup> ⑤ 花天酒地、无忧无虑的快乐生活<sup>\[泰州\]</sup>：他家里有的是钱，他没得心思想，吃喝玩乐，～，想做甚的做甚的。<sup>\[泰州\]</sup>  
 1. 【[花里狐哨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_lii_hv_sho.md#花里狐哨)】`hua1 lii hv2 sho` <sup>[如皋]</sup> 艳色刺目的样子。  
-1. 【[花里胡焦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_lii_hv_jio.md#花里胡焦)】`hua1 lii hv2 jio1` <sup>[兴化]</sup> 形容食品被烤糊的样子：烧饼焵得～的，怎吖进嘴！  
+1. 【[花里胡焦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_lii_hv_jio.md#花里胡焦)】`hua1 lii hv2 jio1` <small>/xua1 ləi xu2 t͡ɕiɔ1/<sup>兴化</sup></small> 形容食品被烤糊的样子<sup>\[兴化\]</sup>：烧饼炕得～的，怎吖进嘴！<sup>\[兴化\]</sup>  
 1. 【[花里胡哨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_lii_hv_sho.md#花里胡哨)】`hua1 lii hv2 sho1` <sup>[泰州]</sup> ① 颜色艳丽、错杂缤纷的样子：这些～的衣裳，年纪大的人不能穿。 ② 说得天花乱坠的样子，花言巧语耍花招：你不要听他说得～，不是这回事。  
 1. 【[花里胡哨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_lii_hv_sho.md#花里胡哨)】`hua1 lii hv2 sho5` <sup>[兴化]</sup> 形容装饰品或衣着过于鲜艳，不大方：他把家里装璜得～的，一看就晓得他是个暴发户。  
 1. 【[花鲢](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_lin.md#花鲢)】`hua1 lin2` <sup>[泰州]</sup> 淡水河鲜之一，俗称鳙鱼，头口宽大，稍微上翘，生活在水域的中上层，以淡水浮游动植物为食，背腹部有很多黑色小斑点，故名。  
 1. 【[花脸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_lin.md#花脸)】`hua1 lin3` <sup>[兴化]</sup> （借）嘲讽有劣迹或当众出过丑的人：他是个～，不怕难为情。  
 1. 【[花露水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_lv_shuei.md#花露水)】`hua1 lv6 shuei3` <sup>[如东]</sup> 香料中加低度酒精制成的化妆品，有香味。  
 1. 【[花妙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_mio.md#花妙)】`hua1 mio6` <small>/xua1 miɔ1/<sup>如皋</sup></small> ① 花样，式样。<sup>\[如东\]</sup>：～多。<sup>\[如东\]</sup> ② 鲜艳<sup>\[如皋\]</sup>：衣裳～。<sup>\[如皋\]</sup> ③ 华而不实<sup>\[如皋\]</sup>：事情办得太～。<sup>\[如皋\]</sup>  
-1. 【[花盆子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_pen_zz.md#花盆子)】`hua1 pen2 zz` <sup>[兴化]</sup> （喻）恭维人的话，犹“高帽子”：徐庶这番话……一下子把～顶到曹操头顶上去了。（扬一《火烧博望坡》）  
-1. 【[花屁股](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_pi_gu.md#花屁股)】`hua1 pi5 gu` <sup>[兴化]</sup> ① 古代受过杖刑的人，臀部有板伤的痕印：……光棍不吃眼前亏，今天如不买嘱他，等刻儿我就要变成～，要被人耻笑一辈子。（《皮五辣子》一） ② （讽）在社会上有劣迹或受过刑事处分的人。  
+1. 【[花盆子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_pen_zz.md#花盆子)】`hua1 pen2 zz` <small>/xua1 pʰən2 t͡sɿ/<sup>兴化</sup></small> （喻）恭维人的话，犹“高帽子”<sup>\[兴化\]</sup>：徐庶这番话……一下子把～顶到曹操头顶上去了。（扬一：《火烧博望坡》）<sup>\[兴化\]</sup>  
+1. 【[花屁股](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_pi_gv.md#花屁股)】`hua1 pi5 gv3` <small>/xua1 pʰi5 ku3/<sup>兴化</sup></small> ① 古代受过杖刑的人，臀部有板伤的痕印<sup>\[兴化\]</sup>：……光棍不吃眼前亏，今天如不买嘱他，等刻儿我就要变成～，要被人耻笑一辈子。（《皮五辣子》一）<sup>\[兴化\]</sup> ② （讽）在社会上有劣迹或受过刑事处分的人。<sup>\[兴化\]</sup>  
 1. 【[花被单](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_pi_daen.md#花被单)】`hua1 pi6 daen1` <small>/xua1 pʰʝ1 tẽ1/<sup>如皋</sup></small> ① 大戟科植物地锦草，一年生草本。<sup>\[如东\]</sup> ② 地锦。<sup>\[如皋\]</sup>  
-1. 【[花邪疯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_qia_fon.md#花邪疯)】`hua1 qia2 fon1` <small>/xua1 t͡ɕʰia2 foŋ1/<sup>兴化</sup></small> ① 见“花痴”。<sup>\[兴化\]</sup> ② 因恋爱失败受到刺激而精神失常，特点是看到异性会产生不知羞耻的行为。<sup>\[泰州\]</sup>  
+1. 【[花邪疯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_qia_fon.md#花邪疯)】`hua1 qia2 fon1` <small>/xua1 t͡ɕʰia2 foŋ1/<sup>兴化</sup></small> ① 因对某异性的相思而精神失常。<sup>\[兴化\]</sup> ② 指患有这种相思病的人。<sup>\[兴化\]</sup> ③ 因恋爱失败受到刺激而精神失常，特点是看到异性会产生不知羞耻的行为。<sup>\[泰州\]</sup>  
 1. 【[花钱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_qin.md#花钱)】`hua1 qin2` ① 支付资金。<sup>\[如东\]</sup> ② 一种刻纸，也叫“喜钱”“喜签”。通常为红色（死了人三年内分别有白绿黄色），在门上贴春联时，将一贴在门楣、房梁或窗户上。<sup>\[东台\]</sup>  
-1. 【[花巧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_qio.md#花巧)】`hua1 qio3` <sup>[兴化]</sup> 形容式样美观，做工精致：这种瓷盘倒蛮～的。  
+1. 【[花巧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_qio.md#花巧)】`hua1 qio` <small>/xua1 t͡ɕʰiɔ/<sup>兴化</sup></small> 形容式样美观，做工精致<sup>\[兴化\]</sup>：这种瓷盘倒蛮～的。<sup>\[兴化\]</sup>  
 1. 【[花轿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_qio.md#花轿)】`hua1 qio6` <sup>[如东]</sup> 迎娶新娘的轿子，称花轿。  
 1. 【[花轿上场](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_qio_shan_chan.md#花轿上场)】`hua1 qio6 shan6 chan2` <sup>[如东]</sup> 迎娶新娘的花轿进入娘家场院。这顶花轿要停放在一块铺着红毯或草席的地面上，不沾泥土。  
 1. 【[花轿子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_qio_zz.md#花轿子)】`hua1 qio6 zz` <small>/xuɑ1 t͡ɕʰiɔ1 t͡sɿ/<sup>泰兴</sup></small> 旧时特指结婚时新娘所坐的装饰华丽的轿子。<sup>\[泰兴\]</sup>  
 1. 【[花色](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_seh.md#花色)】`hua1 seh` <small>/xuɑ1 səʔ/<sup>泰兴</sup></small> 品种，颜色<sup>\[泰兴\]</sup>：那个超市～多<sup>\[泰兴\]</sup>  
 1. 【[花生](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_shen.md#花生)】`hua1 shen` 花生  
 1. 【[花生米子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_shen_mi_zz.md#花生米子)】`hua1 shen mi3 zz` <small>/xuɑ1 səŋ mʝ3 t͡sɿ/<sup>泰兴</sup></small> 花生仁。<sup>\[泰兴\]</sup>  
-1. 【[花生酥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_shen_sv.md#花生酥)】`hua1 shen sv1` <sup>[兴化]</sup> 以花生的碎屑和莲糖为主要原料制成的酥糖。  
+1. 【[花生酥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_shen_sv.md#花生酥)】`hua1 shen sv1` <small>/xua1 sən su1/<sup>兴化</sup></small> 以花生的碎屑和蔗糖为主要原料制成的酥糖。<sup>\[兴化\]</sup>  
 1. 【[花生糖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_shen_tan.md#花生糖)】`hua1 shen tan2` <small>/xua1 sən tʰaŋ2/<sup>兴化</sup>, /xuɑ1 səŋ tʰɑŋ2/<sup>泰兴</sup></small> ① 由炒熟的花生米、砂糖和糖稀一起熬成，冷却后切成小方块。<sup>\[兴化\]</sup> ② 以花生仁为主要原料做成的糖，香脆可口。<sup>\[泰兴\]</sup>  
 1. 【[花生衣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_shen_i.md#花生衣)】`hua1 shen1 i1` <sup>[如东]</sup> 包裹花生米的皮，红色或淡红色，人中药，有止血作用。  
 1. 【[花生筢<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_shen_pa_r.md#花生筢<sub>儿</sub>)】`hua1 shen1 pa2 r` <sup>[如东]</sup> 农具。铁制，四齿，较短，有柄。用以锄花生。  
@@ -1436,45 +1435,44 @@
 1. 【[花头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_teu.md#花头)】`hua1 teu` <sup>[如东]</sup> 技俩：他在下耍甚的～？  
 1. 【[花头精](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_teu_jien.md#花头精)】`hua1 teu jien1` <sup>[东台]</sup> 名堂，花招，把戏，本领。（一般为贬义）  
 1. 【[花头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_teu.md#花头)】`hua1 teu2` <small>/xua1 tʰɤ2/<sup>兴化</sup>, /xuɑ1 tʰəɪ2/<sup>泰兴</sup></small> ① 花样或办法<sup>\[兴化\]</sup>：小王～着实不少，看他这回怎吖弄？<sup>\[兴化\]</sup> ② 花招<sup>\[兴化\]</sup>：他的～多，我俫玩不过他。<sup>\[兴化\]</sup> ③ 花色<sup>\[兴化\]</sup>：这块布～不丑。<sup>\[兴化\]</sup> ④ 花招，欺骗人的狡猾手段或者计策<sup>\[泰州\]</sup>：你少在他跟前玩～。<sup>\[泰州\]</sup> ⑤ 花招，手段<sup>\[泰兴\]</sup>：不要玩～<sup>\[泰兴\]</sup>  
-1. 【[花头经](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_teu_jien.md#花头经)】`hua1 teu2 jien1` <small>/xua1 tʰɤ2 t͡ɕin1/<sup>兴化</sup>, /xuɑ1 tʰəɪ2 t͡ɕiŋ1/<sup>泰兴</sup></small> ① 花招<sup>\[兴化\]</sup>：张老三虽不懂买驴人玩的～，但他明白……（兴文《羊肉烧藻菜》）<sup>\[兴化\]</sup> ② 谑称“花招”，欺骗人的手段、计策<sup>\[泰州\]</sup>：老李多精吖，你玩的这些～骗不了他。<sup>\[泰州\]</sup> ③ 花样，花招。<sup>\[泰兴\]</sup>：他的～多唻<sup>\[泰兴\]</sup>  
+1. 【[花头经](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_teu_jien.md#花头经)】`hua1 teu2 jien1` <small>/xua1 tʰɤ2 t͡ɕin1/<sup>兴化</sup>, /xuɑ1 tʰəɪ2 t͡ɕiŋ1/<sup>泰兴</sup></small> ① 花招<sup>\[兴化\]</sup>：张老三虽不懂买驴人玩的～，但他明白……（兴文：《羊肉烧藻菜》）<sup>\[兴化\]</sup> ② 谑称“花招”，欺骗人的手段、计策<sup>\[泰州\]</sup>：老李多精吖，你玩的这些～骗不了他。<sup>\[泰州\]</sup> ③ 花样，花招。<sup>\[泰兴\]</sup>：他的～多唻<sup>\[泰兴\]</sup>  
 1. 【[花田](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_tin.md#花田)】`hua1 tin2` <sup>[如东]</sup> 种植棉花的农田。  
 1. 【[花喜鹊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_xi_qiah.md#花喜鹊)】`hua1 xi3 qiah7` <sup>[兴化]</sup> 喜鹊。这个词常在儿歌中出现：～，尾巴长，娶啊老婆不要娘。  
 1. 【[花心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_xien.md#花心)】`hua1 xien1` <small>/xua1 ɕin1/<sup>兴化</sup>, /xua1 ɕiŋ1/<sup>泰县</sup></small> ① 追求异性的心态。<sup>\[如东\]</sup> ② 萝卜空心。<sup>\[兴化\]</sup> ③ 少男少女春心萌动。<sup>\[兴化\]</sup> ④ 被外界的光景吸引住了<sup>\[泰县\]</sup>：他玩吖～，这几天都不曾看书。<sup>\[泰县\]</sup> ⑤ 不专一，有配偶者移情其他人。<sup>\[泰州\]</sup>  
 1. 【[花心<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_xien_r.md#花心<sub>儿</sub>)】`hua1 xien1 r` <sup>[兴化]</sup> 花蕊。  
-1. 【[花形](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_xien.md#花形)】`hua1 xien2` <small>/xua1 ɕin2/<sup>兴化</sup>, /xua1 ɕiŋ2/<sup>泰县</sup></small> ① 形容衣衫蓝缕，蓬首垢面，像乞丐的样子<sup>\[兴化\]</sup>：你看他这个～，一点儿不要好。也说“花子形”。<sup>\[兴化\]</sup> ② 穿得破烂，不讲仪表<sup>\[泰县\]</sup>：你望你这个～，快家去打扮啊子。<sup>\[泰县\]</sup>  
+1. 【[花形](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_xien.md#花形)】`hua1 xien2` <small>/xua1 ɕin2/<sup>兴化</sup>, /xua1 ɕiŋ2/<sup>泰县</sup></small> ① 形容衣衫蓝缕，蓬首垢面，像乞丐的样子\[兴化：也说“花子形”。\]：你看他这个～，一点儿不要好。<sup>\[兴化\]</sup> ② 穿得破烂，不讲仪表<sup>\[泰县\]</sup>：你望你这个～，快家去打扮啊子。<sup>\[泰县\]</sup>  
 1. 【[花线槽<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_xin_co_r.md#花线槽<sub>儿</sub>)】`hua1 xin5 co2 r` <sup>[如皋]</sup> 装饰线槽，由花线刨儿刨出。  
 1. 【[花销](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_xio.md#花销)】`hua1 xio1` <small>/xuɑ1 ɕiɔ1/<sup>泰兴</sup></small> 开支，花费。<sup>\[如东\]</sup><sup>\[泰兴\]</sup>：今年～不少。<sup>\[如东\]</sup>  
 1. 【[花鱼斑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_y_baen.md#花鱼斑)】`hua1 y baen1` <small>/xuɑ1 y pɛ̃1/<sup>泰兴</sup></small> 空中形似鱼鳞的云彩<sup>\[泰兴\]</sup>：天上起啊～，明朝晒粮不要翻<sup>\[泰兴\]</sup>  
 1. 【[花鱼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_y.md#花鱼)】`hua1 y2` <small>/xua1 y2/<sup>兴化</sup>, /xua1 y2/<sup>如皋</sup>, /xuɑ1 y/<sup>泰兴</sup></small> 鲤鱼<sup>\[如皋\]</sup><sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰兴\]</sup>\[泰州：俗称鲤鱼，鳞上有小黑点如花，故名。\]  
 1. 【[花鱼尾子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_y_vei_zz.md#花鱼尾子)】`hua1 y2 vei3 zz` <sup>[如东]</sup> 门楣上套住门梃的横木，形状像花鱼尾子。  
-1. 【[花斋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_zhae.md#花斋)】`hua1 zhae1` <small>/xua1 t͡sɛ1/<sup>兴化</sup>, /xua1 t͡se1/<sup>泰县</sup></small> ① 信仰佛教的人间断吃斋，如眼光斋、准提斋等。相对于“长斋”<sup>\[兴化\]</sup>：……我还有一句话问问女菩萨：“你一年到头可还吃吃～？”（《广陵潮》六六）<sup>\[兴化\]</sup> ② 吃素的人间断吃荤。<sup>\[泰县\]</sup>  
+1. 【[花斋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_zhae.md#花斋)】`hua1 zhae1` <small>/xua1 t͡sɛ1/<sup>兴化</sup>, /xua1 t͡se1/<sup>泰县</sup></small> ① 信仰佛教的人间断吃斋，如眼光斋、准提斋等。相对于“长斋”<sup>\[兴化\]</sup>：“……我还有一句话问问女菩萨：你一年到头可还吃吃～？”（《广陵潮》六六）<sup>\[兴化\]</sup> ② 吃素的人间断吃荤。<sup>\[泰县\]</sup>  
 1. 【[花枝招展](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_zhr_zho_zhin.md#花枝招展)】`hua1 zhr1 zho1 zhin3` <sup>[泰州]</sup> 女子打扮得十分艳丽：这个马马儿天天打扮得～的去上班。  
 1. 【[花子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_zz.md#花子)】`hua1 zz` <small>/xua1 t͡sɿ/<sup>兴化</sup>, /xua1 t͡sɿ/<sup>如皋</sup>, /xuɑ1 t͡sɿ/<sup>泰兴</sup>, /xua1 t͡se/<sup>泰县</sup></small> ① 脚料<sup>\[如皋\]</sup>：小麦～。<sup>\[如皋\]</sup> ② 乞丐。<sup>\[兴化\]</sup><sup>\[泰县\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>：那边来啊个～。<sup>\[泰县\]</sup>｜讨饭～。<sup>\[泰州\]</sup> ③ 倾倒油酒时产生的气泡。<sup>\[兴化\]</sup> ④ 水面上的油渍<sup>\[兴化\]</sup>：油～滂滂的。<sup>\[兴化\]</sup> ⑤ 木工敲铁钉的节奏；工人数物（如数蛋）时的节奏。<sup>\[兴化\]</sup>  
 1. 【[花子打架](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_zz_da_jia.md#花子打架)】`hua1 zz da3 jia5` <small>/xua1 t͡sɿ ta3 t͡ɕia5/<sup>兴化</sup>, /xuɑ1 t͡sɿ tɑ3 t͡ɕiɑ5/<sup>泰兴</sup></small> ① ［喻］形容某项活动档次低或安排、操作得乱糟糟的。<sup>\[东台\]</sup> ② 旧谓穷戏班行头破旧，演技极差<sup>\[兴化\]</sup>：这个本地杂凑班子如同～，有甚的看头？<sup>\[兴化\]</sup> ③ 比喻戏曲演出中的演员行头、演技太差给人乱糟糟的感觉<sup>\[泰州\]</sup>：今朝晚上这几个节目没得意思，～。<sup>\[泰州\]</sup> ④ 喻不懂行的硬拼凑在一起搞内行的东西。<sup>\[泰兴\]</sup>：他佼几个搞甚的电子技术，不过是～。<sup>\[泰兴\]</sup>  
 1. 【[花子交易](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_zz_jio_i.md#花子交易)】`hua1 zz jio1 i` <sup>[泰州]</sup> ① 比喻收入少的职业：一个月就拿啊这两个钱，还要受气，这种～老子不想做啊。 ② 比喻脏苦累的职业：你不要望收荒货这个～，脏是脏点儿，还是能弄两个钱的。  
-1. 【[花子形](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_zz_xien.md#花子形)】`hua1 zz xien2` <small>/xua1 t͡sɿ ɕin2/<sup>兴化</sup></small> ① 形容衣衫蓝缕，蓬首垢面，像乞丐的样子。<sup>\[兴化\]</sup> ② 就像叫花子的样子，指人衣衫不整、邋遢的样子<sup>\[泰州\]</sup>：就这副～上人家去啊？<sup>\[泰州\]</sup>  
+1. 【[花子形](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_zz_xien.md#花子形)】`hua1 zz xien2` <small>/xua1 t͡sɿ ɕin2/<sup>兴化</sup></small> ① 形容衣衫蓝缕，蓬首垢面，像乞丐的样子。\[兴化：同“花形”。\] ② 就像叫花子的样子，指人衣衫不整、邋遢的样子<sup>\[泰州\]</sup>：就这副～上人家去啊？<sup>\[泰州\]</sup>  
 1. 【[𠝐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua.md#𠝐)】`hua1` <small>/xua1/<sup>如皋</sup></small> ① 剖开 ② 化整为零<sup>\[如皋\]</sup>：把大钱～开。<sup>\[如皋\]</sup>  
 1. 【[𠝐芦穄](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_lv_ji.md#𠝐芦穄)】`hua1 lv2 ji1` 吃芦穄的时候用把外皮咬下。  
 1. 【[□六](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_loh.md#□六)】`hua2 loh8` <sup>[如皋]</sup> ① 不牢固：这张椅子太～，才用吖几天就坏啊。 ② 这顿饭吃得～。  
 1. 【[□六货](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_loh_hu.md#□六货)】`hua2 loh8 hu5` <sup>[如皋]</sup> 粗制滥造的不牢固的器物。  
-1. 【[划](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua.md#划)】`hua2` <small>/xua2/<sup>兴化</sup>, /xua2/<sup>如皋</sup></small> ① 见“匡”。<sup>\[如皋\]</sup> ② 算、算得<sup>\[兴化\]</sup>：这块布四尺，买啊二十七块钱，～不到七块一尺。<sup>\[兴化\]</sup>｜一个月做两百只，其中歇咖五天，一天～做八只。‖也作“划到”。<sup>\[兴化\]</sup> ③ 购买多个同一品种货物的平均价钱<sup>\[泰州\]</sup>：二十斤米60块钱，～3块钱一斤。<sup>\[泰州\]</sup>｜65个平方52万，一个平方～到8000。<sup>\[泰州\]</sup>  
+1. 【[划](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua.md#划)】`hua2` <small>/xua2/<sup>兴化</sup>, /xua2/<sup>如皋</sup></small> ① 见“匡”。<sup>\[如皋\]</sup> ② 算、算得\[兴化：也说“划到”。\]：这块布四尺，买啊二十七块钱，～不到七块一尺。<sup>\[兴化\]</sup>｜一个月做两百只，其中歇咖五天，一天～做八只。<sup>\[兴化\]</sup> ③ 购买多个同一品种货物的平均价钱<sup>\[泰州\]</sup>：二十斤米60块钱，～3块钱一斤。<sup>\[泰州\]</sup>｜65个平方52万，一个平方～到8000。<sup>\[泰州\]</sup>  
 1. 【[划不来](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_beh_lae.md#划不来)】`hua2 beh7 lae2` <small>/xua2 pəʔ7 lɛ2/<sup>如皋</sup></small> 不合算。<sup>\[如东\]</sup><sup>\[如皋\]</sup>：卖这种材料～。<sup>\[如东\]</sup>  
-1. 【[划差子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_chae_zz.md#划差子)】`hua2 chae1 zz` <sup>[兴化]</sup> 二十世纪六十年代前，乡、村接送工作人员的小木船，也称差船。  
+1. 【[划差子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_chae_zz.md#划差子)】`hua2 chae1 zz` <small>/xua2 t͡sʰɛ1 t͡sɿ/<sup>兴化</sup></small> 20世纪六十年代前，乡、村接送工作人员的小木船，沿袭旧称～。\[兴化：同“差船”。\]  
 1. 【[划得来](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_deh_lae.md#划得来)】`hua2 deh7 lae2` <sup>[如皋]</sup> 划算  
-1. 【[划到](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_do.md#划到)】`hua2 do5` <small>/xua2 tɔ5/<sup>兴化</sup>, /xua2 tɔ5/<sup>如皋</sup></small> ① 估算可达到。<sup>\[如皋\]</sup> ② 约等于<sup>\[东台\]</sup>：一斤玉米～块把钱<sup>\[东台\]</sup>｜他同我平班，～是我哥哥。<sup>\[东台\]</sup> ③ 算，算的。<sup>\[兴化\]</sup>  
+1. 【[划到](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_do.md#划到)】`hua2 do5` <small>/xua2 tɔ5/<sup>兴化</sup>, /xua2 tɔ5/<sup>如皋</sup></small> ① 估算可达到。<sup>\[如皋\]</sup> ② 约等于<sup>\[东台\]</sup>：一斤玉米～块把钱<sup>\[东台\]</sup>｜他同我平班，～是我哥哥。<sup>\[东台\]</sup> ③ 算、算得。\[兴化：同“划”。\]  
 1. 【[划风](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_fon.md#划风)】`hua2 fon1` <sup>[泰县]</sup> 猪耳朵。  
 1. 【[划划](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_hua.md#划划)】`hua2 hua` <sup>[如皋]</sup> 见“匡”。  
 1. 【[划廉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_lin.md#划廉)】`hua2 lin2` <sup>[兴化]</sup> 价格便宜：买园户的菜比较～。  
-1. 【[划锹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_qio.md#划锹)】`hua2 qio1` <sup>[兴化]</sup> 一种划船工具：他拿了一把～，跳上小船只顾荡。‖也作“划桡”。  
-1. 【[划水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_shuei.md#划水)】`hua2 shuei3` <small>/xua2 suəi3/<sup>兴化</sup>, /xua2 suei3/<sup>如皋</sup>, /xua2 ɕyəɪ3/<sup>泰县</sup></small> ① 用工具在水中向前划动。<sup>\[如东\]</sup>：用桨～。<sup>\[如东\]</sup> ② 鱼鳍。<sup>\[如东\]</sup><sup>\[如皋\]</sup><sup>\[兴化\]</sup><sup>\[泰县\]</sup><sup>\[泰州\]</sup>：红烧～。<sup>\[泰州\]</sup> ③ 向后拨水为划水<sup>\[如皋\]</sup>：鸭子～。<sup>\[如皋\]</sup> ④ 游泳。<sup>\[泰县\]</sup> ⑤ （《泰县方言志》记义项“鱼”（原文“①鱼②鳍”），存疑。）<sup>\[泰县\]</sup>  
+1. 【[划锹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_qio.md#划锹)】`hua2 qio1` <small>/xua2 t͡ɕʰiɔ1/<sup>兴化</sup></small> 一种划船工具\[兴化：《兴化方言词典》作“划楸”。也作“划桡”。\]：他拿了一把～，跳上小船只顾荡。<sup>\[兴化\]</sup>  
+1. 【[划水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_shuei.md#划水)】`hua2 shuei3` <small>/xua2 suəi/<sup>兴化</sup>, /xua2 suei3/<sup>如皋</sup>, /xua2 ɕyəɪ3/<sup>泰县</sup></small> ① 用工具在水中向前划动。<sup>\[如东\]</sup>：用桨～。<sup>\[如东\]</sup> ② 鱼鳍。<sup>\[如东\]</sup><sup>\[如皋\]</sup><sup>\[兴化\]</sup><sup>\[泰县\]</sup><sup>\[泰州\]</sup>：红烧～。<sup>\[泰州\]</sup> ③ 向后拨水为划水<sup>\[如皋\]</sup>：鸭子～。<sup>\[如皋\]</sup> ④ 游泳。<sup>\[泰县\]</sup> ⑤ （《泰县方言志》记义项“鱼”（原文“①鱼②鳍”），存疑。）<sup>\[泰县\]</sup>  
 1. 【[划算](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_sun.md#划算)】`hua2 sun5` <small>/xua2 sũ5/<sup>兴化</sup></small> ① 上算，合算，划得来。<sup>\[如东\]</sup><sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup>：用这种材料～。<sup>\[如东\]</sup>｜……一看是郑板桥画的扇子，个个都惊呆了。只二两银子，太～了！（《郑板桥传说·大年初一卖扇子》）<sup>\[兴化\]</sup>｜5块钱买啊4斤青菜，蛮～的。<sup>\[泰州\]</sup> ② 盘算、计算<sup>\[兴化\]</sup>：～下来这笔生意还是不能做。<sup>\[兴化\]</sup>  
-1. 【[划周](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_zheu.md#划周)】`hua2 zheu1` <sup>[兴化]</sup> 为小孩贺周岁。“划”也读va2。  
+1. 【[划周](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_zheu.md#划周)】`hua2 zheu1` <small>/xua2 t͡sɤ1/<sup>兴化</sup></small> 为小孩贺周岁。\[兴化：《兴化方言词典》“划”也读 [ua˧˦]。\]  
 1. 【[划子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_zz.md#划子)】`hua2 zz` <small>/xua2 t͡se/<sup>泰县</sup></small> 桨。<sup>\[泰县\]</sup>  
 1. 【[华乐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_lah.md#华乐)】`hua2 lah` <sup>[东台]</sup> ① 不切实际的奢侈、浮华。 ② 快活。  
-1. 【[华乐天宫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_lah_tin_gon.md#华乐天宫)】`hua2 lah8 tin1 gon1` <sup>[兴化]</sup> 形容建筑物的装璜或装饰富丽堂皇：周老二做生意发咖财，把家里装璜得～的。  
 1. 【[华录](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_loh.md#华录)】`hua2 loh8` <sup>[如东]</sup> 质量不好：这些东西都是一些～货。  
 1. 【[华妙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_mio.md#华妙)】`hua2 mio` <small>/xua2 miɔ/<sup>兴化</sup>, /xua2 miɔ/<sup>泰县</sup></small> ① 布置、装饰很讲究、华丽<sup>\[兴化\]</sup>：新娘子房布置得蛮～的。<sup>\[兴化\]</sup> ② 漂亮<sup>\[泰县\]</sup>：这人长得～。<sup>\[泰县\]</sup>  
-1. 【[华宗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_zon.md#华宗)】`hua2 zon1` <sup>[兴化]</sup> ① 显贵的家族：恭维对方的同姓、同宗｜你家～当上吖校长。 ② 面谀同姓的人：“老施主，与贫僧是～。”（《西游记》十四）  
+1. 【[华宗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_zon.md#华宗)】`hua2 zon1` <small>/xua2 t͡soŋ1/<sup>兴化</sup></small> ① 显贵的家族\[兴化：恭维对方的同姓、同宗\]：你家～当上吖校长。<sup>\[兴化\]</sup> ② 面谀同姓的人<sup>\[兴化\]</sup>：“老施主，与贫僧是～。”（《西游记》十四）<sup>\[兴化\]</sup>  
 1. 【[□](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua.md#□)】`hua3` <sup>[如皋]</sup> ① 极破碎：茶杯儿捱打啊～啊。 ② 呈溶融状：肉捱煮啊～啊。  
 1. 【[划廉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_lin.md#划廉)】`hua5 lin2` <small>/xua5 niɪ̃2/<sup>泰县</sup></small> 便宜<sup>\[泰县\]</sup>：这笔交易蛮～的。<sup>\[泰县\]</sup>  
 1. 【[化](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua.md#化)】`hua5` <sup>[泰州]</sup> ① 固体融化为液体：天温暖和唻，河里～啊冻唻。 ② 结晶体遇水融化：～点ㄦ糖水吃吃。  
@@ -1482,7 +1480,6 @@
 1. 【[化骨丹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_gueh_daen.md#化骨丹)】`hua5 gueh7 daen1` <sup>[东台]</sup> 意同“化砟儿”，即败家子。  
 1. 【[化灰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_huei.md#化灰)】`hua5 huei1` <small>/xua5 xuəi1/<sup>兴化</sup></small> ① （喻）像化为灰尘那样一无所有<sup>\[兴化\]</sup>：他是穷得～的光蛋一个，甚的事都玩得出来。<sup>\[兴化\]</sup> ② 比喻坏到极点<sup>\[泰州\]</sup>：这个人偷吃筢拿全花色，惚咖～唻。<sup>\[泰州\]</sup>  
 1. 【[化库](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_kv.md#化库)】`hua5 kv5` <small>/xua5 kʰu5/<sup>兴化</sup></small> ① 在祭祀死者或祖先时，用芦苇扎成纸屋，这种屋叫做库。里边放置纸箱、衣服、金元宝、银元宝等物。祭祀活动结束时，灼化，叫做化库。<sup>\[如东\]</sup> ② 迷信的人将纸钱、锡箔等放进纸扎的“库房”里焚化给亡魂<sup>\[兴化\]</sup>：“阳间有烧房～的事，有用没用呢？”（《老残游记》二·九）<sup>\[兴化\]</sup> ③ （喻）挥霍无度，用钱像～。<sup>\[兴化\]</sup> ④ 迷信者将纸钱、锡箔元宝之类放进纸扎的金库里焚烧给亡灵。<sup>\[泰州\]</sup>  
-1. 【[化乐天宫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_lah_tin_gon.md#化乐天宫)】`hua5 lah8 tin1 gon1` <sup>[泰州]</sup> ① （泰州音hua1） ② 佛教所指化乐天的宫殿。 ③ 居室富丽堂皇的样子：他把新房子装修得～似的。 ④ 花天酒地、无忧无虑的快乐生活：他家里有的是钱，他没得心思想，吃喝玩乐，～，想做甚的做甚的。  
 1. 【[化脓](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_non.md#化脓)】`hua5 non2` <sup>[如东]</sup> 疮口出现脓水。  
 1. 【[化千张](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_qin_zhan.md#化千张)】`hua5 qin1 zhan1` <sup>[如皋]</sup> 丧俗。初丧，孝子跪在灵前，向现在盆水中的铁锅内一张一张地烧化一千张毛丈纸，以求老鬼不欺新鬼。  
 1. 【[化肉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_roh.md#化肉)】`hua5 roh8` <sup>[如皋]</sup> 詈语。指解大便。  
@@ -1491,7 +1488,7 @@
 1. 【[化生鬼<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_shen_guei_r.md#化生鬼<sub>儿</sub>)】`hua5 shen1 guei3 r` <sup>[如皋]</sup> 见“化生”。  
 1. 【[化生货](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_shen_hu.md#化生货)】`hua5 shen1 hu5` <sup>[如皋]</sup> 见“化生”。  
 1. 【[化生窑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_shen_io.md#化生窑)】`hua5 shen1 io2` <sup>[东台]</sup> 原东台“敕赐三昧寺”对河庙田“十五亩”上，历代高僧墓园旁。  
-1. 【[化砟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_zha.md#化砟)】`hua5 zha3` <sup>[兴化]</sup> 形容品性极坏尤指挥霍浪费的恶习：这个小伙坏啊～。  
+1. 【[化砟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_zha.md#化砟)】`hua5 zha3` <small>/xua5 t͡sa3/<sup>兴化</sup></small> 形容品性极坏，尤指挥霍浪费的恶习\[兴化：《兴化方言词典》作“化渣”。\]：这个小伙坏啊～！<sup>\[兴化\]</sup>  
 1. 【[化砟<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_zha_r.md#化砟<sub>儿</sub>)】`hua5 zha3 r` <sup>[东台]</sup> ［喻］败家子。（砟，碎块）  
 1. 【[化纸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_zhr.md#化纸)】`hua5 zhr3` <small>/xuɑ5 t͡sɿ3/<sup>泰兴</sup></small> 烧化纸钱，迷信认为可供亡者在冥间当货币使用。<sup>\[泰兴\]</sup>  
 1. 【[化纸缸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_zhr_gan.md#化纸缸)】`hua5 zhr3 gan1` <sup>[兴化]</sup> ① 置于灵前焚化纸钱用的小缸（或铁锅）。 ② （讽）嘲讽挥金如土的败家子：他哪许是人吖？他是个～吖！  
@@ -1517,19 +1514,19 @@
 1. 【[画十字](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_sheh_cz.md#画十字)】`hua6 sheh8 cz6` <small>/xua6 səʔ8 t͡sʰɿ6/<sup>兴化</sup></small> ① 画押。<sup>\[兴化\]</sup> ② （喻）形容酒后走路不稳，脚下像是～。<sup>\[兴化\]</sup> ③ 比喻写下书面保证<sup>\[泰州\]</sup>：你这个人怎吖这吖不相信人，难不成还要画个十字把你，你才得相信。<sup>\[泰州\]</sup>  
 1. 【[画地图](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_ti_tv.md#画地图)】`hua6 ti6 tv2` <sup>[东台]</sup> 戏指小孩子睡觉时来尿，或者成年男子遗精留下的斑。  
 1. 【[画线](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_xin.md#画线)】`hua6 xin5` <sup>[如东]</sup> 用画齿在木料上画线条。  
-1. 【[画招](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_zho.md#画招)】`hua6 zho1` <small>/xua6 t͡sɔ1/<sup>兴化</sup>, /xua1 t͡sɔ1/<sup>如皋</sup></small> ① 招认并画押。<sup>\[如东\]</sup>：小偷已经～。<sup>\[如东\]</sup> ② 承认错误。<sup>\[如东\]</sup> ③ 招认并画押。今作认错<sup>\[如皋\]</sup>：伢儿软调皮，他惹啊祸，你寻到他，他就～画不及。<sup>\[如皋\]</sup> ④ 旧时，人犯在供状上画十字，表示所供属实<sup>\[兴化\]</sup>：招房飞笔写了口供。边公阅了，发令管九画了招。（《岐路灯》六四）<sup>\[兴化\]</sup> ⑤ 表示承认<sup>\[兴化\]</sup>：“这个，那个……我办了，我办了！”何九吓得连连～。（《武松》二）<sup>\[兴化\]</sup> ⑥ 保证今后不再犯<sup>\[兴化\]</sup>：小孩连忙～<sup>\[兴化\]</sup>｜“下回不咖。”<sup>\[兴化\]</sup>  
+1. 【[画招](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_zho.md#画招)】`hua6 zho1` <small>/xua6 t͡sɔ1/<sup>兴化</sup>, /xua1 t͡sɔ1/<sup>如皋</sup></small> ① 招认并画押。<sup>\[如东\]</sup>：小偷已经～。<sup>\[如东\]</sup> ② 承认错误。<sup>\[如东\]</sup> ③ 招认并画押。今作认错<sup>\[如皋\]</sup>：伢儿软调皮，他惹啊祸，你寻到他，他就～画不及。<sup>\[如皋\]</sup> ④ 旧时，人犯在供状上画十字，表示所供属实<sup>\[兴化\]</sup>：招房飞笔写了口供。边公阅了，发令管九画了招。（《岐路灯》六四）<sup>\[兴化\]</sup> ⑤ 表示承认<sup>\[兴化\]</sup>：“这个，那个……我办了，我办了！”何九吓得连连～。（《武松》二）<sup>\[兴化\]</sup> ⑥ 保证今后不再犯<sup>\[兴化\]</sup>：小孩连忙～：“下回不咖。”<sup>\[兴化\]</sup>  
 1. 【[话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua.md#话)】`hua6` <small>/xua1/<sup>泰县</sup></small> 想<sup>\[泰县\]</sup>：我心里～他咋还不曾来的。<sup>\[泰县\]</sup>  
 1. 【[话把<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_ba_r.md#话把<sub>儿</sub>)】`hua6 ba3 r` <sup>[如东]</sup> 口实：不要把～落咖人家嘴里。  
 1. 【[话把子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_ba_zz.md#话把子)】`hua6 ba5 zz` <small>/xua6 pa5 t͡sɿ/<sup>兴化</sup>, /xua1 pa5 t͡sɿ/<sup>如皋</sup>, /xuɑ1 pɑ5 t͡sɿ/<sup>泰兴</sup></small> ① 后半截话<sup>\[如皋\]</sup>：打你的～啦，我要问你……。<sup>\[如皋\]</sup> ② 话柄，被人当着谈资笑料的言论或行为<sup>\[兴化\]</sup>：这种事做不得，免得一世的～。<sup>\[兴化\]</sup> ③ 说话的语气、口吻。<sup>\[泰兴\]</sup>  
 1. 【[话欛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_ba.md#话欛)】`hua6 ba5` <sup>[泰州]</sup> 话柄，指不慎重的言语、行为成为舆论攻击的口实：你为这些小事落个～下来，真的值不得。  
 1. 【[话柄<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_bien_r.md#话柄<sub>儿</sub>)】`hua6 bien5 r` <sup>[如东]</sup> 口实。  
-1. 【[话茬<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_cha_r.md#话茬<sub>儿</sub>)】`hua6 cha5 r` <sup>[兴化]</sup> ① 语言中的漏洞。 ② 说话时的停顿处：我接住他的一，把他说咖一遍。  
+1. 【[话岔<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_cha_r.md#话岔<sub>儿</sub>)】`hua6 cha5 r` <small>/xua6 t͡sʰa5 ɚ/<sup>兴化</sup></small> ① 语言中的漏洞。<sup>\[兴化\]</sup> ② 说话时的停顿处<sup>\[兴化\]</sup>：我接住他的～，把他说咖一遍。<sup>\[兴化\]</sup>  
 1. 【[话长路远](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_chan_lv_iun.md#话长路远)】`hua6 chan2 lv6 iun3` <sup>[如皋]</sup> 叹语。表内容多且久远：提及往事就～吖。  
 1. 【[话音](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_ien.md#话音)】`hua6 ien1` <sup>[泰州]</sup> 说话的语气中透露出的话外之意：听她的话音像是对出书这件事的兴趣不高。  
 1. 【[话口](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_keu.md#话口)】`hua6 keu3` <small>/xua6 kʰɤ3/<sup>兴化</sup>, /xuɑ1 kʰəɪ3/<sup>泰兴</sup></small> 口气、口风<sup>\[兴化\]</sup><sup>\[泰兴\]</sup>：听他的～像是不同意。<sup>\[兴化\]</sup>｜～不小<sup>\[泰兴\]</sup>  
-1. 【[话篓子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_leu_zz.md#话篓子)】`hua6 leu3 zz` <sup>[兴化]</sup> （讽）饶舌的人：你惹上他，等于把～倒下来啊。  
+1. 【[话篓子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_leu_zz.md#话篓子)】`hua6 leu3 zz` <small>/xua6 lɤ3 t͡sɿ/<sup>兴化</sup></small> （讽）饶舌的人<sup>\[兴化\]</sup>：你惹上他，等于把～倒下来啊！<sup>\[兴化\]</sup>  
 1. 【[话痨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_lo.md#话痨)】`hua6 lo2` <small>/xua6 lɔ2/<sup>兴化</sup></small> ① （讽）言语过多的人<sup>\[兴化\]</sup>：他一天到晚不住嘴的说，就像得咖～。<sup>\[兴化\]</sup> ② 话多，见人就说个不停的人。<sup>\[泰州\]</sup>  
-1. 【[话语](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_y.md#话语)】`hua6 y3` <sup>[兴化]</sup> ① 反映人们生活经验或愿望的俗语、谚语等：邻居好，赛全宝，这是有的。 ② 话柄：做新女婚时捱捉弄，倒留下～来啊。  
+1. 【[话语](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hua_y.md#话语)】`hua6 y` <small>/xua6 y/<sup>兴化</sup></small> ① 反映人们生活经验或愿望的俗语、谚语等<sup>\[兴化\]</sup>：邻居好，赛金宝，这是有～的。<sup>\[兴化\]</sup> ② 话柄<sup>\[兴化\]</sup>：做新女婿时捱捉弄，倒留下～来啊。<sup>\[兴化\]</sup>  
 1. 【[竵竵嘴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_huae_jy.md#竵竵嘴)】`huae1 huae1 jy3` <sup>[如东]</sup> 偷偷地打招呼，出主意：张六朝王三～，教他不要说话。  
 1. 【[竵嘴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_jy.md#竵嘴)】`huae1 jy3` <sup>[如皋]</sup> 呶嘴以示意。  
 1. 【[竵嘴<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_jy_r.md#竵嘴<sub>儿</sub>)】`huae1 jy3 r` <small>/xuɛ1 t͡ɕy˞3/<sup>如皋</sup></small> ① 嘴巴歪斜。<sup>\[如东\]</sup> ② 嘴巴歪斜的人。<sup>\[如东\]</sup> ③ 口形不正。<sup>\[如皋\]</sup>  
@@ -2502,7 +2499,7 @@
 1. 【[胡桩子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_zhuan_zz.md#胡桩子)】`hv2 zhuan1 zz` <sup>[兴化]</sup> 刚露出皮肤的胡茬儿。  
 1. 【[胡子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_zz.md#胡子)】`hv2 zz` <small>/xu2 t͡sɿ/<sup>兴化</sup></small> ① 生长在嘴周围和脸颊部位的毛，较粗硬。<sup>\[如东\]</sup> ② 有神经质的人<sup>\[兴化\]</sup>：他是个～，说话颠三倒四的。<sup>\[兴化\]</sup>  
 1. 【[胡子拉碴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_zz_la_cha.md#胡子拉碴)】`hv2 zz la1 cha` 形容满面胡子未加修饰。<sup>\[如东\]</sup><sup>\[泰州\]</sup>  
-1. 【[胡子擸𢶍](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_zz_laeh_saeh.md#胡子擸𢶍)】`hv2 zz laeh7 saeh7` <small>/xu2 t͡sɿ læʔ7 sæʔ7/<sup>兴化</sup></small> 形容满脸胡须未加修饰<sup>\[兴化\]</sup>：他～的也不怕人恶嫌。<sup>\[兴化\]</sup>  
+1. 【[胡子擸𢶍](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_zz_laeh_saeh.md#胡子擸𢶍)】`hv2 zz laeh8 saeh` <small>/xu2 t͡sɿ læʔ7 sæʔ7/<sup>兴化</sup></small> 形容满脸胡须未加修饰<sup>\[兴化\]</sup>：他～的也不怕人恶嫌。<sup>\[兴化\]</sup>  
 1. 【[胡子鲇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_zz_nin.md#胡子鲇)】`hv2 zz nin2` <sup>[如皋]</sup> 鲇鱼。因有鬚，俗称泥八儿。  
 1. 【[胡子云](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_zz_yen.md#胡子云)】`hv2 zz yen2` <sup>[如皋]</sup> 云景，若关羽之美髯横贯长天。  
 1. 【[胡子桩<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_zz_zhuan_r.md#胡子桩<sub>儿</sub>)】`hv2 zz zhuan1 r` <sup>[如皋]</sup> 胡茬儿。  
@@ -2558,7 +2555,7 @@
 1. 【[护](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv.md#护)】`hv6` <sup>[东台]</sup> 尽力照顾、保卫：爱～/救～/～理/～林/～航。  
 1. 【[护短](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_dun.md#护短)】`hv6 dun3` <sup>[如东]</sup> 包庇不好的习惯、行为：对伢儿的坏习惯不能～。  
 1. 【[护月](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_iuh.md#护月)】`hv6 iuh8` <sup>[兴化]</sup> 月蚀。  
-1. 【[护日](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_rih.md#护日)】`hv6 leh8` <small>/xu6 ləʔ8/<sup>兴化</sup></small> 日蚀。<sup>\[兴化\]</sup>  
+1. 【[护日](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_leh.md#护日)】`hv6 leh8` <small>/xu6 ləʔ8/<sup>兴化</sup></small> 日蚀。<sup>\[兴化\]</sup>  
 1. 【[护被](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_pi.md#护被)】`hv6 pi6` <sup>[如皋]</sup> 加盖在上面的被子。  
 1. 【[护被单头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_pi_daen_teu.md#护被单头)】`hv6 pi6 daen1 teu2` <sup>[如皋]</sup> 被头易脏，用一块布护上，经常拆洗以保持清洁。  
 1. 【[护袖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_qieu.md#护袖)】`hv6 qieu6` <small>/xu6 ɕiɤ5/<sup>兴化</sup>, /fʋ1 t͡ɕʰiɤɯ1/<sup>泰兴</sup></small> 袖套。套在袖子外，挡脏或防破损。<sup>\[兴化\]</sup><sup>\[泰州\]</sup>\[泰兴：护肩、护膝等均为保护肩、膝的用品。\]  

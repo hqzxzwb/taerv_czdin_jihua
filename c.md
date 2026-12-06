@@ -12,7 +12,7 @@
 1. 【[才不轻哎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_beh_qien_ngae.md#才不轻哎)】`cae2 beh7 qien1 ngae` <sup>[东台]</sup> （口头禅）表示惊讶或否定，意思是哪有这样：你说我年收入有十万？～，一半都不到！  
 1. 【[才调<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_dio_r.md#才调<sub>儿</sub>)】`cae2 dio5 r` <sup>[兴化]</sup> ① 才情：“……我必定要拣一个绝好的人物，模样儿，～，性情儿，一件也少不得……”（《广陵潮》七） ② 牙齿的隐语，有人早晨忌说“牙”字，则以～代之。  
 1. 【[才间](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_gaen.md#才间)】`cae2 gaen1` <small>/t͡sʰe2 kɛ̃1/<sup>泰县</sup></small> 刚才<sup>\[泰县\]</sup><sup>\[泰州\]</sup>：他～就走啊。<sup>\[泰县\]</sup>｜老王～过来寻你的，你正好出去啊。<sup>\[泰州\]</sup>  
-1. 【[才刚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_gan.md#才刚)】`cae2 gan1` <small>/t͡sʰɛ2 kaŋ1/<sup>兴化</sup></small> 刚才<sup>\[兴化\]</sup>  
+1. 【[才刚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_gan.md#才刚)】`cae2 gan1` <small>/t͡sʰɛ2 kaŋ1/<sup>兴化</sup></small> 刚才<sup>\[兴化\]</sup>：“～老爷还问叔叔呢……”（《红楼梦》六四）<sup>\[兴化\]</sup>  
 1. 【[才好](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_ho.md#才好)】`cae2 ho3` <sup>[兴化]</sup> ① 表示对某件事物的强调：中午车流高峰，小学生放学有家长接下子～哩！ ② 表幸灾乐祸的语气：～，不听老人言，出事啊吧？  
 1. 【[才央<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_ian_r.md#才央<sub>儿</sub>)】`cae2 ian1 r` <sup>[东台]</sup> “才将”的轻读，刚才。  
 1. 【[才将](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_jian.md#才将)】`cae2 jian1` <small>/t͡ɕʰiɛ2 t͡ɕiɑŋ1/<sup>泰兴</sup></small> 刚才<sup>\[东台\]</sup><sup>\[泰兴\]</sup>：他～还在这块的，不曾走远。<sup>\[东台\]</sup>  
@@ -38,9 +38,9 @@
 1. 【[财神节](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_shen_jih.md#财神节)】`cae2 shen2 jih7` <sup>[如皋]</sup> 正月十七，五路财神香期。  
 1. 【[财神庙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_shen_mio.md#财神庙)】`cae2 shen2 mio6` <sup>[如皋]</sup> 供奉财神菩萨的庙。如皋财神庙原在城西北。  
 1. 【[财神日](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_shen_rih.md#财神日)】`cae2 shen2 rih8` <sup>[如皋]</sup> 正月初五，赵公明元帅升帐定为香期，开巾、开工。  
-1. 【[财神日子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_shen_rih_zz.md#财神日子)】`cae2 shen2 rih8 zz` <small>/t͡sʰɛ2 sən2 iɪʔ8 t͡sɿ/<sup>兴化</sup>, /t͡ɕʰiɛ2 səŋ iʔ8 t͡sɿ/<sup>泰兴</sup></small> ① 旧俗正月初五为～，家家黎明即起，忙于接财神，取一年中“财源茂盛”的吉兆。<sup>\[兴化\]</sup> ② 正月初五，民间以为财神赵公元帅一年之中仅在此日下凡来到人间，家家黎明即起，燃放爆竹，迎接财神，故名。<sup>\[泰州\]</sup> ③ 民俗。传正月初五为财神日，家家祭供，燃放鞭炮，迎接财神光临，商店开张。<sup>\[泰兴\]</sup>  
+1. 【[财神日子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_shen_rih_zz.md#财神日子)】`cae2 shen2 rih8 zz` <small>/t͡sʰɛ2 sən2 iɪʔ8 t͡sɿ/<sup>兴化</sup>, /t͡ɕʰiɛ2 səŋ iʔ8 t͡sɿ/<sup>泰兴</sup></small> ① 旧俗正月初五为～，家家黎明即起，忙于接财神，取一年中“财源茂盛”的吉兆。\[兴化：《兴化方言词典》“日”注ləʔ˥。\] ② 正月初五，民间以为财神赵公元帅一年之中仅在此日下凡来到人间，家家黎明即起，燃放爆竹，迎接财神，故名。<sup>\[泰州\]</sup> ③ 民俗。传正月初五为财神日，家家祭供，燃放鞭炮，迎接财神光临，商店开张。<sup>\[泰兴\]</sup>  
 1. 【[财神团<sub>儿</sub>、财神糕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_shen_tun_r.md#财神团<sub>儿</sub>、财神糕)】`cae2 shen2 tun2 r cae2 shen2 go1` <sup>[如皋]</sup> 敬财神专做的米团和长方形米粉糕，上有财神像或图戳。  
-1. 【[财爻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_xio.md#财爻)】`cae2 xio` <sup>[兴化]</sup> 财气，“爻”为卦象。多作否定句式：这许不是～，你最好远处发财。  
+1. 【[财爻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_xio.md#财爻)】`cae2 xio` <small>/t͡sʰɛ2 ɕiɔ/<sup>兴化</sup></small> 财气，“爻”为卦象。多作否定句式<sup>\[兴化\]</sup>：这块不是～，你最好远处发财。<sup>\[兴化\]</sup>  
 1. 【[彩礼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_li.md#彩礼)】`cae3 li3` <small>/t͡ɕʰiɛ3 lʝ3/<sup>泰兴</sup></small> 彩礼，聘礼<sup>\[东台\]</sup><sup>\[泰兴\]</sup>  
 1. 【[彩刨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_po.md#彩刨)】`cae3 po6` <sup>[兴化]</sup> 木工用来刨花边的刨子。  
 1. 【[彩水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_shuei.md#彩水)】`cae3 shuei3` <sup>[如皋]</sup> 踏水有奖比赛。彩，奖。  
@@ -55,7 +55,7 @@
 1. 【[踩藕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_ngeu.md#踩藕)】`cae3 ngeu3` <small>/t͡sʰɛ3 ŋei3/<sup>如皋</sup>, /t͡ɕʰyɛ3 ŋəɪ3/<sup>泰兴</sup></small> ① 踩探藕的位置\[如皋：收获藕时先用脚踩，确定方位，再挖。\]\[泰兴：秋后收获成熟荷藕的方法。以双脚在污泥中不停地踩踏，感到有藕块即取上来。\] ② 喻指双脚不停地运动。<sup>\[泰兴\]</sup>：两只脚～啊似的，你不好歇刻儿？<sup>\[泰兴\]</sup>  
 1. 【[踩水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_shuei.md#踩水)】`cae3 shuei3` <small>/t͡sʰɛ3 suei3/<sup>如皋</sup></small> ① 一种游泳方法。人直立在水中，两腿交替上抬下踩，身体保持不沉，并向前进。<sup>\[如东\]</sup> ② 游泳一式，直立水中，用脚踏水前进。<sup>\[如皋\]</sup> ③ 一种游泳方法，人直立深水中，借助脚掌踩踏的力量使头部或者身体上部露出水面前进<sup>\[泰州\]</sup>：你把衣裳脱咖来举啊手上，～过河。<sup>\[泰州\]</sup>  
 1. 【[踩水佬<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_shuei_lo_r.md#踩水佬<sub>儿</sub>)】`cae3 shuei3 lo3 r` <sup>[如皋]</sup> 形容刚会走而步态不稳的小孩。  
-1. 【[踩跳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_tio.md#踩跳)】`cae3 tio5` <sup>[兴化]</sup> 走在跳板上：他才～上岸，忽见码头上跪着一人……（扬说《隋场皇帝看琼花》）  
+1. 【[踩跳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_tio.md#踩跳)】`cae3 tio5` <small>/t͡sʰɛ3 tʰiɔ5/<sup>兴化</sup></small> 走在跳板上<sup>\[兴化\]</sup>：他才～上岸，忽见码头上跪着一人……（扬说：《隋炀皇帝看琼花》）<sup>\[兴化\]</sup>  
 1. 【[采草](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_co.md#采草)】`cae3 co3` <sup>[如皋]</sup> 采割青饲料。  
 1. 【[采青](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_qien.md#采青)】`cae3 qien1` <sup>[如皋]</sup> 麦未老熟就收割以渡春荒。  
 1. 【[菜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae.md#菜)】`cae5` 蔬菜；小菜  
@@ -63,7 +63,7 @@
 1. 【[菜包<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_bo_r.md#菜包<sub>儿</sub>)】`cae5 bo1 r` <small>/t͡sʰɛ5 pɔ˞1/<sup>如皋</sup></small> ① 菜包子 ② 以蔬菜为馅的包子。<sup>\[如皋\]</sup>  
 1. 【[菜包子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_bo_zz.md#菜包子)】`cae5 bo1 zz` <small>/t͡ɕʰiɛ5 pɔ1 t͡sɿ/<sup>泰兴</sup></small> 用蔬菜作馅的包子。<sup>\[泰兴\]</sup>  
 1. 【[菜刀](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_do.md#菜刀)】`cae5 do1` <sup>[如皋]</sup> 农村用的矩形刀，切菜兼㔋猪草用。参见“厨刀”。  
-1. 【[菜饭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_faen.md#菜饭)】`cae5 faen6` <small>/t͡sʰɛ5 fɛ̃6/<sup>兴化</sup>, /t͡sʰɛ5 fẽ1/<sup>如皋</sup></small> ① 掺和菜蔌的饭的总名。<sup>\[如皋\]</sup> ② 青菜末和大米煮成的饭。<sup>\[兴化\]</sup> ③ 谓只有素菜的饭食，比喻生活清苦<sup>\[兴化\]</sup>：粗布衣，～饱。<sup>\[兴化\]</sup> ④ 东南乡也称“酸饭”。<sup>\[兴化\]</sup>  
+1. 【[菜饭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_faen.md#菜饭)】`cae5 faen6` <small>/t͡sʰɛ5 fɛ̃6/<sup>兴化</sup>, /t͡sʰɛ5 fẽ1/<sup>如皋</sup></small> ① 掺和菜蔌的饭的总名。<sup>\[如皋\]</sup> ② 青菜末和大米煮成的饭。\[兴化：东南乡也称“酸饭”。\] ③ 谓只有素菜的饭食，比喻生活清苦<sup>\[兴化\]</sup>：粗布衣，～饱。<sup>\[兴化\]</sup>  
 1. 【[菜芥<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_gae_r.md#菜芥<sub>儿</sub>)】`cae5 gae5 r` <sup>[如皋]</sup> ① 菜初生的两片子叶。 ② 间苗拔下的菜苗。  
 1. 【[菜梗<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_gen_r.md#菜梗<sub>儿</sub>)】`cae5 gen3 r` <small>/t͡sʰɛ5 kə˞3/<sup>如皋</sup></small> ① 菜的茎。<sup>\[如东\]</sup> ② 菜的叶柄。<sup>\[如皋\]</sup>  
 1. 【[菜瓜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_gua.md#菜瓜)】`cae5 gua1` <sup>[兴化]</sup> 即“越瓜”。一年生草本植物，果实筒形，深绿色，可以腌瓜菜。  
@@ -76,7 +76,7 @@
 1. 【[菜秧子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_ian_zz.md#菜秧子)】`cae5 ian1 zz` <small>/t͡ɕʰiɛ5 yɑŋ1 t͡sɿ/<sup>泰兴</sup></small> 菜的幼苗。<sup>\[泰兴\]</sup>  
 1. 【[菜樱<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_ien_r.md#菜樱<sub>儿</sub>)】`cae5 ien1 r` <sup>[如东]</sup> 蔬菜的嫩心。  
 1. 【[菜油](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_ieu.md#菜油)】`cae5 ieu2` <sup>[如东]</sup> 油菜籽榨出的油，叫菜油。  
-1. 【[菜椒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_jio.md#菜椒)】`cae5 jio1` <small>/t͡sʰɛ5 t͡ɕiɔ1/<sup>兴化</sup>, /t͡ɕʰiɛ5 t͡ɕiɔ1/<sup>泰兴</sup></small> ① 辣椒的一个品种，形状像柿子，味不太辣而略带甜味。又称“甜椒”“灯笼椒”。<sup>\[兴化\]</sup> ② 一种不辣的大椒。<sup>\[泰兴\]</sup>  
+1. 【[菜椒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_jio.md#菜椒)】`cae5 jio1` <small>/t͡sʰɛ5 t͡ɕiɔ1/<sup>兴化</sup>, /t͡ɕʰiɛ5 t͡ɕiɔ1/<sup>泰兴</sup></small> ① 辣椒的一个品种，形状像柿子，味不太辣而略带甜味。\[兴化：又称“甜椒”“灯笼椒”。\] ② 一种不辣的大椒。<sup>\[泰兴\]</sup>  
 1. 【[菜馒头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_mun_teu.md#菜馒头)】`cae5 mun2 teu` <sup>[如皋]</sup> 以蔬菜为馅的馒头。  
 1. 【[菜青虫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_qien_chon.md#菜青虫)】`cae5 qien1 chon2` <sup>[如皋]</sup> 莱粉蝶的幼虫。  
 1. 【[菜蔬](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_shv.md#菜蔬)】`cae5 shv` <small>/t͡sʰɛ5 su/<sup>兴化</sup>, /t͡sʰɛ5 su/<sup>如皋</sup>, /t͡ɕʰiɛ5 su/<sup>泰兴</sup></small> ① 菜类的统称。<sup>\[如皋\]</sup> ② 蔬菜。<sup>\[兴化\]</sup><sup>\[泰兴\]</sup>：奶奶八十几岁了，还在园田里摸摸～<sup>\[泰兴\]</sup> ③ 家常副食或筵席上所备的各种菜肴。<sup>\[兴化\]</sup>  
@@ -87,17 +87,17 @@
 1. 【[菜豆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_teu.md#菜豆)】`cae5 teu6` <sup>[如东]</sup> 一年生草本植物，茎蔓生，小叶阔卵形，花白色、黄色或带紫色，荚果较长。种子球形，白色、褐色、蓝黑色或降红色，有花斑。嫩荚是普通蔬菜。种子可作粮食，又可人中药，有利尿、消肿作用。  
 1. 【[菜莛<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_tien_r.md#菜莛<sub>儿</sub>)】`cae5 tien2 r` <small>/t͡sʰɛ5 tʰiə˞2/<sup>如皋</sup></small> ① 菜的茎。<sup>\[如东\]</sup> ② 菜窜蕻将开花的嫩茎。<sup>\[如皋\]</sup>  
 1. 【[菜心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_xien.md#菜心)】`cae5 xien1` <sup>[兴化]</sup> 青菜的中心部分。  
-1. 【[菜粥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_zhoh.md#菜粥)】`cae5 zhoh7` <small>/t͡sʰɛ5 t͡sɔʔ7/<sup>兴化</sup>, /t͡sʰɛ5 t͡sɔʔ7/<sup>如皋</sup></small> ① 掺和菜蔌的粥的总名。又因菜而异名。如：荠菜儿粥、绿豆儿粥、八宝粥、腊八粥。<sup>\[如皋\]</sup> ② 青菜和大米等煮成的稀饭。‖东南乡也称“酸粥”。<sup>\[兴化\]</sup>  
+1. 【[菜粥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_zhoh.md#菜粥)】`cae5 zhoh7` <small>/t͡sʰɛ5 t͡sɔʔ7/<sup>兴化</sup>, /t͡sʰɛ5 t͡sɔʔ7/<sup>如皋</sup></small> ① 掺和菜蔌的粥的总名。又因菜而异名。如：荠菜儿粥、绿豆儿粥、八宝粥、腊八粥。<sup>\[如皋\]</sup> ② 青菜和大米等煮成的稀饭。\[兴化：东南乡也称“酸粥”。\]  
 1. 【[菜籽饼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_zz_bien.md#菜籽饼)】`cae5 zz3 bien3` <sup>[如东]</sup> 油菜籽榨油后的渣滓。  
 1. 【[在](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae.md#在)】`cae6` <sup>[东台]</sup> 在某处；在世。  
 1. 【[在帮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_ban.md#在帮)】`cae6 ban1` <sup>[如皋]</sup> 参加了帮会。  
-1. 【[在处](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_chv.md#在处)】`cae6 chv` <sup>[兴化]</sup> 地方、方面：若有不到的～，请你多多原谅。‖也说“处在”。  
+1. 【[在处](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_chv.md#在处)】`cae6 chv` <small>/t͡sʰɛ6 t͡sʰu/<sup>兴化</sup></small> 地方、方面\[兴化：也说“住在”。\]：若有不到的～，请你多多原谅。<sup>\[兴化\]</sup>  
 1. 【[在家靠父母，出门靠朋友](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_ga_ko_fv.md#在家靠父母，出门靠朋友)】`cae6 ga1 ko5 fv6 mu3 chueh7 men2 ko5 pon2 ieu3` <sup>[东台]</sup> 人离不开亲情友情。  
 1. 【[在家靠父母，出外靠朋友](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_ga_ko_fv.md#在家靠父母，出外靠朋友)】`cae6 ga1 ko5 fv6 mu3 chueh7 vae6 ko5 pon2 ieu3` <small>/t͡ɕʰiɛ1 kɑ1 kʰɔ5 fʋ1 mɤɯ3 t͡sʰuəʔ7 ʋɛ1 kʰɔ5 pʰɔŋ2 iɤɯ3/<sup>泰兴</sup></small> 谓广交朋友会给自己带来方便与快乐。<sup>\[泰兴\]</sup>  
 1. 【[在家饿得哭，出门不吃粥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_ga_ngu_deh.md#在家饿得哭，出门不吃粥)】`cae6 ga1 ngu6 deh7 koh7 chueh7 men2 beh7 qieh7 zhoh7` <small>/t͡ɕʰiɛ1 kɑ1 ŋɤɯ1 təʔ7 kʰɔʔ7 t͡sʰuəʔ7 məŋ2 pəʔ7 t͡ɕʰiəʔ7 t͡sɔʔ7/<sup>泰兴</sup></small> 作客时要求要高一些。有打肿脸皮充胖子之嫌，含贬义。<sup>\[泰兴\]</sup>  
 1. 【[在家千日好，出门一时难](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_ga_qin_rih.md#在家千日好，出门一时难)】`cae6 ga1 qin1 rih8 ho3 chueh7 men2 ieh7 shr2 naen2` <small>/t͡ɕʰiɛ1 kɑ1 t͡ɕʰĩ1 iʔ8 xɔ3 t͡sʰuəʔ7 məŋ2 iʔ7 sɿ2 nɛ̃2/<sup>泰兴</sup></small> ① 从有亲人照料，日常用物熟悉，处处方便、环境适应等角度看，在家比外出好。<sup>\[东台\]</sup> ② 谓到了人生地疏的地方，办什么事都会遇到困难。<sup>\[泰兴\]</sup>  
-1. 【[在公在谱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_gon_cae_pv.md#在公在谱)】`cae6 gon1 cae6 pv3` <sup>[兴化]</sup> 说话、处事合理合法，使各方面都能接受：厂里对下岗工人的处理～，大家满意。  
-1. 【[在下](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_ha.md#在下)】`cae6 ha6` <sup>[兴化]</sup> ① 存在、生存：钢笔哿～啊？一～哩！父母全～。 ② 在那儿，正在：小毛～算账哎。｜他～瞎说。  
+1. 【[在公在谱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_gon_cae_pv.md#在公在谱)】`cae6 gon1 cae6 pv3` <small>/t͡sʰɛ6 koŋ1 t͡sʰɛ6 pʰu3/<sup>兴化</sup></small> 说话、处事合理合法，使各方面都能接受<sup>\[兴化\]</sup>：厂里对下岗工人的处理～，大家满意。<sup>\[兴化\]</sup>  
+1. 【[在下](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_ha.md#在下)】`cae6 ha6` <small>/t͡sʰɛ6 xa6/<sup>兴化</sup></small> ① 存在、生存<sup>\[兴化\]</sup>：钢笔哿～啊？——～哩！<sup>\[兴化\]</sup>｜父母全～。<sup>\[兴化\]</sup> ② 在那儿<sup>\[兴化\]</sup>：小毛～算账哎。<sup>\[兴化\]</sup>｜他～瞎说。<sup>\[兴化\]</sup>  
 1. 【[在行](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_han.md#在行)】`cae6 han2` <small>/t͡sʰɛ1 xã2/<sup>如皋</sup>, /t͡ɕʰiɛ1 xɑŋ2/<sup>泰兴</sup>, /t͡sʰe1 xɑŋ2/<sup>泰县</sup></small> 内行，熟谙某一行。<sup>\[如东\]</sup><sup>\[如皋\]</sup><sup>\[泰县\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>：生意上的事你没得她～。<sup>\[泰州\]</sup>  
 1. 【[在会](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_huei.md#在会)】`cae6 huei6` <sup>[如皋]</sup> 参加了道会门。  
 1. 【[在乎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_hv.md#在乎)】`cae6 hv` <sup>[东台]</sup> 在意，介意：打人不～一掐｜他这个人交关大方，花这两个钱根本不～。  
@@ -105,10 +105,10 @@
 1. 【[在一朝保一国](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_ieh_cho_bo.md#在一朝保一国)】`cae6 ieh7 cho2 bo3 ieh7 goh7` <sup>[东台]</sup> （俗语）忠于自己的团队或单位：我是～，时时刻刻都在下为企业的发展着想的。  
 1. 【[在哪脚下](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_la_jiah_ha.md#在哪脚下)】`cae6 la3 jiah7 ha` <sup>[如东]</sup> 在哪里。  
 1. 【[在么<sub>儿</sub>上](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_mu_r_shan.md#在么<sub>儿</sub>上)】`cae6 mu3 r shan` <sup>[如皋]</sup> 在合理范围内，在允许范围内。  
-1. 【[在我](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_ngu.md#在我)】`cae6 ngu3` <sup>[兴化]</sup> ① 在于、决定于本人：你覅怕，这件事的处理全～，没得把苦你吃。 ② 由自己负责或办理，不用别人操心：“你总不要管，替考的人也～，衙门里打点也～，你只叫他把五百两银子兑出来……”（《儒林外史》十九）  
+1. 【[在我](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_ngu.md#在我)】`cae6 ngu3` <small>/t͡sʰɛ6 ŋ3/<sup>兴化</sup></small> ① 在于、决定于本人<sup>\[兴化\]</sup>：你覅怕，这件事的处理全～，没得把苦你吃。<sup>\[兴化\]</sup> ② 由自己负责或办理，不用别人操心<sup>\[兴化\]</sup>：“你总不要管，替考的人也～，衙门里打点也～，你只叫他把五百两银子兑出来……”（《儒林外史》十九）<sup>\[兴化\]</sup>  
 1. 【[在谱<sub>儿</sub>上](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_pv_r_shan.md#在谱<sub>儿</sub>上)】`cae6 pv3 r shan` <sup>[如皋]</sup> 见“在么儿上”。  
 1. 【[在谱子上](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_pv_zz_shan.md#在谱子上)】`cae6 pv3 zz shan` <sup>[泰州]</sup> 比喻所提要求大致在约定俗成的范围以内：这个人说话不～，你同他谈不下去！  
-1. 【[在情在理](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_qien_cae_li.md#在情在理)】`cae6 qien2 cae6 li3` <small>/t͡sʰɛ6 t͡ɕʰin2 t͡sʰɛ6 ləi3/<sup>兴化</sup>, /t͡sʰɛ1 t͡ɕʰiəŋ2 t͡sʰɛ1 lʝ3/<sup>如皋</sup>, /t͡ɕʰiɛ1 t͡ɕʰiŋ2 t͡ɕʰiɛ1 lʝ3/<sup>泰兴</sup></small> ① 言行正派。<sup>\[如皋\]</sup> ② 合情合理。<sup>\[如皋\]</sup> ③ 符合情理<sup>\[兴化\]</sup>：李三拿埋葬费用的余数来喝酒，实在也～，没有什么说不过去。（汪曾祺《故里杂记》）<sup>\[兴化\]</sup> ④ 合乎情理，为人能接受。<sup>\[泰兴\]</sup>  
+1. 【[在情在理](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_qien_cae_li.md#在情在理)】`cae6 qien2 cae6 li3` <small>/t͡sʰɛ6 t͡ɕʰin2 t͡sʰɛ6 ləi3/<sup>兴化</sup>, /t͡sʰɛ1 t͡ɕʰiəŋ2 t͡sʰɛ1 lʝ3/<sup>如皋</sup>, /t͡ɕʰiɛ1 t͡ɕʰiŋ2 t͡ɕʰiɛ1 lʝ3/<sup>泰兴</sup></small> ① 言行正派。<sup>\[如皋\]</sup> ② 合情合理。<sup>\[如皋\]</sup> ③ 符合情理<sup>\[兴化\]</sup>：李三拿埋葬费用的余数来喝酒，实在也～，没有什么说不过去。（汪曾祺：《故里杂记》）<sup>\[兴化\]</sup> ④ 合乎情理，为人能接受。<sup>\[泰兴\]</sup>  
 1. 【[在时或到](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_shr_hoh_do.md#在时或到)】`cae6 shr hoh7 do` <small>/t͡ɕʰiɛ1 sɿ xɔʔ7 tɔ/<sup>泰兴</sup></small> 不频繁，也不稀少，偶尔为之<sup>\[泰兴\]</sup>：他平时喝酒不多，～的弄点儿抿吖子。<sup>\[泰兴\]</sup>  
 1. 【[在时头上](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_shr_teu_shan.md#在时头上)】`cae6 shr2 teu shan` <sup>[如皋]</sup> 正在走时的时候。见“得时”。  
 1. 【[在世](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_shr.md#在世)】`cae6 shr5` <sup>[如东]</sup> 活着：他还～。  
@@ -472,14 +472,14 @@
 1. 【[茬口布局](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cha_keu_bv_qioh.md#茬口布局)】`cha5 keu3 bv5 qioh8` <sup>[东台]</sup> 对农业种植计划的安排。  
 1. 【[衩口](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cha_keu.md#衩口)】`cha5 keu3` <sup>[泰州]</sup> 衣服两侧下部开口之处。  
 1. 【[衩口<sub>儿</sub>裤腰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cha_keu_r_kv.md#衩口<sub>儿</sub>裤腰)】`cha5 keu3 r kv5 io1` <sup>[如皋]</sup> 旧式，分衩的裤腰，与“整腰”相对。  
-1. 【[差船](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chae_chun.md#差船)】`chae1 chun2` <small>/t͡sʰɛ1 t͡sʰũ2/<sup>兴化</sup>, /t͡sʰe1 t͡sʰõ2/<sup>泰县</sup></small> ① 旧官府备以接送过往人员的船只<sup>\[兴化\]</sup>：进忠上了船……不日到了江西界口。搭上盐课船，打发～回去。（《梼杌闲评》九）<sup>\[兴化\]</sup> ② 20世纪六十年代前，乡、村接送工作人员的小木船，沿袭旧称～。<sup>\[兴化\]</sup> ③ 也称“划差子”。<sup>\[兴化\]</sup> ④ 出公差的船。<sup>\[泰县\]</sup>  
-1. 【[差脚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chae_jiah.md#差脚)】`chae1 jiah7` <sup>[兴化]</sup> 船家装货谓“装差”，载重量谓～：～大；～小。  
+1. 【[差船](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chae_chun.md#差船)】`chae1 chun2` <small>/t͡sʰɛ1 t͡sʰũ2/<sup>兴化</sup>, /t͡sʰe1 t͡sʰõ2/<sup>泰县</sup></small> ① 旧官府备以接送过往人员的船只<sup>\[兴化\]</sup>：进忠上了船……不日到了江西界口。搭上盐课船，打发～回去。（《梼杌闲评》九）<sup>\[兴化\]</sup> ② 20世纪六十年代前，乡、村接送工作人员的小木船，沿袭旧称～。\[兴化：也称“划差子”。\] ③ 出公差的船。<sup>\[泰县\]</sup>  
+1. 【[差脚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chae_jiah.md#差脚)】`chae1 jiah` <small>/t͡sʰɛ1 t͡ɕiaʔ/<sup>兴化</sup></small> 船家装货谓“装差”，载重量谓～<sup>\[兴化\]</sup>：～大；～小。<sup>\[兴化\]</sup>  
 1. 【[差人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chae_ren.md#差人)】`chae1 ren` <sup>[如皋]</sup> 衙役。  
 1. 【[差人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chae_ren.md#差人)】`chae1 ren2` <sup>[如东]</sup> 旧社会在衙门里当差的人。  
 1. 【[䜺<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chae_r.md#䜺<sub>儿</sub>)】`chae3 r` <small>/t͡sʰɛ˞3/<sup>如皋</sup>, /t͡ɕʰiɛ˞3/<sup>泰兴</sup>, /t͡sʰe3 ɚ/<sup>泰县</sup></small> ① 杂粮磨成的粒度较小的粉粒<sup>\[如皋\]</sup>：玉米～、大麦～。䜺≠糁。见《现代汉语词典》。<sup>\[如皋\]</sup> ② 元麦、大麦、玉米等谷物经过碾磨，变成碎粒儿，这种粮食叫䜺儿。也叫䜺子。<sup>\[如东\]</sup> ③ 碾碎了的豆类、玉米或其他杂粮。也叫“䜺子”。<sup>\[东台\]</sup> ④ 大元麦磨成的粉。<sup>\[泰县\]</sup> ⑤ 麦粉<sup>\[泰兴\]</sup>：今朝喝咖两碗～粥。<sup>\[泰兴\]</sup>  
 1. 【[䜺<sub>儿</sub>粥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chae_r_zhoh.md#䜺<sub>儿</sub>粥)】`chae3 r zhoh7` <small>/t͡sʰɛ˞3 t͡sɔʔ7/<sup>如皋</sup></small> ① 用䜺儿煮的粥。又因谷物不同而异称玉米～、元麦～。<sup>\[如皋\]</sup> ② 元麦、大麦或玉米䜺儿煮成的粥，黏韧而香醇，营养丰富。<sup>\[如东\]</sup> ③ 以面粉为原料煮成的稀糊状食物，有“米～”“玉米～”等。<sup>\[泰州\]</sup>  
 1. 【[䜺<sub>儿</sub>粥没得血，这边𬊯那边喝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chae_r_zhoh_meh.md#䜺<sub>儿</sub>粥没得血，这边𬊯那边喝)】`chae3 r zhoh7 meh8 deh7 xiuh7 zha5 bin1 duh7 lu5 bin1 huh7` <sup>[东台]</sup> 玉米䜺儿粥可以一边煮一边吃。  
-1. 【[䜺子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chae_zz.md#䜺子)】`chae3 zz` <sup>[兴化]</sup> 磨碎的稻米、麦、玉米、高粱、豆类等：米～｜麦～｜芦秫～｜棒头～  
+1. 【[䜺子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chae_zz.md#䜺子)】`chae3 zz` <small>/t͡sʰɛ3 t͡sɿ/<sup>兴化</sup></small> 磨碎的稻米、麦、玉米、高粱、豆类等<sup>\[兴化\]</sup>：米～<sup>\[兴化\]</sup>｜麦～<sup>\[兴化\]</sup>｜芦秫～<sup>\[兴化\]</sup>｜棒头～<sup>\[兴化\]</sup>  
 1. 【[𠏾尿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chae_xy.md#𠏾尿)】`chae6 xy1` <small>/t͡sʰɛ1 ɕy1/<sup>如皋</sup></small> 排小便<sup>\[如东\]</sup><sup>\[如皋\]</sup><sup>\[东台\]</sup>：带伢儿睡觉，夜里要拉他～。<sup>\[东台\]</sup>  
 1. 【[𠏾尿变](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chae_xy_bin.md#𠏾尿变)】`chae6 xy1 bin5` <sup>[如东]</sup> 刚决定的主意，一趟小便就改变了。形容主张不稳定，容易改变：这个人喜欢～。  
 1. 【[察觉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chaeh_jiah.md#察觉)】`chaeh7 jiah7` <sup>[东台]</sup> 发现。也作“觉察”。  
@@ -492,7 +492,7 @@
 1. 【[插队](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chaeh_duei.md#插队)】`chaeh7 duei5` ① 不守次序，插入已经排好的队伍中。<sup>\[泰州\]</sup> ② 20世纪六七十年代，城市青年去农村参加农业劳动，落户生活。<sup>\[泰州\]</sup>  
 1. 【[插杠子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chaeh_gan_zz.md#插杠子)】`chaeh7 gan5 zz` <sup>[如东]</sup> 把一根杠子插进去。比喻从旁插手。  
 1. 【[插花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chaeh_hua.md#插花)】`chaeh7 hua1` <small>/t͡sʰæʔ7 xua1/<sup>泰县</sup></small> ① 将花朵插在一定的位置上。<sup>\[如东\]</sup> ② 夹杂，掺杂。<sup>\[如东\]</sup>：～地。<sup>\[如东\]</sup> ③ 秤星。<sup>\[如东\]</sup><sup>\[泰县\]</sup> ④ 房屋上的一种装置，安装在过梁上面，多数用木板，也有用芦苇。有前插花和后插花两种。<sup>\[如东\]</sup>  
-1. 【[插秧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chaeh_ian.md#插秧)】`chaeh7 ian1` 把水稻秧苗移栽到水田里。<sup>\[如东\]</sup><sup>\[泰州\]</sup>  
+1. 【[插秧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chaeh_ian.md#插秧)】`chaeh7 ian1` <small>/t͡sʰæʔ7 iaŋ1/<sup>兴化</sup></small> ① 把水稻秧苗移栽到水田里。<sup>\[如东\]</sup><sup>\[泰州\]</sup> ② 把水稻的秧苗从秧田移栽到大田里。\[兴化：同“栽秧”。\]  
 1. 【[插言](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chaeh_in.md#插言)】`chaeh7 in2` <sup>[如皋]</sup> 别人讲话时插进来说。  
 1. 【[插箩](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chaeh_lu.md#插箩)】`chaeh7 lu2` <sup>[如东]</sup> 容器。竹篾编成，扁圆形，口较大，颈小，肚子大。渔人背在背上盛鱼虾用。也称鱼篓儿。  
 1. 【[插<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chaeh_r.md#插<sub>儿</sub>)】`chaeh7 r` <sup>[如皋]</sup> 衣料上补加的部分：这块布门面不够，裤档里要加～。  
@@ -1914,7 +1914,7 @@
 1. 【[住](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chv.md#住)】`chv6` <sup>[如皋]</sup> 停止：～脚、～啊雨、～啊风。  
 1. 【[住啊点](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chv_a_din.md#住啊点)】`chv6 a din3` <sup>[如皋]</sup> 不下雨了  
 1. 【[住啊点子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chv_a_din_zz.md#住啊点子)】`chv6 a din3 zz` <sup>[东台]</sup> 雨停了：外面～，快走！  
-1. 【[住在](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chv_cae.md#住在)】`chv6 cae6` <small>/t͡sʰu6 t͡sʰɛ6/<sup>兴化</sup></small> 地方、方面\[兴化：《兴化方言词典》作“处在”。\]：我有不到的～，请你多多谅解。<sup>\[兴化\]</sup>  
+1. 【[住在](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chv_cae.md#住在)】`chv6 cae6` <small>/t͡sʰu6 t͡sʰɛ6/<sup>兴化</sup></small> 地方、方面\[兴化：《兴化方言词典》作“处在”。同“在处”。\]：我有不到的～，请你多多谅解。<sup>\[兴化\]</sup>  
 1. 【[住场](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chv_chan.md#住场)】`chv6 chan2` <sup>[如皋]</sup> 住房或住房的占地。  
 1. 【[住场地](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chv_chan_ti.md#住场地)】`chv6 chan2 ti6` <sup>[东台]</sup> 住宅的地理位置所在：他家新打的～在中心村社区。  
 1. 【[住宅](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chv_cheh.md#住宅)】`chv6 cheh8` <sup>[如东]</sup> ① 居住的房子。 ② 宅基地。  

@@ -10,7 +10,7 @@
 1. 【[他请我吃冬酒，我请他吃年酒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/ta_qien_ngu_qieh.md#他请我吃冬酒，我请他吃年酒)】`ta1 qien3 ngu3 qieh7 don1 jieu3 ngu3 qien3 ta1 qieh7 nin2 jieu3` <small>/tʰɑ1 t͡ɕʰiŋ3 ŋɤɯ3 t͡ɕʰiəʔ7 tɔŋ1 t͡ɕiɤɯ3 ŋɤɯ3 t͡ɕʰiŋ3 tʰɑ1 t͡ɕʰiəʔ7 nĩ2 t͡ɕiɤɯ3/<sup>泰兴</sup></small> 冬酒，冬至时请客的酒，年酒为过年时请客的酒。冬，冬至也。冬至大似年，旧时冬至时乡间很隆重，祭祖，相互拜礼，犹若今天的年。本指有一报一还之意，有时含贬义。<sup>\[泰兴\]</sup>  
 1. 【[他说三宣缸，我听不到两茶缸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/ta_shuh_saen_xiun.md#他说三宣缸，我听不到两茶缸)】`ta1 shuh7 saen1 xiun1 gan1 ngu3 tien5 beh7 do5 laen3 cha2 gan1` <small>/tʰɑ1 sʊʔ7 ɕiɛ̃1 ɕĩ1 kɑŋ1 ŋɤɯ3 tʰiŋ5 pəʔ7 tɔ5 lɛ̃3 t͡sʰɑ2 kɑŋ1/<sup>泰兴</sup></small> 谓我根本听不进他说的话。宣缸，民间家用的最大的缸，多用于装水、油、粮食等。<sup>\[泰兴\]</sup>  
 1. 【[胎膘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_bio.md#胎膘)】`tae1 bio1` <small>/tʰɛ1 piɔ1/<sup>兴化</sup></small> ① 胎儿刚出生时体重情况<sup>\[兴化\]</sup>：～足<sup>\[兴化\]</sup>｜～不足。<sup>\[兴化\]</sup> ② 胎儿初生时身体上的肥肉，多被视作母亲怀孕期间营养是否充足的标准<sup>\[泰州\]</sup>：这个小伙养下来就有九斤多重，～好得加思唻。<sup>\[泰州\]</sup>  
-1. 【[胎胞](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_bo.md#胎胞)】`tae1 bo1` <sup>[兴化]</sup> 胞衣。  
+1. 【[胎胞](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_bo.md#胎胞)】`tae1 bo1` <small>/tʰɛ1 pɔ1/<sup>兴化</sup></small> 胞衣。<sup>\[兴化\]</sup>  
 1. 【[胎谐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_hae.md#胎谐)】`tae1 hae` <small>/tʰɛ1 xɛ/<sup>如皋</sup>, /tʰɛ1 xɛ2/<sup>泰兴</sup></small> 好。多用否定或疑问式。<sup>\[泰兴\]</sup>\[如东：吉利，顺利等\]\[东台：有出息有本事守规矩等。\]\[如皋：有出息，还可指事物\]\[泰州：长进，上进，多指人在学问、技艺、品行某一方面有所进步\]：这什衣裳没款式，不～。<sup>\[如皋\]</sup>｜他俫这吖下去会不～的。<sup>\[如东\]</sup>｜这件事不～。<sup>\[如东\]</sup>｜伢儿你要放吖～点儿，争取考个一百分。<sup>\[泰州\]</sup>｜这小伙不～，弄吖在家里偷他家老子的好香烟吃。<sup>\[泰州\]</sup>｜今年雨性不调直，田里长得不～<sup>\[泰兴\]</sup>  
 1. 【[胎货<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_hu_r.md#胎货<sub>儿</sub>)】`tae1 hu5 r` <sup>[如皋]</sup> 新生儿的身块、体重：～大，有8斤。  
 1. 【[胎记](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_ji.md#胎记)】`tae1 ji5` <small>/tʰɛ1 t͡ɕʝ5/<sup>泰兴</sup></small> 人一出生身上就有的痕迹。<sup>\[泰兴\]</sup>  
@@ -32,28 +32,28 @@
 1. 【[台秤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_chen.md#台秤)】`tae2 chen5` <sup>[兴化]</sup> 案秤。  
 1. 【[台凳桌椅](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_den_zhuah_i.md#台凳桌椅)】`tae2 den5 zhuah7 i3` <small>/tʰɛ2 təŋ5 t͡suɑʔ7 ʝ3/<sup>泰兴</sup></small> 泛指各种日常小型家具。<sup>\[泰兴\]</sup>  
 1. 【[台容](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_ion.md#台容)】`tae2 ion2` <sup>[兴化]</sup> （借）指人的模样：她这副～晚上出来还把人吓咖唻！  
-1. 【[台基](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_ji.md#台基)】`tae2 ji1` <sup>[兴化]</sup> 旧时供婚外男女幽会或私娼卖淫的场所，上～｜（她）有时也出外卖淫，所有城外许多～，大约没有个不见姚氏踪迹。（《广陵潮》六九）  
-1. 【[台面](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_min.md#台面)】`tae2 min6` <small>/tʰɛ2 miɪ̃6/<sup>兴化</sup>, /tʰɛ2 mĩ1/<sup>如皋</sup>, /tʰɛ2 mĩ1/<sup>泰兴</sup></small> ① 正式的、严肃的场合。<sup>\[如皋\]</sup><sup>\[泰兴\]</sup>：搬不上～<sup>\[泰兴\]</sup> ② 桌面。<sup>\[兴化\]</sup><sup>\[泰兴\]</sup> ③ 公开的或交际应酬的场合<sup>\[兴化\]</sup>：说话要捧得上～。<sup>\[兴化\]</sup>｜你也买件把新衣壮壮～。<sup>\[兴化\]</sup> ④ 筵席间<sup>\[兴化\]</sup>：见面之后，留吃夜饭；～上只有他郎舅、叔侄三个人说的话……（《官场现形记》二）<sup>\[兴化\]</sup>  
+1. 【[台基](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_ji.md#台基)】`tae2 ji1` <small>/tʰɛ2 t͡ɕi1/<sup>兴化</sup></small> 旧时供婚外男女幽会或私娼卖淫的场所<sup>\[兴化\]</sup>：上～。<sup>\[兴化\]</sup>｜（她）有时也出外卖淫，所有城外许多～，大约没有个不见姚氏踪迹。（《广陵潮》六九）<sup>\[兴化\]</sup>  
+1. 【[台面](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_min.md#台面)】`tae2 min6` <small>/tʰɛ2 miɪ̃/<sup>兴化</sup>, /tʰɛ2 mĩ1/<sup>如皋</sup>, /tʰɛ2 mĩ/<sup>泰兴</sup></small> ① 正式的、严肃的场合。<sup>\[如皋\]</sup><sup>\[泰兴\]</sup>：搬不上～<sup>\[泰兴\]</sup> ② 桌面。<sup>\[兴化\]</sup><sup>\[泰兴\]</sup> ③ 公开的或交际应酬的场合<sup>\[兴化\]</sup>：说话要捧得上～。<sup>\[兴化\]</sup>｜你也买件把新衣壮壮～。<sup>\[兴化\]</sup> ④ 筵席间<sup>\[兴化\]</sup>：见面之后，留吃夜饭；～上只有他郎舅、叔侄三个人说的话……（《官场现形记》二）<sup>\[兴化\]</sup>  
 1. 【[台面上](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_min_shan.md#台面上)】`tae2 min6 shan` <sup>[泰州]</sup> 桌面上，比喻公开场合：你俫有话摆到～说。  
 1. 【[台鸭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_ngaeh.md#台鸭)】`tae2 ngaeh7` <small>/tʰɛ2 æʔ7/<sup>兴化</sup>, /tʰɛ2 ŋeʔ7/<sup>如皋</sup>, /tʰe2 æʔ7/<sup>泰县</sup></small> 一种体型肥大的鸭子。有时用于比喻肥胖者。<sup>\[如皋\]</sup><sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰县\]</sup>：养得像个～。<sup>\[如皋\]</sup>｜她胖吖像个～。<sup>\[东台\]</sup>｜她胖得像个～。<sup>\[兴化\]</sup>  
 1. 【[台盘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_pun.md#台盘)】`tae2 pun2` <small>/tʰɛ2 pʰũ2/<sup>兴化</sup>, /tʰɛ2 pʰʊ̃2/<sup>如皋</sup></small> ① 比喻正式场合<sup>\[如皋\]</sup><sup>\[东台\]</sup>：他说的话句句搬得上～。<sup>\[如皋\]</sup>｜捧不上～。<sup>\[东台\]</sup> ② 应酬交际的场合<sup>\[兴化\]</sup>：妻兄上不得～，就在房里吃吧！<sup>\[兴化\]</sup>｜“……况且既没有好衣服穿，自然上不了～……”（《老残游记》二四）<sup>\[兴化\]</sup>  
 1. 【[台球](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_qieu.md#台球)】`tae2 qieu2` <sup>[如皋]</sup> 乒乓球的老派称法。  
 1. 【[台箱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_xian.md#台箱)】`tae2 xian1` <sup>[如东]</sup> 木制，长方形，体积大，搁置在箱框上，称台箱。  
 1. 【[台子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_zz.md#台子)】`tae2 zz` <small>/tʰɛ2 t͡sɿ/<sup>兴化</sup>, /tʰɛ2 t͡sɿ/<sup>泰兴</sup></small> ① 檐下台阶<sup>\[兴化\]</sup>：廊檐～。<sup>\[兴化\]</sup> ② 桌子。<sup>\[泰兴\]</sup><sup>\[兴化\]</sup>：来啊客，细伢儿不要上～。<sup>\[泰兴\]</sup>  
-1. 【[抬财神](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_cae_shen.md#抬财神)】`tae2 cae2 shen` <small>/tʰɛ2 t͡sʰɛ2 sən/<sup>兴化</sup></small> ① 旧谓土匪绑票。<sup>\[兴化\]</sup> ② 旧指土匪绑票。见“请财神”。<sup>\[兴化\]</sup>  
-1. 【[抬大轿的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_da_qio_dii.md#抬大轿的)】`tae2 da6 qio6 dii` <sup>[兴化]</sup> ① 旧称抬轿子的人。 ② （讽）指经常散着上衣前襟的人：他散衣露怀，像个～。  
+1. 【[抬财神](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_cae_shen.md#抬财神)】`tae2 cae2 shen2` <small>/tʰɛ2 t͡sʰɛ2 sən2/<sup>兴化</sup></small> 旧谓土匪绑票。\[兴化：同“请财神”。\]  
+1. 【[抬大轿的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_da_qio_dii.md#抬大轿的)】`tae2 da6 qio6 dii` <small>/tʰɛ2 ta6 t͡ɕʰiɔ6 təi/<sup>兴化</sup></small> ① 旧称抬轿子的人。<sup>\[兴化\]</sup> ② （讽）指经常敞着上衣前襟的人<sup>\[兴化\]</sup>：他敞衣露怀，像个～。<sup>\[兴化\]</sup>  
 1. 【[抬杠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_gan.md#抬杠)】`tae2 gan5` <sup>[如东]</sup> 争辩。  
 1. 【[抬杠棒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_gan_pan.md#抬杠棒)】`tae2 gan5 pan6` <sup>[如皋]</sup> 用杠棒搬运。  
 1. 【[抬杠子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_gan_zz.md#抬杠子)】`tae2 gan5 zz` <sup>[东台]</sup> ［喻］争执，争高低。  
 1. 【[抬棺材拾到钱，哭的哭笑的笑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_gun_cae_sheh.md#抬棺材拾到钱，哭的哭笑的笑)】`tae2 gun1 cae sheh8 do qin2 koh7 dii koh7 xio5 dii xio5` <small>/tʰɛ2 kʊ̃1 t͡ɕʰiɛ səʔ8 tɔ t͡ɕʰĩ2 kʰɔʔ7 təɪ kʰɔʔ7 ɕiɔ5 təɪ ɕiɔ5/<sup>泰兴</sup></small> 乡谚。谓人群中有人欢乐有人愁苦。<sup>\[泰兴\]</sup>  
 1. 【[抬棺材拾银子——哭的哭、笑的笑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_gun_cae_sheh.md#抬棺材拾银子——哭的哭、笑的笑)】`tae2 gun1 cae sheh8 ien2 zz koh7 dii koh7 xio5 dii xio5` <sup>[东台]</sup>   
-1. 【[抬颏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_hae.md#抬颏)】`tae2 hae1` <sup>[兴化]</sup> ① （借）好、有出息：这个小伙～，个钱总舍不得瞎用。 ② 称产品质量好，结实耐用：这种货价码虽大，可东西～㖸！ ③ 指女子作风正，不苟且：他家姑娘～，一点不瞎来。 ④ 抬颏一词源于金、元以来杂剧。《董西厢》二“穿一领绸杉……畅好台孩，举止无俗志。”《谢天香》一折“你觑他交椅上～样儿……”  
+1. 【[抬颏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_hae.md#抬颏)】`tae2 hae1` <small>/tʰɛ2 xɛ1/<sup>兴化</sup></small> ① （借）好、有出息<sup>\[兴化\]</sup>：这个小伙～，个钱总舍不得瞎用。<sup>\[兴化\]</sup> ② 称产品质量好，结实耐用<sup>\[兴化\]</sup>：这种货价码虽大，可东西～㖸！<sup>\[兴化\]</sup> ③ 指女子作风正，不苟且<sup>\[兴化\]</sup>：他家姑娘～，一点不瞎来。<sup>\[兴化\]</sup>  
 1. 【[抬价](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_jia.md#抬价)】`tae2 jia5` <sup>[如东]</sup> 互相提高物价。  
 1. 【[抬肩](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_jin.md#抬肩)】`tae2 jin1` <sup>[兴化]</sup> 上衣从肩头至腋下的尺寸：～做小啊，膀子不好举。  
 1. 【[抬举](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_jy.md#抬举)】`tae2 jy3` <sup>[如东]</sup> 看得起：这个是他～你啊。  
+1. 【[抬眉皱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_mei_zheu.md#抬眉皱)】`tae2 mei2 zheu5` <small>/tʰɛ2 məi2 t͡sɤ5/<sup>兴化</sup></small> 由于睁眼、抬眉，额上所起的皱纹\[兴化：也说“抬眉㾭”。\]：（王婆）毛六十岁的人了，脸上有了皱折子，有了～了。（《武松》二）<sup>\[兴化\]</sup>  
 1. 【[抬眉㾭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_mi_jieu.md#抬眉㾭)】`tae2 mi2 jieu5` <sup>[兴化]</sup> 见“抬眉皱”。  
-1. 【[抬眉皱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_mi_zheu.md#抬眉皱)】`tae2 mi2 zheu5` <sup>[兴化]</sup> 由于睁眼、拾眉，额上所起的皱纹：（王婆）毛六十岁的人了，脸上有了皱折子，有了～了。（《武松》二）也说“抬眉㾭”。  
-1. 【[抬判](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_pun.md#抬判)】`tae2 pun5` <sup>[兴化]</sup> 迎神赛会时的一种判官：……一种是～，两根杉篙，上面绑着一个特制的圈椅，由四个人抬着。圈椅上蹲着一个判官……做出各种带舞蹈性的动作……（汪曾祺《故里三陈》）  
+1. 【[抬判](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_pun.md#抬判)】`tae2 pun5` <small>/tʰɛ2 pʰũ5/<sup>兴化</sup></small> 迎神赛会时的一种判官<sup>\[兴化\]</sup>：……一种是～，两根杉篙，上面绑着一个特制的圈椅，由四个人抬着。圈椅上蹲着一个判官……做出各种带舞蹈性的动作……（汪曾祺：《故里三陈》）<sup>\[兴化\]</sup>  
 1. 【[抬起来](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_qi_lae.md#抬起来)】`tae2 qi3 lae` <sup>[东台]</sup> 形容声音嘈杂：只听见外头～啊，不省（xien3）得出咖甚的事。  
 1. 【[抬石头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_sheh_teu.md#抬石头)】`tae2 sheh8 teu` <small>/tʰɛ2 səʔ8 tʰəɪ/<sup>泰兴</sup></small> ① ［喻］指公吃公摊或若干人一起请客<sup>\[东台\]</sup>：晚上我俫做块去～。<sup>\[东台\]</sup> ② 一种请客方式，众人凑钱共请一人吃饭，除了被请之人以外，众人分摊请客费用；改革开放之前，大家收入普遍不高，独自一人请客，负担不起，称“抬石头”取其“众人合力承担重物”之义。<sup>\[泰州\]</sup> ③ 原指两个以上的人一起分担重量。乡人喻大家凑份子招待客人（多用于应酬迎来送往）。<sup>\[泰兴\]</sup>  
 1. 【[抬手动脚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_sheu_ton_jiah.md#抬手动脚)】`tae2 sheu3 ton6 jiah7` <sup>[兴化]</sup> 指人的一举一动：他这种人～都讨人嫌。｜“……你今日怕招没趣，久后弄到穷时，～，都是没趣里。”（《岐路灯》六十）  
@@ -67,7 +67,8 @@
 1. 【[大气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_qi.md#大气)】`tae3 qi5` <small>/tʰɛ3 t͡ɕʰʝ/<sup>泰兴</sup></small> ① 为人处事爽快不斤斤计较<sup>\[泰州\]</sup>：他这个人做事不～。<sup>\[泰州\]</sup> ② 大方\[泰兴：也说da6 qi\]  
 1. 【[大大](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_tae.md#大大)】`tae3 tae3` <sup>[泰县]</sup> 愉快满意  
 1. 【[奤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae.md#奤)】`tae3` <small>/tʰɛ3/<sup>兴化</sup></small> ① 肢体张开坐或倚<sup>\[兴化\]</sup>：身子～下来啊。<sup>\[兴化\]</sup> ② 肥胖的人脸部粗大样子<sup>\[泰州\]</sup>：他家新妇坐啊个月子，脸上养吖～开来啊。<sup>\[泰州\]</sup>  
-1. 【[太公](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_gon.md#太公)】`tae5 gon1` <small>/tʰɛ5 koŋ1/<sup>兴化</sup>, /tʰɛ5 kɔŋ1/<sup>如皋</sup></small> ① 指称丈夫的祖父。<sup>\[如皋\]</sup> ② 曾祖父。<sup>\[兴化\]</sup>：谚曰：有理打得～。通常称“太爷”。<sup>\[兴化\]</sup>  
+1. 【[太公](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_gon.md#太公)】`tae5 gon1` <small>/tʰɛ5 koŋ1/<sup>兴化</sup>, /tʰɛ5 kɔŋ1/<sup>如皋</sup></small> ① 指称丈夫的祖父。<sup>\[如皋\]</sup> ② 曾祖父。\[兴化：通常称“太爷”。\]：谚曰：有理打得～。<sup>\[兴化\]</sup>  
+1. 【[太爷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_i.md#太爷)】`tae5 i2` <small>/tʰɛ5 i2/<sup>兴化</sup></small> 曾祖父。\[兴化：同“太公”。\]  
 1. 【[太阳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_ian.md#太阳)】`tae5 ian` 太阳  
 1. 【[太阳暴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_ian_bo.md#太阳暴)】`tae5 ian bo5` <sup>[如皋]</sup> 日照长，阳光强烈，多指夏季。  
 1. 【[太阳铲土](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_ian_chaen_tv.md#太阳铲土)】`tae5 ian chaen3 tv3` <small>/tʰɛ5 iã t͡sʰẽ3 tʰu3/<sup>如皋</sup></small> ① 见“太阳平土”。<sup>\[如皋\]</sup> ② 太阳开始落山。<sup>\[如东\]</sup>  
@@ -88,7 +89,7 @@
 1. 【[太阳平土](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_ian_pien_tv.md#太阳平土)】`tae5 ian pien2 tv3` <sup>[如皋]</sup> 太阳落到地平线附近。  
 1. 【[太阳偏西](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_ian_pin_xi.md#太阳偏西)】`tae5 ian pin1 xi1` <sup>[如东]</sup> 下午两三点钟：一觉睡到～。  
 1. 【[太阳菩萨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_ian_pv_saeh.md#太阳菩萨)】`tae5 ian pv2 saeh7` <sup>[如皋]</sup> 太阳神。如皋旧有太阳庙、太阳庵数处。传说所祀者为建文帝（明）。  
-1. 【[太阳斜西](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_ian_qia_xi.md#太阳斜西)】`tae5 ian qia2 xi1` <sup>[兴化]</sup> ① 下午的太阳从头顶“走”向西边：早上在浦东上车，到兴化时太阳才斜西。 ② （喻）人过中年。  
+1. 【[太阳斜西](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_ian_qia_xi.md#太阳斜西)】`tae5 ian qia2 xi1` <small>/tʰɛ5 iaŋ3 t͡ɕʰia2 ɕi1/<sup>兴化</sup></small> ① 下午的太阳从头顶“走”向西边<sup>\[兴化\]</sup>：早上在浦东上车，到兴化时太阳才斜西。<sup>\[兴化\]</sup> ② （喻）人过中年。<sup>\[兴化\]</sup>  
 1. 【[太阳上角](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_ian_shan_gah.md#太阳上角)】`tae5 ian shan6 gah7` <sup>[如东]</sup> 上午八九点钟左右的时间。  
 1. 【[太阳堂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_ian_tan.md#太阳堂)】`tae5 ian tan2` <small>/tʰɛ5 iã tʰã2/<sup>如皋</sup>, /tʰɛ5 iɑŋ tʰɑŋ2/<sup>泰兴</sup></small> 太阳穴。<sup>\[如皋\]</sup><sup>\[如东\]</sup><sup>\[泰兴\]</sup>  
 1. 【[太阳堂堂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_ian_tan_tan.md#太阳堂堂)】`tae5 ian tan2 tan2` <sup>[泰州]</sup> 阳光灿烂：刚才外栋还太阳堂堂的，这一刻儿陡然的阴吖来啊，弄得不好要下阵上雨唻。  
@@ -106,16 +107,16 @@
 1. 【[太阳堂堂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_ian_tan_tan.md#太阳堂堂)】`tae5 ian2 tan2 tan2` <sup>[东台]</sup> 天气晴朗，阳光灿烂。  
 1. 【[太阳心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_ian_xien.md#太阳心)】`tae5 ian2 xien1` <sup>[东台]</sup> 太阳穴。  
 1. 【[太离经](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_li_jien.md#太离经)】`tae5 li2 jien1` <small>/tʰɛ5 lʝ2 t͡ɕiŋ1/<sup>泰兴</sup></small> 过分，太离谱。<sup>\[泰兴\]</sup>  
+1. 【[太平水缸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_pien_shuei_gan.md#太平水缸)】`tae5 pien shuei3 gan1` <small>/tʰɛ5 pʰiɪ̃ suəi3 kaŋ1/<sup>兴化</sup></small> 旧时，用于消防的蓄水缸。<sup>\[兴化\]</sup>  
+1. 【[太平汤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_pien_tan.md#太平汤)】`tae5 pien tan1` <small>/tʰɛ5 pʰiɪ̃ tʰaŋ1/<sup>兴化</sup></small> ① 服后虽无危险，也无多大疗效的汤药。<sup>\[兴化\]</sup> ② （喻）无关紧要的空话<sup>\[兴化\]</sup>：人家急得要命，他还在这块玩～！<sup>\[兴化\]</sup>  
 1. 【[太平舱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_pien_can.md#太平舱)】`tae5 pien2 can1` <sup>[如东]</sup> 帆船的第6舱，存放砂泥，用于压艚。假如捕鱼很多，也可存放鱼货。  
 1. 【[太平缸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_pien_gan.md#太平缸)】`tae5 pien2 gan1` <sup>[如皋]</sup> 消防用的贮水池或贮水缸。  
 1. 【[太平药](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_pien_iah.md#太平药)】`tae5 pien2 iah8` <sup>[如皋]</sup> 无危险也无显效的药。  
 1. 【[太平篮子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_pien_laen_zz.md#太平篮子)】`tae5 pien2 laen2 zz` <sup>[如东]</sup> 竹篾编成的盘篮，较大。平时挂在帆船的尾部，大风时放入水中，可以增强船体的平稳，故名太平篮子。  
-1. 【[太平水缸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_pien_shuei_gan.md#太平水缸)】`tae5 pien2 shuei3 gan1` <sup>[兴化]</sup> 旧时，用于消防的蓄水缸。  
-1. 【[太平汤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_pien_tan.md#太平汤)】`tae5 pien2 tan1` <sup>[兴化]</sup> ① 服后量无危险，也无多大疗效的汤药。 ② （喻）无关紧要的空话：人家急得要命，他还在这许玩～！  
 1. 【[太平铫<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_pien_tio_r.md#太平铫<sub>儿</sub>)】`tae5 pien2 tio6 r` <small>/tʰɛ5 pʰiəŋ2 tʰiɔ˞1/<sup>如皋</sup></small> ① 讳称煎中药的白砂罐。<sup>\[如皋\]</sup> ② 煎中药的瓦罐儿，俗称太平铫儿。<sup>\[如东\]</sup>  
 1. 【[太白果<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_poh_gu_r.md#太白果<sub>儿</sub>)】`tae5 poh8 gu3 r` <sup>[泰县]</sup> 私塾里的开蒙老师。  
 1. 【[太白星](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_poh_xien.md#太白星)】`tae5 poh8 xien1` <sup>[如皋]</sup> 金星。  
-1. 【[太婆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_pu.md#太婆)】`tae5 pu2` <small>/tʰɛ5 pʰo2/<sup>兴化</sup>, /tʰɛ5 pʰʊ2/<sup>如皋</sup></small> ① 指称丈夫的祖母。<sup>\[如皋\]</sup> ② 曾祖母。通常称“老太”。<sup>\[兴化\]</sup>  
+1. 【[太婆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_pu.md#太婆)】`tae5 pu2` <small>/tʰɛ5 pʰo2/<sup>兴化</sup>, /tʰɛ5 pʰʊ2/<sup>如皋</sup></small> ① 指称丈夫的祖母。<sup>\[如皋\]</sup> ② 曾祖母。\[兴化：通常称“老太”。\]  
 1. 【[太师椅](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_shr_i.md#太师椅)】`tae5 shr1 i3` ① 清代制造的一种𬧠背椅，一般红木椅面宽大椅背镂花纹，扶手镶拐儿，做工十分精细。<sup>\[如东\]</sup> ② 一种椅面较宽大，有靠背和扶手的椅子。本是宋人为秦桧专门设计的椅子，秦桧两任为相，人称太师，故名。<sup>\[泰州\]</sup>  
 1. 【[太太](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_tae.md#太太)】`tae5 tae` <sup>[如东]</sup> ① 曾祖父和曾祖母。夫人。 ② 对年迈女人的称呼。  
 1. 【[太太](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_tae.md#太太)】`tae5 tae5` <small>/tʰɛ5 tʰɛ5/<sup>如皋</sup></small> ① 口称曾祖母。<sup>\[如皋\]</sup> ② 对夫人、妇人的尊称。<sup>\[如皋\]</sup> ③ 祖母。<sup>\[泰州\]</sup>  
@@ -141,13 +142,13 @@
 1. 【[待啊凉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_a_lian.md#待啊凉)】`tae6 a lian2` <sup>[如皋]</sup> 见“待凉”。  
 1. 【[待凉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_lian.md#待凉)】`tae6 lian2` <sup>[如皋]</sup> 回归正常体温：以手试额，额凉如苔，不发热咖，～吖。  
 1. 【[待慢](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_maen.md#待慢)】`tae6 maen6` <sup>[泰州]</sup> 待慢，接待人不周到。  
-1. 【[待媒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_mei.md#待媒)】`tae6 mei2` <small>/tʰɛ6 məi2/<sup>兴化</sup>, /tʰɛ1 məɪ2/<sup>泰兴</sup></small> ① 宴请媒人，表示谢意<sup>\[兴化\]</sup>：媒人在婚前及喜日是受人尊重的。无论贫富，请家要请吃三顿酒，请媒酒、～酒和谢媒酒。（马春阳《扬州水乡婚俗散记》）<sup>\[兴化\]</sup> ② 民俗。招待媒人。多指新婚前的主要的一次。<sup>\[泰兴\]</sup>  
+1. 【[待媒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_mei.md#待媒)】`tae6 mei2` <small>/tʰɛ6 məi2/<sup>兴化</sup>, /tʰɛ1 məɪ2/<sup>泰兴</sup></small> ① 宴请媒人，表示谢意<sup>\[兴化\]</sup>：媒人在婚前及喜日是受人尊重的。无论贫富，请家要请吃三顿酒，请媒酒、～酒和谢媒酒。（马春阳：《扬州水乡婚俗散记》）<sup>\[兴化\]</sup> ② 民俗。招待媒人。多指新婚前的主要的一次。<sup>\[泰兴\]</sup>  
 1. 【[待女](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_ny.md#待女)】`tae6 ny3` <sup>[东台]</sup> 姑娘出嫁前一天的酒席。这一天男方称“暖轿”。  
 1. 【[待匠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_qian.md#待匠)】`tae6 qian6` <sup>[东台]</sup> 指工程竣工，招待工匠：房子明吖～。  
-1. 【[怠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae.md#怠)】`tae6` <sup>[兴化]</sup> （借）松懈：这件事就是他～下来的。  
+1. 【[怠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae.md#怠)】`tae6` <small>/tʰɛ6/<sup>兴化</sup></small> 松懈\[兴化：《兴化方言词典》作“绐”。\]：这件事就是他～下来的。<sup>\[兴化\]</sup>  
 1. 【[怠啊怠的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_a_tae_dii.md#怠啊怠的)】`tae6 a tae6 dii` <sup>[东台]</sup> 动作拖沓、慢吞吞：行动快点儿，不要～的。  
-1. 【[汏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae.md#汏)】`tae6` <small>/tʰɛ6/<sup>兴化</sup>, /tʰɛ1/<sup>如皋</sup>, /tʰɛ1/<sup>泰兴</sup></small> 漂洗。<sup>\[如皋\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>\[兴化：洗后漂清\]\[东台：洗过的衣被，再放到清水里漂洗。\]：金如松一面把洗的衣裳～～清，一面……（马春阳《姐妹姻缘船迷传》）<sup>\[兴化\]</sup>｜到河边～衣裳<sup>\[泰州\]</sup>｜青菜我洗过啊，你要～下子再下锅。<sup>\[泰州\]</sup>  
-1. 【[绐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae.md#绐)】`tae6` <sup>[兴化]</sup> 松驰下垂。《说文·糸部》“～，丝劳即～。”徒亥切：绳子～下来啊。  
+1. 【[汏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae.md#汏)】`tae6` <small>/tʰɛ6/<sup>兴化</sup>, /tʰɛ1/<sup>如皋</sup>, /tʰɛ1/<sup>泰兴</sup></small> 漂洗。<sup>\[如皋\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>\[兴化：《兴化方言词典》作“汰”。\]\[东台：洗过的衣被，再放到清水里漂洗。\]：到河边～衣裳<sup>\[泰州\]</sup>｜青菜我洗过啊，你要～下子再下锅。<sup>\[泰州\]</sup>  
+1. 【[绐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae.md#绐)】`tae6` <small>/tʰɛ6/<sup>兴化</sup></small> 松弛下垂。\[兴化：《说文·糸部》：“～，丝劳即～。”徒亥切。\]：绳子～下来啊。<sup>\[兴化\]</sup>  
 1. 【[绐弯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_vaen.md#绐弯)】`tae6 vaen1` <sup>[东台]</sup> 变形，中间下垂：我家的旧沙发用吖几年，里面弹簧～。  
 1. 【[袋<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_r.md#袋<sub>儿</sub>)】`tae6 r` <sup>[如东]</sup> 口袋。有布口袋麻口袋、草口袋、塑料口袋诸种。  
 1. 【[袋<sub>儿</sub>口朝下](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tae_r_keu_cho.md#袋<sub>儿</sub>口朝下)】`tae6 r keu3 cho2 ha6` <sup>[东台]</sup> ［喻］大方，舍得掏钱用。  
@@ -1373,7 +1374,7 @@
 1. 【[甜酱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tin_jian.md#甜酱)】`tin2 jian5` <sup>[兴化]</sup> 用面粉和黄豆发酵后制成的酱，有淡淡的甜味。也称“面酱”。  
 1. 【[甜津津的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tin_jien_jien_dii.md#甜津津的)】`tin2 jien1 jien1 dii` <sup>[如皋]</sup> 含有甜味，好吃。  
 1. 【[甜交易](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tin_jio_i.md#甜交易)】`tin2 jio1 i` <small>/tʰĩ2 t͡ɕiɔ1 ʝ/<sup>如皋</sup></small> ① 轻松、赚钱多的交易。<sup>\[如皋\]</sup> ② 经办者有额外好处的交易、事情、差事。<sup>\[如皋\]</sup>  
-1. 【[甜椒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tin_jio.md#甜椒)】`tin2 jio1` <small>/tʰiɪ̃2 t͡ɕiɔ1/<sup>兴化</sup></small> ① 见“菜椒”。<sup>\[兴化\]</sup> ② 辣椒的一种，浆果初为绿色，成熟后为红色或橙色，形似灯笼，味较淡。‖也称“菜椒”。<sup>\[兴化\]</sup>  
+1. 【[甜椒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tin_jio.md#甜椒)】`tin2 jio1` <small>/tʰiɪ̃2 t͡ɕiɔ1/<sup>兴化</sup></small> 辣椒的一种，浆果初为绿色，成熟后为红色或橙色，形似灯笼，味较淡。\[兴化：也称“菜椒”。\]  
 1. 【[甜辣气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tin_laeh_qi.md#甜辣气)】`tin2 laeh8 qi` <sup>[如皋]</sup> 甜而不雅的气味。  
 1. 【[甜芦穄](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tin_lv_ji.md#甜芦穄)】`tin2 lv2 ji1` <small>/tʰĩ2 lu2 t͡ɕʝ1/<sup>如皋</sup></small> ① 芦粟。<sup>\[如皋\]</sup> ② 芦粟。即糖用高粱。<sup>\[如皋\]</sup>  
 1. 【[甜咪咪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/tin_mi_mi.md#甜咪咪)】`tin2 mi1 mi1` <small>/tʰĩ2 mʝ1 mʝ1/<sup>泰兴</sup></small> 形容很甜。<sup>\[泰兴\]</sup>  

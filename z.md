@@ -8,12 +8,12 @@
 1. 【[栽](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae.md#栽)】`zae1` <small>/t͡suɛ1/<sup>如皋</sup></small> ① 放置、安置<sup>\[如皋\]</sup>：～啊那许点儿。<sup>\[如皋\]</sup> ② 跌<sup>\[如皋\]</sup>：头上捱～啊个瘤、～跟头。<sup>\[如皋\]</sup>  
 1. 【[栽𠵹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_gan.md#栽𠵹)】`zae1 gan1` <small>/t͡sɛ1 kaŋ1/<sup>兴化</sup></small> 预先露出口风\[兴化：同“吱风”。\]  
 1. 【[栽跟头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_gen_teu.md#栽跟头)】`zae1 gen1 teu` <sup>[泰州]</sup> 比喻遭受失败或者挫折：他这样子瞎搞，早晚要～。  
-1. 【[栽害](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_hae.md#栽害)】`zae1 hae6` <small>/t͡sɛ1 xɛ6/<sup>兴化</sup>, /t͡ɕiɛ1 xɛ1/<sup>泰兴</sup>, /t͡se1 xe/<sup>泰县</sup></small> 诬陷、诬告、陷害<sup>\[泰县\]</sup><sup>\[如东\]</sup><sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>：“文革”中他捱坏人～，坐啊三年牢。<sup>\[东台\]</sup>｜（高俅）竟然计诬陷，做罪～林冲。（扬说《滕公智断冤案》）<sup>\[兴化\]</sup>｜“……他说我毁了三请，闹了观宇，这又是～我也”。（《西游记》四五）<sup>\[兴化\]</sup>｜这件事肯定是有人～他。<sup>\[泰州\]</sup>  
-1. 【[栽秧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_ian.md#栽秧)】`zae1 ian1` <small>/t͡sɛ1 iaŋ1/<sup>兴化</sup>, /t͡sɛ1 iã1/<sup>如皋</sup></small> ① 栽插水稻秧苗。<sup>\[如皋\]</sup> ② 把水稻的秧苗从秧田移栽到大田里。又称“插秧”。<sup>\[兴化\]</sup>  
+1. 【[栽害](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_hae.md#栽害)】`zae1 hae6` <small>/t͡sɛ1 xɛ6/<sup>兴化</sup>, /t͡ɕiɛ1 xɛ1/<sup>泰兴</sup>, /t͡se1 xe/<sup>泰县</sup></small> 诬陷、诬告、陷害<sup>\[泰县\]</sup><sup>\[如东\]</sup><sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>：“文革”中他捱坏人～，坐啊三年牢。<sup>\[东台\]</sup>｜（高俅）竟设计诬陷，做罪～林冲。（扬说：《滕公智断冤案》）<sup>\[兴化\]</sup>｜“……他说我毁了三清，闹了观宇，这又是～我也”。（《西游记》四五）<sup>\[兴化\]</sup>｜这件事肯定是有人～他。<sup>\[泰州\]</sup>  
+1. 【[栽秧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_ian.md#栽秧)】`zae1 ian1` <small>/t͡sɛ1 iaŋ1/<sup>兴化</sup>, /t͡sɛ1 iã1/<sup>如皋</sup></small> ① 栽插水稻秧苗。<sup>\[如皋\]</sup> ② 把水稻的秧苗从秧田移栽到大田里。\[兴化：又称“插秧”。\]  
 1. 【[栽秧号子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_ian_ho_zz.md#栽秧号子)】`zae1 ian1 ho6 zz` <sup>[兴化]</sup> 栽秧时打的劳动号子，有独唱、齐唱、领唱、对唱等多种形式，唱词有固定的，也有即兴编唱的。曲调各地有异，境内著名的有茅山号子等。  
 1. 【[栽秧寒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_ian_hun.md#栽秧寒)】`zae1 ian1 hun2` <small>/t͡sɛ1 iã1 xʊ̃2/<sup>如皋</sup></small> ① 栽秧时天气变冷。<sup>\[如皋\]</sup> ② 见“麦秀寒”。<sup>\[如皋\]</sup> ③ 栽秧时节或者此前的寒流气候。<sup>\[东台\]</sup>  
-1. 【[栽猛子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_mon_zz.md#栽猛子)】`zae1 mon3 zz` <sup>[兴化]</sup> 游泳时头朝下钻入水中的动作：这年秋场……先干后淹，～在水里捞上米几把稻子。（兴文《地主逼出新发周》）  
-1. 【[栽拿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_na.md#栽拿)】`zae1 na2` <sup>[兴化]</sup> 谓心中有数：你只要说一声，我就～唈。  
+1. 【[栽猛子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_mon_zz.md#栽猛子)】`zae1 mon3 zz` <small>/t͡sɛ1 moŋ3 t͡sɿ/<sup>兴化</sup></small> 游泳时头朝下钻入水中的动作<sup>\[兴化\]</sup>：这年秋场……先干后淹，～在水里捞上来几把稻子。（兴文：《地主逼出新发周》）<sup>\[兴化\]</sup>  
+1. 【[栽拿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_na.md#栽拿)】`zae1 na2` <small>/t͡sɛ1 la2/<sup>兴化</sup></small> 谓心中有数<sup>\[兴化\]</sup>：你只要说一声，我就～唈！<sup>\[兴化\]</sup>  
 1. 【[栽培](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_pei.md#栽培)】`zae1 pei2` <sup>[如东]</sup> ① 种植。 ② 比喻培养。  
 1. 【[栽培](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_pei.md#栽培)】`zae1 pei2-pi` <sup>[东台]</sup> ① 培养：～孩子要几十万。 ② 舍得投入：小伙出国深造，我准备～他十万块。  
 1. 【[栽头行](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_teu_han.md#栽头行)】`zae1 teu2 han2` <sup>[如皋]</sup> 见“站头趟”。  
@@ -26,11 +26,11 @@
 1. 【[灾𧒘<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_vae_r.md#灾𧒘<sub>儿</sub>)】`zae1 vae1 r` <small>/t͡se1 ʋe1 ɚ/<sup>泰县</sup></small> 钱<sup>\[泰县\]</sup>：你一个月的工资就这几个～，怎吖够你去赌噢？<sup>\[泰县\]</sup>  
 1. 【[财翁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_ion.md#财翁)】`zae1 ion1` <sup>[如皋]</sup> 富有。  
 1. 【[宰拘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_jy.md#宰拘)】`zae3 jy` <small>/t͡ɕiɛ3 t͡ɕy/<sup>泰兴</sup></small> 一定要按某种规矩办，不灵活。<sup>\[泰兴\]</sup>  
-1. 【[宰宰拘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_zae_jy.md#宰宰拘)】`zae3 zae jy1` <small>/t͡sɛ3 t͡sɛ t͡ɕy1/<sup>如皋</sup></small> ① 一定<sup>\[如皋\]</sup>：不～。<sup>\[如皋\]</sup> ② 太拘泥、不可变通的意思<sup>\[东台\]</sup>：这事见机而作，不要～。<sup>\[东台\]</sup>  
+1. 【[宰宰拘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_zae_jy.md#宰宰拘)】`zae3 zae jy1` <small>/t͡sɛ3 t͡sɛ t͡ɕy1/<sup>兴化</sup>, /t͡sɛ3 t͡sɛ t͡ɕy1/<sup>如皋</sup></small> ① 一定<sup>\[如皋\]</sup>：不～。<sup>\[如皋\]</sup> ② 太拘泥、不可变通的意思<sup>\[东台\]</sup>：这事见机而作，不要～。<sup>\[东台\]</sup> ③ 一定的、一成不变的\[兴化：同“宰宰拘拘”。《兴化方言词典》作“者者拘”。\]  
+1. 【[宰宰拘拘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_zae_jy_jy.md#宰宰拘拘)】`zae3 zae jy1 jy1` <small>/t͡sɛ3 t͡sɛ t͡ɕy1 t͡ɕy1/<sup>兴化</sup></small> 一定的、一成不变的\[兴化：《兴化方言词典》作“者者拘拘”。也说“宰宰拘”。\]：而今的婚礼不～的行甚的大仪注。<sup>\[兴化\]</sup>  
 1. 【[宰宰拘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_zae_jy.md#宰宰拘)】`zae3 zae3 jy1` <small>/t͡se3 t͡se3 t͡ɕy1/<sup>泰县</sup></small> 固执。<sup>\[泰县\]</sup><sup>\[泰州\]</sup>：能上北大当然好，现在考的南京大学也不错，你就不要～唻。<sup>\[泰州\]</sup>  
-1. 【[宰宰拘拘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_zae_jy_jy.md#宰宰拘拘)】`zae3 zae3 jy1 jy1` <sup>[兴化]</sup> 一定的、一成不变的：而今的婚礼不～的行甚的大仪注。兴化词典作“者者拘拘”。也说“宰宰拘”。  
 1. 【[宰执](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_zheh.md#宰执)】`zae3 zheh` <small>/t͡ɕiɛ3 t͡səʔ/<sup>泰兴</sup></small> ① 固执，坚持<sup>\[泰州\]</sup>：朋友之间吃顿饭，他付钱要甚的紧，你就不要太～。<sup>\[泰州\]</sup> ② 坚执不变，不可融通。<sup>\[泰兴\]</sup>  
-1. 【[宰执](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_zheh.md#宰执)】`zae3 zheh7` <small>/t͡sɛ3 t͡səʔ7/<sup>兴化</sup>, /t͡se3 t͡səʔ7/<sup>泰县</sup></small> ① 固执、刻板<sup>\[东台\]</sup>：你要灵活点儿，不要太～。<sup>\[东台\]</sup> ② 迂执、拘泥<sup>\[兴化\]</sup>：老先生～，轻容易不跟人交往。兴化词典作“者执”。<sup>\[兴化\]</sup> ③ 固执，不占别人便宜。<sup>\[泰县\]</sup>  
+1. 【[宰执](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_zheh.md#宰执)】`zae3 zheh7` <small>/t͡sɛ3 t͡səʔ/<sup>兴化</sup>, /t͡se3 t͡səʔ7/<sup>泰县</sup></small> ① 固执、刻板<sup>\[东台\]</sup>：你要灵活点儿，不要太～。<sup>\[东台\]</sup> ② 迂执、拘泥\[兴化：《兴化方言词典》作“者执”。\]：老先生～，轻容易不跟人交往。<sup>\[兴化\]</sup> ③ 固执，不占别人便宜。<sup>\[泰县\]</sup>  
 1. 【[载住咖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_chuh_ga.md#载住咖)】`zae3 chuh8 ga` <sup>[如皋]</sup> 一定要，非要不可：他～要，你也没办法推辞。  
 1. 【[载定](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_tien.md#载定)】`zae3 tien6` <sup>[如皋]</sup> 贬指坚持要、坚持认为：你没有充足的依据怎吖就～吖是他做的咯？  
 1. 【[傤脚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_jiah.md#傤脚)】`zae5 jiah7` <sup>[兴化]</sup> 由船上装载物的轻重造成船身入水的深浅：……他应当叫黄盖用些大石头摆在船上押押～……（《火烧赤壁》九）  
@@ -38,10 +38,10 @@
 1. 【[再表](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_bio.md#再表)】`zae5 bio3` <sup>[如皋]</sup> 同曾祖（外曾祖）姻亲关系称。  
 1. 【[再好不过](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_ho_beh_gu.md#再好不过)】`zae5 ho3 beh7 gu5` <sup>[如皋]</sup> 最好。  
 1. 【[再会](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_huei.md#再会)】`zae5 huei6` ① 再见，分别时说的客套话。<sup>\[如东\]</sup><sup>\[泰州\]</sup> ② 某件事情已经结束的委婉说法<sup>\[泰州\]</sup>：他家伢儿上重点高中估计是～唻。<sup>\[泰州\]</sup>｜他同这个丫头早就～唻，现在谈吖个纱厂的女的。<sup>\[泰州\]</sup>  
-1. 【[再留<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_lieu_r.md#再留<sub>儿</sub>)】`zae5 lieu2 r` <sup>[兴化]</sup> 水稻收割后在根茬上长出的植株。‖也叫“再生稻”。  
+1. 【[再留<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_lieu_r.md#再留<sub>儿</sub>)】`zae5 lieu2 r` <small>/t͡sɛ5 liɤ2 ɚ/<sup>兴化</sup></small> 水稻收割后在根茬上长出的植株。\[兴化：也叫“再生稻”。\]  
 1. 【[再迈](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_mae.md#再迈)】`zae5 mae` 或者的意思，也有人说成“dae5 mae”。=“再们zae5 men、dae5 men”<sup>\[东台\]</sup>：到菜市场买点萝下，～买点山芋，都可以。<sup>\[东台\]</sup>  
 1. 【[再三再四](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_saen_zae_sz.md#再三再四)】`zae5 saen1 zae5 sz5` <small>/t͡ɕiɛ5 ɕiɛ̃1 t͡ɕiɛ5 sɿ5/<sup>泰兴</sup></small> ① 连续反复多次<sup>\[泰州\]</sup>：～同他讲不能弄，他就是不听！<sup>\[泰州\]</sup> ② 连续多次。<sup>\[泰兴\]</sup>  
-1. 【[再生稻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_shen_to.md#再生稻)】`zae5 shen1 to6` <small>/t͡sɛ5 sən1 tʰɔ6/<sup>兴化</sup></small> ① 禾本科植物稻秸收割后的再生苗。<sup>\[如东\]</sup> ② 水稻收割后在根茬上长出的植株。<sup>\[兴化\]</sup>  
+1. 【[再生稻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_shen_to.md#再生稻)】`zae5 shen1 to6` <small>/t͡sɛ5 sən1 tʰɔ6/<sup>兴化</sup></small> ① 禾本科植物稻秸收割后的再生苗。<sup>\[如东\]</sup> ② 水稻收割后在根茬上长出的植株。\[兴化：同“再留儿”。\]  
 1. 【[再堂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_tan.md#再堂)】`zae5 tan2` <sup>[如皋]</sup> 同曾祖的同族亲缘关系称。  
 1. 【[再再](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zae_zae.md#再再)】`zae5 zae5` <sup>[兴化]</sup> 一而再，再而三：说之～，他才答应明吖来。｜……谦之～，分宾主礼入座。（《火烧赤壁》七）  
 1. 【[咂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zaeh.md#咂)】`zaeh7` <small>/t͡sueʔ7/<sup>如皋</sup>, /t͡ɕiæʔ7/<sup>泰兴</sup></small> ① 唇、齿、舌与腭紧贴，忽然张口时的暴破清音。<sup>\[如皋\]</sup> ② 用嘴唇略吸<sup>\[如皋\]</sup>：～一口酒。<sup>\[如皋\]</sup> ③ 品尝；品辨<sup>\[泰兴\]</sup>  
@@ -459,7 +459,7 @@
 1. 【[斋孤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhae_gv.md#斋孤)】`zhae1 gv1` <small>/t͡sɛ1 ku1/<sup>兴化</sup>, /t͡sɛ1 ku1/<sup>如皋</sup>, /t͡ɕiɛ1 ku1/<sup>泰兴</sup></small> ① 农历七月，民间在巷口、路边、桥头等空旷处烧化纸锞、纸钱给孤魂野鬼的习俗。<sup>\[如皋\]</sup> ② （民俗）中元节（农历七月十五）给孤魂野鬼烧纸钱。<sup>\[东台\]</sup> ③ 阴历七月十五日佛教盂兰盆节，晚上放河灯、烧纸钱、放焰口，祭奠“孤魂野鬼”，俗称～。<sup>\[兴化\]</sup> ④ 民俗。农历七月末最后一日，焚化纸钱，斋祭孤魂野鬼。<sup>\[泰兴\]</sup>  
 1. 【[斋月](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhae_iuh.md#斋月)】`zhae1 iuh8` <sup>[如皋]</sup> 农历七月。  
 1. 【[斋锞<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhae_ku_r.md#斋锞<sub>儿</sub>)】`zhae1 ku5 r` <sup>[东台]</sup> 本指烧给死人的钱，口头禅中也指钱，带有牢骚意味。  
-1. 【[斋翁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhae_on.md#斋翁)】`zhae1 on` <sup>[兴化]</sup> 旧谓施斋的富户：我没得多大的油水，覅把我当～。  
+1. 【[斋翁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhae_on.md#斋翁)】`zhae1 on` <small>/t͡sɛ1 oŋ/<sup>兴化</sup></small> 旧谓施斋的富户<sup>\[兴化\]</sup>：我没多大的油水，覅把我当～。<sup>\[兴化\]</sup>  
 1. 【[斋𧒘<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhae_vae_r.md#斋𧒘<sub>儿</sub>)】`zhae1 vae1 r` <small>/t͡sɛ1 uɛ1 ɚ/<sup>兴化</sup></small> ① 同“斋锞儿”<sup>\[东台\]</sup>：老板太狠，帮他忙几年，也拿不到几个～。<sup>\[东台\]</sup> ② 钱的贬义说法，意为给鬼用的钱。<sup>\[兴化\]</sup>  
 1. 【[斋主](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhae_zhv.md#斋主)】`zhae1 zhv3` <sup>[如东]</sup> 出资做祀的主人：～是王德明先生。  
 1. 【[债多不愁，虱多不痒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhae_du_beh_cheu.md#债多不愁，虱多不痒)】`zhae5 du1 beh7 cheu2 sheh7 du1 beh7 ian3` <sup>[东台]</sup> 债欠得很多反而习惯了，不再整天忧愁了。  
@@ -1453,11 +1453,10 @@
 1. 【[抓阄](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhua_jieu.md#抓阄)】`zhua1 jieu1` <sup>[东台]</sup> 在分配物资或任务时，为避免不公的嫌疑，当众把要分配的内容遮掩或做成看不出差别的物件，由参与分配者随机选取，抓到什么就是什么。  
 1. 【[抓螺](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhua_lu.md#抓螺)】`zhua1 lu1` <small>/t͡suɑ1 lɤɯ1/<sup>泰兴</sup></small> 小儿游戏之一。抛抓果核、螺壳、小石子等比赛分胜负。<sup>\[泰兴\]</sup>  
 1. 【[抓么<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhua_mu_r.md#抓么<sub>儿</sub>)】`zhua1 mu3 r` <sup>[如皋]</sup> 用七枚杏核或其他物品，以各种方式抓、抛、接，并计数，以比胜负的游戏。  
-1. 【[抓姆<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhua_mu_r.md#抓姆<sub>儿</sub>)】`zhua1 mu3 r` <sup>[兴化]</sup> 一种游戏，见“拿磨儿”。  
 1. 【[抓镘<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhua_mun_r.md#抓镘<sub>儿</sub>)】`zhua1 mun6 r` <small>/t͡sua1 mo3 ɚ/<sup>兴化</sup></small> 一种游戏，用瓦片打成棋子大小（或用小布袋装泥砂），在平地上用手拈。\[兴化：《兴化方言词典》作“抓姆儿”。同“拿镘儿”。\]  
 1. 【[抓拿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhua_na.md#抓拿)】`zhua1 na2` <sup>[兴化]</sup> ① 可凭借或依靠的人或物：参考书捱人借走啊，轮到自己要用倒没～啊。｜每个单位有专人负责，我俫下去才有～。 ② 有据可查：“嘿，卧龙先生，你的话都是空的，叫人没处～……”（《火烧赤壁》二）  
 1. 【[抓泥螺](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhua_ni_lu.md#抓泥螺)】`zhua1 ni2 lu1` <sup>[如东]</sup> 退潮后，泥螺在沙面上蠕行。捕捉者用泥螺筢儿由前向后一拉，即把泥螺扒进网兜然后倒人入海子。这种捕捉方法称抓泥螺。  
-1. 【[抓寻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhua_qien.md#抓寻)】`zhua1 qien2` <sup>[兴化]</sup> ① 寻找：这吖大的县城，囥个把人到哪许～。 ② 抓挠、对付事情的办法：宝玉急的手脚正没～处，只见贾政的小厮走来，逼着他出去了。（《红楼梦》三三）  
+1. 【[抓寻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhua_qien.md#抓寻)】`zhua1 qien2` <sup>[兴化]</sup> ① 寻找：这吖大的县城，囥个把人到哪块～。 ② 抓挠、对付事情的办法：宝玉急的手脚正没～处，只见贾政的小厮走来，逼着他出去了。（《红楼梦》三三）  
 1. 【[抓肉望脸上沰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhua_roh_van_lin.md#抓肉望脸上沰)】`zhua1 roh8 van6 lin3 shan6 dah7` <small>/t͡suɑ1 ɻɔʔ8 uɑŋ1 lĩ3 sɑŋ1 tɑʔ7/<sup>泰兴</sup></small> ① ［喻］指装门面、充好汉。<sup>\[东台\]</sup> ② 喻自我标榜，美化自己。<sup>\[泰兴\]</sup>  
 1. 【[抓色<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhua_sheh_r.md#抓色<sub>儿</sub>)】`zhua1 sheh7 r` <sup>[如东]</sup> 掷色儿。也叫掷骰子。  
 1. 【[抓手](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/z/zhua_sheu.md#抓手)】`zhua1 sheu3` <small>/t͡sua1 sɤ/<sup>兴化</sup>, /t͡suɑ1 ɕiɤɯ/<sup>泰兴</sup></small> ① 凭借、依靠、头绪<sup>\[兴化\]</sup>：有专人负责，工作才有～。<sup>\[兴化\]</sup>｜事情没得～，真难弄。<sup>\[兴化\]</sup> ② 器物可以抓拿的部位。喻指开展某项工作的着手处。<sup>\[东台\]</sup> ③ 固定在门窗或者橱柜门屉上的，方便用手开关的部件，多用木头或者金属制成。<sup>\[泰州\]</sup> ④ 器物供手抓拿的地方。借喻处理事情的着手之处。<sup>\[泰兴\]</sup>：处理箇桩事真正没～<sup>\[泰兴\]</sup>  

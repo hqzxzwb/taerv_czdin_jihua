@@ -331,7 +331,7 @@
 1. 【[哇污沰酱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_v_dah_jian.md#哇污沰酱)】`va1 v1 dah7 jian5` <sup>[泰州]</sup> ① 呕吐出的污物像酱一样沾在物体上面，喻指脏迹斑斑的样子：他身上～的，你俫让他远吖点儿哉。｜下午油漆，你把家里地下铺点儿旧报纸，不要把家里弄得～的。 ② 喻指指食物烧糊以后不清爽的样子：他烧的菜～的，叫你一望就不想吃。  
 1. 【[哇污沰污](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_v_dah_v.md#哇污沰污)】`va1 v1 dah7 v1` <sup>[泰州]</sup> ① 呕吐出的污物附着在一处，指脏迹斑斑的样子：你这工作服上块块都是油斑，～的，还不快点脱咖来洗。 ② 喻指指食物烧糊以后不清爽的样子：他哿会做个菜吵，天好的东西，他弄出来也是～的。  
 1. 【[搲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va.md#搲)】`va1` <small>/ua1/<sup>兴化</sup></small> 抓<sup>\[兴化\]</sup>：猫子把他的手～破啊。<sup>\[兴化\]</sup>  
-1. 【[搲苦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_kv.md#搲苦)】`va1 kv3` <sup>[兴化]</sup> 懊悔、痛苦：他心里～。  
+1. 【[搲苦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_kv.md#搲苦)】`va1 kv` <small>/ua1 kʰu/<sup>兴化</sup></small> 懊悔、痛苦<sup>\[兴化\]</sup>：他心里～。<sup>\[兴化\]</sup>  
 1. 【[搲碗<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_un_r.md#搲碗<sub>儿</sub>)】`va1 un3 r` <small>/ua1 õ3 ɚ/<sup>泰县</sup></small> ① 挖出腐烂部分的水果。<sup>\[泰县\]</sup> ② 坏女人。<sup>\[泰县\]</sup> ③ 挖去腐烂部分的苹果、梨子、山芋、萝卜等<sup>\[泰州\]</sup>：好苹果要三块一斤，这些～块钱一斤。<sup>\[泰州\]</sup>  
 1. 【[洼翻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_faen.md#洼翻)】`va1 faen1` <sup>[东台]</sup> 发生了差错、故障：机器突然停下来，不晓得哪许～吖。  
 1. 【[洼居](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_jy.md#洼居)】`va1 jy1` <sup>[泰县]</sup> 矮小肮脏的住地。  
@@ -357,7 +357,7 @@
 1. 【[搲返心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_faen_xien.md#搲返心)】`va3 faen3 xien1` <sup>[如东]</sup> 从外往里挖东西：陈志萍是个～，只顾往自己家里捞东西。  
 1. 【[搲疙瘩](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_geh_daeh.md#搲疙瘩)】`va3 geh7 daeh` <sup>[兴化]</sup> 用汤匙将米粉或面粉和成的薄浆舀入汤中，煮熟后成团状。  
 1. 【[搲米](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_mi.md#搲米)】`va3 mi3` <sup>[东台]</sup> 量米。渔民避讳语。因量与凉谐音，故避讳。  
-1. 【[搲鱼<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_y_r.md#搲鱼<sub>儿</sub>)】`va3 y2 r` <sup>[兴化]</sup> 即“搲疙瘩”。因煮熟的疙瘩浮在汤的表面，形似游鱼，故名。  
+1. 【[搲鱼<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_y_r.md#搲鱼<sub>儿</sub>)】`va3 y2 r` <small>/ua3 y2 ɚ/<sup>兴化</sup></small> 用汤匙将米粉或面粉和成的薄浆舀入汤中，煮熟后成团状。\[兴化：因煮熟的疙瘩浮在汤的表面，形似游鱼，故名。同“搲疙瘩”。\]  
 1. 【[瓦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va.md#瓦)】`va3` <sup>[如东]</sup> 建筑材料。泥土烧制或水泥浇制，长方形，平面拱形或平形。覆盖在屋面上，用于挡雨水。  
 1. 【[瓦板<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_baen_r.md#瓦板<sub>儿</sub>)】`va3 baen3 r` <sup>[东台]</sup> 瓦。犹指碎瓦。（原文词条“瓪”，牵强。）  
 1. 【[瓦板子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_baen_zz.md#瓦板子)】`va3 baen3 zz` <small>/uɑ3 pɛ̃3 t͡sɿ/<sup>泰兴</sup></small> 瓦片，碎瓦<sup>\[泰兴\]</sup>  
@@ -365,21 +365,21 @@
 1. 【[瓦槽](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_co.md#瓦槽)】`va3 co2` <sup>[如东]</sup> 屋面上用瓦片铺成的凹的槽，叫瓦槽。  
 1. 【[瓦瓷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_cz.md#瓦瓷)】`va3 cz2` <small>/ua3 t͡sʰɿ2/<sup>兴化</sup>, /ʋa3 t͡sʰɿ2/<sup>如皋</sup>, /uɑ3 t͡sʰɿ2/<sup>泰兴</sup></small> ① 瓷器的碎片。<sup>\[如皋\]</sup> ② 碎瓦片<sup>\[兴化\]</sup>：砸～。<sup>\[兴化\]</sup> ③ 碎瓷片<sup>\[兴化\]</sup>：碗～。<sup>\[兴化\]</sup> ④ 陶制品破损的碎片。<sup>\[泰兴\]</sup>  
 1. 【[瓦刀](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_do.md#瓦刀)】`va3 do1` <small>/ʋa3 tɔ1/<sup>如皋</sup>, /uɑ3 tɔ1/<sup>泰兴</sup></small> 瓦匠用具\[如皋：泥水匠用的刀形工具。\]\[泰兴：瓦匠用以砍砖削瓦、涂泥抹灰的工具。\]  
-1. 【[瓦房](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_fan.md#瓦房)】`va3 fan2` <sup>[兴化]</sup> 见“瓦屋”。  
+1. 【[瓦房](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_fan.md#瓦房)】`va3 fan2` <small>/ua3 faŋ2/<sup>兴化</sup></small> 用砖作墙体，瓦作屋面的房子。\[兴化：同“瓦屋”。\]  
 1. 【[瓦封山](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_fon_shaen.md#瓦封山)】`va3 fon1 shaen1` <sup>[如东]</sup> 在房屋的两山覆盖两排或三排瓦，用于压住屋山。这种房屋结构称瓦封山。  
-1. 【[瓦封𢇢](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_fon_shaen.md#瓦封𢇢)】`va3 fon1 shaen1` <sup>[兴化]</sup> 草屋顶的两𢇢头各铺两三行拱形小瓦，以防风雨侵蚀：砖墙草盖瓦。  
+1. 【[瓦封𢇢](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_fon_shaen.md#瓦封𢇢)】`va3 fon1 shaen1` <small>/ua3 foŋ1 sɛ̃1/<sup>兴化</sup></small> 草屋顶的两𢇢头各铺两三行拱形小瓦，以防风雨侵蚀<sup>\[兴化\]</sup>：砖墙草盖～。<sup>\[兴化\]</sup>  
 1. 【[瓦工](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_gon.md#瓦工)】`va3 gon1` <small>/uɑ3 kɔŋ1/<sup>泰兴</sup></small> 瓦匠。从事砖、盖瓦、粉刷等工作。<sup>\[泰兴\]</sup>  
 1. 【[瓦行子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_han_zz.md#瓦行子)】`va3 han2 zz` <sup>[兴化]</sup> 瓦垄。  
 1. 【[瓦花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_hua.md#瓦花)】`va3 hua1` <small>/ua3 xua1/<sup>兴化</sup>, /ʋa3 xua1/<sup>如皋</sup></small> ① 瓦菘。<sup>\[如皋\]</sup> ② 即“瓦松”。二年生肉质草本，生于瓦屋顶部瓦缝中。<sup>\[兴化\]</sup> ③ 俗称瓦松，长在屋瓦缝隙的多年生肉质草本植物，叶厚，细长而多，多数重叠。<sup>\[泰州\]</sup>  
 1. 【[瓦灰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_huei.md#瓦灰)】`va3 huei1` <sup>[如皋]</sup> 将瓦砾捣碎磨细后筛出的灰，油漆用料之一。  
 1. 【[瓦接檐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_jih_in.md#瓦接檐)】`va3 jih7 in2` <sup>[如东]</sup> 在房屋的前后檐覆盖两尺或三尺宽的瓦片，用于压住屋檐。这种房屋结构称瓦接檐。  
-1. 【[瓦卷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_jiun.md#瓦卷)】`va3 jiun3` <small>/ua3 t͡ɕyũ3/<sup>兴化</sup></small> ① 旧时沿河边的米市、商行门前的廊篷，为顾客行人遮阳挡雨。多用杉木立柱，上盖瓦片。<sup>\[东台\]</sup> ② 在以柱子支撑的屋架上盖瓦，用来遮阳避雨，商家常在其下设摊售货<sup>\[兴化\]</sup>：行（han2）房外头是～，～下头一溜儿摆的是米摊儿。<sup>\[兴化\]</sup>  
+1. 【[瓦卷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_jiun.md#瓦卷)】`va3 jiun3` <small>/ua3 t͡ɕyũ3/<sup>兴化</sup></small> ① 旧时沿河边的米市、商行门前的廊篷，为顾客行人遮阳挡雨。多用杉木立柱，上盖瓦片。<sup>\[东台\]</sup> ② 在以柱子支撑的屋架上盖瓦，用来遮阳避雨，商家常在其下设摊售货<sup>\[兴化\]</sup>：行（xaŋ˧˦）房外头是～，～下头一溜儿摆的是米摊儿。<sup>\[兴化\]</sup>  
 1. 【[瓦棱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_len.md#瓦棱)】`va3 len2` <sup>[如东]</sup> 屋面上用瓦片铺成的凹凸相间的行列，凸的长条叫做瓦棱。  
 1. 【[瓦棱子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_len_zz.md#瓦棱子)】`va3 len2 zz` <sup>[如东]</sup> 蚶科动物魁蚶、泥蚶或毛蚶的贝壳。  
-1. 【[瓦屋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_oh.md#瓦屋)】`va3 oh7` <small>/ua3 ɔʔ7/<sup>兴化</sup></small> ① 以瓦覆盖屋面的房屋。<sup>\[如东\]</sup> ② 用砖作墙体，瓦作屋面的房子。‖也称“瓦房。”<sup>\[兴化\]</sup>  
+1. 【[瓦屋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_oh.md#瓦屋)】`va3 oh7` <small>/ua3 ɔʔ7/<sup>兴化</sup></small> ① 以瓦覆盖屋面的房屋。<sup>\[如东\]</sup> ② 用砖作墙体，瓦作屋面的房子。\[兴化：也称“瓦房”。\]  
 1. 【[瓦屋旁边搭细棚——口大口小](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_oh_pan_bin.md#瓦屋旁边搭细棚——口大口小)】`va3 oh7 pan2 bin1 daeh7 xi5 pon2 keu3 da6 keu3 xio3` <sup>[东台]</sup>   
 1. 【[瓦爿/瓦𤖭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_paen.md#瓦爿/瓦𤖭)】`va3 paen2` 碎瓦片。<sup>\[泰州\]</sup>  
-1. 【[瓦𤖭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_paen.md#瓦𤖭)】`va3 paen2` <sup>[兴化]</sup> 瓦的碎片。  
+1. 【[瓦𤖭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_paen.md#瓦𤖭)】`va3 paen2` <small>/ua3 pʰɛ̃2/<sup>兴化</sup></small> 瓦的碎片。\[兴化：《兴化方言词典》作“瓦爿”。\]  
 1. 【[瓦片子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_pin_zz.md#瓦片子)】`va3 pin zz` <small>/uɑ3 pʰĩ t͡sɿ/<sup>泰兴</sup></small> 瓦，或称碎瓦。<sup>\[泰兴\]</sup>：乡人云：“～也有翻身时。”<sup>\[泰兴\]</sup>  
 1. 【[瓦片](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_pin.md#瓦片)】`va3 pin5` <sup>[如东]</sup> 瓦。破碎的瓦砾。  
 1. 【[瓦片<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_pin_r.md#瓦片<sub>儿</sub>)】`va3 pin5 r` <sup>[如皋]</sup> ① 碎瓦、瓦砾。 ② 代指房产：不要小看，我这点儿～还值几个钱。  

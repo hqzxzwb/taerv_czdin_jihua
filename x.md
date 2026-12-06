@@ -1996,13 +1996,13 @@
 1. 【[叙牌理](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xy_pae_li.md#叙牌理)】`xy6 pae2 li3` <sup>[兴化]</sup> 打牌或下棋时，各方争长论短：老太婆看牌就喜欢～。  
 1. 【[序](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xy.md#序)】`xy6` <small>/ɕy6/<sup>兴化</sup></small> 按宗族关系联宗、排辈份\[兴化：也作“叙”。\]：“虽是同姓，却不曾～过，这等看起来，不相干了。”（《儒林外史》七）<sup>\[兴化\]</sup>  
 1. 【[序礼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xy_li.md#序礼)】`xy6 li3` <sup>[如皋]</sup> 按礼节互相谦让。  
-1. 【[靴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xya.md#靴)】`xya1` <sup>[兴化]</sup> 差劲：这批货质量太～。  
-1. 【[靴档](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xya_dan.md#靴档)】`xya1 dan` <sup>[兴化]</sup> 不好、质次：这种服装质量～。  
-1. 【[靴话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xya_hua.md#靴话)】`xya1 hua6` <small>/ɕya1 xua6/<sup>兴化</sup>, /ɕya1 xua1/<sup>泰县</sup></small> ① 底气不足的话<sup>\[兴化\]</sup>：他说咖～话，就不要勉强他吧！<sup>\[兴化\]</sup> ② 软话<sup>\[泰县\]</sup>：硬汉子不说一句～。<sup>\[泰县\]</sup>  
+1. 【[靴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xya.md#靴)】`xya1` <small>/sua1/<sup>兴化</sup></small> 差劲<sup>\[兴化\]</sup>：这批货质量太～。<sup>\[兴化\]</sup>  
+1. 【[靴档](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xya_dan.md#靴档)】`xya1 dan` <small>/sua1 taŋ/<sup>兴化</sup></small> 不好、质次\[兴化：《兴化方言词典》“档”注taŋ˧˨˦。\]：这种服装质量～。<sup>\[兴化\]</sup>  
+1. 【[靴话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xya_hua.md#靴话)】`xya1 hua6` <small>/sua1 xua6/<sup>兴化</sup>, /ɕya1 xua1/<sup>泰县</sup></small> ① 底气不足的话<sup>\[兴化\]</sup>：他说咖～话，就不要勉强他吧！<sup>\[兴化\]</sup> ② 软话<sup>\[泰县\]</sup>：硬汉子不说一句～。<sup>\[泰县\]</sup>  
 1. 【[靴筒肘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xya_ton_zheu.md#靴筒肘)】`xya1 ton3 zheu3` <sup>[如东]</sup> 帆船角艄根部的一根木梁。  
 1. 【[靴子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xya_zz.md#靴子)】`xya1 zz` ① 高筒的鞋，称靴子。<sup>\[如东\]</sup> ② 高到踝骨以上的长筒鞋。<sup>\[东台\]</sup>  
 1. 【[𢪎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xya.md#𢪎)】`xya1` <small>/ɕya1/<sup>如皋</sup></small> ① 打，殴打 ② 捋袖子露出手臂打人。<sup>\[如东\]</sup>：～他一个耳光。<sup>\[如东\]</sup> ③ 偷藏<sup>\[如皋\]</sup>：把钱望袋里只是～。<sup>\[如皋\]</sup>  
-1. 【[𢪎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xya.md#𢪎)】`xya2` <small>/ɕya2/<sup>兴化</sup>, /ɕya2/<sup>如皋</sup></small> ① 偷<sup>\[如皋\]</sup>：他～啊一根金条。<sup>\[如皋\]</sup> ② 打<sup>\[如皋\]</sup>：犯犟，～你。<sup>\[如皋\]</sup> ③ 小偷小摸<sup>\[兴化\]</sup>\[东台：悄悄地藏起来带走\]：一本书不见吖，不晓得捱哪个～啊走啊。<sup>\[东台\]</sup>｜那个笔记本电脑捱人～走啊。<sup>\[兴化\]</sup>  
+1. 【[𢪎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xya.md#𢪎)】`xya2` <small>/sua2/<sup>兴化</sup>, /ɕya2/<sup>如皋</sup></small> ① 偷<sup>\[如皋\]</sup>：他～啊一根金条。<sup>\[如皋\]</sup> ② 打<sup>\[如皋\]</sup>：犯犟，～你。<sup>\[如皋\]</sup> ③ 小偷小摸<sup>\[兴化\]</sup>\[东台：悄悄地藏起来带走\]：一本书不见吖，不晓得捱哪个～啊走啊。<sup>\[东台\]</sup>｜那个笔记本电脑捱人～走啊。<sup>\[兴化\]</sup>  
 1. 【[悉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xyeh.md#悉)】`xyeh7` <sup>[如皋]</sup> 副词，表“全、都、很”：～青的、～淡的。  
 1. 【[悉扁的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xyeh_bin_dii.md#悉扁的)】`xyeh7 bin3 dii` <small>/ɕyəʔ7 pĩ3 tei/<sup>如皋</sup></small> 状很扁<sup>\[如皋\]</sup>：钢种锅儿捱车子压得～。<sup>\[如皋\]</sup>  
 1. 【[悉滑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xyeh_huaeh.md#悉滑)】`xyeh7 huaeh8` <sup>[东台]</sup> “刮刮叫”：他把那件事处理得～，领导群众都满意。  
