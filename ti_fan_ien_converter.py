@@ -370,6 +370,9 @@ def 兴化(cz, pien_ien):
     shen = 'x'
   elif cz == '雀' and shen + gae + yen == 'jiah':
     shen = 'q'
+  elif cz == '日' and pien_ien in ['rih8', 'rih']:
+    shen = 'l'
+    yen = 'eh'
 
   if gae == 'i' and yen == 'en':
     result = tae_rv_ipa.tae_rv_ipa_shen[shen] + 'in'
