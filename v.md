@@ -48,7 +48,7 @@
 1. 【[乌漆墨黑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_qieh_moh_heh.md#乌漆墨黑)】`v1 qieh7 moh8 heh7` <small>/u1 t͡ɕʰiəʔ7 mɔʔ8 xəʔ7/<sup>兴化</sup></small> ① 一片漆黑。<sup>\[如东\]</sup>：家里～的。<sup>\[如东\]</sup> ② 形容非常黑、非常暗<sup>\[兴化\]</sup>：外头～的，你慢慢走，当心脚下。<sup>\[兴化\]</sup> ③ 极黑暗的状态<sup>\[泰州\]</sup>：外栋～的，你带把电筒再走。<sup>\[泰州\]</sup>  
 1. 【[乌蓲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_qieu.md#乌蓲)】`v1 qieu1` <sup>[如皋]</sup> 荻。固岸草。  
 1. 【[乌桕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_qieu.md#乌桕)】`v1 qieu6` <sup>[如东]</sup> 大戟科植物乌桕，落叶乔木，高约15米。具乳液。树皮灰色而具浅纵裂。单叶互生，略呈菱形，全缘，秋天变红。花单性，雌雄同株。总状花序顶生。花小，绿黄色，无花瓣及花盘。种子近球形，外面披腊层，可用来制造腊烛。叶子可以做黑色染料。野生。  
-1. 【[乌灼灼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_shah_shah.md#乌灼灼)】`v1 shah8 shah8` <small>/u1 saʔ8 saʔ8/<sup>兴化</sup></small> 形容乌黑而发亮<sup>\[兴化\]</sup>：又见淑仪两个小眼睛珠儿，～的只管望着自己……（《广陵潮》十四）<sup>\[兴化\]</sup>  
+1. 【[乌□□](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_shah_shah.md#乌□□)】`v1 shah8 shah8` <small>/u1 saʔ8 saʔ8/<sup>兴化</sup></small> 形容乌黑而发亮<sup>\[兴化\]</sup>  
 1. 【[乌天黑地](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_tin_heh_ti.md#乌天黑地)】`v1 tin1 heh7 ti6` <sup>[如东]</sup> 天色昏暗：～的怎吖行走？  
 1. 【[乌暗的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_un_dii.md#乌暗的)】`v1 un5 dii` <sup>[如皋]</sup> 一片黑暗，不能见物。  
 1. 【[乌星斗暗的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_xien_deu_un.md#乌星斗暗的)】`v1 xien1 deu3 un5 dii` <sup>[如皋]</sup> 漆黑的夜间，黑暗一片。  

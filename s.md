@@ -3110,7 +3110,7 @@
 1. 【[送年礼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/son_nin_li.md#送年礼)】`son5 nin2 li3` <small>/sɔŋ5 nĩ2 lʝ3/<sup>泰兴</sup></small> 民俗。春节前娘家为新婚女儿女婿送炒花生、鱼肉、馒头糕点等等过年的礼品。<sup>\[泰兴\]</sup>  
 1. 【[送亲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/son_qien.md#送亲)】`son5 qien1` <small>/soŋ5 t͡ɕʰin1/<sup>兴化</sup>, /sɔŋ5 t͡ɕʰiəŋ1/<sup>如皋</sup></small> ① 旧式婚仪之一新娘出门时，有兄弟二人手提灯笼随轿（车）护送，至中途，男方接亲，互行鞠躬礼，不说话，各回。<sup>\[如皋\]</sup> ② 农村婚俗<sup>\[兴化\]</sup>：喜日，近亲属数人（偶数）随轿子船送新娘至婆家拜堂成亲。<sup>\[兴化\]</sup> ③ 民俗，男女成亲当日，旧时女方少年亲属随同花轿送新娘到男方家中，途中遇到男方接亲之人即返回。<sup>\[泰州\]</sup>  
 1. 【[送穷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/son_qion.md#送穷)】`son5 qion2` <sup>[如皋]</sup> 年三十，檐插芝麻稭、柏枝、冬青枝，上挂元宝纸钱，称送穷。即穷神见此，认为此家富有，不敢上门。  
-1. 【[送日子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/son_rih_zz.md#送日子)】`son5 rih8 zz` <small>/soŋ5 iɪʔ8 t͡sɿ/<sup>兴化</sup>, /sɔŋ5 iʔ8 t͡sɿ/<sup>泰兴</sup></small> ① 婚俗，男方用大红柬帖将喜期正式通知女方。<sup>\[兴化\]</sup> ② 旧俗结婚之前，男方把挑选的吉日送给女方，谓之“送日子”。也称“行日帖”。<sup>\[泰兴\]</sup>  
+1. 【[送日子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/son_rih_zz.md#送日子)】`son5 rih8 zz` <small>/soŋ5 ləʔ8 t͡sɿ/<sup>兴化</sup>, /sɔŋ5 iʔ8 t͡sɿ/<sup>泰兴</sup></small> ① 婚俗，男方用大红柬帖将喜期正式通知女方。<sup>\[兴化\]</sup> ② 旧俗结婚之前，男方把挑选的吉日送给女方，谓之“送日子”。也称“行日帖”。<sup>\[泰兴\]</sup>  
 1. 【[送塞包](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/son_sae_bo.md#送塞包)】`son5 sae1 bo1` <sup>[东台]</sup> ［喻］把不吉利的或者不喜欢的东西送出去，（见“塞包”）  
 1. 【[送三](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/son_saen.md#送三)】`son5 saen1` <sup>[如皋]</sup> 新丧三日内，每天去土地庙送饭、化锞的习俗。据说是灵魂暂押庙中，三日后才去地府之故。  
 1. 【[送丧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/s/son_san.md#送丧)】`son5 san1` <sup>[如皋]</sup> 给新死者上祭品。  

@@ -886,7 +886,7 @@
 1. 【[好人就怕坏人劝，碗瓦瓷就怕金刚钻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ho_ren_qieu_pa.md#好人就怕坏人劝，碗瓦瓷就怕金刚钻)】`ho3 ren2 qieu6 pa5 huae6 ren qiun5 un3 va3 cz2 qieu6 pa5 jien1 gan1 zun5` <small>/xɔ3 ɻəŋ2 t͡ɕʰiɤɯ1 pʰɑ5 xuɛ1 ɻəŋ t͡ɕʰyʊ̃5 ʊ̃3 uɑ3 t͡sʰɿ2 t͡ɕʰiɤɯ1 pʰɑ5 t͡ɕiŋ1 kɑŋ1 t͡sʊ̃5/<sup>泰兴</sup></small> 谓近墨者黑，近朱者赤。长期受某种影响，人的品质就会变化。<sup>\[泰兴\]</sup>  
 1. 【[好日](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ho_rih.md#好日)】`ho3 rih8` <small>/xɔ3 iʔ8/<sup>泰兴</sup></small> 特指结婚的日子。可作谓语。<sup>\[泰兴\]</sup>：他家今朝～<sup>\[泰兴\]</sup>  
 1. 【[好日多重](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ho_rih_du_chon.md#好日多重)】`ho3 rih8 du1 chon2` <sup>[兴化]</sup> 见“好日多同”。  
-1. 【[好日多同](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ho_rih_du_ton.md#好日多同)】`ho3 rih8 du1 ton2` <small>/xɔ3 iɪʔ8 to1 tʰoŋ2/<sup>兴化</sup></small> ① （戏）谓好的事情往往凑在一起出现‖也说“好日多重”。<sup>\[兴化\]</sup>：今朝一连三家请吃饭，真是～吖！<sup>\[兴化\]</sup> ② 好事往往凑在一天发生<sup>\[泰州\]</sup>：你选的是六月初八，～，这一天结婚的肯定不少，你要早点儿去订酒店。<sup>\[泰州\]</sup>  
+1. 【[好日多同](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ho_rih_du_ton.md#好日多同)】`ho3 rih8 du1 ton2` <small>/xɔ3 ləʔ8 to1 tʰoŋ2/<sup>兴化</sup></small> ① （戏）谓好的事情往往凑在一起出现‖也说“好日多重”。<sup>\[兴化\]</sup>：今朝一连三家请吃饭，真是～吖！<sup>\[兴化\]</sup> ② 好事往往凑在一天发生<sup>\[泰州\]</sup>：你选的是六月初八，～，这一天结婚的肯定不少，你要早点儿去订酒店。<sup>\[泰州\]</sup>  
 1. 【[好日子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ho_rih_zz.md#好日子)】`ho3 rih8 zz` <sup>[泰州]</sup> ① 吉日，适宜成婚、迁居、建房等喜事的日子：今吖阴历是十八，是个～，结婚的人多。 ② 经济条件优裕而安定的生活，人际关系宽松而平安的生活。  
 1. 【[好时辰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ho_shr_chen.md#好时辰)】`ho3 shr2 chen2` <sup>[如皋]</sup> 使人交上好运的喜庆、吉庆的时辰。  
 1. 【[好事不出门，坏事传千里](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/ho_shr_beh_chueh.md#好事不出门，坏事传千里)】`ho3 shr6 beh7 chueh7 men2 huae6 shr6 chun2 qin1 li3` <sup>[东台]</sup> 名声修好很难，败坏很容易。  
@@ -2555,10 +2555,10 @@
 1. 【[护](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv.md#护)】`hv6` <sup>[东台]</sup> 尽力照顾、保卫：爱～/救～/～理/～林/～航。  
 1. 【[护短](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_dun.md#护短)】`hv6 dun3` <sup>[如东]</sup> 包庇不好的习惯、行为：对伢儿的坏习惯不能～。  
 1. 【[护月](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_iuh.md#护月)】`hv6 iuh8` <sup>[兴化]</sup> 月蚀。  
-1. 【[护日](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_leh.md#护日)】`hv6 leh8` <small>/xu6 ləʔ8/<sup>兴化</sup></small> 日蚀。<sup>\[兴化\]</sup>  
 1. 【[护被](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_pi.md#护被)】`hv6 pi6` <sup>[如皋]</sup> 加盖在上面的被子。  
 1. 【[护被单头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_pi_daen_teu.md#护被单头)】`hv6 pi6 daen1 teu2` <sup>[如皋]</sup> 被头易脏，用一块布护上，经常拆洗以保持清洁。  
 1. 【[护袖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_qieu.md#护袖)】`hv6 qieu6` <small>/xu6 ɕiɤ5/<sup>兴化</sup>, /fʋ1 t͡ɕʰiɤɯ1/<sup>泰兴</sup></small> 袖套。套在袖子外，挡脏或防破损。<sup>\[兴化\]</sup><sup>\[泰州\]</sup>\[泰兴：护肩、护膝等均为保护肩、膝的用品。\]  
+1. 【[护日](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_rih.md#护日)】`hv6 rih8` <small>/xu6 ləʔ8/<sup>兴化</sup></small> 日蚀。<sup>\[兴化\]</sup>  
 1. 【[护食](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_sheh.md#护食)】`hv6 sheh8` <small>/xu6 səʔ8/<sup>兴化</sup></small> 不让靠近或拿走自己的食物<sup>\[兴化\]</sup><sup>\[泰州\]</sup>：猫儿～<sup>\[兴化\]</sup>｜小伢儿～。<sup>\[兴化\]</sup>  
 1. 【[护身](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_shen.md#护身)】`hv6 shen1` <small>/xu6 sən1/<sup>兴化</sup></small> 保护自己，避免受到伤害和打击<sup>\[兴化\]</sup>：他万没料到她这么～，出口伤人。（马春阳：《月朗和她的娘舅们》）<sup>\[兴化\]</sup>  
 1. 【[护疼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hv_ten.md#护疼)】`hv6 ten2` <small>/xu6 tʰən2/<sup>兴化</sup></small> 怕疼，害怕碰着疼痛的地方<sup>\[兴化\]</sup><sup>\[泰州\]</sup>：“……纵然打不死他，好道也～发晕……”（《西游记》四九）<sup>\[兴化\]</sup>｜他手上少掉块皮～，抓不住石锁的把子。<sup>\[泰州\]</sup>  

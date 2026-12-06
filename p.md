@@ -1033,7 +1033,7 @@
 1. 【[白净净的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/poh_qien_qien_dii.md#白净净的)】`poh8 qien6 qien6 dii` <sup>[如皋]</sup> 状肤色白浄细匀。  
 1. 【[白<sub>儿</sub>大](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/poh_r_da.md#白<sub>儿</sub>大)】`poh8 r da5` <sup>[如皋]</sup> 见“白大”。  
 1. 【[白日闯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/poh_rih_chuan.md#白日闯)】`poh8 rih8 chuan3` <small>/pʰɔʔ8 ɻiʔ8 t͡sʰuã3/<sup>如皋</sup></small> ① 大白天径自到人家闯骗或行窃的人。<sup>\[如皋\]</sup> ② 白天闯入人家作案的贼<sup>\[泰州\]</sup>：生人敲门不能随便开门，当心是～。<sup>\[泰州\]</sup>  
-1. 【[白日撞](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/poh_rih_chuan.md#白日撞)】`poh8 rih8 chuan6` <small>/pʰɔʔ8 iɪʔ8 t͡sʰuaŋ6/<sup>兴化</sup>, /pʰɔʔ8 iʔ8 t͡sʰuɑŋ1/<sup>泰兴</sup></small> ① 小偷白天潜入人家行窃者<sup>\[兴化\]</sup>：一个～掩进门来，见家里有人，讪讪地走了。<sup>\[兴化\]</sup> ② 白天闯入人家作案的窃贼。<sup>\[泰兴\]</sup>：昨朝有个～被逮住了。<sup>\[泰兴\]</sup>  
+1. 【[白日撞](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/poh_rih_chuan.md#白日撞)】`poh8 rih8 chuan6` <small>/pʰɔʔ8 ləʔ8 t͡sʰuaŋ6/<sup>兴化</sup>, /pʰɔʔ8 iʔ8 t͡sʰuɑŋ1/<sup>泰兴</sup></small> ① 小偷白天潜入人家行窃者<sup>\[兴化\]</sup>：一个～掩进门来，见家里有人，讪讪地走了。<sup>\[兴化\]</sup> ② 白天闯入人家作案的窃贼。<sup>\[泰兴\]</sup>：昨朝有个～被逮住了。<sup>\[泰兴\]</sup>  
 1. 【[白日皇天](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/poh_rih_huan_tin.md#白日皇天)】`poh8 rih8 huan2 tin1` <sup>[如东]</sup> 晴好的白天：～，还怕甚的！  
 1. 【[白沙糖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/poh_sha_tan.md#白沙糖)】`poh8 sha1 tan2` <sup>[如东]</sup> 禾本科植物甘蔗的茎汁，经精制而成的乳白色结晶体。也称白糖。  
 1. 【[白芍药](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/poh_shah_iah.md#白芍药)】`poh8 shah8 iah8` <sup>[如东]</sup> 毛茛科植物芍药，多年生草本。  
