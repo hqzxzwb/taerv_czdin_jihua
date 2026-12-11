@@ -1,5 +1,6 @@
 # 讨丫头
 to3 nga1 teu
+xh:to3 nga teu2
 txe:to3 nga teu
 + 女佣，丫鬟。
   * 如皋方言词典
