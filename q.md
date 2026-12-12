@@ -1121,11 +1121,9 @@
 1. 【[寻得起，折不起](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_deh_qi_shih.md#寻得起，折不起)】`qien2 deh qi3 shih8 beh qi3` <sup>[兴化]</sup> 小本经营者无力承受亏本打击：做小本交易的～。  
 1. 【[寻短见](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_dun_jin.md#寻短见)】`qien2 dun3 jin5` <sup>[如东]</sup> 比喻自杀：再难也不能～。  
 1. 【[寻饭吃](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_faen_qieh.md#寻饭吃)】`qien2 faen6 qieh7` <sup>[兴化]</sup> 挣钱过活：你是男子汉，应该靠本事～。｜“……单学这些诗文无益，须要学两件～本事……”（《儒林外史》三六）  
-1. 【[寻根](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_gen.md#寻根)】`qien2 gen1` <sup>[兴化]</sup> 查找事物的本源：机构撤并几次，人员变动太大，这件事没处～。  
 1. 【[寻搅](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_go.md#寻搅)】`qien2 go3` <small>/t͡ɕʰin2 kɔ3/<sup>兴化</sup></small> ① 挑起事端，找麻烦，打架。（多用于孩子们）<sup>\[东台\]</sup> ② 小孩挑起纠纷<sup>\[兴化\]</sup>：这个伢儿会～。<sup>\[兴化\]</sup> ③ 小孩吵架、斗殴<sup>\[兴化\]</sup>：五年级几个学生在放学路上～。<sup>\[兴化\]</sup>  
 1. 【[寻搞](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_go.md#寻搞)】`qien2 go3` <small>/t͡ɕʰiŋ2 kɔ3/<sup>泰县</sup></small> 闹纠纷<sup>\[泰县\]</sup>：这两个人天天～。<sup>\[泰县\]</sup>  
 1. 【[寻个虱子头上挠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_gu_sheh_zz.md#寻个虱子头上挠)】`qien2 gu sheh7 zz teu2 shan no2` <sup>[东台]</sup> 喻指没事找事，自找麻烦。  
-1. 【[寻话说](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_hua_shuh.md#寻话说)】`qien2 hua6 shuh7` <sup>[兴化]</sup> 本来没有话，而是惹出来的闲话。  
 1. 【[寻魂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_huen.md#寻魂)】`qien2 huen2` <small>/t͡ɕʰin2 xuən2/<sup>兴化</sup>, /t͡ɕʰiəŋ2 xuəŋ2/<sup>如皋</sup></small> ① 责乱找（翻东西）。<sup>\[如皋\]</sup> ② 骂人像失去魂魄似的徘徊、寻觅<sup>\[兴化\]</sup>：他出来～，一头把人家好事冲破啊。<sup>\[兴化\]</sup>｜教师指了指操场说：好像到那边去了。朱爱娥心里就骂，到那边～去呀！（钱国怀《冲出樊笼》）。<sup>\[兴化\]</sup>  
 1. 【[寻开心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_kae_xien.md#寻开心)】`qien2 kae1 xien1` <sup>[兴化]</sup> 跟人开玩笑取乐：这先生穷归穷，人倒蛮正派，不像～的样子……（《郑板桥传说·大年初一卖扇子》）｜“……他们高兴，就和你开开玩笑，不高兴，就掉转脚和别个女人～去了……”（《广陵潮》九四）  
 1. 【[寻婆娘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qien_pu_nian.md#寻婆娘)】`qien2 pu2 nian` 讨老婆  

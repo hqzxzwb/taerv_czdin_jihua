@@ -78,7 +78,7 @@
 1. 【[喜茶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_cha.md#喜茶)】`xi3 cha2` <sup>[如皋]</sup> 新娘敬的红糖茶。  
 1. 【[喜厂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_chan.md#喜厂)】`xi3 chan3` 民间操办婚宴时搭的酒宴棚。  
 1. 【[喜轴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_choh.md#喜轴)】`xi3 choh8` <sup>[如皋]</sup> 喜庆用的挂轴。  
-1. 【[喜封<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_fon_r.md#喜封<sub>儿</sub>)】`xi3 fon1 r` <sup>[兴化]</sup> 见“包喜”。《广陵潮》第三十五回有“包喜封儿”一说。  
+1. 【[喜封<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_fon_r.md#喜封<sub>儿</sub>)】`xi3 fon1 r` <small>/ɕi3 foŋ1 ɚ/<sup>兴化</sup></small> 逢喜事或年节赠给晚辈的红纸钱包。\[兴化：同“包喜”。\]  
 1. 【[喜药](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_iah.md#喜药)】`xi3 iah8` <small>/ɕi3 iaʔ8/<sup>兴化</sup>, /sɿ3 iɑʔ8/<sup>泰县</sup></small> ① 固胎药<sup>\[兴化\]</sup>：你家新妇没得病，弄一两帖～吃吃就好啊。<sup>\[兴化\]</sup> ② 妇女怀孕后吃的中药。<sup>\[泰县\]</sup>  
 1. 【[喜容](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_ion.md#喜容)】`xi3 ion2` <sup>[如皋]</sup> 家中用的标准像。  
 1. 【[喜容形](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/x/xi_ion_xien.md#喜容形)】`xi3 ion2 xien2` <sup>[泰州]</sup> 人的容貌生就快乐讨喜的样子：他这个人天生的一副～，待人有热情，真的是适合去开个小店做生意。  

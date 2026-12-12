@@ -62,7 +62,7 @@
 1. 【[猜谜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_mi.md#猜谜)】`cae1 mi6` <small>/t͡ɕʰiɛ1 mʝ1/<sup>泰兴</sup></small> 猜谜语。或暗指胡乱猜测，似北方话“蒙”。<sup>\[泰兴\]</sup>：他不曾弄得懂，光是在～。<sup>\[泰兴\]</sup>  
 1. 【[猜猫<sub>儿</sub>佬<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_mo_r_lo.md#猜猫<sub>儿</sub>佬<sub>儿</sub>)】`cae1 mo2 r lo3 r` <sup>[如皋]</sup> 见“猜字儿镘儿”。  
 1. 【[猜冒冒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_mo_mo.md#猜冒冒)】`cae1 mo6 mo6` <sup>[东台]</sup> 同“猜猜儿”。  
-1. 【[猜冒冒<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_mo_mo_r.md#猜冒冒<sub>儿</sub>)】`cae1-cuae1 mo6 mo6 r` <sup>[兴化]</sup> ① 猜谜。 ② 胡乱猜测：你晓得就说晓得，不要～。  
+1. 【[猜冒冒<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_mo_mo_r.md#猜冒冒<sub>儿</sub>)】`cae1 mo6 mo6 r` <small>/t͡sʰuɛ1 mɔ6 mɔ6 ɚ/<sup>兴化</sup></small> ① 猜谜。<sup>\[兴化\]</sup> ② 胡乱猜测<sup>\[兴化\]</sup>：你晓得就说晓得，不要～。<sup>\[兴化\]</sup>  
 1. 【[才](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae.md#才)】`cae2` <sup>[如皋]</sup> 不久之前，刚才。  
 1. 【[才不轻哎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_beh_qien_ngae.md#才不轻哎)】`cae2 beh7 qien1 ngae` <sup>[东台]</sup> （口头禅）表示惊讶或否定，意思是哪有这样：你说我年收入有十万？～，一半都不到！  
 1. 【[才调<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_dio_r.md#才调<sub>儿</sub>)】`cae2 dio5 r` <sup>[兴化]</sup> ① 才情：“……我必定要拣一个绝好的人物，模样儿，～，性情儿，一件也少不得……”（《广陵潮》七） ② 牙齿的隐语，有人早晨忌说“牙”字，则以～代之。  
@@ -85,6 +85,7 @@
 1. 【[财东](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_don.md#财东)】`cae2 don1` <sup>[如东]</sup> 企业或财物的所有者，通称老板：陈宝珠是大～。  
 1. 【[财发精神长，人穷瞌睡多](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_faeh_jien_shen.md#财发精神长，人穷瞌睡多)】`cae2 faeh7 jien1 shen zhan3 ren2 qion2 kuh7 shuei du1` <sup>[东台]</sup> 形容物质条件或机遇影响人的精神状态。  
 1. 【[财气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_qi.md#财气)】`cae2 qi5` <sup>[如东]</sup> 发财的运气：～不旺。  
+1. 【[财去人安乐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_qy_ren_un.md#财去人安乐)】`cae2 qy5 ren2 un1 lah8` <sup>[东台]</sup> （俗语）人在破财以后的自我安慰：车子碰掉一块，不要气，～｜风吹鸭蛋壳，～。  
 [更多...](./c.md)
 ## D
 1. 【[咑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/d/da.md#咑)】`da` <small>/ta/<sup>兴化</sup></small> 语气词，用于疑问句末\[兴化：《兴化方言词典》注ta˨˩。\]：这挂车子是你的～？<sup>\[兴化\]</sup>｜这话是你说的～？<sup>\[兴化\]</sup>  

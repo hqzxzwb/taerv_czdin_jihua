@@ -137,7 +137,7 @@
 1. 【[鞋匠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_qian.md#鞋匠)】`hae2 qian` <sup>[如东]</sup> 从事鞋子制作的小手工业者。  
 1. 【[鞋匠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_qian.md#鞋匠)】`hae2 qian` <small>/xɛ2 t͡ɕʰiɑŋ/<sup>泰兴</sup></small> 以做鞋或修鞋为业的小手工业者，也叫皮匠。<sup>\[东台\]</sup><sup>\[泰兴\]</sup>  
 1. 【[鞋头鞋脑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_teu_hae_no.md#鞋头鞋脑)】`hae2 teu2 hae2 no3` <sup>[泰县]</sup> ① 妇女泛指一切家务：你去工作，家里～的事我来做。 ② 衣着、鞋袜的统称。  
-1. 【[鞋头脚脑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_teu_jiah_no.md#鞋头脚脑)】`hae2 teu2 jiah7 no3` <sup>[兴化]</sup> 有关鞋、袜之类的针线活：一切～的生活，齐打伙儿忙。（《广陵潮》七）  
+1. 【[鞋头脚脑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_teu_jiah_no.md#鞋头脚脑)】`hae2 teu2 jiah7 no3` <small>/xɛ2 tʰɤ2 t͡ɕiaʔ7 lɔ3/<sup>兴化</sup></small> 有关鞋、袜之类的针线活<sup>\[兴化\]</sup>：一切～的生活，齐打伙儿帮忙……（《广陵潮》七）<sup>\[兴化\]</sup>  
 1. 【[鞋楦子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_xiun_zz.md#鞋楦子)】`hae2 xiun5 zz` <sup>[如皋]</sup> 给鞋子出样的塞模具。分为掌楦、跟楦和大小厚薄不等的楔。  
 1. 【[鞋子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_zz.md#鞋子)】`hae2 zz` <sup>[如东]</sup> 穿在脚上、走路时着地的装具，矮帮，称鞋子。  
 1. 【[𠹛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae.md#𠹛)】`hae2` <small>/xɛ2/<sup>如皋</sup></small> ① 呻吟。<sup>\[如东\]</sup><sup>\[如皋\]</sup><sup>\[东台\]</sup>：她躺吖床上～。<sup>\[如东\]</sup>｜病吖～起来啊。哼哼～～的。<sup>\[如皋\]</sup> ② 失泣。贬称“哭”，一般用于小孩。<sup>\[如东\]</sup>：～病。<sup>\[如东\]</sup>  
@@ -147,7 +147,7 @@
 1. 【[𠹛山歌](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_shaen_gu.md#𠹛山歌)】`hae2 shaen1 gu1` <sup>[如东]</sup> 唱民歌。  
 1. 【[𠹛声叹气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_shen_taen_qi.md#𠹛声叹气)】`hae2 shen1 taen5 qi5` <sup>[如东]</sup> 因为伤感、烦恼或痛苦而发出叹息的声音。  
 1. 【[𠹛瘟病](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_ven_pien.md#𠹛瘟病)】`hae2 ven1 pien6` <sup>[如东]</sup> 喊叫使人讨厌的声音。  
-1. 【[𡗼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae.md#𡗼)】`hae2` <small>/xɛ2/<sup>兴化</sup>, /xe2/<sup>泰县</sup></small> ① 张目怒视。《集韵·怪韵》许介切“～，《说文》瞋大也”。（声调不合）<sup>\[兴化\]</sup>：～眼；～他一眼<sup>\[兴化\]</sup> ② 盯住<sup>\[泰县\]</sup>：其他的人都～住他。<sup>\[泰县\]</sup> ③ 瞪大眼睛狠狠盯着，表示不满，气氛<sup>\[泰州\]</sup>：拿眼睛～住他。<sup>\[泰州\]</sup>｜你～甚的～，我还怕你动手啊？<sup>\[泰州\]</sup> ④ 暗中注意、留心某个人的举动或某个岗位的变化，带有欲得之意味<sup>\[泰州\]</sup>：纪委早就～住他唻。<sup>\[泰州\]</sup>｜办公室主任这个位子，他早就～住啊唻。<sup>\[泰州\]</sup>  
+1. 【[𡗼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae.md#𡗼)】`hae2` <small>/xɛ2/<sup>兴化</sup>, /xe2/<sup>泰县</sup></small> ① 张目怒视。\[兴化：《集韵·怪韵》许介切：“～，《说文》瞋大也”。（声调不合）\]：～眼<sup>\[兴化\]</sup>｜～他一眼。<sup>\[兴化\]</sup> ② 盯住<sup>\[泰县\]</sup>：其他的人都～住他。<sup>\[泰县\]</sup> ③ 瞪大眼睛狠狠盯着，表示不满，气氛<sup>\[泰州\]</sup>：拿眼睛～住他。<sup>\[泰州\]</sup>｜你～甚的～，我还怕你动手啊？<sup>\[泰州\]</sup> ④ 暗中注意、留心某个人的举动或某个岗位的变化，带有欲得之意味<sup>\[泰州\]</sup>：纪委早就～住他唻。<sup>\[泰州\]</sup>｜办公室主任这个位子，他早就～住啊唻。<sup>\[泰州\]</sup>  
 1. 【[𧻲眼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_ngaen.md#𧻲眼)】`hae2 ngaen3` <sup>[东台]</sup> ［同音］眼睛斜内视，有鄙视、讨厌之义。  
 1. 【[懈](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae.md#懈)】`hae3` <sup>[如皋]</sup> 拖沓。同“装盲盲懈儿（假装不知、不懂，借故拖延）”：你不能～呀，不早啊啦！  
 1. 【[懈下来啊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_ha_lae_a.md#懈下来啊)】`hae3 ha lae2 a` <sup>[如皋]</sup> 延误下来了。  
@@ -162,7 +162,7 @@
 1. 【[海呆水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_dae_shuei.md#海呆水)】`hae3 dae1 shuei3` <sup>[如东]</sup> 淡水中含有咸水的一种水：这条河里是～，不能喝。  
 1. 【[海带](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_dae.md#海带)】`hae3 dae5` <sup>[如东]</sup> 海带科植物海带，多年生大型藻类。  
 1. 【[海胆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_daen.md#海胆)】`hae3 daen3` <sup>[如东]</sup> 球海胆科动物海胆，身体呈半球形。  
-1. 【[海底眼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_di_ngaen.md#海底眼)】`hae3 di ngaen3` <sup>[兴化]</sup> 底细、根源内情：他说的话斗着～，不由你不信。｜小妖见说若～，更不疑惑，把行者果认做一家人。（《西游记》三四）  
+1. 【[海底眼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_di_ngaen.md#海底眼)】`hae3 di ngaen3` <small>/xɛ3 təi ɛ̃3/<sup>兴化</sup></small> 底细、根源、内情<sup>\[兴化\]</sup>：他说的话斗着～，不由你不信。<sup>\[兴化\]</sup>｜小妖见说着～，更不疑惑，把行者果认做一家人。（《西游记》三四）<sup>\[兴化\]</sup>  
 1. 【[海防团](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_fan_tun.md#海防团)】`hae3 fan2 tun2` <sup>[如东]</sup> 民国30年（1941年）3月3日，新四军第1师第3旅独立团驻掘港留守处在都阃府改编为新四军第1师第3旅海防团。  
 1. 【[海夫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_fv.md#海夫)】`hae3 fv1` <sup>[东台]</sup> 熟悉海性，常在海上捕捞的人。  
 1. 【[海浮石](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_fv_sheh.md#海浮石)】`hae3 fv2 sheh8` <sup>[如东]</sup> 火成岩类岩石浮石的块状物，非结晶，一般为白色、浅灰色，偶尔呈浅红色，具有标准的多孔构造，形似蛀窠，有时具管状构造。表面暗淡或具丝状光泽。性脆。比重小，在水中可以浮起。为火山喷发出的岩石，主要由玻璃质构成，偶含少量结晶质矿物。  
@@ -170,11 +170,11 @@
 1. 【[海该](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_gae.md#海该)】`hae3 gae1` <sup>[如皋]</sup> 见“总共”。  
 1. 【[海港](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_gan.md#海港)】`hae3 gan3` <sup>[如东]</sup> 海洋靠近大陆的海湾和港口：洋口港是深水～。  
 1. 【[海龟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_guei.md#海龟)】`hae3 guei1` <sup>[如东]</sup> 爬行动物。形状和普通龟相似，身体大，黑褐色，头大，嘴有钩。生活在海洋中。吃鱼、虾等动物。  
-1. 【[海估邋遢](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_gv_laeh_taeh.md#海估邋遢)】`hae3 gv laeh8 taeh` <sup>[兴化]</sup> 共计、所有的：我～就是这吖几个钱，你要全把你。  
+1. 【[海估邋遢](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_gv_laeh_taeh.md#海估邋遢)】`hae3 gv laeh8 taeh` <small>/xɛ3 ku læʔ8 tʰæʔ/<sup>兴化</sup></small> 共计、所有的\[兴化：《兴化方言词典》作“海股邋遢”，“遢”注tʰæʔ˦。东南部分乡镇语。也说“海海老儿”。\]：我～就是这吖几个钱，你要全把你。<sup>\[兴化\]</sup>  
 1. 【[海估咙咚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_gv_lon_don.md#海估咙咚)】`hae3 gv lon2 don1` <sup>[如皋]</sup> 所有的、统统。见“总共”。  
 1. 【[海估邋遢](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_gv_laeh_taeh.md#海估邋遢)】`hae3 gv3 laeh8 taeh` <sup>[泰县]</sup> 共计、合计：我～就这些钱。  
-1. 【[海海](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_hae.md#海海)】`hae3 hae3` <small>/xɛ3 xɛ3/<sup>兴化</sup>, /xɛ3 xɛ/<sup>泰兴</sup></small> ① 全部<sup>\[兴化\]</sup>：全庄的大人伢儿～来啊。<sup>\[兴化\]</sup>｜我身上的钱～在这许。<sup>\[兴化\]</sup> ② 全部，统统，一般用于总计<sup>\[泰兴\]</sup>：箇些杲子～加起来只要百十块钱<sup>\[泰兴\]</sup>  
-1. 【[海海老<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_hae_lo_r.md#海海老<sub>儿</sub>)】`hae3 hae3 lo3 r` <sup>[兴化]</sup> 见“海估邋遢”。  
+1. 【[海海](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_hae.md#海海)】`hae3 hae` <small>/xɛ3 xɛ/<sup>兴化</sup>, /xɛ3 xɛ/<sup>泰兴</sup></small> ① 全部<sup>\[兴化\]</sup>：全庄的大人伢儿～来啊。<sup>\[兴化\]</sup>｜我身上的钱～在这块唻。<sup>\[兴化\]</sup> ② 全部，统统，一般用于总计<sup>\[泰兴\]</sup>：箇些杲子～加起来只要百十块钱<sup>\[泰兴\]</sup>  
+1. 【[海海老<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_hae_lo_r.md#海海老<sub>儿</sub>)】`hae3 hae3 lo3 r` <small>/xɛ3 xɛ3 lɔ3 ɚ/<sup>兴化</sup></small> 共计、所有的\[兴化：东南部分乡镇语。同“海估邋遢”。\]  
 1. 【[海涵](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_haen.md#海涵)】`hae3 haen2` <sup>[如东]</sup> 大度包容：还请你～。  
 1. 【[海货](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_hu.md#海货)】`hae3 hu5` <sup>[如皋]</sup> 海产食品  
 1. 【[海户](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_hv.md#海户)】`hae3 hv6` <sup>[如东]</sup> 以从事海洋捕捞为主要职业的户籍。  
@@ -215,7 +215,7 @@
 1. 【[海鲜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_xin.md#海鲜)】`hae3 xin1` <sup>[东台]</sup> 供食用的新鲜海产品。  
 1. 【[海蜇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_zheh.md#海蜇)】`hae3 zheh7` ① 一种海产动物，海产食品。<sup>\[东台\]</sup> ② 海蜇科动物海蜇，体呈淡蓝色，分为伞部和口腕两部，伞状部分叫海蜇皮，口腕部分叫海蜇头。<sup>\[如东\]</sup>  
 1. 【[海蜇瓜<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_zheh_gua_r.md#海蜇瓜<sub>儿</sub>)】`hae3 zheh7 gua1 r` <sup>[如皋]</sup> 笋瓜的一种。  
-1. 【[海蜇头子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_zheh_teu_zz.md#海蜇头子)】`hae3 zheh7 teu2 zz` <small>/xɛ3 t͡siɪʔ7 tʰɤ2 t͡sɿ/<sup>兴化</sup></small> ① 生活在海中的腔肠动物。其伞状部分叫海蜇皮，口腕叫～，可吃。（《兴化方言词典》蜇音jih7，《江苏兴化方言音系》蜇音zih7）<sup>\[兴化\]</sup> ② （喻）单薄破旧的被单、行李<sup>\[兴化\]</sup>：瞎老子朝铺上一睡，十三四块～被子给老子盖起来。（《武松》二）<sup>\[兴化\]</sup>  
+1. 【[海蜇头子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_zheh_teu_zz.md#海蜇头子)】`hae3 zheh7 teu2 zz` <small>/xɛ3 t͡ɕiɪʔ7 tʰɤ2 t͡sɿ/<sup>兴化</sup></small> ① 生活在海中的腔肠动物。其伞状部分叫海蜇皮，口腕叫～，可吃。\[兴化：按，《江苏兴化方言音系》蜇音zih7。\] ② （喻）单薄破旧的被单、行李<sup>\[兴化\]</sup>：瞎老子朝铺上一睡，十三四块～被子给老子盖起来。（《武松》二）<sup>\[兴化\]</sup>  
 1. 【[海子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_zz.md#海子)】`hae3 zz` <small>/xɛ3 t͡sɿ/<sup>兴化</sup></small> ① 容器。线绳结成的网袋，口缚在圆形的竹圈上。可以盛东西。<sup>\[如东\]</sup>：明天下海要带3只～<sup>\[如东\]</sup> ② 小的湖泊<sup>\[兴化\]</sup>：～池位于兴化城内北部。<sup>\[兴化\]</sup>  
 1. 【[海子牛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_zz_ngeu.md#海子牛)】`hae3 zz ngeu2` <sup>[如东]</sup> 相传在元代，王家潭沿海一带的水牛经过自然杂交，产生一个新品种，体型大，角长，眼圆有神，四肢短粗，耐力强，性情温顺，可以拉车、耕田，是优良的力畜，百姓称之为海子牛，成为如东标志性牲畜。  
 1. 【[蟹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae.md#蟹)】`hae3` 蟹  
@@ -238,7 +238,7 @@
 1. 【[蟹黄汤包](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_van_tan_bo.md#蟹黄汤包)】`hae3 van2 tan1 bo1` <small>/xɛ3 uɑŋ2 tʰɑŋ1 pɔ1/<sup>泰兴</sup></small> 时令名点，蟹肥季节上市。<sup>\[泰兴\]</sup>：曲霞～很出名。<sup>\[泰兴\]</sup>  
 1. 【[蟹渣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_zha.md#蟹渣)】`hae3 zha1` <small>/xɛ3 t͡sa1/<sup>如皋</sup></small> ① 海鲜食品。梭子蟹去壳洗净，放人容器里捣碎，加盐、酒等作料腌制，三五天后，取出食用。味道鲜香，营养丰富。色黄者为佳。也叫蟹酱。<sup>\[如东\]</sup> ② 东乡沿海，民间将梭子蟹（蝤蛑）击碎，加盐及佐料腌为咸菜。<sup>\[如皋\]</sup> ③ 将海水中生长的螃蟹捣烂，加盐腌制的食品。<sup>\[东台\]</sup>  
 1. 【[蟹渣筒子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_zha_ton_zz.md#蟹渣筒子)】`hae3 zha1 ton3 zz` <sup>[东台]</sup> 蔑称滥交男子的女人。  
-1. 【[蟹砟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_zha.md#蟹砟)】`hae3 zha3` <sup>[兴化]</sup> 蟛蜞的俗称。  
+1. 【[蟹砟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_zha.md#蟹砟)】`hae3 zha3` <small>/xɛ3 t͡sa3/<sup>兴化</sup></small> 蟛蜞的俗称。\[兴化：《兴化方言词典》作“蟹渣”。\]  
 1. 【[蟹爪体](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_zho_ti.md#蟹爪体)】`hae3 zho3 ti3` <sup>[如皋]</sup> 颜字体，捺画如蟹爪。  
 1. 【[𣖻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae.md#𣖻)】`hae3` <sup>[如皋]</sup> 瓦工涂泥用的工具。  
 1. 【[亥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae.md#亥)】`hae6` <sup>[东台]</sup> 地支第十二位。  
@@ -246,7 +246,8 @@
 1. 【[嗐文章](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_ven_zhan.md#嗐文章)】`hae6 ven2 zhan1` <sup>[如皋]</sup> 唱读。不同的文体有不同的曲调。  
 1. 【[害](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae.md#害)】`hae6` ① 伤口感染：手上破的口子不曾好，就怕它～起来。 ② 害喜：～伢儿  
 1. 【[害闭眼<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_bi_ngaen_r.md#害闭眼<sub>儿</sub>)】`hae6 bi5 ngaen3 r` <sup>[东台]</sup> 看到也假装未看到。  
-1. 【[害宝宝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_bo_bo.md#害宝宝)】`hae6 bo3 bo` <sup>[兴化]</sup> 妊娠反应。  
+1. 【[害宝宝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_bo_bo.md#害宝宝)】`hae6 bo3 bo` <small>/xɛ6 pɔ3 pɔ/<sup>兴化</sup></small> 妊娠反应。\[兴化：又说“害儿儿”。\]  
+1. 【[害儿儿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_er_er.md#害儿儿)】`hae6 er2 er` <small>/xɛ6 ɚ2 ɚ/<sup>兴化</sup></small> 妊娠反应。\[兴化：同“害宝宝”。\]  
 1. 【[害蝦蟆乌<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_ha_ma_v.md#害蝦蟆乌<sub>儿</sub>)】`hae6 ha2 ma2 v1 r` <sup>[如皋]</sup> 患腮腺炎。  
 1. 【[害阴疮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_ien_chuan.md#害阴疮)】`hae6 ien1 chuan1` <sup>[如东]</sup> 女人阴部生疮。这是骂人的话。  
 1. 【[害讲较](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_jian_jio.md#害讲较)】`hae6 jian3 jio5` <sup>[东台]</sup> 生了病。  
@@ -254,7 +255,7 @@
 1. 【[害眼睛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_ngaen_jien.md#害眼睛)】`hae6 ngaen3 jien` <small>/xɛ1 ŋɛ̃3 t͡ɕiŋ/<sup>泰兴</sup></small> 患眼疾。<sup>\[泰兴\]</sup>  
 1. 【[害怕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_pa.md#害怕)】`hae6 pa5` <sup>[如东]</sup> 遇到困难或危险而心中不安或发愁。  
 1. 【[害病](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_pien.md#害病)】`hae6 pien6` <small>/xɛ1 pʰiəŋ1/<sup>如皋</sup>, /xɛ1 pʰiŋ1/<sup>泰兴</sup></small> 生病<sup>\[如皋\]</sup><sup>\[泰兴\]</sup>  
-1. 【[害病怕鬼叫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_pien_pa_guei.md#害病怕鬼叫)】`hae6 pien6 pa5 guei3 jio5` <sup>[兴化]</sup> （喻）人最怕道着心病：听人骂贪官他就脸红，真是～。  
+1. 【[害病怕鬼叫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_pien_pa_guei.md#害病怕鬼叫)】`hae6 pien6 pa5 guei3 jio5` <small>/xɛ6 pʰiɪ̃6 pʰa5 kuəi3 t͡ɕiɔ5/<sup>兴化</sup></small> （喻）人最怕道着心病<sup>\[兴化\]</sup>：一听人骂贪官他就脸红，真是～。<sup>\[兴化\]</sup>  
 1. 【[害人不浅](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_ren_beh_qin.md#害人不浅)】`hae6 ren2 beh7 qin3` <sup>[泰州]</sup> 伤害他人程度很深。  
 1. 【[害人不入己，不如不害人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_ren_beh_reh.md#害人不入己，不如不害人)】`hae6 ren2 beh7 reh8 ji3 beh7 rv2 beh7 hae6 ren2` <sup>[如皋]</sup>   
 1. 【[害人精](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hae_ren_jien.md#害人精)】`hae6 ren2 jien1` <small>/xɛ1 ɻəŋ2 t͡ɕiŋ1/<sup>泰兴</sup></small> ① 喜欢诬陷别人的人。<sup>\[如东\]</sup>：单位里有个～。<sup>\[如东\]</sup> ② 喜欢捉弄别人的人。<sup>\[如东\]</sup>：她是一个～。<sup>\[如东\]</sup> ③ 指损害他人利益的恶人。<sup>\[东台\]</sup> ④ 专做或者常做使人收到伤害之事的人<sup>\[泰州\]</sup>：他是个～，哿有一天不找你的麻烦吖。<sup>\[泰州\]</sup> ⑤ 比喻专门损害别人或因不负责造成损失的人。<sup>\[泰兴\]</sup>  
@@ -1194,7 +1195,7 @@
 1. 【[河水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hu_shuei.md#河水)】`hu2 shuei3` <sup>[如皋]</sup> 河中水。中医称“阳水”。与“阴水”（井水）相对。  
 1. 【[河水煮河鱼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hu_shuei_zhv_hu.md#河水煮河鱼)】`hu2 shuei3 zhv3 hu2 y2` <sup>[兴化]</sup> （喻）还是原来的成分，性状没起变化：“……（没有肥料）总不能让田～吧。”（马春阳《姐妹姻缘船迷传》）｜拿清水洗你这身脏衣裳，～，有甚的用？  
 1. 【[河头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hu_teu.md#河头)】`hu2 teu2` <small>/xo2 tʰɤ2/<sup>兴化</sup>, /xo2 tʰɤɯ3/<sup>泰县</sup></small> ① 河的顶端。<sup>\[如东\]</sup> ② 河边<sup>\[兴化\]</sup>：米行～停满吖买粮和卖粮的船。<sup>\[兴化\]</sup> ③ 河口<sup>\[泰县\]</sup>  
-1. 【[河𧒘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hu_vae.md#河𧒘)】`hu2 vae1` <small>/xo2 uɛ1/<sup>兴化</sup>, /xʊ2 ʋɛ1/<sup>如皋</sup>, /xɤɯ2 ʋɛ1/<sup>泰兴</sup></small> ① 河蚌<sup>\[兴化\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>\[如皋：瓣腮纲。\]\[如东：蚌科动物背角无齿蚌，贝壳2片，具有角突的卵圆形。\]\[东台：软体动物，有两个椭圆形外壳，可以开闭。\] ② 隐称女外阴。<sup>\[如皋\]</sup>  
+1. 【[河𧒘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hu_vae.md#河𧒘)】`hu2 vae1` <small>/xo2 uɛ1/<sup>兴化</sup>, /xʊ2 ʋɛ1/<sup>如皋</sup>, /xɤɯ2 ʋɛ1/<sup>泰兴</sup></small> ① 河蚌<sup>\[泰州\]</sup><sup>\[泰兴\]</sup>\[兴化：同“𧒘儿”。\]\[如皋：瓣腮纲。\]\[如东：蚌科动物背角无齿蚌，贝壳2片，具有角突的卵圆形。\]\[东台：软体动物，有两个椭圆形外壳，可以开闭。\] ② 隐称女外阴。<sup>\[如皋\]</sup>  
 1. 【[河𧒘精](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hu_vae_jien.md#河𧒘精)】`hu2 vae1 jien1` <sup>[兴化]</sup> 迎神赛会中的角色，由女角扮演，身后背有一副大“蚌壳”：一出一出的会，到了陈澄家门口……～，荡湖船，吹弹歌舞，笙箫管笛……（扬一《通天河》）  
 1. 【[河𧒘壳<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hu_vae_kah_r.md#河𧒘壳<sub>儿</sub>)】`hu2 vae1 kah7 r` <sup>[如皋]</sup> 蚌壳。  
 1. 【[河𧒘泪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/hu_vae_luei.md#河𧒘泪)】`hu2 vae1 luei6` <sup>[如东]</sup> 蚌科动物背角无齿蚌体内分泌液，也称蚌泪  
@@ -1535,7 +1536,7 @@
 1. 【[怀春](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_chuen.md#怀春)】`huae2 chuen1` <sup>[如东]</sup> 少女爱慕异性。  
 1. 【[怀得](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_deh.md#怀得)】`huae2 deh7` <sup>[东台]</sup> 形容食量大：他肚子～呢，那们多肉包都吃光吖。  
 1. 【[怀恨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_hen.md#怀恨)】`huae2 hen6` <sup>[如东]</sup> 记着过去的不满或仇恨：～在心。  
-1. 【[怀花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_hua.md#怀花)】`huae2 hua1` <sup>[兴化]</sup> 杆秤上靠里的星子，从两（甚至钱）起算，区别于“外花”。也称“里花”。  
+1. 【[怀花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_hua.md#怀花)】`huae2 hua1` <small>/xuɛ2 xua1/<sup>兴化</sup></small> 杆秤上靠里的星子，从两（甚至钱）起算，区别于“外花”。\[兴化：也称“里花”。\]  
 1. 【[怀面花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_min_hua.md#怀面花)】`huae2 min6 hua1` <sup>[泰县]</sup> 秤里面的花。  
 1. 【[怀旧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_qieu.md#怀旧)】`huae2 qieu6` <sup>[如东]</sup> 怀念过去。  
 1. 【[怀身汰气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_shen_tae_qi.md#怀身汰气)】`huae2 shen1 tae5 qi5` <sup>[兴化]</sup> 形容孕妇肚大腰圆，行动不便的情态。  
@@ -1546,18 +1547,18 @@
 1. 【[淮河](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_hu.md#淮河)】`huae2 hu2` <small>/xuɛ2 xo2/<sup>兴化</sup>, /xuɛ2 xʊ2/<sup>如皋</sup>, /xuɛ2 xɤɯ2/<sup>泰兴</sup></small> 指银河<sup>\[如东\]</sup><sup>\[如皋\]</sup><sup>\[兴化\]</sup>\[泰兴：每逢夏夜，银河南北走向时，正是种荞麦之季节，故乡人云：“淮河南北，家家人家种荞麦；淮河东西，家家人家备寒衣。”乡人古多从淮河地区迁徙而来，疑天上的银河即淮河之光影，故有此谚，似有不忘故土之意也。\]：谚曰：天上～，地上黄河。<sup>\[兴化\]</sup>  
 1. 【[淮河东到西，家家备寒衣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_hu_don_do.md#淮河东到西，家家备寒衣)】`huae2 hu2 don1 do5 xi1 ga1 ga1 pei6 hun2 i1` <sup>[如皋]</sup> 银河东西向，指立冬前后。  
 1. 【[淮河南到北，家家种荞麦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_hu_nun_do.md#淮河南到北，家家种荞麦)】`huae2 hu2 nun2 do5 boh7 ga1 ga zhon5 qio2 moh8` <sup>[如皋]</sup> 银河南北向，指立秋前后。  
-1. 【[淮饺](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_jio.md#淮饺)】`huae2 jio3` <sup>[兴化]</sup> 一种皮儿很薄的饺子，今多称“馄饨”。也称“雀儿头”。  
+1. 【[淮饺](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_jio.md#淮饺)】`huae2 jio3` <small>/xuɛ2 t͡ɕiɔ3/<sup>兴化</sup></small> 一种皮儿很薄的饺子。\[兴化：今多称“馄饨”。也称“雀儿头”。\]  
 1. 【[淮南中十场](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_nun_zhon_sheh.md#淮南中十场)】`huae2 nun2 zhon1 sheh8 chan2` <sup>[东台]</sup> 明清时代东台一带盐政基层组织。驻台城鼓楼街（原大会堂旧址处）。  
 1. 【[淮豆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_teu.md#淮豆)】`huae2 teu6` <sup>[东台]</sup> 安丰镇下灶大蚕豆，为驰名大江南北的地方特产。  
 1. 【[踝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae.md#踝)】`huae2` <sup>[东台]</sup> 踝骨，小腿与脚连接处左右两侧凸起的部分：不小心，脚～儿擦咖破啊皮。  
 1. 【[㩓/拻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae.md#㩓/拻)】`huae3` <small>/xuɛ3/<sup>兴化</sup>, /xuɛ3/<sup>如皋</sup>, /xuɛ3/<sup>泰兴</sup>, /xue3/<sup>泰县</sup></small> ① 挥、摆、甩<sup>\[如皋\]</sup><sup>\[泰县\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>：～手/摆手<sup>\[如皋\]</sup>｜把黑墨水拿～掉<sup>\[泰县\]</sup>｜把刀上的烂泥～掉<sup>\[泰州\]</sup>｜这小伙跟吖后头，烦煞咖，费啊好大的事才把他～掉<sup>\[泰州\]</sup>｜钢笔里头没得水唻，～啊半天都没得用<sup>\[泰州\]</sup> ② 打、击，尤其指用甩的动作<sup>\[如皋\]</sup><sup>\[东台\]</sup><sup>\[泰县\]</sup><sup>\[兴化\]</sup><sup>\[泰兴\]</sup>：～嘴巴儿<sup>\[如皋\]</sup>｜你再闹，当心我～你！<sup>\[东台\]</sup>｜我～他一顿<sup>\[泰县\]</sup>｜再调皮～他的筋。<sup>\[兴化\]</sup>｜他再在外头瞎说八道的，～他的嘴巴子<sup>\[兴化\]</sup>｜～他的嘴巴子<sup>\[泰兴\]</sup> ③ 大吃<sup>\[如皋\]</sup><sup>\[泰县\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>：～啊两大碗<sup>\[如皋\]</sup>｜我俫在他家～啊一顿<sup>\[泰县\]</sup>｜一拿到工资就上饭店去～啊一顿。<sup>\[泰州\]</sup>｜中饭不曾吃，一个人就～啊三大碗下去。<sup>\[泰州\]</sup>｜我佼几个大～啊一顿<sup>\[泰兴\]</sup>  
 1. 【[㩓鞭子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_bin_zz.md#㩓鞭子)】`huae3 bin1 zz` <sup>[东台]</sup> 用力挥动鞭子。  
 1. 【[㩓掉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_tio.md#㩓掉)】`huae3 tio` <sup>[东台]</sup> 甩掉：把手上的泥～！  
-1. 【[坏兆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_cho.md#坏兆)】`huae6 cho6` <sup>[兴化]</sup> 不好的兆头：“……二柱是黄鼠狼养在鸡窝里，～！”（马春阳《两个小社员》）  
+1. 【[坏兆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_cho.md#坏兆)】`huae6 cho6` <small>/xuɛ6 t͡sɔ5/<sup>兴化</sup></small> 不好的兆头<sup>\[兴化\]</sup>：“……二柱是黄鼠狼养在鸡窝里，～！”（马春阳：《两个小社员》）<sup>\[兴化\]</sup>  
 1. 【[坏讼子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_con_zz.md#坏讼子)】`huae6 con5 zz` <sup>[如皋]</sup> 出坏主意的人。讼，邪母字，同从母。  
 1. 【[坏讼师](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_con_shr.md#坏讼师)】`huae6 con6 shr1` <small>/xuɛ1 t͡sʰɔŋ1 sɿ1/<sup>泰兴</sup></small> 专门出坏点子暗算别人的人。<sup>\[泰兴\]</sup>  
-1. 【[坏瓜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_gua.md#坏瓜)】`huae6 gua1` <small>/xuɛ6 kua1/<sup>兴化</sup>, /xuɛ1 kuɑ1/<sup>泰兴</sup></small> ① （借）专出坏主意，专门对人施暗算的人<sup>\[兴化\]</sup>：～主意。<sup>\[兴化\]</sup> ② 谓事情出了问题，暴露了目标。<sup>\[泰兴\]</sup>：箇桩事～啊，恐怕弄不成。<sup>\[泰兴\]</sup>  
-1. 【[坏瓜秀才](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_gua_xieu_cae.md#坏瓜秀才)】`huae6 gua1 xieu5 cae` <sup>[兴化]</sup> 旧谓品格低下的文人：他是有名的～，专门把持官府，写黑信，告习状。  
+1. 【[坏瓜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_gua.md#坏瓜)】`huae6 gua` <small>/xuɛ6 kua/<sup>兴化</sup>, /xuɛ1 kuɑ/<sup>泰兴</sup></small> ① （借）专出坏主意，专门对人施暗算的人<sup>\[兴化\]</sup>：～主意。<sup>\[兴化\]</sup> ② 谓事情出了问题，暴露了目标。<sup>\[泰兴\]</sup>：箇桩事～啊，恐怕弄不成。<sup>\[泰兴\]</sup>  
+1. 【[坏瓜秀才](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_gua_xieu_cae.md#坏瓜秀才)】`huae6 gua xieu5 cae` <small>/xuɛ6 kua ɕiɤ5 t͡sʰɛ/<sup>兴化</sup></small> 旧谓品格低下的文人<sup>\[兴化\]</sup>：他是有名的～，专门把持官府，写黑信，告刁状。<sup>\[兴化\]</sup>  
 1. 【[坏规矩](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_guei_jy.md#坏规矩)】`huae6 guei1 jy` <sup>[如皋]</sup> 破坏原有的规矩：我在你家就听你的，不～。  
 1. 【[坏鬼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_guei.md#坏鬼)】`huae6 guei3` <sup>[泰州]</sup> 极其狡诈之徒：这件事肯定有～在后头同他出主意。  
 1. 【[坏讲究](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_jian_jieu.md#坏讲究)】`huae6 jian3 jieu` <small>/xuɛ6 t͡ɕiaŋ3 t͡ɕiɤ/<sup>兴化</sup>, /xue1 t͡ɕiɑŋ3 t͡ɕiɤɯ/<sup>泰县</sup></small> ① 指目前很难治愈的疾病<sup>\[兴化\]</sup>：他得的～，连上海的大医院都回下来啊。<sup>\[兴化\]</sup> ② 疟疾<sup>\[泰县\]</sup>：他有～。<sup>\[泰县\]</sup>  
@@ -1565,8 +1566,8 @@
 1. 【[坏壳壳<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_kah_kah_r.md#坏壳壳<sub>儿</sub>)】`huae6 kah7 kah7 r` <small>/xuɛ1 kʰɑʔ7 kʰɑ˞7/<sup>泰兴</sup></small> 谓使用的工具、物品等破损，不可再用。<sup>\[泰兴\]</sup>  
 1. 【[坏名](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_mien.md#坏名)】`huae6 mien2` <small>/xuɛ1 miəŋ2/<sup>如皋</sup></small> ① 绰号。<sup>\[如皋\]</sup> ② 坏的名声。<sup>\[如皋\]</sup> ③ 别人给起的诨名、绰号（多含贬义）。<sup>\[东台\]</sup>  
 1. 【[坏毛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_mo.md#坏毛)】`huae6 mo2` <sup>[如东]</sup> ① 出坏主意的人。 ② 不好的家伙：她是一个大～。  
-1. 【[坏毛病](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_mo_pien.md#坏毛病)】`huae6 mo2 pien6` <small>/xue1 mɔ2 pʰiŋ1/<sup>泰县</sup></small> ① 不好的习惯。<sup>\[如东\]</sup>：他有随地吐痰的～，一定要改掉。<sup>\[如东\]</sup> ② 疟疾。<sup>\[泰县\]</sup>  
-1. 【[坏猫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_mo.md#坏猫)】`huae6 mo2` <small>/xuɛ6 mɔ2/<sup>兴化</sup>, /xue1 mɔ2/<sup>泰县</sup></small> ① 形容专会出坏点子的人<sup>\[兴化\]</sup>：他是个～，要防他出坏主意揪人。<sup>\[兴化\]</sup> ② 出坏主意的人<sup>\[泰县\]</sup>：这家伙是个～，你要注意。<sup>\[泰县\]</sup>  
+1. 【[坏毛病](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_mo_pien.md#坏毛病)】`huae6 mo2 pien6` <small>/xuɛ6 mɔ2 pʰiɪ̃6/<sup>兴化</sup>, /xue1 mɔ2 pʰiŋ1/<sup>泰县</sup></small> ① 不好的习惯。<sup>\[如东\]</sup>：他有随地吐痰的～，一定要改掉。<sup>\[如东\]</sup> ② 疟疾。<sup>\[泰县\]</sup> ③ 癌症的隐语。\[兴化：同“坏病”。\]  
+1. 【[坏猫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_mo.md#坏猫)】`huae6 mo2` <small>/xuɛ6 mɔ2/<sup>兴化</sup>, /xue1 mɔ2/<sup>泰县</sup></small> ① 形容专会出坏点子的人\[兴化：兴化东南部分村镇语。\]：他是个～，要防他出坏主意揪人。<sup>\[兴化\]</sup> ② 出坏主意的人<sup>\[泰县\]</sup>：这家伙是个～，你要注意。<sup>\[泰县\]</sup>  
 1. 【[坏蟊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_mo.md#坏蟊)】`huae6 mo2` <sup>[东台]</sup> ① 害虫。 ② ［喻］危害社会的坏人。  
 1. 【[坏棒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_pan.md#坏棒)】`huae6 pan6` <sup>[泰县]</sup> 品质很差的人。  
 1. 【[坏坯料](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_pi_lio.md#坏坯料)】`huae6 pi1 lio6` <small>/xuɛ1 pʰʝ1 liɔ1/<sup>如皋</sup>, /xue1 pʰɿ1 niɔ1/<sup>泰县</sup></small> ① 指本质不好、品德不好。<sup>\[如皋\]</sup> ② 不是好东西。<sup>\[泰县\]</sup>  
@@ -1575,15 +1576,15 @@
 1. 【[坏脾家](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_pi_jia.md#坏脾家)】`huae6 pi2 jia1` <sup>[如皋]</sup> 坏脾气  
 1. 【[坏癖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_pieh.md#坏癖)】`huae6 pieh7` <small>/xuɛ6 pʰiɪʔ7/<sup>兴化</sup></small> ① 不良习性<sup>\[东台\]</sup>：这几年他不但学到许多知识，还改掉啊不少～。（也叫惚癖、惚坯料）<sup>\[东台\]</sup> ② 不好的习性和癖好<sup>\[兴化\]</sup>：他走路还有个～……中间不走，要靠边贴着人家大门走……（《武松》二）<sup>\[兴化\]</sup>  
 1. 【[坏品](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_pien.md#坏品)】`huae6 pien3` <sup>[如皋]</sup> 不好的习惯  
-1. 【[坏病](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_pien.md#坏病)】`huae6 pien6` <sup>[兴化]</sup> ① 不好的习惯：每次开会他总迟到，真是～。 ② 癌症的隐语。 ③ 或作“坏毛病”。  
+1. 【[坏病](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_pien.md#坏病)】`huae6 pien6` <small>/xuɛ6 pʰiɪ̃6/<sup>兴化</sup></small> ① 不好的习惯<sup>\[兴化\]</sup>：每次开会他总迟到，真是～。<sup>\[兴化\]</sup> ② 癌症的隐语。\[兴化：也说“坏毛病”。\]  
 1. 【[坏人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_ren.md#坏人)】`huae6 ren2` <sup>[如东]</sup> 品德恶劣的人。  
 1. 【[坏神](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_shen.md#坏神)】`huae6 shen2` <small>/xue1 səŋ2/<sup>泰县</sup></small> 坏家伙<sup>\[泰县\]</sup>：他是个～，你要注意。<sup>\[泰县\]</sup>  
-1. 【[坏水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_shuei.md#坏水)】`huae6 shuei3` <sup>[兴化]</sup> （喻）指人心狡诈，坏主意多：这个家伙一肚子～，多防吖他点儿。  
+1. 【[坏水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_shuei.md#坏水)】`huae6 shuei3` <small>/xuɛ6 suəi3/<sup>兴化</sup></small> （喻）指人心狡诈，坏主意多<sup>\[兴化\]</sup>：这个家伙一肚子～，多防住他点儿。<sup>\[兴化\]</sup>  
 1. 【[坏𪨊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_son.md#坏𪨊)】`huae6 son2` <sup>[如东]</sup> 不好的男人：他是一个～。  
 1. 【[坏唆子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_su_zz.md#坏唆子)】`huae6 su1 zz` <sup>[东台]</sup> 指专事挑拨离间、出坏主意的人。  
 1. 【[坏蛋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_taen.md#坏蛋)】`huae6 taen6` <sup>[如东]</sup> 坏人。  
 1. 【[坏天](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_tin.md#坏天)】`huae6 tin1` <sup>[兴化]</sup> 指阴雨天气：今朝是好天，还是～？  
-1. 【[坏相](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_xian.md#坏相)】`huae6 xian5` <sup>[兴化]</sup> ① 形容难看的样子：他斜鼻吊眼的，真是一副～。 ② 指促掐使坏或得意忘形的样子：他这个～，叫人望吖就来气。  
+1. 【[坏相](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_xian.md#坏相)】`huae6 xian5` <small>/xuɛ6 ɕiaŋ5/<sup>兴化</sup></small> ① 形容难看的样子<sup>\[兴化\]</sup>：他这个斜鼻吊眼的，真是一副～。<sup>\[兴化\]</sup> ② 指促掐使坏或得意忘形的样子<sup>\[兴化\]</sup>：他这个～，叫人望吖就来气。<sup>\[兴化\]</sup>  
 1. 【[坏砟<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_zha_r.md#坏砟<sub>儿</sub>)】`huae6 zha3 r` <small>/xue1 t͡sa3 ɚ/<sup>泰县</sup></small> 没有可取之处<sup>\[泰县\]</sup>：他家小三子～。<sup>\[泰县\]</sup>  
 1. 【[坏账](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_zhan.md#坏账)】`huae6 zhan5` <sup>[东台]</sup> 无法收回的款项。  
 1. 【[坏种](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huae_zhon.md#坏种)】`huae6 zhon3` <sup>[兴化]</sup> 骂人的话，谓此人的父辈及祖上就不是好东西：谚曰：好种长好苗，～出坏瓢。  
@@ -2097,7 +2098,7 @@
 1. 【[浑水摸鱼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huen_shuei_mah_y.md#浑水摸鱼)】`huen2 shuei3 mah8 y2` <sup>[如东]</sup> 乘着混乱的机会捞取好处。  
 1. 【[浑水摸鱼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huen_xy_mah_y.md#浑水摸鱼)】`huen2 xy3 mah8 y2` <sup>[东台]</sup> ［喻］趁混乱的时机攫取利益：要严格管理，防止～。  
 1. 【[混堂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huen_tan.md#混堂)】`huen2 tan2` <sup>[兴化]</sup> 澡堂。明，郎瑛《七修类稿》：“吴人登大石为池，名曰～……”。另明有官署～司，掌沐浴之事：赵二在～内洗了个净浴……（《醒世恒言》一）｜下面烧起火来……把个水晶宫就煎得像香水～一般热……（《西湖二集》二三）  
-1. 【[馄饨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huen_den.md#馄饨)】`huen2 den` <small>/xuəŋ2 təŋ/<sup>如皋</sup>, /xuəŋ2 təŋ/<sup>泰兴</sup></small> 食品。\[泰兴：乡人谓之小扁食。面食，用薄面皮包馅做成。\]\[如皋：通常指小方皮水煮腈肉糜馅的饺子。\]\[如东：面粉加工成很薄的皮儿，包进馅儿，放人开水中煮熟。通常带汤吃。\]  
+1. 【[馄饨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huen_den.md#馄饨)】`huen2 den` <small>/xuən2 tən/<sup>兴化</sup>, /xuəŋ2 təŋ/<sup>如皋</sup>, /xuəŋ2 təŋ/<sup>泰兴</sup></small> 食品。\[兴化：一种皮儿很薄的饺子。同“淮饺”。\]\[泰兴：乡人谓之小扁食。面食，用薄面皮包馅做成。\]\[如皋：通常指小方皮水煮腈肉糜馅的饺子。\]\[如东：面粉加工成很薄的皮儿，包进馅儿，放人开水中煮熟。通常带汤吃。\]  
 1. 【[馄饨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huen_ten.md#馄饨)】`huen2 ten2` <sup>[泰州]</sup> 馄饨，用薄面皮卷馅料（如肉糜等）做成，与滚水中煮熟，捞出食用。  
 1. 【[魂不在身上](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huen_beh_cae_shen.md#魂不在身上)】`huen2 beh7 cae6 shen1 shan6` <sup>[东台]</sup> ［喻］胆大妄为，没有法纪意识：这个家伙竟然偷公安局的东西，简直～。  
 1. 【[魂不守舍](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/h/huen_beh_sheu_sha.md#魂不守舍)】`huen2 beh7 sheu3 sha5-shae5` <sup>[如皋]</sup> 不定神。胡思乱想，行为出格。  

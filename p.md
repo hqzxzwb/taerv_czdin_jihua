@@ -787,18 +787,19 @@
 1. 【[抛秧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_ian.md#抛秧)】`po1 ian1` <small>/pʰɔ1 iɑŋ1/<sup>泰兴</sup></small> 抛掷秧苗于水田中。<sup>\[泰兴\]</sup>  
 1. 【[抛梁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_lian.md#抛梁)】`po1 lian2` <small>/pʰɔ1 liɑŋ2/<sup>泰兴</sup></small> 民俗。营造房屋上梁时，木瓦匠从正梁上向四面上下抛掷馒头说鸽子曰抛梁。<sup>\[泰兴\]</sup>  
 1. 【[抛粮𢮎种](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_lian_hv_zhon.md#抛粮𢮎种)】`po1 lian2 hv3 zhon3` <small>/pʰɔ1 liɑŋ2 fʋ3 t͡sɔŋ3/<sup>泰兴</sup></small> 播种。指种田，从事农业劳动。义同“耕田耙地”。<sup>\[泰兴\]</sup>  
-1. 【[抛锚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_mo.md#抛锚)】`po1 mo2` <small>/pʰɔ1 mɔ2/<sup>兴化</sup>, /pʰɔ1 mɔ2/<sup>泰兴</sup></small> ① 将船上的铁锚抛入水中，以固定船位<sup>\[如东\]</sup><sup>\[泰兴\]</sup> ② （喻）事情中途停止<sup>\[兴化\]</sup>：迁校的事～啊。<sup>\[兴化\]</sup> ③ 汽车因故障停在半路<sup>\[泰兴\]</sup> ④ 喻因故停止正在办的事务、工作<sup>\[泰兴\]</sup>  
+1. 【[抛锚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_mo.md#抛锚)】`po1 mo2` <small>/pʰɔ1 mɔ2/<sup>兴化</sup>, /pʰɔ1 mɔ2/<sup>泰兴</sup></small> ① 将船上的铁锚抛入水中，以固定船位<sup>\[如东\]</sup><sup>\[泰兴\]</sup> ② （喻）事情中途停止\[兴化：《兴化方言词典》“抛”注pʰɔ˨˩。\]：迁校的事～啊。<sup>\[兴化\]</sup> ③ 汽车因故障停在半路<sup>\[泰兴\]</sup> ④ 喻因故停止正在办的事务、工作<sup>\[泰兴\]</sup>  
 1. 【[抛抛滚滚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_po_guen_guen.md#抛抛滚滚)】`po1 po1 guen3 guen3` <small>/pʰɔ1 pʰɔ1 kuəŋ3 kuəŋ3/<sup>泰兴</sup></small> 谓球状物到处滚动<sup>\[泰兴\]</sup>：把豌豆泼咖一地，块块～的<sup>\[泰兴\]</sup>  
 1. 【[抛籰子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_vah_zz.md#抛籰子)】`po1 vah7 zz` <sup>[如皋]</sup> 络丝工人的一种操作。人坐着，右手掌心向上半握装了籰子的挑鞭，肘贴于腰间，使挑鞭置于臂下，将前段连续抛接，籰子右上旋，不断绕丝。  
 1. 【[泡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po.md#泡)】`po1` <small>/pʰɔ1/<sup>泰县</sup></small> 量词<sup>\[泰县\]</sup>：一～屎。<sup>\[泰县\]</sup>  
 1. 【[泡话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_hua.md#泡话)】`po1 hua6` <small>/pʰɔ1 xuɑ1/<sup>泰兴</sup></small> 大话，吹牛的话。<sup>\[泰兴\]</sup>：吃咖羊卵子说～<sup>\[泰兴\]</sup>  
 1. 【[泡灰也有发焐的时候](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_huei_ia_ieu.md#泡灰也有发焐的时候)】`po1 huei1 ia3 ieu3 faeh7 v5 dii shr2 heu` <sup>[东台]</sup> 即使很困难，也有好转的希望。  
+1. 【[泡泡纱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_po_sha.md#泡泡纱)】`po1 po sha1` <small>/pʰɔ1 pʰɔ sa1/<sup>兴化</sup></small> 一种表面有皱纹或小圆泡的棉织品。<sup>\[兴化\]</sup>  
 1. 【[泡泡<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_po_r.md#泡泡<sub>儿</sub>)】`po1 po1 r` <sup>[如东]</sup> 圆形物体，如弹子、轮圈等。  
 1. 【[泡<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_r.md#泡<sub>儿</sub>)】`po1 r` <sup>[如东]</sup> 一种空心的圆形物体，如电灯泡儿。一种能够浮在水面上的物体，如空心玻璃球、空心塑料球等。也叫浮子。  
 1. 【[咆躁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_zo.md#咆躁)】`po2 zo5` <small>/pʰɔ2 t͡sɔ5/<sup>如皋</sup></small> 烦躁<sup>\[如皋\]</sup>：伢儿出疹子，才～啊一阵子，刚平伏咖。<sup>\[如皋\]</sup>  
 1. 【[炮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po.md#炮)】`po2` <small>/pʰɔ2/<sup>如皋</sup></small> ① 油炸。<sup>\[如皋\]</sup> ② 干炒<sup>\[如皋\]</sup>：～姜（中药饮片名）。<sup>\[如皋\]</sup>  
 1. 【[袍服](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_foh.md#袍服)】`po2 foh` <sup>[东台]</sup> 传统戏曲演出的服饰。  
-1. 【[袍服](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_foh.md#袍服)】`po2 foh8` <sup>[兴化]</sup> ① 封建时代的官服：元帅也换了～，同牛皋一齐来到总兵衙门。（《说岳全传》三二） ② 今指传统戏装或神像的穿者。  
+1. 【[袍服](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_foh.md#袍服)】`po2 foh8` <small>/pʰɔ2 fɔʔ8/<sup>兴化</sup></small> ① 封建时代的官服<sup>\[兴化\]</sup>：元帅也换了～，同牛皋一齐来到总兵衙门。（《说岳全传》三二）<sup>\[兴化\]</sup> ② 今指传统戏装或神像的穿着。<sup>\[兴化\]</sup>  
 1. 【[袍子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_zz.md#袍子)】`po2 zz` <sup>[如东]</sup> 长衫。有棉袍夹袍、旗袍、皮袍等多种。  
 1. 【[跑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po.md#跑)】`po2` <small>/pʰɔ2/<sup>兴化</sup>, /pʰɔ2/<sup>如皋</sup>, /pʰɔ2/<sup>泰兴</sup>, /pʰɔ2/<sup>泰县</sup></small> ① 跑步；离开 ② 行走、步行<sup>\[通用\]</sup><sup>\[如皋\]</sup><sup>\[如东\]</sup><sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup>\[泰兴：乡人谓跑为正常走路；溜为奔跑、急走；踱为慢走。\]：～路<sup>\[通用\]</sup>｜他走家里～到公园去锻炼20分钟。<sup>\[泰州\]</sup> ③ 物体离开应在的位置<sup>\[东台\]</sup>：我的眼镜～到哪许去啊？<sup>\[东台\]</sup>｜瓶塞子不曾塞好，汽油都～光吖。<sup>\[东台\]</sup> ④ 隐讳指幼儿夭亡<sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup>：她家里的小姑娘怎吖一下子～掉啊。<sup>\[东台\]</sup>｜到七日上，把个白白胖胖的孩子～掉了。（《儒林外史》六）<sup>\[兴化\]</sup>｜他前头有过一个小伙，养到5岁～掉啊。<sup>\[泰州\]</sup>  
 1. 【[跑不攀](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_beh_paen.md#跑不攀)】`po2 beh7 paen1` <small>/pʰɔ2 pəʔ7 pʰẽ1/<sup>如皋</sup>, /pʰɔ2 pəʔ7 pʰɛ̃1/<sup>泰县</sup></small> ① 来不及跑，跑个没完。<sup>\[如皋\]</sup> ② 不打停，急忙走<sup>\[泰县\]</sup>：六月苋吃咖～。<sup>\[泰县\]</sup>  
@@ -807,7 +808,7 @@
 1. 【[跑报的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_bo_dii.md#跑报的)】`po2 bo5 dii` <sup>[如皋]</sup> 邮递员的旧称。  
 1. 【[跑场](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_chan.md#跑场)】`po2 chan2` <sup>[泰县]</sup> 在打谷场上做杂活。  
 1. 【[跑潮头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_cho_teu.md#跑潮头)】`po2 cho2 teu2` <sup>[如东]</sup> 利用潮水涨落时间下海捕捞鱼虾，叫跑潮头。  
-1. 【[跑厨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_chv.md#跑厨)】`po2 chv2` <sup>[兴化]</sup> 替办事宴客的人家帮忙打杂：好在村子不大，要是城里，～的还不跑断腿。（钱国怀《礼帽》）‖也说“跑忙”。  
+1. 【[跑厨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_chv.md#跑厨)】`po2 chv2` <small>/pʰɔ2 t͡sʰu2/<sup>兴化</sup></small> 替办事宴客的人家帮忙打杂\[兴化：也说“跑忙”。\]：好在村子不大，要是城里，～的还不跑断腿。（钱国怀：《礼帽》）<sup>\[兴化\]</sup>  
 1. 【[跑单帮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_daen_ban.md#跑单帮)】`po2 daen1 ban1` ① 小本经营的行商，利用地区差价，将甲地货运往乙地，赚取批零差价。<sup>\[东台\]</sup> ② 独自来回奔波在两地之间，使用自备交通工具贩运货物牟利的个体商贩<sup>\[泰州\]</sup>：他家老子解放前在上海～。<sup>\[泰州\]</sup>  
 1. 【[跑得快，少啊路头债](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_deh_kuae_sho.md#跑得快，少啊路头债)】`po2 deh7 kuae5 sho3 a lv6 teu2 zhae5` <sup>[如皋]</sup> 多跑了冤枉路。  
 1. 【[跑得动](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_deh_ton.md#跑得动)】`po2 deh7 ton6` <sup>[东台]</sup> （口语）不累，还能走。  
@@ -827,13 +828,13 @@
 1. 【[跑哪块](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_la_kuae.md#跑哪块)】`po2 la3 kuae5` <sup>[泰州]</sup> 怎么会，加强语气以表示否定：你出的题目这吖难，他～会做。｜一个才毕业的大学生，在南京人生地不熟的，～弄到个业务。  
 1. 【[跑龙套](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_lon_to.md#跑龙套)】`po2 lon2 to5` ① 在戏曲中扮演随从或兵卒，引申为无足轻重的小角色。<sup>\[东台\]</sup> ② 戏曲中担任跟班、随从、兵卒等角色。<sup>\[泰州\]</sup> ③ 在人手下做无关紧要的事<sup>\[泰州\]</sup>：他甚的都不会，主任只好安排他做些～的事。<sup>\[泰州\]</sup>  
 1. 【[跑路](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_lv.md#跑路)】`po2 lv6` <sup>[如东]</sup> ① 走路：我俫一起～ ② 比喻离开：赶快～吧。  
-1. 【[跑码头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_ma_teu.md#跑码头)】`po2 ma3 teu` <small>/pʰɔ2 ma3 tʰɤ/<sup>兴化</sup>, /pʰɔ2 mɑ3 tʰəɪ/<sup>泰兴</sup></small> ① 指在一些城镇间流动经营谋生<sup>\[兴化\]</sup>：他是～的，见多识广。<sup>\[兴化\]</sup> ② 在水陆交通路线上的城市或者集镇往来做生意<sup>\[泰州\]</sup>：老周是～的出身，甚的事不曾见过。<sup>\[泰州\]</sup> ③ 旧谓在城镇、沿江沿海做生意为“跑码头”。<sup>\[泰兴\]</sup>  
 1. 【[跑码头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_ma_teu.md#跑码头)】`po2 ma3 teu2` ① 旧时卖艺、算命、相命等职业的人往来各地谋生。<sup>\[东台\]</sup> ② 旧时指在沿海或沿江河城市做买卖。<sup>\[东台\]</sup> ③ 经常往来于各地<sup>\[东台\]</sup>：他是个测绘员，一年到头～。<sup>\[东台\]</sup>  
+1. 【[跑码头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_ma_teu.md#跑码头)】`po2 ma3 teu2` <small>/pʰɔ2 ma3 tʰɤ2/<sup>兴化</sup>, /pʰɔ2 mɑ3 tʰəɪ2/<sup>泰兴</sup></small> ① 指在一些城镇间流动经营谋生<sup>\[兴化\]</sup>：他是～的，见多识广。<sup>\[兴化\]</sup> ② 在水陆交通路线上的城市或者集镇往来做生意<sup>\[泰州\]</sup>：老周是～的出身，甚的事不曾见过。<sup>\[泰州\]</sup> ③ 旧谓在城镇、沿江沿海做生意为“跑码头”。<sup>\[泰兴\]</sup>  
 1. 【[跑马](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_ma.md#跑马)】`po2 ma3` <small>/pʰɔ2 ma3/<sup>兴化</sup></small> 暗指遗精。<sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup>  
-1. 【[跑忙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_man.md#跑忙)】`po2 man2` <small>/pʰɔ2 maŋ2/<sup>兴化</sup></small> ① 见“跑厨”。<sup>\[兴化\]</sup> ② 帮忙。见“撮忙”。<sup>\[兴化\]</sup>  
-1. 【[跑年账](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_nin_zhan.md#跑年账)】`po2 nin2 zhan5` <sup>[兴化]</sup> 旧指穷人在春节期间沿门乞讨：当然，叫化子不算，他们盼第二天（春节）起，沿街逐户～（讨饭），恭喜大发财。（马春阳《借古喻今》）  
+1. 【[跑忙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_man.md#跑忙)】`po2 man2` <small>/pʰɔ2 maŋ2/<sup>兴化</sup></small> ① 替办事宴客的人家帮忙打杂\[兴化：同“跑厨”。\] ② 帮忙。见“撮忙”。<sup>\[兴化\]</sup>  
+1. 【[跑年账](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_nin_zhan.md#跑年账)】`po2 nin2 zhan5` <small>/pʰɔ2 liɪ̃2 t͡saŋ5/<sup>兴化</sup></small> 旧指穷人在春节期间沿门乞讨<sup>\[兴化\]</sup>：当然，叫化子不算，他们盼第二天（春节）起，沿街逐户～（讨饭），恭喜大发财。（马春阳：《借古喻今》）<sup>\[兴化\]</sup>  
 1. 【[跑白头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_poh_teu.md#跑白头)】`po2 poh8 teu2` <sup>[兴化]</sup> 空走一趟：今朝又是～，一个人不曾找到。  
-1. 【[跑气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_qi.md#跑气)】`po2 qi5` <sup>[兴化]</sup> 漏气：内胎～，车子踏不起来。  
+1. 【[跑气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_qi.md#跑气)】`po2 qi5` <small>/pʰɔ2 t͡ɕʰi5/<sup>兴化</sup></small> 漏气<sup>\[兴化\]</sup>：内胎～，车子踏不起来了。<sup>\[兴化\]</sup>  
 1. 【[跑情况](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_qien_kuan.md#跑情况)】`po2 qien2 kuan5` <sup>[如东]</sup> 在抗日战争和解放战争时期，百姓为了躲避兵匪的骚扰而离家出走，这种行动叫跑情况。泛指逃难。  
 1. 【[跑水脚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_shuei_jiah.md#跑水脚)】`po2 shuei3 jiah7` <sup>[如皋]</sup> 长途采购、贩运。  
 1. 【[跑台](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_tae.md#跑台)】`po2 tae2` <sup>[如东]</sup> 来回走动：我是～的。  
@@ -854,14 +855,13 @@
 1. 【[奅](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po.md#奅)】`po3` <small>/pʰɔ3/<sup>如皋</sup></small> 缺少经验、言行不谨慎<sup>\[如皋\]</sup>：他做事太～，容易吃亏。<sup>\[如皋\]</sup>  
 1. 【[奅<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_r.md#奅<sub>儿</sub>)】`po3 r` <small>/pʰɔ˞3/<sup>如皋</sup></small> 稚嫩、不练达、少不更事<sup>\[如皋\]</sup>：少年～。<sup>\[如皋\]</sup>  
 1. 【[泡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po.md#泡)】`po5` <small>/pʰɔ5/<sup>兴化</sup>, /pʰɔ5/<sup>如皋</sup></small> ① 相当于“顿”<sup>\[兴化\]</sup>：一～打<sup>\[兴化\]</sup>｜一～骂<sup>\[兴化\]</sup>｜一～说。<sup>\[兴化\]</sup> ② 量词，次、回<sup>\[泰州\]</sup><sup>\[兴化\]</sup>：去啊一～上海<sup>\[泰州\]</sup>｜一～尿<sup>\[泰州\]</sup>｜一～尿。（也作“一丈尿”）<sup>\[兴化\]</sup> ③ 量词，计量分批。常用于货物分批过秤。<sup>\[泰州\]</sup><sup>\[兴化\]</sup><sup>\[如皋\]</sup>：船上的米顶多再有三四～过啊秤就差不多唻<sup>\[泰州\]</sup>｜他已经扛吖5～黄豆上吖船。<sup>\[泰州\]</sup>｜百斤米分两～称。<sup>\[如皋\]</sup>  
-1. 【[泡茶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_cha.md#泡茶)】`po5 cha2` <small>/pʰɔ5 t͡sʰa2/<sup>兴化</sup></small> ① 沏茶，用开水冲泡茶叶。<sup>\[东台\]</sup> ② 用茶叶、开水沏茶。传乡贤郑板桥有一副讽刺对联<sup>\[兴化\]</sup>：坐、请坐、请上坐茶、～、泡好茶。<sup>\[兴化\]</sup>  
-1. 【[泡饭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_faen.md#泡饭)】`po5 faen6` <sup>[兴化]</sup> 用开水浸泡的干饭：早上吃～，搭榨菜。  
-1. 【[泡货](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_hu.md#泡货)】`po5 hu5` <small>/pʰɔ5 xo5/<sup>兴化</sup>, /pʰɔ5 xo5/<sup>泰县</sup></small> ① 指体积大分量轻的物品<sup>\[兴化\]</sup>：他装的粗糠，我装的海绵床垫，全是～。<sup>\[兴化\]</sup> ② 体积大重量轻的货物。<sup>\[泰县\]</sup>  
+1. 【[泡茶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_cha.md#泡茶)】`po5 cha2` <small>/pʰɔ5 t͡sʰa2/<sup>兴化</sup></small> ① 沏茶，用开水冲泡茶叶。<sup>\[东台\]</sup> ② 用茶叶、开水沏茶。\[兴化：传乡贤郑板桥有一副讽刺对联。\]：坐、请坐、请上坐；茶、～、泡好茶。<sup>\[兴化\]</sup>  
+1. 【[泡饭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_faen.md#泡饭)】`po5 faen6` <small>/pʰɔ5 fɛ̃6/<sup>兴化</sup></small> 用开水浸泡的干饭\[兴化：《兴化方言词典》“饭”注fɛ˨˩。\]：早上吃～，搭榨菜。<sup>\[兴化\]</sup>  
+1. 【[泡货](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_hu.md#泡货)】`po5 hu5` <small>/pʰɔ1 xo5/<sup>兴化</sup>, /pʰɔ5 xo5/<sup>泰县</sup></small> ① 指体积大分量轻的物品<sup>\[兴化\]</sup>：他装的粗糠，我装的海绵床垫，全是～。<sup>\[兴化\]</sup> ② 体积大重量轻的货物。<sup>\[泰县\]</sup>  
 1. 【[泡话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_hua.md#泡话)】`po5 hua6` <sup>[如皋]</sup> 用场面话或假话套取真话、真情。  
 1. 【[泡灰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_huei.md#泡灰)】`po5 huei1` <sup>[如皋]</sup> 将生石灰加水泡制熟石灰。  
 1. 【[泡药](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_iah.md#泡药)】`po5 iah8` <sup>[东台]</sup> 将处方中药放置在陶器中，用冷水浸泡，以便使药物充分吸收水分，发挥药物作用。  
 1. 【[泡酒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_jieu.md#泡酒)】`po5 jieu3` <sup>[东台]</sup> 旧时重阳节后，台城不少人家喜欢用高粱酒浸泡中药，冬至后服用，以图延年益寿。抑或用大枣加玉竹浸酒，便是来年端午节饮用的“枣红酒”。  
-1. 【[泡泡纱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_po_sha.md#泡泡纱)】`po5 po5 sha1` <sup>[兴化]</sup> 一种表面有皱纹或小圆泡的棉织品。  
 1. 【[泡水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_shuei.md#泡水)】`po5 shuei3` <sup>[兴化]</sup> ① 买回的棉布用清水浸泡，去除后整理时上的浆，待布缩水后再裁剪。 ② 打开水：上茶炉子～。  
 1. 【[泡汤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_tan.md#泡汤)】`po5 tan1` <small>/pʰɔ5 tʰaŋ1/<sup>兴化</sup></small> ① （喻）被大水淹没<sup>\[兴化\]</sup>：一场暴雨田里的庄稼全～啊。<sup>\[兴化\]</sup> ② 落空<sup>\[兴化\]</sup>：小王的对象又泡啊汤。<sup>\[兴化\]</sup> ③ 将菜汤倒进饭碗中，是饭浸在汤里。<sup>\[泰州\]</sup>  
 1. 【[泡澡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_zo.md#泡澡)】`po5 zo3` <sup>[东台]</sup> 苏北旧俗：早上皮包水（喝茶），晚上水包皮（洗澡）。将整个身体浸泡在澡堂的温水浴池中，求得身体肌肉放松，筋骨舒畅。  
@@ -882,7 +882,7 @@
 1. 【[刨床](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_chuan.md#刨床)】`po6 chuan2` <sup>[如东]</sup> 车床的一种。有各种规格。用于加工金属材料的平面和直线。  
 1. 【[刨刀](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_do.md#刨刀)】`po6 do1` <sup>[如东]</sup> 创床上用来加工金属材料的刀具。  
 1. 【[刨工](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_gon.md#刨工)】`po6 gon1` <sup>[如东]</sup> 工种的一种。以操纵刨床为职业的工人。  
-1. 【[刨花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_hua.md#刨花)】`po6 hua1` <small>/pʰɔ6 xua1/<sup>兴化</sup>, /pʰɔ1 xuɑ1/<sup>泰兴</sup></small> ① 加工木料时刨下来的薄片，呈卷状。<sup>\[如东\]</sup> ② 木工刨削材料刨下来的卷圈状的碎片。<sup>\[东台\]</sup> ③ 旧时妇女梳头整理发型的化妆用品。<sup>\[东台\]</sup> ④ 特指桐木刨出的薄长片，泡出的水稍带黏性，过去女人用来梳头掠发<sup>\[兴化\]</sup>：店面的招牌上虽写着“京广洋货，零趸批发”，所卖的却只是……～，抿子……（汪曾祺《岁寒三友》）<sup>\[兴化\]</sup> ⑤ 木匠刨平木料时刨出的薄木片<sup>\[泰州\]</sup>：这些～不要撂，留啊家里着炉子用。<sup>\[泰州\]</sup> ⑥ 木工刨作时产生的木花。<sup>\[泰兴\]</sup>  
+1. 【[刨花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_hua.md#刨花)】`po6 hua1` <small>/pʰɔ6 xua1/<sup>兴化</sup>, /pʰɔ1 xuɑ1/<sup>泰兴</sup></small> ① 加工木料时刨下来的薄片，呈卷状。<sup>\[如东\]</sup> ② 木工刨削材料刨下来的卷圈状的碎片。<sup>\[东台\]</sup> ③ 旧时妇女梳头整理发型的化妆用品。<sup>\[东台\]</sup> ④ 特指桐木刨出的薄长片，泡出的水稍带黏性，过去女人用来梳头掠发<sup>\[兴化\]</sup>：店面的招牌上虽写着“京广洋货，零趸批发”，所卖的却只是……～，抿子……（汪曾祺：《岁寒三友》）<sup>\[兴化\]</sup> ⑤ 木匠刨平木料时刨出的薄木片<sup>\[泰州\]</sup>：这些～不要撂，留啊家里着炉子用。<sup>\[泰州\]</sup> ⑥ 木工刨作时产生的木花。<sup>\[泰兴\]</sup>  
 1. 【[刨花缸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_hua_gan.md#刨花缸)】`po6 hua1 gan1` <sup>[东台]</sup> 用来浸泡妇女梳头整理发型刨花的瓷器。  
 1. 【[刨花铁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_hua_tih.md#刨花铁)】`po6 hua1 tih7` <sup>[兴化]</sup> 从机床上切削下来铁丝和铁屑。  
 1. 【[刨㐁子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_tin_zz.md#刨㐁子)】`po6 tin5 zz` <sup>[如东]</sup> 刀具。铁制，长方形，口锋利。插在刨子中间，用以刨平、刨光木料。  
@@ -897,23 +897,23 @@
 1. 【[抱草](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_co.md#抱草)】`po6 co3` <sup>[东台]</sup> 搬运炊草（手工）至厨房，准备煮饭，亦称“捧草”。旧时茅草为生活的主要燃料。由于茅草不熬火，留下这样的民谣：烧锅如烧窑，～如跑报。  
 1. 【[抱粗腿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_cv_ty.md#抱粗腿)】`po6 cv1 ty3` <sup>[泰州]</sup> 比喻巴结、攀附有钱有势的人：他正经本事没得，～的本事还是有的。  
 1. 【[抱佛脚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_feh_jiah.md#抱佛脚)】`po6 feh8 jiah7` <small>/pʰɔ1 fəʔ8 t͡ɕiɑʔ7/<sup>泰兴</sup></small> ① 抱住佛脚，祈求菩萨保佑。<sup>\[如东\]</sup>：平时不复习，临时～。<sup>\[如东\]</sup> ② 称事先无准备而临时慌忙应付为抱佛脚。<sup>\[泰兴\]</sup>：平时不烧香，临时～<sup>\[泰兴\]</sup>  
-1. 【[抱角](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_gah.md#抱角)】`po6 gah7` <sup>[兴化]</sup> 沿拐角的地方：沿着西墙向南，～左拐，便是胡家大院前门。（马春阳《翁婿同还乡》）  
-1. 【[抱腰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_io.md#抱腰)】`po6 io1` <small>/pʰɔ6 iɔ1/<sup>兴化</sup>, /pʰɔ1 iɔ1/<sup>泰县</sup></small> ① 旧法接生，产妇坐者生产，身后有人搂着腰<sup>\[兴化\]</sup>：老娘也熟知各家的情况，哪个年长的女佣人可以当她的助手，当“～的”，不须临时现找。（汪曾祺《故里三陈》）<sup>\[兴化\]</sup> ② 做后盾<sup>\[兴化\]</sup>：有他～，你还怕甚的？<sup>\[兴化\]</sup> ③ 给产妇抱腰以助产<sup>\[泰县\]</sup>：你老三老四做甚的，你还是我去～的唻！<sup>\[泰县\]</sup>｜老身为头是做媒，又会做牙婆，也会～，也会柜小的，也会说风情，也会做马泊六。（《水浒·24回》）<sup>\[泰县\]</sup> ④ 抱住产妇的腰以助产<sup>\[泰县\]</sup>：你出生的时候，还是我去～的唻。<sup>\[泰县\]</sup>  
+1. 【[抱角](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_gah.md#抱角)】`po6 gah7` <small>/pʰɔ6 kaʔ7/<sup>兴化</sup></small> 沿拐角的地方<sup>\[兴化\]</sup>：沿着西墙向南，～左拐，便是胡家大院前门。（马春阳：《翁婿同还乡》）<sup>\[兴化\]</sup>  
+1. 【[抱腰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_io.md#抱腰)】`po6 io1` <small>/pʰɔ6 iɔ1/<sup>兴化</sup>, /pʰɔ1 iɔ1/<sup>泰县</sup></small> ① 旧法接生，产妇坐着生产，身后有人搂着腰<sup>\[兴化\]</sup>：老娘也熟知各家的情况，哪个年长的女佣人可以当她的助手，当“～的”，不须临时现找。（汪曾祺：《故里三陈》）<sup>\[兴化\]</sup> ② 做后盾<sup>\[兴化\]</sup>：有他～，你还怕甚的？<sup>\[兴化\]</sup> ③ 给产妇抱腰以助产<sup>\[泰县\]</sup>：你老三老四做甚的，你还是我去～的唻！<sup>\[泰县\]</sup>｜老身为头是做媒，又会做牙婆，也会～，也会柜小的，也会说风情，也会做马泊六。（《水浒·24回》）<sup>\[泰县\]</sup> ④ 抱住产妇的腰以助产<sup>\[泰县\]</sup>：你出生的时候，还是我去～的唻。<sup>\[泰县\]</sup>  
 1. 【[抱腰丹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_io_daen.md#抱腰丹)】`po6 io1 daen1` <sup>[如东]</sup> 一种恶性皮肤病，由丹毒链球菌侵入皮肤的小淋巴管引起腰部周围出现颗粒性红色斑点，奇痒难受。  
 1. 【[抱腰的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_io_dii.md#抱腰的)】`po6 io1 dii` <sup>[如皋]</sup> 旧式接生，产妇于家中坐盆，此时在身后抱腰助产者称之。  
 1. 【[抱怨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_iun.md#抱怨)】`po6 iun5` <sup>[如东]</sup> 自己不满意，数说别人不对：不要～别人。  
 1. 【[抱怨杲子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_iun_go_zz.md#抱怨杲子)】`po6 iun5 go3 zz` <sup>[如东]</sup> 喜欢埋怨别人的人。  
-1. 【[抱鸡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_ji.md#抱鸡)】`po6 ji1` <sup>[兴化]</sup> ① 解小鸡。 ② 正在孵小鸡的母鸡。  
-1. 【[抱脚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_jiah.md#抱脚)】`po6 jiah7` <small>/pʰɔ6 t͡ɕiaʔ7/<sup>兴化</sup>, /pʰɔ1 t͡ɕiaʔ7/<sup>如皋</sup></small> （鞋或袜）合脚<sup>\[如皋\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup>\[兴化：也说“跟脚”。\]：这双鞋子嫌大，不～。<sup>\[泰州\]</sup>  
+1. 【[抱鸡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_ji.md#抱鸡)】`po6 ji1` <small>/pʰɔ6 t͡ɕi1/<sup>兴化</sup></small> ① 孵小鸡。<sup>\[兴化\]</sup> ② 正在孵小鸡的母鸡。<sup>\[兴化\]</sup>  
+1. 【[抱脚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_jiah.md#抱脚)】`po6 jiah7` <small>/pʰɔ6 t͡ɕiaʔ7/<sup>兴化</sup>, /pʰɔ1 t͡ɕiaʔ7/<sup>如皋</sup></small> （鞋或袜）合脚<sup>\[如皋\]</sup><sup>\[泰州\]</sup>\[兴化：也说“跟脚”。\]：这双鞋子嫌大，不～。<sup>\[泰州\]</sup>  
 1. 【[抱娘生](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_nian_shen.md#抱娘生)】`po6 nian2 shen1` <sup>[兴化]</sup> 谓胎儿的面朝后：“……男孩子～，脊背朝外，动只是一处动……”（《广陵潮》六）  
 1. 【[抱樯灯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_qian_den.md#抱樯灯)】`po6 qian2 den1` <sup>[如东]</sup> 帆船挂在桅杆上的灯，叫做抱樯灯  
 1. 【[抱歉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_qin.md#抱歉)】`po6 qin5` <sup>[如东]</sup> 心中不安，觉得对不起别人。  
 1. 【[抱轿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_qio.md#抱轿)】`po6 qio6` 旧时女子出嫁，由其父亲或者弟兄抱上花轿并送上门，称为抱轿。坊间以为女儿出嫁之日，必须双足不沾家中的土离家，以免带走家中财气。<sup>\[泰州\]</sup>  
 1. 【[抱身](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_shen.md#抱身)】`po6 shen1` <small>/pʰɔ6 sən1/<sup>兴化</sup>, /pʰɔ1 səŋ1/<sup>如皋</sup>, /pʰɔ1 səŋ1/<sup>泰兴</sup></small> （衣服）合身<sup>\[如皋\]</sup><sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>：这件毛线衣蛮～的。<sup>\[兴化\]</sup>｜衣裳～不～，你不试下子怎吖晓得吤？<sup>\[泰州\]</sup>｜箇件衣裳只叫个～<sup>\[泰兴\]</sup>  
-1. 【[抱死理](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_sz_li.md#抱死理)】`po6 sz3 li3` <sup>[兴化]</sup> 固执己见，认死理。  
+1. 【[抱死理](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_sz_li.md#抱死理)】`po6 sz3 li3` <small>/pʰɔ6 sɿ3 ləi3/<sup>兴化</sup></small> 固执己见，认死理。\[兴化：同“抱整”。\]  
 1. 【[抱弯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_vaen.md#抱弯)】`po6 vaen1` 沿着弯处前行<sup>\[泰州\]</sup>：从这块向南～转，十分钟就到。<sup>\[泰州\]</sup>  
 1. 【[抱小腰<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_xio_io_r.md#抱小腰<sub>儿</sub>)】`po6 xio3 io1 r` <sup>[如皋]</sup> 从背后抱住下腰部。比喻支持者、拥护者、保护者。  
-1. 【[抱整](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_zhen.md#抱整)】`po6 zhen3` <sup>[兴化]</sup> 固执已见，认死理：他这个人就是～，不肯听人劝。也说“抱死理”。  
+1. 【[抱整](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_zhen.md#抱整)】`po6 zhen3` <small>/pʰɔ6 t͡sən3/<sup>兴化</sup></small> 固执己见，认死理\[兴化：也说“抱死理”。《兴化方言词典》“整”注tsʰən˨˩˧。\]：他这个人就是～，不肯听人劝。<sup>\[兴化\]</sup>  
 1. 【[抱奘腿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_zhuan_ty.md#抱奘腿)】`po6 zhuan3 ty3` <sup>[东台]</sup> ［喻］找靠山，拍马屁。  
 1. 【[暴打暴的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_da_po_dii.md#暴打暴的)】`po6 da po6 dii` <small>/pʰɔ1 tɑ pʰɔ1 təɪ/<sup>泰兴</sup></small> 突然的；间或的；以前没有做过的或接触过的。<sup>\[泰兴\]</sup>  
 1. 【[暴腌咸菜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/po_in_haen_cae.md#暴腌咸菜)】`po6 in1 haen2 cae5` <sup>[泰州]</sup> 一种腌制小菜，将青菜的披叶（青菜外圈的叶）用刀切碎，用盐揉匀，待其出卤以后，用手挤干盐卤，放置容器之中，一宿以后即可食用，可加麻油、酱油、辣椒拌后生食，亦可炒食。“以其醃制时间约在一宿”而名：择咖来的青菜披叶不要撂掉，留啊～。  

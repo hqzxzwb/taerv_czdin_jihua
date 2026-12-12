@@ -1590,13 +1590,13 @@
 1. 【[叨光](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_guan.md#叨光)】`to1 guan1` <sup>[东台]</sup> 见“叨扰”。  
 1. 【[叨教](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_jio.md#叨教)】`to1 jio` <sup>[如皋]</sup> 即“请教”。  
 1. 【[叨扰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_ro.md#叨扰)】`to1 ro3` <small>/tʰɔ1 ɻɔ3/<sup>如皋</sup></small> ① 谦词。对于款待表示歉意。<sup>\[如皋\]</sup> ② 客套话，承受别人的好处，表示感谢。有时说“叨光”。<sup>\[东台\]</sup>  
-1. 【[掏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to.md#掏)】`to1` <small>/tʰɔ1/<sup>兴化</sup></small> ① 找、取<sup>\[兴化\]</sup>：鸭子～食。<sup>\[兴化\]</sup> ② 打、褫<sup>\[兴化\]</sup>：～黑拳头<sup>\[兴化\]</sup>｜那魔王被悟空～短胁，撞丫挡，几下筋节，把他打重了。（《西游记》二）<sup>\[兴化\]</sup> ③ 掌心向上握拳击打人<sup>\[泰州\]</sup>：上去就～啊那个家伙一撉ㄦ。<sup>\[泰州\]</sup>  
+1. 【[掏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to.md#掏)】`to1` <small>/tʰɔ1/<sup>兴化</sup></small> ① 找、取<sup>\[兴化\]</sup>：鸭子～食。<sup>\[兴化\]</sup> ② 打、搋<sup>\[兴化\]</sup>：～黑拳头<sup>\[兴化\]</sup>｜那魔王被悟空～短胁，撞丫裆，几下筋节，把他打重了。（《西游记》二）<sup>\[兴化\]</sup> ③ 掌心向上握拳击打人<sup>\[泰州\]</sup>：上去就～啊那个家伙一撉ㄦ。<sup>\[泰州\]</sup>  
 1. 【[掏杠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_gan.md#掏杠)】`to1 gan5` <sup>[东台]</sup> 少年学骑自行车时因个子小，将右脚穿过车的三角架踩到右踏脚，双脚半圈半圈地蹬着走。  
 1. 【[掏腰包](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_io_bo.md#掏腰包)】`to1 io1 bo1` <sup>[如皋]</sup> 从腰带上的钱包中掏出钱来花。今指花钱。多指人情往来、惠东之类。  
 1. 【[掏涌](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_ion.md#掏涌)】`to1 ion3` <sup>[如东]</sup> 比喻油水可能很多：这次南下广州～可能不小。  
 1. 【[掏井](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_jien.md#掏井)】`to1 jien3` <sup>[兴化]</sup> 清除井底的淤泥、杂物。  
 1. 【[掏冷撉<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_len_den_r.md#掏冷撉<sub>儿</sub>)】`to1 len3 den1 r` <sup>[泰州]</sup> 暗中以拳击人，喻指用阴险的手段暗中攻击或者陷害别人：看来有人在背后掏你的冷擎儿，你自己怕的要注意点儿。  
-1. 【[掏摸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_mah.md#掏摸)】`to1 mah8` <small>/tʰɔ1 maʔ8/<sup>兴化</sup></small> ① 比喻能够弄到好处。<sup>\[如东\]</sup>：这趟生意有点儿～。<sup>\[如东\]</sup> ② 手伸入容器中找或拿<sup>\[兴化\]</sup>：他把手伸进衣袋里～。<sup>\[兴化\]</sup> ③ 扒窃、输盗<sup>\[兴化\]</sup>：“……似这等～的，必须夜来夜去，不知不觉，才是买卖哩。”（《西游记》五二）<sup>\[兴化\]</sup> ④ 挣钱<sup>\[兴化\]</sup>：小本生意只有快进快出，才能多～几个钱。<sup>\[兴化\]</sup>  
+1. 【[掏摸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_mah.md#掏摸)】`to1 mah8` <small>/tʰɔ1 maʔ8/<sup>兴化</sup></small> ① 比喻能够弄到好处。<sup>\[如东\]</sup>：这趟生意有点儿～。<sup>\[如东\]</sup> ② 手伸入容器中找或拿<sup>\[兴化\]</sup>：他把手伸进衣袋里～。<sup>\[兴化\]</sup> ③ 扒窃、偷盗<sup>\[兴化\]</sup>：“……似这等～的，必须夜来夜去，不知不觉，才是买卖哩。”（《西游记》五二）<sup>\[兴化\]</sup> ④ 挣钱<sup>\[兴化\]</sup>：小本生意只有快进快出，才能多～几个钱。<sup>\[兴化\]</sup>  
 1. 【[掏毛缸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_mo_gan.md#掏毛缸)】`to1 mo2 gan1` <sup>[如皋]</sup> 指幼儿嗍指头。  
 1. 【[掏屎缸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_shr_gan.md#掏屎缸)】`to1 shr3 gan1` <sup>[东台]</sup> ① 指冲刷、打当茅缸。 ② ［喻］指控别人的丑行。  
 1. 【[掏学](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_xiah.md#掏学)】`to1 xiah` <sup>[兴化]</sup> 虚心地向人学习：肖老肚子里学问大，要好好～他㖸！  
@@ -1604,7 +1604,7 @@
 1. 【[桃饱杏伤人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_bo_xien_shan.md#桃饱杏伤人)】`to2 bo3 xien6 shan1 ren2` <sup>[东台]</sup> （俗语）本词条不能简单地照字面理解为“桃子可多吃，杏子只能少吃”，而是说吃任何水果都要有度，超过了都有害。  
 1. 【[桃饱杏伤人，李子树上挂死人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_bo_xien_shan.md#桃饱杏伤人，李子树上挂死人)】`to2 bo3 xien6 shan1 ren2 li3 zz shv6 shan6 gua5 sz3 ren2` <sup>[如皋]</sup> 桃可多吃，杏子吃多了伤身体，李子吃多了要死人。  
 1. 【[桃根](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_gen.md#桃根)】`to2 gen1` <sup>[如东]</sup> 蔷薇科植物桃树根。  
-1. 【[桃花癣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_hua_xiun.md#桃花癣)】`to2 hua xiun3` <sup>[兴化]</sup> 春季，桃花、油菜花开放季节，皮肤上生的癣。也称“菜花癣”。  
+1. 【[桃花癣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_hua_xiun.md#桃花癣)】`to2 hua xiun3` <small>/tʰɔ2 xua ɕyũ3/<sup>兴化</sup></small> 春季，桃花、油菜花开放季节，皮肤上生的癣。\[兴化：也称“菜花癣”。\]  
 1. 【[桃花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_hua.md#桃花)】`to2 hua1` <sup>[如东]</sup> 蔷薇科植物桃树花。  
 1. 【[桃花汛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_hua_xien.md#桃花汛)】`to2 hua1 xien5` <sup>[东台]</sup> 清明前后的潮汐。  
 1. 【[桃叶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_ih.md#桃叶)】`to2 ih8` <sup>[如东]</sup> 蔷薇科植物桃树叶。  
@@ -1630,7 +1630,7 @@
 1. 【[淘箩子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_lu_zz.md#淘箩子)】`to2 lu2 zz` <sup>[兴化]</sup> 用细竹篾编成的淘米的器具，有弧形的把子。  
 1. 【[淘米](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_mi.md#淘米)】`to2 mi3` <sup>[如东]</sup> 将大米放在水中清洗干净。  
 1. 【[淘米水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_mi_shuei.md#淘米水)】`to2 mi3 shuei3` <sup>[如皋]</sup> 米泔水。  
-1. 【[淘气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_qi.md#淘气)】`to2 qi5` <small>/tʰɔ2 t͡ɕʰi5/<sup>兴化</sup>, /tʰɔ2 t͡ɕʰʝ5/<sup>如皋</sup>, /tʰɔ2 t͡ɕʰʝ5/<sup>泰兴</sup></small> ① 吵骂，争吵<sup>\[如皋\]</sup><sup>\[泰兴\]</sup><sup>\[如东\]</sup>：两个人在～，淘得凶哎。<sup>\[如皋\]</sup> ② 生闲气、惹气<sup>\[兴化\]</sup>：好了，好了，你们别吵吧，免得带累我们～。<sup>\[兴化\]</sup>  
+1. 【[淘气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_qi.md#淘气)】`to2 qi5` <small>/tʰɔ2 t͡ɕʰi5/<sup>兴化</sup>, /tʰɔ2 t͡ɕʰʝ5/<sup>如皋</sup>, /tʰɔ2 t͡ɕʰʝ5/<sup>泰兴</sup></small> ① 吵骂，争吵<sup>\[如皋\]</sup><sup>\[泰兴\]</sup><sup>\[如东\]</sup>：两个人在～，淘得凶哎。<sup>\[如皋\]</sup> ② 生闲气、惹气<sup>\[兴化\]</sup>：好了，好了，你俫覅吵吧，免得带累我俫～。<sup>\[兴化\]</sup>  
 1. 【[淘气𠵹丧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_qi_gan_san.md#淘气𠵹丧)】`to2 qi5 gan1 san1` <sup>[如皋]</sup> 家庭或邻里间不和，经常争吵。  
 1. 【[淘气喝声](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_qi_huh_shen.md#淘气喝声)】`to2 qi5 huh7 shen1` <small>/tʰɔ2 t͡ɕʰʝ5 xʊʔ7 səŋ1/<sup>泰兴</sup></small> 犹吵嘴，吵架。<sup>\[泰兴\]</sup>  
 1. 【[淘气星](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_qi_xien.md#淘气星)】`to2 qi5 xien1` <sup>[如皋]</sup> 爱与人争吵、淘气的人。  
@@ -1646,11 +1646,11 @@
 1. 【[讨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to.md#讨)】`to3` <small>/tʰɔ3/<sup>泰兴</sup></small> 要，索要，讨要；娶。<sup>\[泰兴\]</sup>：～债<sup>\[泰兴\]</sup>｜～老婆<sup>\[泰兴\]</sup>  
 1. 【[讨冲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_chon.md#讨冲)】`to3 chon5` 要求别人大声训斥自己<sup>\[泰州\]</sup>：局长这两天不晓得有甚的事情不开心，你的事下午再说吧，不要去～。<sup>\[泰州\]</sup>  
 1. 【[讨出语](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_chueh_y.md#讨出语)】`to3 chueh7 y` <sup>[泰县]</sup> 想听到吉利的话。  
-1. 【[讨出语](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_chueh_y.md#讨出语)】`to3 chueh7 y3` <small>/tʰɔ3 t͡sʰuəʔ7 y3/<sup>兴化</sup>, /tʰɔ3 t͡sʰuəʔ7 y3/<sup>如皋</sup>, /tʰɔ3 t͡sʰuəʔ7 y3/<sup>泰兴</sup></small> ① 迷信者认为正月初一听到的第一句话；听到大人物、道行高的人随口说出的话；幼儿无心说的话等，有关自己的命运，谓之～。<sup>\[如皋\]</sup> ② 旧俗正月十六夜外出讨口采、听吉言。迷信认为偶然听到的话最灵验。<sup>\[兴化\]</sup> ③ 讨口彩，希望听到吉利话，坊间意为他人特别是儿童随口讲出的话最是灵验<sup>\[泰州\]</sup>：人家家里办大事想要讨个出语，你个细豆儿怎吖好这样子说话，当心人家夯你啊。<sup>\[泰州\]</sup>｜新年头里，大家嘴里说话都注意点儿，不要七个八个的瞎说，也图讨个出语。<sup>\[泰州\]</sup> ④ 讨好的口彩、吉祥语。<sup>\[泰兴\]</sup>：出门要讨个好出语。<sup>\[泰兴\]</sup>  
-1. 【[讨打](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_da.md#讨打)】`to3 da3` <small>/tʰɔ3 ta3/<sup>兴化</sup>, /tʰɔ3 tɑ3/<sup>泰兴</sup></small> ① 招打<sup>\[兴化\]</sup>：“快些，莫～！”（《西游记》四七）十<sup>\[兴化\]</sup>｜“哦！原来是魏家哥哥。你为何不早说，却要～”（《梼杌闲评》十二）<sup>\[兴化\]</sup> ② 要求别人殴打自己<sup>\[泰州\]</sup>：你这个伢儿又玩火，哿是要～啊？<sup>\[泰州\]</sup> ③ 谓自招挨打。多用于责怪小儿<sup>\[泰兴\]</sup>：你又讨打lo！<sup>\[泰兴\]</sup>  
+1. 【[讨出语](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_chueh_y.md#讨出语)】`to3 chueh7 y3` <small>/tʰɔ3 t͡sʰuəʔ7 y/<sup>兴化</sup>, /tʰɔ3 t͡sʰuəʔ7 y3/<sup>如皋</sup>, /tʰɔ3 t͡sʰuəʔ7 y/<sup>泰兴</sup></small> ① 迷信者认为正月初一听到的第一句话；听到大人物、道行高的人随口说出的话；幼儿无心说的话等，有关自己的命运，谓之～。<sup>\[如皋\]</sup> ② 旧俗正月十六夜外出讨口采、听吉言。迷信认为偶然听到的话最灵验。<sup>\[兴化\]</sup> ③ 讨口彩，希望听到吉利话，坊间意为他人特别是儿童随口讲出的话最是灵验<sup>\[泰州\]</sup>：人家家里办大事想要讨个出语，你个细豆儿怎吖好这样子说话，当心人家夯你啊。<sup>\[泰州\]</sup>｜新年头里，大家嘴里说话都注意点儿，不要七个八个的瞎说，也图讨个出语。<sup>\[泰州\]</sup> ④ 讨好的口彩、吉祥语。<sup>\[泰兴\]</sup>：出门要讨个好出语。<sup>\[泰兴\]</sup>  
+1. 【[讨打](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_da.md#讨打)】`to3 da3` <small>/tʰɔ3 ta3/<sup>兴化</sup>, /tʰɔ3 tɑ3/<sup>泰兴</sup></small> ① 招打<sup>\[兴化\]</sup>：“快些，莫～！”（《西游记》四七）<sup>\[兴化\]</sup>｜“哦！原来是魏家哥哥。你为何不早说，却要～”（《梼杌闲评》十二）<sup>\[兴化\]</sup> ② 要求别人殴打自己<sup>\[泰州\]</sup>：你这个伢儿又玩火，哿是要～啊？<sup>\[泰州\]</sup> ③ 谓自招挨打。多用于责怪小儿<sup>\[泰兴\]</sup>：你又讨打lo！<sup>\[泰兴\]</sup>  
 1. 【[讨饭棒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_faen_pan.md#讨饭棒)】`to3 faen pan6` <small>/tʰɔ3 fɛ̃ pʰɑŋ1/<sup>泰兴</sup></small> 乞丐用的小木棒、打狗棍。<sup>\[泰兴\]</sup>  
 1. 【[讨饭胚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_faen_pei.md#讨饭胚)】`to3 faen pei1` <small>/tʰɔ3 fɛ̃ pʰəɪ1/<sup>泰兴</sup></small> 骂人语。要饭的穷种。<sup>\[泰兴\]</sup>：真是个天生的～<sup>\[泰兴\]</sup>  
-1. 【[讨饭小](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_faen_xio.md#讨饭小)】`to3 faen xio3` <sup>[兴化]</sup> ① 青少年丐者。 ② 骂没有出息的青少年。  
+1. 【[讨饭小](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_faen_xio.md#讨饭小)】`to3 faen xio3` <small>/tʰɔ3 fɛ̃ ɕiɔ3/<sup>兴化</sup></small> ① 青少年丐者。\[兴化：东南乡语。\] ② 骂没有出息的青少年。\[兴化：东南乡语。\]  
 1. 【[讨饭子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_faen_zz.md#讨饭子)】`to3 faen zz` <small>/tʰɔ3 fẽ t͡sɿ/<sup>如皋</sup>, /tʰɔ3 fɛ̃ t͡sɿ/<sup>泰兴</sup></small> 乞丐。<sup>\[如皋\]</sup><sup>\[泰兴\]</sup>  
 1. 【[讨饭的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_faen_dii.md#讨饭的)】`to3 faen6 dii` <sup>[如皋]</sup> 乞丐。  
 1. 【[讨饭货](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_faen_hu.md#讨饭货)】`to3 faen6 hu5` <sup>[如东]</sup> 乞讨的人。不识好歹的人。  
@@ -1658,28 +1658,28 @@
 1. 【[讨饭窠里抓䜺<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_faen_ku_lii.md#讨饭窠里抓䜺<sub>儿</sub>)】`to3 faen6 ku1 lii zhua1 chae3 r` <sup>[如皋]</sup> ① 比喻刮尽民财。 ② 比喻少得可怜，能有几何。也说“讨饭窠里扒（ba1）䜺儿”。  
 1. 【[讨饭袋<sub>儿</sub>里抓䜺<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_faen_tae_r.md#讨饭袋<sub>儿</sub>里抓䜺<sub>儿</sub>)】`to3 faen6 tae6 r lii zhua1 chae3 r` <sup>[如皋]</sup> 见“讨饭窠里抓䜺儿”。  
 1. 【[讨饭碗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_faen_un.md#讨饭碗)】`to3 faen6 un3` <sup>[如东]</sup> 拿着乞讨的碗。比喻职业、工作。  
-1. 【[讨饭形](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_faen_xien.md#讨饭形)】`to3 faen6 xien2` <small>/tʰɔ3 fɛ̃6 ɕin2/<sup>兴化</sup>, /tʰɔ3 fɛ̃ ɕiŋ2/<sup>泰兴</sup>, /tʰɔ3 fɛ̃1 ɕiŋ2/<sup>泰县</sup></small> ① 衣衫褴褛、边幅不修的形象。<sup>\[如东\]</sup> ② 形容人衣衫槛楼、手脸污脏的样子<sup>\[兴化\]</sup>：大河里水又不用钱买，不能洗啊？何必要作成个～！<sup>\[兴化\]</sup> ③ 不修边幅的样子。<sup>\[泰县\]</sup> ④ 乞丐的模样。谓人肮脏、衣破鞋败之状。<sup>\[泰兴\]</sup>  
+1. 【[讨饭形](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_faen_xien.md#讨饭形)】`to3 faen6 xien2` <small>/tʰɔ3 fɛ̃ ɕin2/<sup>兴化</sup>, /tʰɔ3 fɛ̃ ɕiŋ2/<sup>泰兴</sup>, /tʰɔ3 fɛ̃1 ɕiŋ2/<sup>泰县</sup></small> ① 衣衫褴褛、边幅不修的形象。<sup>\[如东\]</sup> ② 形容人衣衫褴褛、手脸污脏的样子<sup>\[兴化\]</sup>：大河里水又不用钱买，不能洗啊？何必要作成个～！<sup>\[兴化\]</sup> ③ 不修边幅的样子。<sup>\[泰县\]</sup> ④ 乞丐的模样。谓人肮脏、衣破鞋败之状。<sup>\[泰兴\]</sup>  
 1. 【[讨饭小](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_faen_xio.md#讨饭小)】`to3 faen6 xio3` <sup>[泰县]</sup> 没出息的人。  
 1. 【[讨饭子先生](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_faen_zz_xin.md#讨饭子先生)】`to3 faen6 zz xin1 shen1` <sup>[如皋]</sup> 贬指贫而失体的老师。或指落魄的文化人。  
-1. 【[讨好抹情](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_ho_maeh_qien.md#讨好抹情)】`to3 ho maeh8 qien2` <sup>[兴化]</sup> 献殷勤：这个人喜欢～的，惹人厌。也称“讨好献勤”。  
-1. 【[讨好献勤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_ho_xin_qien.md#讨好献勤)】`to3 ho3 xin5 qien2` <sup>[泰州]</sup> 为了讨好别人而向别人主动献上殷勤：这个马马儿拍马屁的本领头等，你望她有事没事的跟吖在领导后栋～。  
+1. 【[讨好抹情](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_ho_maeh_qien.md#讨好抹情)】`to3 ho maeh8 qien2` <small>/tʰɔ3 xɔ mæʔ8 t͡ɕʰin2/<sup>兴化</sup></small> 献殷勤\[兴化：也称“讨好献勤”。\]：这个人喜欢～的，惹人厌。<sup>\[兴化\]</sup>  
+1. 【[讨好献勤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_ho_xin_qien.md#讨好献勤)】`to3 ho3 xin5 qien2` <small>/tʰɔ3 xɔ3 ɕiɪ̃5 t͡ɕʰin2/<sup>兴化</sup></small> ① 为了讨好别人而向别人主动献上殷勤<sup>\[泰州\]</sup>：这个马马儿拍马屁的本领头等，你望她有事没事的跟吖在领导后栋～。<sup>\[泰州\]</sup> ② 献殷勤\[兴化：同“讨好抹情”。\]  
 1. 【[讨汉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_hun.md#讨汉)】`to3 hun` <sup>[如东]</sup> 女子与非婚姻关系的男子通奸，叫做讨汉。  
 1. 【[讨汉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_hun.md#讨汉)】`to3 hun5` <small>/tʰɔ3 xũ5/<sup>兴化</sup>, /tʰɔ3 xʊ̃5/<sup>如皋</sup>, /tʰɔ3 xʊ̃5/<sup>泰兴</sup></small> ① 詈语。指女人的婚外恋情。<sup>\[如皋\]</sup> ② 谓女人偷汉子<sup>\[兴化\]</sup>：姑奶奶一不做贼，二不～，怕哪个说三道四啊？<sup>\[兴化\]</sup> ③ 骂人语。谓女人偷汉子。<sup>\[泰兴\]</sup>  
 1. 【[讨价还价](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_jia_huaen_jia.md#讨价还价)】`to3 jia5 huaen2 jia5` <sup>[如东]</sup> 讨论商品价格。比喻办事讲究条件。  
 1. 【[讨教](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_jio.md#讨教)】`to3 jio5` <small>/tʰɔ3 t͡ɕiɔ5/<sup>泰兴</sup></small> 请教<sup>\[如东\]</sup><sup>\[泰兴\]</sup>：我是来～的。<sup>\[如东\]</sup>｜向人～<sup>\[泰兴\]</sup>  
 1. 【[讨口谕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_keu_y.md#讨口谕)】`to3 keu3 y` <sup>[如皋]</sup> 要求给予口头指示。  
-1. 【[讨丫头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_nga_teu.md#讨丫头)】`to3 nga1 teu` <small>/tʰɔ3 a1 tʰɤ/<sup>兴化</sup>, /tʰɔ3 ŋa1 tʰei/<sup>如皋</sup>, /tʰɔ3 ŋɑ tʰəɪ/<sup>泰兴</sup>, /tʰɔ3 a1 tʰɤɯ/<sup>泰县</sup></small> ① 女佣，丫鬟。<sup>\[东台\]</sup><sup>\[泰县\]</sup><sup>\[泰兴\]</sup>\[如皋：丫环的贱称。\] ② 收养的女孩\[兴化：收养的男孩谓“讨小伙”。\]：苦的脏的要我做，差的剩的让我吃，我是～啊？<sup>\[兴化\]</sup>  
+1. 【[讨丫头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_nga_teu.md#讨丫头)】`to3 nga1 teu` <small>/tʰɔ3 a tʰɤ2/<sup>兴化</sup>, /tʰɔ3 ŋa1 tʰei/<sup>如皋</sup>, /tʰɔ3 ŋɑ tʰəɪ/<sup>泰兴</sup>, /tʰɔ3 a1 tʰɤɯ/<sup>泰县</sup></small> ① 女佣，丫鬟。<sup>\[东台\]</sup><sup>\[泰县\]</sup><sup>\[泰兴\]</sup>\[如皋：丫环的贱称。\] ② 收养的女孩\[兴化：收养的男孩谓“讨小伙”。\]：苦的脏的要我做，差的剩的让我吃，我是～啊？<sup>\[兴化\]</sup>  
 1. 【[讨便宜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_pi_i.md#讨便宜)】`to3 pi2 i2` <small>/tʰɔ3 pʰʝ2 ʝ2/<sup>泰兴</sup></small> ① 斗嘴或者交谈时，一方在语言上有意无意得到某种可意会的诸如成为对方长辈或者对方丈夫之类的所谓“好处”。<sup>\[泰州\]</sup> ② 指占便宜或取巧，尤其是伦理上。<sup>\[泰兴\]</sup>：他箇张嘴就是好讨人便宜。<sup>\[泰兴\]</sup>  
 1. 【[讨贱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_qin.md#讨贱)】`to3 qin6` <sup>[兴化]</sup> 犯贱：你有好日子不过，要跟个骗子到处混，真～！  
 1. 【[讨巧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_qio.md#讨巧)】`to3 qio3` <small>/tʰɔ3 t͡ɕʰiɔ3/<sup>泰兴</sup></small> ① 用巧力做事，而且结果做得很漂亮。<sup>\[东台\]</sup> ② 讨便宜，碰巧沾光。<sup>\[东台\]</sup> ③ 占了对方辈分上的便宜<sup>\[泰州\]</sup>：～又不长块肉，喊你声姑爸又怎吖？<sup>\[泰州\]</sup> ④ 取巧；做事不费力而占便宜。<sup>\[泰兴\]</sup>：吃苦不～<sup>\[泰兴\]</sup>  
 1. 【[讨饶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_ro.md#讨饶)】`to3 ro2` <sup>[如东]</sup> 求情。  
 1. 【[讨死](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_sz.md#讨死)】`to3 sz3` <sup>[兴化]</sup> 自寻死路：你好日子不过，想到这块来～。  
-1. 【[讨替身](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_ti_shen.md#讨替身)】`to3 ti5 shen1` <small>/tʰɔ3 tʰəi5 sən1/<sup>兴化</sup>, /tʰɔ3 tʰʝ5 səŋ1/<sup>如皋</sup></small> ① 横死者（鬼）勾人替代，以便自己投生。比喻处逆境者找人顶替。<sup>\[如皋\]</sup> ② 迷信指冤鬼勾引别人来替代，以求自己投生。<sup>\[兴化\]</sup> ③ （借）为了脱身把棘手的事推给别人<sup>\[兴化\]</sup>：老黄～，让老方替他收拾烂摊子。<sup>\[兴化\]</sup>  
+1. 【[讨替身](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_ti_shen.md#讨替身)】`to3 ti5 shen1` <small>/tʰɔ3 tʰəi5 sən/<sup>兴化</sup>, /tʰɔ3 tʰʝ5 səŋ1/<sup>如皋</sup></small> ① 横死者（鬼）勾人替代，以便自己投生。比喻处逆境者找人顶替。<sup>\[如皋\]</sup> ② 迷信指冤鬼勾引别人来替代，以求自己投生。<sup>\[兴化\]</sup> ③ （借）为了脱身把棘手的事推给别人<sup>\[兴化\]</sup>：老黄～，让老方替他收拾烂摊子。<sup>\[兴化\]</sup>  
 1. 【[讨喜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_xi.md#讨喜)】`to3 xi3` <small>/tʰɔ3 ɕi3/<sup>兴化</sup>, /tʰɔ3 sɿ3/<sup>泰县</sup></small> ① 很可爱，招惹人喜爱<sup>\[东台\]</sup>：孩子们的节目很～。<sup>\[东台\]</sup> ② 惹人喜爱<sup>\[兴化\]</sup><sup>\[泰县\]</sup>：“……他哪一点可取？还是吃得好，穿得好，人样好？你说，他哪块～？”（《皮五辣子》一）<sup>\[兴化\]</sup> ③ 模样招人喜爱<sup>\[泰州\]</sup>：这细丫头的一双吊梢眼长得～。<sup>\[泰州\]</sup> ④ 言行使人高兴<sup>\[泰州\]</sup>：这细小伙，说两句话蛮～的。<sup>\[泰州\]</sup>  
 1. 【[讨仙方](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_xin_fan.md#讨仙方)】`to3 xin1 fan1` <small>/tʰɔ3 ɕĩ1 fã1/<sup>如皋</sup></small> ① 谓迷信者用求签、问ト、巫术求得医方。<sup>\[如皋\]</sup> ② 迷信者向某一神仙求药或药方。<sup>\[如皋\]</sup>  
 1. 【[讨嫌](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_xin.md#讨嫌)】`to3 xin2` <small>/tʰɔ3 ɕĩ2/<sup>如皋</sup>, /tʰɔ3 ɕiɪ̃2/<sup>泰县</sup></small> ① 可恶。<sup>\[如皋\]</sup> ② 令人讨厌。也叫讨人嫌。<sup>\[东台\]</sup> ③ 讨厌。<sup>\[泰县\]</sup> ④ 惹人厌恶<sup>\[泰州\]</sup>：这小伙开到口酒带臊子，确实蛮～的。<sup>\[泰州\]</sup>  
-1. 【[讨小](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_xio.md#讨小)】`to3 xio3` <sup>[兴化]</sup> 娶妾：他做生意发咖财，躲在外头～。｜“如今官场，称那银子，不说万，曰‘方’。更可笑者，不说娶妾，而曰～……”（《岐路灯》九）  
-1. 【[讨小伙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_xio_hu.md#讨小伙)】`to3 xio3 hu` <sup>[兴化]</sup> 收养的女孩。  
+1. 【[讨小](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_xio.md#讨小)】`to3 xio3` <small>/tʰɔ3 ɕiɔ3/<sup>兴化</sup></small> 娶妾<sup>\[兴化\]</sup>：他做生意发咖财，躲在外头～。<sup>\[兴化\]</sup>｜“如今官场，称那银子，不说万，曰‘方’……更可笑者，不说娶妾，而曰～……”（《岐路灯》九）<sup>\[兴化\]</sup>  
+1. 【[讨小伙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_xio_hu.md#讨小伙)】`to3 xio3 hu` <small>/tʰɔ3 ɕiɔ3 xo/<sup>兴化</sup></small> 收养的男孩。<sup>\[兴化\]</sup>  
 1. 【[讨笑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_xio.md#讨笑)】`to3 xio5` <small>/tʰɔ3 ɕiɔ5/<sup>泰兴</sup></small> 说笑话，惹人笑<sup>\[泰兴\]</sup>  
 1. 【[讨虚头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_xy_teu.md#讨虚头)】`to3 xy1 teu` <sup>[如东]</sup> 企图捞取好处：他想～。  
 1. 【[讨债](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_zhae.md#讨债)】`to3 zhae5` <small>/tʰɔ3 t͡sɛ5/<sup>如皋</sup></small> ① 讨债。<sup>\[如皋\]</sup> ② 讨取放出去的债款。<sup>\[如东\]</sup>  
@@ -1705,20 +1705,19 @@
 1. 【[套绕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_ro.md#套绕)】`to5 ro6` <sup>[兴化]</sup> 兜着圈子套对方的实话：“喂，站住，你跟他谈时不要特地问他，在闲谈之中～他，看他知是不知？”（《火烧赤壁》五）  
 1. 【[套套](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_to.md#套套)】`to5 to` <sup>[兴化]</sup> 办法、招数：他说来说去还是老～。  
 1. 【[套语<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_y_r.md#套语<sub>儿</sub>)】`to5 y3 r` <sup>[如东]</sup> 同样的言语，固定的程式。比喻照搬，没有创新：不能搬用～。  
-1. 【[套作](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_zah.md#套作)】`to5 zah7` <sup>[兴化]</sup> 即间作，在一块耕地上间隔种植两种或两种以上作物。也称“套种”。  
-1. 【[套作子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_zah_zz.md#套作子)】`to5 zah7 zz` <sup>[兴化]</sup> 用谎言或骗术诱人上当：他玩～，把人的钱骗到手，拔脚就跑。  
+1. 【[套作](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_zah.md#套作)】`to5 zah7` <small>/tʰɔ5 t͡saʔ7/<sup>兴化</sup></small> 即间作，在一块耕地上间隔种植两种或两种以上作物。\[兴化：也称“套种”。\]  
+1. 【[套作子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_zah_zz.md#套作子)】`to5 zah7 zz` <small>/tʰɔ5 t͡saʔ7 t͡sɿ/<sup>兴化</sup></small> 用谎言或骗术诱人上当\[兴化：《兴化方言词典》“子”注tsɿ˨˩˧。\]：他玩～，把人的钱骗到手，拔脚就跑。<sup>\[兴化\]</sup>  
 1. 【[套帐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_zhan.md#套帐)】`to5 zhan5` <sup>[如皋]</sup> 套于床架外围的蚊帐。  
-1. 【[套种](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_zhon.md#套种)】`to5 zhon5` <sup>[兴化]</sup> 间作，见“套作”。  
+1. 【[套种](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_zhon.md#套种)】`to5 zhon5` <small>/tʰɔ5 t͡soŋ5/<sup>兴化</sup></small> 即间作，在一块耕地上间隔种植两种或两种以上作物。\[兴化：同“套作”。\]  
 1. 【[套子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_zz.md#套子)】`to5 zz` <small>/tʰɔ5 t͡sɿ/<sup>兴化</sup>, /tʰɔ5 t͡sɿ/<sup>如皋</sup></small> ① 木屐。木制，底分两截，有榫相连，绑于鞋下作雨鞋。1960年前农村常见。也有用水车上废弃的“鹤儿”代替的。<sup>\[如皋\]</sup> ② 水网地区的一种复杂地形，生人进去很难出来，称水～。<sup>\[如皋\]</sup> ③ 给獾、野兔、黄鼠狼等下的圈套。引指使某人误入陷阱，是给某人下～。<sup>\[如皋\]</sup> ④ 棉被、棉衣的外壳<sup>\[兴化\]</sup>：被～<sup>\[兴化\]</sup>｜大衣～。<sup>\[兴化\]</sup>  
-1. 【[盗斗子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_deu_zz.md#盗斗子)】`to6 deu3 zz` <sup>[兴化]</sup> 盗墓。也说“倒篓子”。  
 1. 【[盗篓](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_leu.md#盗篓)】`to6 leu3` <sup>[东台]</sup> 盗墓。  
 1. 【[稻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to.md#稻)】`to6` 稻  
-1. 【[稻坂子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_baen_zz.md#稻坂子)】`to6 baen zz` <sup>[兴化]</sup> 收割后没有耕秒的稻田，一般都留有稻的根茬。  
+1. 【[稻坂子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_baen_zz.md#稻坂子)】`to6 baen zz` <small>/tʰɔ6 pɛ̃ t͡sɿ/<sup>兴化</sup></small> 收割后没有耕耖的稻田，一般都留有稻的根茬。\[兴化：《兴化方言词典》“子”注tsɿ˨˩˧。\]  
 1. 【[稻板田](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_baen_tin.md#稻板田)】`to6 baen3 tin2` <small>/tʰɔ1 pẽ3 tʰĩ2/<sup>如皋</sup></small> ① 收割后闲置未耕的稻田。<sup>\[如皋\]</sup> ② 种植水稻的田。也称稻田。<sup>\[如东\]</sup>  
 1. 【[稻茬田](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_cha_tin.md#稻茬田)】`to6 cha2 tin2` <sup>[如皋]</sup> 见“稻板田”。  
 1. 【[稻床子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_chuan_zz.md#稻床子)】`to6 chuan2 zz` <small>/tʰɔ1 t͡sʰuɑŋ2 t͡sɿ/<sup>泰兴</sup></small> 旧时掼稻麦脱粒的形似床铺的一种农具，今已绝。<sup>\[泰兴\]</sup>  
 1. 【[稻草](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_co.md#稻草)】`to6 co3` <sup>[如东]</sup> 禾本科植物稻的茎叶。  
-1. 【[稻草铺](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_co_pv.md#稻草铺)】`to6 co3 pv5` <sup>[兴化]</sup> 在褥子下堆稻草来取暖的床铺：（权勿用）留宦成在后面一间屋里，开个，晚间拿些牛肉、白酒，与他吃了。（《儒林外史》十二）‖也称“穰草铺”。  
+1. 【[稻草铺](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_co_pv.md#稻草铺)】`to6 co3 pv5` <small>/tʰɔ6 t͡sʰɔ3 pʰu5/<sup>兴化</sup></small> 在褥子下摊稻草来取暖的床铺\[兴化：也称“穰草铺”。\]：（权勿用）留宦成在后面一间屋里，开个～，晚间拿些牛肉、白酒，与他吃了。（《儒林外史》十二）<sup>\[兴化\]</sup>  
 1. 【[稻草人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_co_ren.md#稻草人)】`to6 co3 ren2` <small>/tʰɔ1 t͡sʰɔ3 ɻəŋ2/<sup>泰兴</sup></small> 为守护田间稻麦以防鸟雀糟蹋，用稻草扎成人形以驱赶飞鸟，曰“稻草人”。<sup>\[泰兴\]</sup>  
 1. 【[稻谷芒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_goh_man.md#稻谷芒)】`to6 goh7 man2` <sup>[如东]</sup> 禾本科植物稻果实上的细芒刺。  
 1. 【[稻穗穗<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/t/to_qy_qy_r.md#稻穗穗<sub>儿</sub>)】`to6 qy6 qy6 r` <sup>[如皋]</sup> 稻穗。  

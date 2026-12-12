@@ -503,6 +503,7 @@
 1. 【[雀麦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jiah_moh.md#雀麦)】`jiah7 moh8` <small>/t͡ɕiaʔ7 mɔʔ8/<sup>如皋</sup></small> ① 莜麦。如皋视作麦田野草。<sup>\[如皋\]</sup> ② 禾本科植物雀麦，一年生草本。<sup>\[如东\]</sup>  
 1. 【[雀<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jiah_r.md#雀<sub>儿</sub>)】`jiah7 r` <small>/t͡ɕʰiaʔ7 ɚ/<sup>兴化</sup>, /t͡ɕiɑ˞7/<sup>泰兴</sup></small> ① 小鸟。<sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰兴\]</sup>：早上出去遛～。<sup>\[兴化\]</sup> ② 加时浴室门前挂的灯笼。<sup>\[兴化\]</sup>  
 1. 【[雀<sub>儿</sub>斑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jiah_r_baen.md#雀<sub>儿</sub>斑)】`jiah7 r baen1` 雀斑  
+1. 【[雀<sub>儿</sub>头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jiah_r_teu.md#雀<sub>儿</sub>头)】`jiah7 r teu2` <small>/t͡ɕʰiaʔ7 ɚ tʰɤ2/<sup>兴化</sup></small> 一种皮儿很薄的饺子。\[兴化：同“淮饺”。\]  
 1. 【[雀舌](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jiah_shih.md#雀舌)】`jiah7 shih8` <sup>[如皋]</sup> 雀舌罗汉松的简称，因其叶如雀舌。它是如皋花农经几百年从罗汉松的变异中选育出来的品种。  
 1. 【[雀舌黄杨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jiah_shih_huan_ian.md#雀舌黄杨)】`jiah7 shih8 huan2 ian2` <sup>[如东]</sup> 黄杨的一种，叶窄而长。供观赏。  
 1. 【[雀舌罗汉松](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/jiah_shih_lu_hun.md#雀舌罗汉松)】`jiah7 shih8 lu2 hun5 son1` <sup>[如东]</sup> 罗汉松的一种，叶子窄而短。供观赏。  

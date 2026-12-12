@@ -403,15 +403,15 @@
 1. 【[画污搨污](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_v_taeh_v.md#画污搨污)】`va6 v1 taeh7 v1` <small>/ʋa1 ʋu1 tʰeʔ7 ʋu1/<sup>如皋</sup>, /uɑ1 ʋ1 tʰæʔ7 ʋ1/<sup>泰兴</sup></small> 字迹不整洁<sup>\[泰兴\]</sup>\[如皋：同“画二涂二”。\]：写的字～的<sup>\[泰兴\]</sup>  
 1. 【[画画搨搨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_va_taeh_taeh.md#画画搨搨)】`va6 va6 taeh7 taeh7` <sup>[如皋]</sup> 随意地画、任意地涂。  
 1. 【[画招](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/va_zho.md#画招)】`va6 zho1` <small>/ʋa1 t͡sɔ1/<sup>如皋</sup>, /ua1 t͡sɔ1/<sup>泰县</sup></small> ① 坦白，招认 ② 招认并画押。今作认错<sup>\[如皋\]</sup>：伢儿软调皮，他惹啊祸，你寻到他，他就～画不及。<sup>\[如皋\]</sup> ③ 承认错误，并表示悔改。（指画押，“招”是招供）<sup>\[东台\]</sup> ④ 无条件认错接受对方要求<sup>\[泰县\]</sup>：他经常～，就是不改。<sup>\[泰县\]</sup> ⑤ 承认错误<sup>\[泰州\]</sup>：快点儿～，保证下回不赖学就行吖唻。<sup>\[泰州\]</sup>  
-1. 【[歪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae.md#歪)】`vae1` <small>/uɛ1/<sup>兴化</sup></small> ① 小憩、马马虎虎地找地方睡下<sup>\[兴化\]</sup>：老太～在杭上，弯过一手捶腰。（《广陵潮》一）<sup>\[兴化\]</sup>｜“太爷别气，您多抱屈，您二位就在我炕上～一宿……”（《老残游记》二十）<sup>\[兴化\]</sup> ② 半倚半躺短暂小睡<sup>\[泰州\]</sup>：我上床～个盹儿，时间到啊你喊我一声。<sup>\[泰州\]</sup>｜一夜不曾睡，天要亮的时候才在椅子上～啊一刻儿。<sup>\[泰州\]</sup>  
+1. 【[歪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae.md#歪)】`vae1` <small>/uɛ1/<sup>兴化</sup></small> ① 小憩、马马虎虎地找地方睡下<sup>\[兴化\]</sup>：老太～在炕上，弯过一手捶腰。（《广陵潮》一）<sup>\[兴化\]</sup>｜“太爷别气，您多抱屈，您二位就在我炕上～一宿……”（《老残游记》二十）<sup>\[兴化\]</sup> ② 半倚半躺短暂小睡<sup>\[泰州\]</sup>：我上床～个盹儿，时间到啊你喊我一声。<sup>\[泰州\]</sup>｜一夜不曾睡，天要亮的时候才在椅子上～啊一刻儿。<sup>\[泰州\]</sup>  
 1. 【[歪才](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_cae.md#歪才)】`vae1 cae2` <sup>[东台]</sup> 指搞歪门邪道的本事。  
-1. 【[歪佝别瓜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_geu_bih_gua.md#歪佝别瓜)】`vae1 geu1 bih7 gua1` <sup>[兴化]</sup> ① 形容人肢体歪斜、手足痉挛的形态：这个人～的，再好的衣裳也穿不周正。 ② （借）指某些东西形体不正。  
+1. 【[歪佝别爪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_geu_bih_zho.md#歪佝别爪)】`vae1 geu1 bih7 zho3` <small>/uɛ1 kɤ1 piɪʔ7 t͡sɔ3/<sup>兴化</sup></small> ① 形容人肢体歪斜、手足痉挛的形态<sup>\[兴化\]</sup>：这个人～的，再好的衣裳也穿不周正。<sup>\[兴化\]</sup> ② （借）指某些东西形体不正。<sup>\[兴化\]</sup>  
 1. 【[歪嘴吹笛子——斜气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_jy_chuei_tieh.md#歪嘴吹笛子——斜气)】`vae1 jy3 chuei1 tieh8 zz qia2 qi5` <sup>[东台]</sup>   
 1. 【[歪嘴吃毛鱼——一段一段来](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_jy_qieh_mo.md#歪嘴吃毛鱼——一段一段来)】`vae1 jy3 qieh7 mo2 y2 ieh7 tun6 ieh7 tun6 lae2` <sup>[东台]</sup>   
 1. 【[歪嘴塌鼻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_jy_taeh_pieh.md#歪嘴塌鼻)】`vae1 jy3 taeh7 pieh8` <sup>[东台]</sup> 形容人的五官不正，难看。也称“歪嘴毛桃”。  
 1. 【[歪里不斜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_lii_beh_qia.md#歪里不斜)】`vae1 lii beh7 qia2` <sup>[泰州]</sup> “歪斜”的生动形式，非常不正或者非常不直的样子：大厅墙上的画儿不曾挂得好，～的。｜你望你把个线划得～的，才同你买的三角尺放吖哪块去啊㖸？  
 1. 【[歪里斜巴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_lii_qia_ba.md#歪里斜巴)】`vae1 lii qia2 ba1` <sup>[东台]</sup> 歪斜不正、看不顺眼。  
-1. 【[歪<sub>儿</sub>跩<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_r_zhuae_r.md#歪<sub>儿</sub>跩<sub>儿</sub>)】`vae1 r zhuae3 r` <sup>[兴化]</sup> ① 形容步履蹒舞：他喝得～的。 ② 形容格调低下：请你少把～的人朝家带。｜这些～的节目没看头。  
+1. 【[歪<sub>儿</sub>跩<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_r_zhuae_r.md#歪<sub>儿</sub>跩<sub>儿</sub>)】`vae1 r zhuae3 r` <small>/uɛ1 ɚ t͡suɛ3 ɚ/<sup>兴化</sup></small> ① 形容步履蹒跚<sup>\[兴化\]</sup>：他喝得～的。<sup>\[兴化\]</sup> ② 形容格调低下<sup>\[兴化\]</sup>：请你少把～的人朝家带。<sup>\[兴化\]</sup>｜这些～的节目没看头。<sup>\[兴化\]</sup>  
 1. 【[歪头笡脑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_teu_jia_no.md#歪头笡脑)】`vae1 teu2 jia3 no3` <sup>[东台]</sup> 形容歪歪扭扭，极不整齐。  
 1. 【[歪歪理](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_vae_li.md#歪歪理)】`vae1 vae1 li3` <sup>[东台]</sup> 没有理而强辩有理的话。  
 1. 【[歪嘴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_zuei.md#歪嘴)】`vae1 zuei3` <sup>[兴化]</sup> 一种暗示性动作：老头说着，把头掉过来，就望着施恩手下的打手～：你们走唦。（《武松》六）  
@@ -419,14 +419,14 @@
 1. 【[歪嘴和尚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_zuei_hu_shan.md#歪嘴和尚)】`vae1 zuei3 hu2 shan` <sup>[兴化]</sup> （讽）常把好事办糟或把好经验学偏的人：他是～念不出真经来。  
 1. 【[歪子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_zz.md#歪子)】`vae1 zz` <small>/ʋɛ1 t͡sɿ/<sup>泰兴</sup></small> 河蚌<sup>\[泰兴\]</sup>  
 1. 【[歪子油](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_zz_ieu.md#歪子油)】`vae1 zz ieu2` <small>/ʋɛ1 t͡sɿ iɤɯ2/<sup>泰兴</sup></small> 以文蛤壳装的防裂护肤油脂。<sup>\[泰兴\]</sup>  
-1. 【[𧒘<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_r.md#𧒘<sub>儿</sub>)】`vae1 r` <small>/uɛ1 ɚ/<sup>兴化</sup>, /ʋɛ˞1/<sup>如皋</sup>, /ʋe1 ɚ/<sup>泰县</sup></small> ① 贝壳 ② 蛤、蚌之壳。<sup>\[如皋\]</sup> ③ 蛼螯壳儿。<sup>\[如东\]</sup> ④ 贝壳，贝类动物的外壳。<sup>\[东台\]</sup> ⑤ 河蚌，俗名“河𧒘”。<sup>\[兴化\]</sup> ⑥ 河蚌。<sup>\[泰县\]</sup>  
+1. 【[𧒘<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_r.md#𧒘<sub>儿</sub>)】`vae1 r` <small>/uɛ1 ɚ/<sup>兴化</sup>, /ʋɛ˞1/<sup>如皋</sup>, /ʋe1 ɚ/<sup>泰县</sup></small> ① 贝壳 ② 蛤、蚌之壳。<sup>\[如皋\]</sup> ③ 蛼螯壳儿。<sup>\[如东\]</sup> ④ 贝壳，贝类动物的外壳。<sup>\[东台\]</sup> ⑤ 河蚌。<sup>\[泰县\]</sup>\[兴化：俗名“河𧒘”。\]  
 1. 【[𧒘<sub>儿</sub>墩](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_r_den.md#𧒘<sub>儿</sub>墩)】`vae1 r den1` <sup>[如东]</sup> 𧒘儿壳堆积起来的墩儿。  
 1. 【[𧒘<sub>儿</sub>灯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_r_den.md#𧒘<sub>儿</sub>灯)】`vae1 r den1` <small>/ʋɛ˞1 təŋ1/<sup>如皋</sup></small> ① 旧时，阴历七月三十，如皋南门外地藏庙兴灯会。自县衙前到庙门前，一条南大街两侧商家点地灯，相接成龙，又称～。<sup>\[如皋\]</sup> ② 一种民俗。人死后，用两只𧒘儿壳盛油，放一根灯草，点亮，搁在死者的头边和脚边，表示照亮行走的道路。<sup>\[如东\]</sup>  
 1. 【[𧒘<sub>儿</sub>油](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_r_ieu.md#𧒘<sub>儿</sub>油)】`vae1 r ieu2` ① 蛤蜊油。<sup>\[如东\]</sup> ② 也叫𧒘𧒘油，用文蛤壳装的冬季护肤用的油脂。<sup>\[东台\]</sup>  
 1. 【[𧒘<sub>儿</sub>精](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_r_jien.md#𧒘<sub>儿</sub>精)】`vae1 r jien1` <sup>[泰县]</sup> 打扮妖气的女人。  
 1. 【[𧒘<sub>儿</sub>龙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_r_lon.md#𧒘<sub>儿</sub>龙)】`vae1 r lon2` <sup>[如东]</sup> 蛼螯壳等堆积起来的长条形的贝壳堆。  
 1. 【[𧒘<sub>儿</sub>山](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_r_shaen.md#𧒘<sub>儿</sub>山)】`vae1 r shaen1` <sup>[如皋]</sup> 地名，在如皋南门城内（原吊桥）偏西30米处，距今有600多年的历史。  
-1. 【[𧒘𧒘油](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_vae_ieu.md#𧒘𧒘油)】`vae1 vae1 ieu2` <small>/uɛ1 uɛ1 iɤ2/<sup>兴化</sup></small> ① 老式的防裂膏，由于装在蛤蜊壳中，故名。<sup>\[兴化\]</sup> ② 一种滋润皮肤、防止皮肤干裂的护肤品，主要成分为矿物油、凡士林、石蜡等，装在蛤蜊壳中，故名。此油是20世纪六七十年代的城乡普通劳动群众的冬季防冻护肤用品，价廉物美，极受群众欢迎，今已不见。<sup>\[泰州\]</sup>  
+1. 【[𧒘𧒘油](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_vae_ieu.md#𧒘𧒘油)】`vae1 vae1 ieu2` <small>/uɛ1 uɛ iɤ2/<sup>兴化</sup></small> ① 老式的防裂膏，由于装在蛤蜊壳中，故名。<sup>\[兴化\]</sup> ② 一种滋润皮肤、防止皮肤干裂的护肤品，主要成分为矿物油、凡士林、石蜡等，装在蛤蜊壳中，故名。此油是20世纪六七十年代的城乡普通劳动群众的冬季防冻护肤用品，价廉物美，极受群众欢迎，今已不见。<sup>\[泰州\]</sup>  
 1. 【[外得<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_deh_r.md#外得<sub>儿</sub>)】`vae2 deh r` <sup>[如皋]</sup> 不麻利。石庄话。  
 1. 【[怀花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_hua.md#怀花)】`vae2 hua1` <small>/ʋɛ2 xua1/<sup>如皋</sup></small> ① 见“里花”。<sup>\[如皋\]</sup> ② 杆秤向内一面的秤星。即“里花”。<sup>\[如皋\]</sup>  
 1. 【[怀口](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_keu.md#怀口)】`vae2 keu3` <sup>[东台]</sup> 胸口。（怀孕四个月后叫“出怀”，第一次生养叫“解怀”）  
@@ -434,24 +434,24 @@
 1. 【[怀伴<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_pun_r.md#怀伴<sub>儿</sub>)】`vae2 pun6 r` <sup>[如皋]</sup> 婴儿。  
 1. 【[怀身带奶的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_shen_dae_nae.md#怀身带奶的)】`vae2 shen1 dae5 nae3 dii` <sup>[如皋]</sup> 妇女在怀孕期、哺乳期，行动不便。  
 1. 【[㗏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae.md#㗏)】`vae3` <small>/ʋe3/<sup>泰县</sup></small> ① 叹词，表惊异<sup>\[泰县\]</sup>：～，我还不曾见识过唻。<sup>\[泰县\]</sup> ② 不以为然<sup>\[泰县\]</sup>：～，你请我去，我还不去唻。<sup>\[泰县\]</sup> ③ 叹词，表示对他人所说的话表示轻蔑<sup>\[泰州\]</sup>：～，不过就要啊20块钱。<sup>\[泰州\]</sup>｜甲：他有买啊件好衣裳。乙：～，又不是甚的名牌，有甚的了不得的啊。<sup>\[泰州\]</sup>  
-1. 【[𢱉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae.md#𢱉)】`vae3` <small>/uɛ3/<sup>兴化</sup>, /ʋɛ3/<sup>如皋</sup>, /ʋɛ3/<sup>泰兴</sup>, /ʋe3/<sup>泰县</sup></small> 摇摆，晃动，摇动<sup>\[如皋\]</sup><sup>\[如东\]</sup><sup>\[东台\]</sup><sup>\[泰兴\]</sup>\[泰县：摆动、不稳\]\[泰州：船行不平稳的样子，船身左右忽高忽低；车辆不平稳，摇晃\]\[兴化：行路姿势不正，两边摇晃；将竖立的杆子左右摇晃使松动\]：竹竿在下～动。<sup>\[如东\]</sup>｜风浪大，船～得厉害<sup>\[东台\]</sup>｜小伢子学走路，开始总是～啊～的。<sup>\[东台\]</sup>｜不要～动<sup>\[泰兴\]</sup>｜他走路～啊～的。<sup>\[兴化\]</sup>｜～动身吖。<sup>\[兴化\]</sup>｜这桌子不曾放稳，有点儿～。<sup>\[泰县\]</sup>｜突然起啊风，河里浪大，船差点儿～啊翻掉。<sup>\[泰州\]</sup>｜船上人多，大家坐啊稳吖，千万不能～。<sup>\[泰州\]</sup>｜乡里路不平，大巴车子～啊不歇。<sup>\[泰州\]</sup>  
+1. 【[𢱉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae.md#𢱉)】`vae3` <small>/uɛ3/<sup>兴化</sup>, /ʋɛ3/<sup>如皋</sup>, /ʋɛ3/<sup>泰兴</sup>, /ʋe3/<sup>泰县</sup></small> 摇摆，晃动，摇动<sup>\[如皋\]</sup><sup>\[如东\]</sup><sup>\[东台\]</sup><sup>\[泰兴\]</sup>\[泰县：摆动、不稳\]\[泰州：船行不平稳的样子，船身左右忽高忽低；车辆不平稳，摇晃\]\[兴化：行路姿势不正，两边摇晃；将竖立的杆子左右摇晃使松动。《兴化方言词典》行路摇晃义作“䠚”。\]：竹竿在下～动。<sup>\[如东\]</sup>｜风浪大，船～得厉害<sup>\[东台\]</sup>｜小伢子学走路，开始总是～啊～的。<sup>\[东台\]</sup>｜不要～动<sup>\[泰兴\]</sup>｜他走路～啊～的。<sup>\[兴化\]</sup>｜～动身吖。<sup>\[兴化\]</sup>｜这桌子不曾放稳，有点儿～。<sup>\[泰县\]</sup>｜突然起啊风，河里浪大，船差点儿～啊翻掉。<sup>\[泰州\]</sup>｜船上人多，大家坐啊稳吖，千万不能～。<sup>\[泰州\]</sup>｜乡里路不平，大巴车子～啊不歇。<sup>\[泰州\]</sup>  
 1. 【[𢱉啊𢱉的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_a_vae_dii.md#𢱉啊𢱉的)】`vae3 a vae3 dii` <sup>[如皋]</sup> 走路摇摆的样子：～来啊。  
 1. 【[𢱉藕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_ngeu.md#𢱉藕)】`vae3 ngeu3` <sup>[兴化]</sup> 藕为莲的地下茎，深埋烂泥中。成熟后，藕农赤脚卷裤在田里上下踩动，将藕挤出。  
-1. 【[𢱉蒲荠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_pv_qi.md#𢱉蒲荠)】`vae3 pv2 qi2` <sup>[兴化]</sup> 从烂泥中将荸荠踩出：～，这是小英最爱干的活……赤了脚，在凉浸浸滑滑溜的泥里踩着，——哎，一个硬疙瘩！伸手下去，一个红紫红紫的荸荠荠。（汪曾祺《受戒》）  
+1. 【[𢱉蒲荠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_pv_qi.md#𢱉蒲荠)】`vae3 pv2 qi2` <small>/uɛ3 pʰu2 t͡ɕʰi2/<sup>兴化</sup></small> 从烂泥中将荸荠踩出\[兴化：《兴化方言词典》作“𢱉荸荠”。\]：𢱉荸荠，这是小英最爱干的活……赤了脚，在凉浸浸滑滑溜的泥里踩着，——哎，一个硬疙瘩！伸手下去，一个红紫红紫的荸荠。（汪曾祺：《受戒》）<sup>\[兴化\]</sup>  
 1. 【[𢱉动](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_ton.md#𢱉动)】`vae3 ton` <sup>[如东]</sup> 轻微晃动：桶里的水在～。  
+1. 【[𢱉𢱉踱踱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_vae_tah_tah.md#𢱉𢱉踱踱)】`vae3 vae tah8 tah8` <small>/uɛ3 uɛ tʰaʔ8 tʰaʔ8/<sup>兴化</sup>, /ʋɛ3 ʋɛ3 tʰaʔ8 tʰaʔ8/<sup>如皋</sup></small> ① 吃多了，走路迟缓摇摆的样子。<sup>\[如皋\]</sup> ② 慢而稳之的样子<sup>\[如皋\]</sup>：他～的吃咖一个猪头。<sup>\[如皋\]</sup> ③ 走路摇摇摆摆，不慌不忙的样子\[兴化：《兴化方言词典》作“䠚䠚踱踱”，注uɛ˨˩˧·uɛ tʰəʔ˥ tʰəʔ˥。\]：老姜～的走过来啊。<sup>\[兴化\]</sup>  
 1. 【[𢱉𢱉实在](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_vae_sheh_cae.md#𢱉𢱉实在)】`vae3 vae3 sheh8 cae6` <sup>[如皋]</sup> 摇摆器皿使内容紧实。  
-1. 【[𢱉𢱉踱踱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_vae_tah_tah.md#𢱉𢱉踱踱)】`vae3 vae3 tah8 tah8` <small>/uɛ3 uɛ3 tʰaʔ8 tʰaʔ8/<sup>兴化</sup>, /ʋɛ3 ʋɛ3 tʰaʔ8 tʰaʔ8/<sup>如皋</sup></small> ① 吃多了，走路迟缓摇摆的样子。<sup>\[如皋\]</sup> ② 慢而稳之的样子<sup>\[如皋\]</sup>：他～的吃咖一个猪头。<sup>\[如皋\]</sup> ③ 走路摇摇摆摆，不慌不忙的样子<sup>\[兴化\]</sup>：老姜～的走过来啊。<sup>\[兴化\]</sup>  
 1. 【[𨂿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae.md#𨂿)】`vae3` <small>/uɛ3/<sup>兴化</sup>, /ʋɛ3/<sup>如皋</sup></small> 扭伤。<sup>\[如皋\]</sup><sup>\[东台\]</sup><sup>\[兴化\]</sup>：～啊脚。<sup>\[东台\]</sup>｜窄砖偏会拿，卧鱼将脚～。（《西游记》七二）<sup>\[兴化\]</sup>  
 1. 【[𨂿啊下子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_a_ha_zz.md#𨂿啊下子)】`vae3 a ha zz` <sup>[如皋]</sup> 扭伤了。  
 1. 【[𨂿拐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_guae.md#𨂿拐)】`vae3 guae3` <sup>[泰县]</sup> 脚踝扭伤。  
 1. 【[坏味](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_vei.md#坏味)】`vae6 vei6` <sup>[东台]</sup> 异味：食品有～就不要吃。  
 1. 【[外八字](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_baeh_cz.md#外八字)】`vae6 baeh7 cz6` <small>/uɛ6 pæʔ7 t͡sʰɿ6/<sup>兴化</sup>, /ʋɛ1 peʔ7 t͡sʰɿ1/<sup>如皋</sup>, /ʋɛ1 pæʔ7 t͡sʰɿ1/<sup>泰兴</sup></small> ① 见“八脚儿”。<sup>\[如皋\]</sup> ② 走路时两脚向外。<sup>\[东台\]</sup> ③ 双足足尖朝外，像倒八字。<sup>\[兴化\]</sup> ④ 相对于“里八字”。乡人称八字脚者，足尖向外为外八字，向内为里八字。<sup>\[泰兴\]</sup>  
-1. 【[外场](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_chan.md#外场)】`vae6 chan2` <small>/uɛ6 t͡sʰaŋ2/<sup>兴化</sup></small> ① 外边的场地。比喻在外界人们中。<sup>\[如东\]</sup>：在～要相处得好。<sup>\[如东\]</sup> ② 交际场合<sup>\[兴化\]</sup>：老沈～上还过得去。<sup>\[兴化\]</sup> ③ 表面上<sup>\[兴化\]</sup>：他家～不丑，骨里是空架子。<sup>\[兴化\]</sup>  
+1. 【[外场](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_chan.md#外场)】`vae6 chan2` <small>/uɛ6 t͡sʰaŋ3/<sup>兴化</sup></small> ① 外边的场地。比喻在外界人们中。<sup>\[如东\]</sup>：在～要相处得好。<sup>\[如东\]</sup> ② 交际场合<sup>\[兴化\]</sup>：老沈～上还过得去。<sup>\[兴化\]</sup> ③ 表面上<sup>\[兴化\]</sup>：他家～不丑，骨里是空架子。<sup>\[兴化\]</sup>  
 1. 【[外宅](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_cheh.md#外宅)】`vae6 cheh8` <sup>[如皋]</sup> 在家以外安置小老婆的地方。  
 1. 【[外城河](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_chen_hu.md#外城河)】`vae6 chen2 hu2` <sup>[如皋]</sup> 俗名。本地指城墙外的濠河。  
 1. 【[外城门](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_chen_men.md#外城门)】`vae6 chen2 men2` <sup>[如皋]</sup> 有月城的城门分内外两道，此为外门。  
 1. 【[外栋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_don.md#外栋)】`vae6 don` 同“外头”，某个空间范围之外，外面。<sup>\[泰州\]</sup>  
-1. 【[外家里](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_ga_lii.md#外家里)】`vae6 ga lii` <sup>[兴化]</sup> 旧称闺女。  
+1. 【[外家里](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_ga_lii.md#外家里)】`vae6 ga lii` <small>/uɛ6 ka ləi/<sup>兴化</sup></small> 旧称闺女。<sup>\[兴化\]</sup>  
 1. 【[外根](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_gen.md#外根)】`vae6 gen1` <small>/ʋɛ1 kəŋ1/<sup>如皋</sup></small> ① 旧指女孩。<sup>\[如皋\]</sup> ② 女儿。又叫“外根妮”<sup>\[东台\]</sup>：他家几个～都孝顺。<sup>\[东台\]</sup>  
 1. 【[外根子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_gen_zz.md#外根子)】`vae6 gen1 zz` <sup>[泰县]</sup> 女儿。  
 1. 【[外沟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_geu.md#外沟)】`vae6 geu1` <sup>[如皋]</sup> 通常指大河，与“里沟”相对。  
@@ -464,9 +464,10 @@
 1. 【[外后年子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_heu_nin_zz.md#外后年子)】`vae6 heu6 nin zz` <sup>[如皋]</sup> 大后年，即后年的明年。  
 1. 【[外后年](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_heu_nin.md#外后年)】`vae6 heu6 nin2` <sup>[兴化]</sup> 即大后年，紧接着后年的那一年。  
 1. 【[外后年子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_heu_nin_zz.md#外后年子)】`vae6 heu6 nin2 zz` <sup>[东台]</sup> 大后年，即明年的后年。  
-1. 【[外后日](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_heu_rih.md#外后日)】`vae6 heu6 rih` <sup>[兴化]</sup> 即大后天，紧接着后天的一天：“费你的心去打听打听，仁昌典方六房里～可请的有成老爹……”（《儒林外史》四七）也说“外后朝子”。  
+1. 【[外后日](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_heu_rih.md#外后日)】`vae6 heu6 rih8` <small>/uɛ6 xɤ6 ləʔ8/<sup>兴化</sup></small> 即大后天，紧接着后天的一天\[兴化：也说“外后朝子”。\]：“费你的心去打听打听，仁昌典方六房里～可请的有成老爹……”（《儒林外史》四七）<sup>\[兴化\]</sup>  
 1. 【[外后天](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_heu_tin.md#外后天)】`vae6 heu6 tin1` <sup>[如东]</sup> 往后第四天。也称外后朝、大后天。  
 1. 【[外后朝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_heu_zho.md#外后朝)】`vae6 heu6 zho` <small>/uɛ6 xɤ6 t͡sɔ/<sup>兴化</sup>, /ʋɛ1 xəɪ1 t͡sɔ/<sup>泰兴</sup>, /ʋe1 xɤɯ1 t͡sɔ/<sup>泰县</sup></small> 大后天<sup>\[泰兴\]</sup>\[东台：也叫“大后啊子”\]\[泰县：俗讹作“万后朝”\]\[兴化：同“大后朝”。\]：我～到泰州去。<sup>\[泰县\]</sup>  
+1. 【[外后朝子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_heu_zho_zz.md#外后朝子)】`vae6 heu6 zho1 zz` <small>/uɛ6 xɤ6 t͡sɔ1 t͡sɿ/<sup>兴化</sup></small> 即大后天，紧接着后天的一天\[兴化：同“外后日”。\]  
 1. 【[外号](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_ho.md#外号)】`vae6 ho6` <sup>[如东]</sup> 绰号。也称浑名：王志月的外号叫包打听。  
 1. 【[外花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_hua.md#外花)】`vae6 hua1` <sup>[如皋]</sup> 秤杆上外侧的秤星。  
 1. 【[外教](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_jio.md#外教)】`vae6 jio5` <small>/uɛ6 t͡ɕiɔ5/<sup>兴化</sup>, /ʋɛ1 t͡ɕiɔ5/<sup>泰兴</sup></small> 外行。<sup>\[如东\]</sup><sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰兴\]</sup>\[泰州：相对“内教”\]：不要说～话。<sup>\[如东\]</sup>｜谈养鸭，你是～。<sup>\[兴化\]</sup>｜他烧饭是个大～。<sup>\[泰州\]</sup>｜催生婆儿摸屁股，大～<sup>\[泰兴\]</sup>  
@@ -483,17 +484,17 @@
 1. 【[外去](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_qy.md#外去)】`vae6 qy` ① 到外面去，到室外去<sup>\[泰州\]</sup>：大门口好像有人在下吵，你～看看。<sup>\[泰州\]</sup> ② 到远方去，出门<sup>\[泰州\]</sup>：老李～啊唻，上南京开会去啊。<sup>\[泰州\]</sup>  
 1. 【[外甥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_shen.md#外甥)】`vae6 shen` <small>/ʋɛ1 səŋ/<sup>泰兴</sup></small> ① 男子的姐妹的儿子。<sup>\[如东\]</sup> ② 姐或妹的儿子。称呼自己舅舅者。<sup>\[泰兴\]</sup>  
 1. 【[外甥女](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_shen_ny.md#外甥女)】`vae6 shen ny3` <sup>[如东]</sup> 男子的姐妹的女儿。  
-1. 【[外甥女婿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_shen_ny_xy.md#外甥女婿)】`vae6 shen ny3 xy` <sup>[兴化]</sup> 外甥女的丈夫。  
-1. 【[外甥孙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_shen_suen.md#外甥孙)】`vae6 shen suen1` <sup>[兴化]</sup> 外甥或外甥女的儿子。  
-1. 【[外甥新妇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_shen_xien_fv.md#外甥新妇)】`vae6 shen xien1 fv` <sup>[兴化]</sup> 外甥的妻。  
 1. 【[外甥打灯笼——照舅（旧）](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_shen_da_den.md#外甥打灯笼——照舅（旧）)】`vae6 shen1 da3 den1 lon2 zho5 qieu6` <sup>[东台]</sup>   
 1. 【[外甥打灯笼，照舅（旧）](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_shen_da_den.md#外甥打灯笼，照舅（旧）)】`vae6 shen1 da3 den1 lon2 zho5 qieu6` <small>/ʋɛ1 səŋ1 tɑ3 təŋ1 lɔŋ2 t͡sɔ5 t͡ɕʰiɤɯ1/<sup>泰兴</sup></small> 歇后语。谓按原来的办。<sup>\[泰兴\]</sup>  
-1. 【[外孙女婿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_suen_ny_xy.md#外孙女婿)】`vae6 suen ny3 xy` <sup>[兴化]</sup> 外孙女的丈夫。  
-1. 【[外孙新妇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_suen_xien_fv.md#外孙新妇)】`vae6 suen xien1 fv` <sup>[兴化]</sup> 外孙的妻。  
+1. 【[外甥女婿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_shen_ny_xy.md#外甥女婿)】`vae6 shen1 ny3 xy` <small>/uɛ6 sən1 ly3 ɕy/<sup>兴化</sup></small> 外甥女的丈夫。<sup>\[兴化\]</sup>  
+1. 【[外甥孙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_shen_suen.md#外甥孙)】`vae6 shen1 suen1` <small>/uɛ6 sən1 suən1/<sup>兴化</sup></small> 外甥或外甥女的儿子。<sup>\[兴化\]</sup>  
+1. 【[外甥新妇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_shen_xien_fv.md#外甥新妇)】`vae6 shen1 xien1 fv` <small>/uɛ6 sən1 ɕin1 fu/<sup>兴化</sup></small> 外甥的妻。<sup>\[兴化\]</sup>  
 1. 【[外孙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_suen.md#外孙)】`vae6 suen1` <small>/ʋɛ1 suəŋ1/<sup>泰兴</sup></small> 女儿的儿子<sup>\[如东\]</sup><sup>\[泰兴\]</sup>  
 1. 【[外孙女](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_suen_ny.md#外孙女)】`vae6 suen1 ny3` 女儿的女儿。<sup>\[如东\]</sup><sup>\[泰州\]</sup>  
+1. 【[外孙女婿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_suen_ny_xy.md#外孙女婿)】`vae6 suen1 ny3 xy` <small>/uɛ6 suən1 ly3 ɕy/<sup>兴化</sup></small> 外孙女的丈夫。<sup>\[兴化\]</sup>  
 1. 【[外孙认不得婆爹爹——妈妈父（马马虎）](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_suen_ren_beh.md#外孙认不得婆爹爹——妈妈父（马马虎）)】`vae6 suen1 ren6 beh7 deh7 pu2 dia1 dia1 ma1 ma1 fv6 （ma1 ma1 hv1）` <sup>[东台]</sup>   
 1. 【[外孙认不得舅爹爹——舅爸（就罢）](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_suen_ren_beh.md#外孙认不得舅爹爹——舅爸（就罢）)】`vae6 suen1 ren6 beh7 deh7 qieu6 dia1 dia1 qieu6 ba5` <sup>[东台]</sup>   
+1. 【[外孙新妇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_suen_xien_fv.md#外孙新妇)】`vae6 suen1 xien1 fv` <small>/uɛ6 suən1 ɕin1 fu/<sup>兴化</sup></small> 外孙的妻。<sup>\[兴化\]</sup>  
 1. 【[外孙子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_suen_zz.md#外孙子)】`vae6 suen1 zz` <small>/ʋe1 ɕyəŋ1 t͡se/<sup>泰县</sup></small> 外孙。<sup>\[泰县\]</sup><sup>\[泰州\]</sup>  
 1. 【[外胎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_tae.md#外胎)】`vae6 tae1` <sup>[如皋]</sup> 外层轮胎。  
 1. 【[外头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_teu.md#外头)】`vae6 teu` ① 外面 ② 同“外通”<sup>\[东台\]</sup>：～热。<sup>\[东台\]</sup> ③ 外面，某个空间范围之外<sup>\[泰州\]</sup>：～有人喊你。<sup>\[泰州\]</sup>  
@@ -504,9 +505,9 @@
 1. 【[外外](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_vae.md#外外)】`vae6 vae` 外祖父<sup>\[如东\]</sup>  
 1. 【[外外后朝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_vae_heu_do.md#外外后朝)】`vae6 vae6 heu6 do` <sup>[如皋]</sup> 后天的后天。  
 1. 【[外外后年子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_vae_heu_nin.md#外外后年子)】`vae6 vae6 heu6 nin zz` <sup>[如皋]</sup> 后年的后年。  
-1. 【[外相](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_xian.md#外相)】`vae6 xian5` <small>/uɛ6 ɕiaŋ5/<sup>兴化</sup>, /ʋɛ1 ɕiɑŋ5/<sup>泰兴</sup></small> ① 指外表的样子<sup>\[兴化\]</sup>：乌鸡～虽不堪入目，叫声也不悦耳，但它不说谎话，是个大忠良……（马春阳《翁婿同还乡》）<sup>\[兴化\]</sup> ② 外表。或谓表面现象。<sup>\[泰兴\]</sup>  
+1. 【[外相](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_xian.md#外相)】`vae6 xian5` <small>/uɛ6 ɕiaŋ5/<sup>兴化</sup>, /ʋɛ1 ɕiɑŋ5/<sup>泰兴</sup></small> ① 指外表的样子<sup>\[兴化\]</sup>：乌鸦～虽不堪入目，叫声也不悦耳，但它不说谎话，是个大忠良……（马春阳：《翁婿同还乡》）<sup>\[兴化\]</sup> ② 外表。或谓表面现象。<sup>\[泰兴\]</sup>  
 1. 【[外走廊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_zeu_lan.md#外走廊)】`vae6 zeu3 lan2` <small>/ʋɛ1 t͡sɤɯ3 lɑŋ2/<sup>泰兴</sup></small> 房屋室外的走廊。<sup>\[泰兴\]</sup>  
-1. 【[外症](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_zhen.md#外症)】`vae6 zhen5` <sup>[兴化]</sup> 中医指疮、疔、疖、痈、疽、痔等外科疾病：王淡人一看，这是个有名有姓的～｜搭背。（汪曾祺《故乡人》）  
+1. 【[外症](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_zhen.md#外症)】`vae6 zhen5` <small>/uɛ6 t͡sən5/<sup>兴化</sup></small> 中医指疮、疔、疖、痈、疽、痔等外科疾病<sup>\[兴化\]</sup>：王淡人一看，这是个有名有姓的～：搭背。（汪曾祺：《故乡人》）<sup>\[兴化\]</sup>  
 1. 【[外祖父](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_zv_fv.md#外祖父)】`vae6 zv3 fv6` <sup>[如东]</sup> 母亲的父亲。也称外公、外外。  
 1. 【[外祖母](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vae_zv_mu.md#外祖母)】`vae6 zv3 mu3` <sup>[如东]</sup> 母亲的母亲。也称外婆、婆婆。  
 1. 【[□](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/vaeh.md#□)】`vaeh7` <sup>[泰州]</sup> ① （泰州词典作䠚） ② 小孩学步之时走路的样子：你往这细小伙跑得一～一～的。｜他家这个小家伙～咖～的，也能跑两三米唻。 ③ 跛足者走路的样子：瘸子早上起来～咖半天，才跑到赵公桥这块。  

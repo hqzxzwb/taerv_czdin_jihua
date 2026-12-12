@@ -7,7 +7,7 @@
 1. 【[猜谜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_mi.md#猜谜)】`cae1 mi6` <small>/t͡ɕʰiɛ1 mʝ1/<sup>泰兴</sup></small> 猜谜语。或暗指胡乱猜测，似北方话“蒙”。<sup>\[泰兴\]</sup>：他不曾弄得懂，光是在～。<sup>\[泰兴\]</sup>  
 1. 【[猜猫<sub>儿</sub>佬<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_mo_r_lo.md#猜猫<sub>儿</sub>佬<sub>儿</sub>)】`cae1 mo2 r lo3 r` <sup>[如皋]</sup> 见“猜字儿镘儿”。  
 1. 【[猜冒冒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_mo_mo.md#猜冒冒)】`cae1 mo6 mo6` <sup>[东台]</sup> 同“猜猜儿”。  
-1. 【[猜冒冒<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_mo_mo_r.md#猜冒冒<sub>儿</sub>)】`cae1-cuae1 mo6 mo6 r` <sup>[兴化]</sup> ① 猜谜。 ② 胡乱猜测：你晓得就说晓得，不要～。  
+1. 【[猜冒冒<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_mo_mo_r.md#猜冒冒<sub>儿</sub>)】`cae1 mo6 mo6 r` <small>/t͡sʰuɛ1 mɔ6 mɔ6 ɚ/<sup>兴化</sup></small> ① 猜谜。<sup>\[兴化\]</sup> ② 胡乱猜测<sup>\[兴化\]</sup>：你晓得就说晓得，不要～。<sup>\[兴化\]</sup>  
 1. 【[才](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae.md#才)】`cae2` <sup>[如皋]</sup> 不久之前，刚才。  
 1. 【[才不轻哎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_beh_qien_ngae.md#才不轻哎)】`cae2 beh7 qien1 ngae` <sup>[东台]</sup> （口头禅）表示惊讶或否定，意思是哪有这样：你说我年收入有十万？～，一半都不到！  
 1. 【[才调<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_dio_r.md#才调<sub>儿</sub>)】`cae2 dio5 r` <sup>[兴化]</sup> ① 才情：“……我必定要拣一个绝好的人物，模样儿，～，性情儿，一件也少不得……”（《广陵潮》七） ② 牙齿的隐语，有人早晨忌说“牙”字，则以～代之。  
@@ -70,7 +70,7 @@
 1. 【[菜馆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_gun.md#菜馆)】`cae5 gun3` <sup>[兴化]</sup> 出售饭菜的店铺。  
 1. 【[菜蕻子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_hon_zz.md#菜蕻子)】`cae5 hon5 zz` <sup>[如皋]</sup> 见“菜莛儿”。  
 1. 【[菜蕻<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_hon_r.md#菜蕻<sub>儿</sub>)】`cae5 hon6 r` <sup>[如东]</sup> 菜的长茎。  
-1. 【[菜花癣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_hua_xiun.md#菜花癣)】`cae5 hua xiun3` <sup>[兴化]</sup> 见“桃花癣”。  
+1. 【[菜花癣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_hua_xiun.md#菜花癣)】`cae5 hua xiun3` <small>/t͡sʰɛ5 xua ɕyũ3/<sup>兴化</sup></small> 春季，桃花、油菜花开放季节，皮肤上生的癣。\[兴化：同“桃花癣”。\]  
 1. 【[菜花黄](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_hua_huan.md#菜花黄)】`cae5 hua1 huan2` <sup>[如皋]</sup> 本地的一种无毒蛇，皮黄绿色。  
 1. 【[菜花蚶子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_hua_hun_zz.md#菜花蚶子)】`cae5 hua1 hun1 zz` ① 菜花开放期间，蚶子怀子未放，体内积蓄大量脂肪，又壮又肥又嫩。此时的蛤子，称菜花蛤子。俗语说：“蚶子要买菜花黄。”<sup>\[如东\]</sup> ② 农历三月，菜花盛开时海里的蚶子，肉质最鲜嫩肥美。（见“蚶子”）<sup>\[东台\]</sup>  
 1. 【[菜秧子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/cae_ian_zz.md#菜秧子)】`cae5 ian1 zz` <small>/t͡ɕʰiɛ5 yɑŋ1 t͡sɿ/<sup>泰兴</sup></small> 菜的幼苗。<sup>\[泰兴\]</sup>  
@@ -1455,7 +1455,7 @@
 1. 【[稚嫩](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chr_nen.md#稚嫩)】`chr6 nen6` <sup>[如东]</sup> ① 嫩气：这个伢儿～。 ② 健壮：棉花苗长得非常～。  
 1. 【[莳秧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chr_ian.md#莳秧)】`chr6 ian1` <small>/t͡sʰɿ1 iã1/<sup>如皋</sup></small> ① 栽秧。把稻秧插在水田里。<sup>\[如东\]</sup> ② 插秧。见“栽秧”。<sup>\[如皋\]</sup>  
 1. 【[莳梧](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chr_v.md#莳梧)】`chr6 v` <sup>[如东]</sup> 莳秧的一种工具。木制，也有牛角制，一头直，下部安装插秧的嘴儿；一头弯曲，放置秧苗。也写作“莳扶”。  
-1. 【[揣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chuae.md#揣)】`chuae1` <small>/t͡sʰuɛ1/<sup>兴化</sup></small> ① 揣在怀里。<sup>\[东台\]</sup> ② 藏<sup>\[兴化\]</sup>：～啊在内衣袋里的钱捱小偷摸去啊。<sup>\[兴化\]</sup>｜……剩下一脚狗腿，把来～在杯里。（《水浒传》四）<sup>\[兴化\]</sup> ③ 塞给<sup>\[兴化\]</sup>：奶奶悄悄～啊五百块钱把我。<sup>\[兴化\]</sup> ④ 藏于人不见处<sup>\[泰州\]</sup>：你把皮夹子～啊好啊，当心小偷。<sup>\[泰州\]</sup> ⑤ 塞进<sup>\[泰州\]</sup>：你把旅行包里顺啊子，里头还能再～两样东西进去。<sup>\[泰州\]</sup>  
+1. 【[揣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chuae.md#揣)】`chuae1` <small>/t͡sʰuɛ1/<sup>兴化</sup></small> ① 揣在怀里。<sup>\[东台\]</sup> ② 藏<sup>\[兴化\]</sup>：～啊在内衣袋里的钱捱小偷摸去啊。<sup>\[兴化\]</sup>｜……剩下一脚狗腿，把来～在怀里。（《水浒传》四）<sup>\[兴化\]</sup> ③ 塞给<sup>\[兴化\]</sup>：奶奶悄悄～啊五百块钱把我。<sup>\[兴化\]</sup> ④ 藏于人不见处<sup>\[泰州\]</sup>：你把皮夹子～啊好啊，当心小偷。<sup>\[泰州\]</sup> ⑤ 塞进<sup>\[泰州\]</sup>：你把旅行包里顺啊子，里头还能再～两样东西进去。<sup>\[泰州\]</sup>  
 1. 【[搋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chuae.md#搋)】`chuae1, chuae5` 用手掌压、揉：～酵  
 1. 【[搋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chuae.md#搋)】`chuae1` <small>/t͡sʰuɛ1/<sup>兴化</sup>, /t͡ɕʰyɛ1/<sup>泰兴</sup></small> ① 拳打<sup>\[兴化\]</sup>：～他几家伙。<sup>\[兴化\]</sup> ② 揉、扦<sup>\[兴化\]</sup>：～酵（揉面团）。<sup>\[兴化\]</sup> ③ 以手用力揉压。<sup>\[泰兴\]</sup>：～酵<sup>\[泰兴\]</sup>｜～他两拳头<sup>\[泰兴\]</sup> ④ 捶击<sup>\[泰兴\]</sup>：～他两拳头<sup>\[泰兴\]</sup> ⑤ 往里塞。或比喻已经吃饱了，还要硬吃。<sup>\[泰兴\]</sup>：硬～<sup>\[泰兴\]</sup>  
 1. 【[搋酵](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chuae_go.md#搋酵)】`chuae1 go5` <small>/t͡sʰuɛ5 kɔ5/<sup>如皋</sup>, /t͡ɕʰyɛ1 kɔ5/<sup>泰兴</sup></small> ① 用拳、掌压、盘面团，使之面筋化，俗说“有筋韧”。<sup>\[如皋\]</sup> ② 调酵，以手揉搓揣击含酵母的面团。<sup>\[泰兴\]</sup>  
@@ -1478,6 +1478,7 @@
 1. 【[戳穿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chuah_chun.md#戳穿)】`chuah7 chun1` <sup>[如东]</sup> 揭露，识破。  
 1. 【[戳阴枪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chuah_ien_qian.md#戳阴枪)】`chuah7 ien1 qian1` <sup>[兴化]</sup> 在背后说坏话：覅在背后～坏人名声。  
 1. 【[戳精](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chuah_jien.md#戳精)】`chuah7 jien1` <sup>[兴化]</sup> 装糊涂：你覅玩～，这次事故即使你不知情也要负责。  
+1. 【[戳马叉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chuah_ma_cha.md#戳马叉)】`chuah7 ma3 cha1` <small>/t͡sʰuaʔ7 ma3 t͡sʰa1/<sup>兴化</sup></small> 骂人被鬼用马叉戳了。\[兴化：同“捣马叉”。\]  
 1. 【[戳水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chuah_shuei.md#戳水)】`chuah7 shuei3` <sup>[如东]</sup> 机船船工在船头上用竹竿或水索测量水深。  
 1. 【[戳天椒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chuah_tin_jio.md#戳天椒)】`chuah7 tin1 jio1` <sup>[如皋]</sup> 羊角椒。  
 1. 【[戳鱼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/c/chuah_y.md#戳鱼)】`chuah7 y2` <sup>[如东]</sup> 用鱼叉在水中刺鱼。  
