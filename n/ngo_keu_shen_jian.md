@@ -1,5 +1,5 @@
 # 咬口生姜喝口醋
-ngo3 keu3 shen1 jian1 huh7 keu3 cv5
+ngo3 keu shen1 jian1 huh7 keu cv5
 + “姜”为辛，“醋”为酸，合在一起为“辛酸”。喻意下定决心，矢志不渝，力求成功。
   * 东台方言词典
 + （喻）辛酸备尝，受尽了艰难困苦

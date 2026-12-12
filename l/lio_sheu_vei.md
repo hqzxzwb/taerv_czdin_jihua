@@ -1,5 +1,6 @@
 # 了首尾
 lio3 sheu3 vei3
+xh:lio3 sheu3 vei
 + 指完成对子女的责任。
   * 东台方言词典
 + 给儿女办完婚事
