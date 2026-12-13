@@ -1,5 +1,6 @@
 # 小刮刮
 xio3 guaeh7 guaeh7
+xh:xio3 guaeh7 guaeh
 + 谋小利。
   * 如东方言词典
 + 占小便宜。

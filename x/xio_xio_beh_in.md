@@ -1,5 +1,6 @@
 # 小小不言
 xio3 xio3 beh7 in2
+xh:xio3 xio beh7 in2
 + 细微而不值一谈
   * 兴化方言词典
   - ～的事不必计较。

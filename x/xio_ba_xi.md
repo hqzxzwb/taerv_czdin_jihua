@@ -7,6 +7,7 @@ xio3 ba3 xi
 
 # 小把戏
 xio3 ba3 xi5
+xh:xio3 ba xi5
 + 杂技小节目。
   * 如皋方言词典
 + 小孩子

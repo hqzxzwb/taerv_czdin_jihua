@@ -1,5 +1,6 @@
 # 小九九
 xio3 jieu3 jieu3
+xh:xio3 jieu jieu3
 + 对私人有利的算盘
   * 如皋方言词典
     - 他专会打～，不顾大局。
