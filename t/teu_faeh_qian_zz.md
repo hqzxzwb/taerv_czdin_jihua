@@ -5,6 +5,7 @@ teu2 faeh7 qian1 zz
 
 # 头发呛子
 teu2 faeh7 qian1 zz
+xh:teu2 faeh qian1 zz
 + 理发时剪下的碎头发。
   * 东台方言词典
 + 理发时产生的头发碎屑。

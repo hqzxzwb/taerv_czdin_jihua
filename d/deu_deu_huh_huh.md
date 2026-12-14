@@ -1,5 +1,6 @@
 # 抖抖活活
 deu3 deu3 huh8 huh8
+xh:deu3 deu huh8 huh8
 + 不住颤抖。
   * 如皋方言词典
 + 颤抖的样子

@@ -1,5 +1,6 @@
 # 斗鸡眼
 deu5 ji1 ngaen3
+xh,txe:deu5 ji ngaen3
 + 眼球内斜，内斜视
   * 如皋方言词典
   * 东台方言词典
