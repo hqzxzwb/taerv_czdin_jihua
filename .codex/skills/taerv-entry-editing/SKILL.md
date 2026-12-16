@@ -111,6 +111,7 @@ Example sentences are child bullets under the relevant义项.
 - Examples that are generally used across localities should go under `* 通用`.
 - Examples quoted from a specific source should stay under that source line instead of under `* 通用`.
 - Quoted examples from books can be kept with Chinese quotation marks and citation in the same line if the surrounding file does that.
+- When a source introduces a literary usage example as “某书有‘某句’句” or “某作者某书中有‘某句’句”, place the quoted wording on an example line and append the author, book title, and chapter in parentheses. Preserve the wording of the literary example. Apply this formatting automatically; follow the task’s review requirements for the resulting edit.
 - If an example is really a usage note rather than a full sentence, keep the repository's existing style instead of forcing complete-sentence prose.
 
 ## IPA generation
