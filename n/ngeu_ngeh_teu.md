@@ -1,4 +1,4 @@
 # 牛轭头
-ngeu2 ngeh7 teu
+ngeu2 ngeh8 teu
 > 兴化方言词典
 - 牛拉犁时架在肩头上的轭具。

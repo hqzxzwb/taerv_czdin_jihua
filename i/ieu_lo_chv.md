@@ -1,5 +1,6 @@
 # 油老鼠
 ieu2 lo3 chv3
+xh:ieu2 lo chv3
 + 蝙蝠
 + 蝙蝠。
   * 如皋方言词典

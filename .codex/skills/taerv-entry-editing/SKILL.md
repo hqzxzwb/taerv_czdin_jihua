@@ -121,6 +121,11 @@ Example sentences are child bullets under the relevant义项.
 
 ## Textual notes from sources
 
+附注书写要求
+
+- 原书意见不要写“认为”。
+- 附注隐含词头为主题，不要重复词头。
+
 This repository often preserves source-level remarks when useful for later review.
 
 - Prefer trusting the source's pronunciation over its written form when the two conflict.

@@ -368,6 +368,9 @@ def 兴化(cz, pien_ien):
     yen = 'eu'
   elif cz == '谢' and shen + gae + yen == 'qia':
     shen = 'x'
+  elif cz == '袖' and pien_ien in ('qieu6', 'xieu6'):
+    shen = 'x'
+    tio = '5'
   elif cz == '雀' and shen + gae + yen == 'jiah':
     shen = 'q'
   elif cz == '日' and pien_ien in ['rih8', 'rih']:
