@@ -354,15 +354,15 @@
 1. 【[韧韧㾭㾭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/ren_ren_jieu_jieu.md#韧韧㾭㾭)】`ren6 ren6 jieu5 jieu5` <sup>[东台]</sup> 模棱两可，犹豫不决的样子：他～的，态度不明朗。  
 1. 【[韧绉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/ren_zheu.md#韧绉)】`ren6 zheu` <sup>[如东]</sup> 柔软而有弹性：糯米糕～。  
 1. 【[韧绉绉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/ren_zheu_zheu.md#韧绉绉)】`ren6 zheu3 zheu3` <sup>[东台]</sup> 意同“韧悠悠”。  
-1. 【[揉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/reu.md#揉)】`reu2` <small>/lɤ2/<sup>兴化</sup></small> ① 用手按摩。<sup>\[如东\]</sup>：～手。<sup>\[如东\]</sup> ② 劳碌<sup>\[兴化\]</sup>：他不好好睡觉，就这吖～到天亮。<sup>\[兴化\]</sup> ③ 盘弄<sup>\[兴化\]</sup>：李瓶儿道<sup>\[兴化\]</sup>｜“他才睡下，又抱他出来？”金莲逆<sup>\[兴化\]</sup>｜“不妨事，你～醒他。”（《金瓶梅词话》三九）<sup>\[兴化\]</sup> ④ 揉搓，按摩。<sup>\[泰州\]</sup>  
+1. 【[揉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/reu.md#揉)】`reu2` <small>/lɤ2/<sup>兴化</sup></small> ① 用手按摩。<sup>\[如东\]</sup>：～手。<sup>\[如东\]</sup> ② 劳碌<sup>\[兴化\]</sup>：他不好好睡觉，就这吖～到天亮。<sup>\[兴化\]</sup> ③ 盘弄<sup>\[兴化\]</sup>：李瓶儿道：“他才睡下，又抱他出来？”金莲道：“不妨事，你～醒他。”（《金瓶梅词话》三九）<sup>\[兴化\]</sup> ④ 揉搓，按摩。<sup>\[泰州\]</sup>  
 1. 【[揉啊揉，不长瘤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/reu_a_reu_beh.md#揉啊揉，不长瘤)】`reu2 a reu2 beh7 zhan3 lieu2` <sup>[如皋]</sup> 小孩皮肉伤痛，大人一边安抚，一边念此语逗乐。有时还加上“三个麻雀来磕头”。  
 1. 【[揉搓](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/reu_cu.md#揉搓)】`reu2 cu` ① 折腾<sup>\[泰州\]</sup>：伢儿你不能趜咖你家爹爹身上，他岁数大啊唻，掌不住你这格局～。<sup>\[泰州\]</sup> ② 折磨，使人精神或肉体上承受痛苦<sup>\[泰州\]</sup>：人家姑娘嫁啊把他家，一天做到晚，还要受这个老寡妇的气，早晚有一天要把人家姑娘～煞咖。<sup>\[泰州\]</sup>  
-1. 【[揉命](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/reu_mien.md#揉命)】`reu2 mien6` <sup>[兴化]</sup> 反复折腾：他把家里旧书报杂志搬来搬去，弄得到处是灰，真的是活～。也说“揉心”。  
+1. 【[揉命](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/reu_mien.md#揉命)】`reu2 mien6` <small>/lɤ2 miɪ̃6/<sup>兴化</sup></small> 反复折腾\[兴化：也说“揉心”。\]：他把家里旧书报杂志搬来搬去，弄得到处是灰，真的是活～。<sup>\[兴化\]</sup>  
 1. 【[揉面](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/reu_min.md#揉面)】`reu2 min6` <sup>[如东]</sup> 把面团放在桌面或面板上用手挤压，使之柔韧调和。  
 1. 【[揉揉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/reu_reu.md#揉揉)】`reu2 reu` <sup>[如东]</sup> 来回按摩：～脸  
-1. 【[揉擞](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/reu_seu.md#揉擞)】`reu2 seu` <sup>[兴化]</sup> ① 找麻频：才安逸咖几天，又来～人吖。 ② 折腾：伢儿喝奶，覅～他。  
-1. 【[揉心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/reu_xien.md#揉心)】`reu2 xien1` <sup>[兴化]</sup> 反复折腾。见“揉命”。  
-1. 【[揉心命](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/reu_xien_mien.md#揉心命)】`reu2 xien1 mien6` <sup>[兴化]</sup> 惯于操心劳碌，常为小事寝食不安：她是个～，儿子出趟差，能够折腾几夜睡不着。  
+1. 【[揉擞](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/reu_seu.md#揉擞)】`reu2 seu` <small>/lɤ2 sɤ/<sup>兴化</sup></small> ① 找麻烦<sup>\[兴化\]</sup>：才安逸咖几天，又来～人吖。<sup>\[兴化\]</sup> ② 折腾<sup>\[兴化\]</sup>：伢儿喝奶，覅～他。<sup>\[兴化\]</sup>  
+1. 【[揉心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/reu_xien.md#揉心)】`reu2 xien1` <small>/lɤ2 ɕin1/<sup>兴化</sup></small> 反复折腾。\[兴化：同“揉命”。\]  
+1. 【[揉心命](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/reu_xien_mien.md#揉心命)】`reu2 xien1 mien6` <small>/lɤ2 ɕin1 miɪ̃6/<sup>兴化</sup></small> 惯于操心劳碌，常为小事寝食不安\[兴化：《兴化方言词典》“心”注轻声。\]：她是个～，儿子出趟差，能够折腾几夜睡不着。<sup>\[兴化\]</sup>  
 1. 【[□](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/reu.md#□)】`reu5` <sup>[泰县]</sup> 不随和、固执。  
 1. 【[日](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih.md#日)】`rih8` <sup>[如东]</sup> ① 太阳：～出 ② 从天亮到天黑的一段时间：～班。地球自转一周的时间；一昼夜。  
 1. 【[日邦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/rih_ban.md#日邦)】`rih8 ban1` <sup>[泰县]</sup> 民间固定航线白天开的客船。  
@@ -487,7 +487,7 @@
 1. 【[绕线](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/ro_xin.md#绕线)】`ro6 xin5` <sup>[如皋]</sup> 把线绕上架子或绕成线球。  
 1. 【[绕线板子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/ro_xin_baen_zz.md#绕线板子)】`ro6 xin5 baen3 zz` <sup>[东台]</sup> 原指纺纱绕线的板子，后喻指小孩贪玩，好动。  
 1. 【[绕线砣子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/ro_xin_tu_zz.md#绕线砣子)】`ro6 xin5 tu2 zz` <sup>[如皋]</sup> 打丝线的一道程序。把丝的一端绕结在线砣子柄的槽中，并上架。  
-1. 【[肉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh.md#肉)】`roh8` <small>/lɔʔ8/<sup>兴化</sup>, /ɻɔʔ8/<sup>如皋</sup></small> ① 贬指傻而韧。<sup>\[如皋\]</sup> ② 认死理，不知进退<sup>\[兴化\]</sup>：人家让你，就覅～吧！<sup>\[兴化\]</sup>｜与你无关的事，你说甚的戗话？～吤！<sup>\[兴化\]</sup>  
+1. 【[肉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh.md#肉)】`roh8` <small>/lɤ5/<sup>兴化</sup>, /ɻɔʔ8/<sup>如皋</sup></small> ① 贬指傻而韧。<sup>\[如皋\]</sup> ② 认死理，不知进退<sup>\[兴化\]</sup>：人家让你，就覅～吧！<sup>\[兴化\]</sup>｜与你无关的事，你说甚的戗话？～唻！<sup>\[兴化\]</sup> ③ 讽刺、挖苦，使难堪<sup>\[兴化\]</sup>：我称他学者是～他的，他倒当吖真！<sup>\[兴化\]</sup>  
 1. 【[肉板](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_baen.md#肉板)】`roh8 baen3` <sup>[如东]</sup> 帆船眼板下边的一块很宽的木板，叫肉板。  
 1. 【[肉剥剥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_bah_bah.md#肉剥剥)】`roh8 bah7 bah7` <sup>[泰州]</sup> 全身或者半身赤裸的样子：进吖澡堂子，哪个人不是～的？｜你～的就出去，当心着咖凉，加件褂子身上。  
 1. 【[肉膊皮条](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_bah_pi_tio.md#肉膊皮条)】`roh8 bah7 pi2 tio2` <small>/ɻɔʔ8 pɑʔ7 pʰʝ2 tʰiɔ2/<sup>泰兴</sup></small> 光身子，一丝不挂。<sup>\[泰兴\]</sup>  
@@ -536,7 +536,7 @@
 1. 【[肉泪巴巴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_luei_ba_ba.md#肉泪巴巴)】`roh8 luei6 ba1 ba1` <sup>[如东]</sup> 非常可怜的样子：看上去～的。  
 1. 【[肉泪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_ly.md#肉泪)】`roh8 ly6` <sup>[如皋]</sup> 可怜得让人心疼。  
 1. 【[肉麻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_ma.md#肉麻)】`roh8 ma2` <small>/ɻɔʔ8 ma2/<sup>如皋</sup></small> ① 同情而感到痛苦<sup>\[如皋\]</sup>：看吖他打伢儿真～！<sup>\[如皋\]</sup> ② 可怜而又心痛。<sup>\[如东\]</sup>：这吖小的伢儿就出来要饭，～唻。<sup>\[如东\]</sup> ③ 由轻佻或虚伪的言行而引起的不舒服感觉。<sup>\[如东\]</sup>：那个样子让人～。<sup>\[如东\]</sup>  
-1. 【[肉麻当有趣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_ma_dan_ieu.md#肉麻当有趣)】`roh8 ma2 dan5 ieu3 qy5` <sup>[兴化]</sup> 把别人的揶揄当着奉承：别人一捧，他说得更加起劲，真把～。｜他哩，～，总要喊住人谈谈……（《武松》三）  
+1. 【[肉麻当有趣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_ma_dan_ieu.md#肉麻当有趣)】`roh8 ma2 dan5 ieu3 qy5` <small>/lɤ5 ma2 taŋ5 iɤ3 t͡ɕʰy5/<sup>兴化</sup></small> 把别人的揶揄当着奉承<sup>\[兴化\]</sup>：别人一捧，他说得更加起劲，真把～。<sup>\[兴化\]</sup>｜他哩，～，总要喊住人谈谈……（《武松》三）<sup>\[兴化\]</sup>  
 1. 【[肉麻兮兮的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_ma_xi_xi.md#肉麻兮兮的)】`roh8 ma2 xi1 xi1 dii` <small>/ɻɔʔ8 mɑ2 ɕʝ1 ɕʝ1 təɪ/<sup>泰兴</sup></small> 因轻佻的或虚伪的语言、举动所引起人的不舒服的感觉。<sup>\[泰兴\]</sup>  
 1. 【[肉糜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_mi.md#肉糜)】`roh8 mi2` <sup>[兴化]</sup> 细碎的肉末儿：轧点儿～包饺儿。  
 1. 【[肉馒馒的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_mun_mun_dii.md#肉馒馒的)】`roh8 mun mun5 dii` <sup>[如皋]</sup> 皮肉丰满隆起的样子。  
@@ -551,14 +551,14 @@
 1. 【[肉气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_qi.md#肉气)】`roh8 qi` <small>/ɻɔʔ8 t͡ɕʰʝ/<sup>如皋</sup>, /ɻɔʔ8 t͡sʰɿ/<sup>泰县</sup></small> ① 厚道<sup>\[如皋\]</sup><sup>\[泰县\]</sup>：他待人～；说～话。<sup>\[如皋\]</sup> ② 粗笨。<sup>\[如东\]</sup>：这套家具太～。<sup>\[如东\]</sup>  
 1. 【[肉气形](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_qi_xien.md#肉气形)】`roh8 qi xien2` <sup>[如皋]</sup> 很厚道、很富大的样子。  
 1. 【[肉气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_qi.md#肉气)】`roh8 qi5` <sup>[东台]</sup> ① 丰满、厚实。 ② ［引］厚道、大度：这老板蛮～的，从不收黑心钱。  
-1. 【[肉气大麻虎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_qi_da_ma.md#肉气大麻虎)】`roh8 qi5 da6 ma2 hv3` <sup>[兴化]</sup> 形容把肉麻当有趣的样子：这个人～的，意㽹！  
+1. 【[肉气大麻乎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_qi_da_ma.md#肉气大麻乎)】`roh8 qi5 da6 ma2 hv1` <small>/lɤ5 t͡ɕʰi5 ta6 ma2 xu1/<sup>兴化</sup></small> 形容把肉麻当有趣的样子\[兴化：《兴化方言词典》作“肉气大麻虎”。\]：这个人～的，真恶心！<sup>\[兴化\]</sup>  
 1. 【[肉鳅](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_qieu.md#肉鳅)】`roh8 qieu1` <sup>[泰县]</sup> 泥鳅。  
 1. 【[肉上生的肉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_shan_shen_dii.md#肉上生的肉)】`roh8 shan6 shen1 dii roh8` <sup>[如皋]</sup> 称亲生儿女的后辈。  
 1. 【[肉神不安](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_shen_beh_un.md#肉神不安)】`roh8 shen beh7 un` 身体和精神都无法安宁  
 1. 【[肉身不安](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_shen_beh_un.md#肉身不安)】`roh8 shen beh7 un1` <sup>[如皋]</sup> 不定神、不专心的样子。  
 1. 【[肉身菩萨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_shen_pv_saeh.md#肉身菩萨)】`roh8 shen1 pv2 saeh` <small>/ɻɔʔ8 səŋ1 pʰu2 ɕiæʔ/<sup>泰兴</sup></small> 佛教语。喻人一丝不挂的样子。<sup>\[泰兴\]</sup>：他光身𨀛吖那许，就像个～<sup>\[泰兴\]</sup>  
 1. 【[肉神不安](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_shen_beh_un.md#肉神不安)】`roh8 shen2 beh7 un1` ① 不安神。<sup>\[如东\]</sup>：一天到晚～。<sup>\[如东\]</sup> ② 坐不住，好动；<sup>\[东台\]</sup> ③ 形容恐慌、难受。<sup>\[东台\]</sup>  
-1. 【[肉甩](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_shuae.md#肉甩)】`roh8 shuae3` <sup>[兴化]</sup> ① 不知变通、不讲情面。 ② 喜欢逞能，显示高明。也称“甩子”。  
+1. 【[肉甩](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_shuae.md#肉甩)】`roh8 shuae3` <small>/lɤ5 suɛ3/<sup>兴化</sup></small> ① 不知变通、不讲情面。<sup>\[兴化\]</sup> ② 喜欢逞能，显示高明。\[兴化：也称“甩子”。\]  
 1. 【[肉松店](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_son_din.md#肉松店)】`roh8 son1 din5` <sup>[如皋]</sup> 旧时生产和出售肉松、香肠、火腿的商店兼作坊。  
 1. 【[肉丝面](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_sz_min.md#肉丝面)】`roh8 sz1 min6` <sup>[如东]</sup> 面条煮熟后，加肉丝、雪莱拌和，浇香醋，味道肥鲜，营养丰富。  
 1. 【[肉搨油](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_taeh_ieu.md#肉搨油)】`roh8 taeh7 ieu2` <small>/ɻɔʔ8 tʰeʔ7 yʊ2/<sup>如皋</sup></small> 喻敷衍了事。对照reh8 taeh7 ieu2。<sup>\[如皋\]</sup>：他同你做事是～！<sup>\[如皋\]</sup>  
@@ -568,7 +568,9 @@
 1. 【[肉𠫓](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_teh.md#肉𠫓)】`roh8 teh7` <sup>[如皋]</sup> 贬指得意忘形的样子。  
 1. 【[肉𠫓三斤半](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_teh_saen_jien.md#肉𠫓三斤半)】`roh8 teh7 saen1 jien1 bun5` <sup>[如皋]</sup> 见“肉𠫓”。  
 1. 【[肉疼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_ten.md#肉疼)】`roh8 ten2` <small>/lɔʔ8 tʰən2/<sup>兴化</sup>, /ɻɔʔ8 tʰəŋ2/<sup>如皋</sup>, /ɻɔʔ8 tʰəŋ2/<sup>泰兴</sup></small> ① 心疼，肉体部位疼 ② 见“疼肉”。<sup>\[如皋\]</sup> ③ 可怜，舍不得<sup>\[如皋\]</sup>：这吖小的伢儿就离啊娘，真的～！<sup>\[如皋\]</sup>｜这个伢儿在外头苦啊死啊，用他的钱也～！<sup>\[如皋\]</sup> ④ 疼爱<sup>\[如皋\]</sup>：我～他，也～你！<sup>\[如皋\]</sup> ⑤ 惋惜、抱怨<sup>\[如皋\]</sup>：钱用得～！<sup>\[如皋\]</sup> ⑥ 可怜。<sup>\[如东\]</sup>：这个伢儿捱打伤吖，～。<sup>\[如东\]</sup> ⑦ 可惜。<sup>\[如东\]</sup>：这件衣服还好穿的，撂啊蛮～的。<sup>\[如东\]</sup> ⑧ 舍不得。<sup>\[如东\]</sup>：花这吖多钱买只书包，我～。<sup>\[如东\]</sup> ⑨ 形容舍不得<sup>\[东台\]</sup>：教他出几千块钱，他～得很吖！<sup>\[东台\]</sup> ⑩ 心疼、舍不得<sup>\[兴化\]</sup>：可怜他省吃俭用攒吖几百块钱捱人偷啊，未免～得很。也作“肉痛”。汪曾祺小说《星期天》中有“谢先生为了看国手下棋，花起钱不觉得肉痛”句。<sup>\[兴化\]</sup> ⑪ 因喜爱之人或喜爱之物收到伤害而感到痛苦<sup>\[泰州\]</sup>：他多花啊这两个钱，嘴上不说，心里肉疼得很。<sup>\[泰州\]</sup> ⑫ 舍不得，十分吝惜。<sup>\[泰兴\]</sup>：见到人到他家喝杯茶，就～煞咖。<sup>\[泰兴\]</sup>  
-1. 【[肉头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_teu.md#肉头)】`roh8 teu` <small>/lɔʔ8 tʰɤ/<sup>兴化</sup>, /ɻɔʔ8 tʰei/<sup>如皋</sup>, /ɻɔʔ8 tʰəɪ/<sup>泰兴</sup></small> ① 被愚弄的人，凯子。 ② 贬指傻而韧的人。<sup>\[如皋\]</sup> ③ 指做事笨拙不得体的人。<sup>\[如皋\]</sup> ④ 光头发的发式。又称“光头、肉光头”。<sup>\[如皋\]</sup> ⑤ 肉头是任人宰割的。比喻总是吃亏。<sup>\[如东\]</sup>：他又做～。<sup>\[如东\]</sup> ⑥ ［喻］不会动脑，容易被人利用，出头露面的人。<sup>\[东台\]</sup> ⑦ ［引］脾气倔，有事难商量。<sup>\[东台\]</sup> ⑧ 脾气执拗的人<sup>\[兴化\]</sup>：覅看他一脸儿笑，骨子里是个～。<sup>\[兴化\]</sup> ⑨ 喜欢出头多事的人<sup>\[兴化\]</sup>：人家两个人之间的事情，你出来做甚的～？<sup>\[兴化\]</sup> ⑩ 指肉膘<sup>\[兴化\]</sup>：这块猪肉～蛮厚的。<sup>\[兴化\]</sup> ⑪ 脸部、身上肉多丰满的样子<sup>\[泰州\]</sup>：你摸摸他的手，蛮有～的。<sup>\[泰州\]</sup> ⑫ 附着在动物骨上的肉<sup>\[泰州\]</sup>：这个排骨上没得甚的～。<sup>\[泰州\]</sup> ⑬ 对人不留情面的人<sup>\[泰州\]</sup>：这小伙是个～，说话不讨喜。<sup>\[泰州\]</sup> ⑭ 傻乎乎的，不善圆通，出言吐语生硬，让人不快。<sup>\[泰兴\]</sup>：箇个人多～啊！<sup>\[泰兴\]</sup>  
+1. 【[肉头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_teu.md#肉头)】`roh8 teu` <small>/lɤ5 tʰɤ2/<sup>兴化</sup>, /ɻɔʔ8 tʰei/<sup>如皋</sup>, /ɻɔʔ8 tʰəɪ/<sup>泰兴</sup></small> ① 被愚弄的人，凯子。 ② 贬指傻而韧的人。<sup>\[如皋\]</sup> ③ 指做事笨拙不得体的人。<sup>\[如皋\]</sup> ④ 肉头是任人宰割的。比喻总是吃亏。<sup>\[如东\]</sup>：他又做～。<sup>\[如东\]</sup> ⑤ ［喻］不会动脑，容易被人利用，出头露面的人。<sup>\[东台\]</sup> ⑥ ［引］脾气倔，有事难商量。<sup>\[东台\]</sup> ⑦ 脾气执拗的人<sup>\[兴化\]</sup>：覅看他一脸儿笑，骨子里是个～。<sup>\[兴化\]</sup> ⑧ 喜欢出头多事的人<sup>\[兴化\]</sup>：人家两个人之间的事情，你出来做甚的～？<sup>\[兴化\]</sup> ⑨ 对人不留情面的人<sup>\[泰州\]</sup>：这小伙是个～，说话不讨喜。<sup>\[泰州\]</sup> ⑩ 傻乎乎的，不善圆通，出言吐语生硬，让人不快。<sup>\[泰兴\]</sup>：箇个人多～啊！<sup>\[泰兴\]</sup>  
+1. 【[肉头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_teu.md#肉头)】`roh8 teu` <small>/ɻɔʔ8 tʰei/<sup>如皋</sup></small> 光头发的发式。又称“光头、肉光头”。<sup>\[如皋\]</sup>  
+1. 【[肉头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_teu.md#肉头)】`roh8 teu` <small>/lɔʔ8 tʰɤ/<sup>兴化</sup></small> ① 指肉膘<sup>\[兴化\]</sup>：这块猪肉～蛮厚的。<sup>\[兴化\]</sup> ② 脸部、身上肉多丰满的样子<sup>\[泰州\]</sup>：你摸摸他的手，蛮有～的。<sup>\[泰州\]</sup> ③ 附着在动物骨上的肉<sup>\[泰州\]</sup>：这个排骨上没得甚的～。<sup>\[泰州\]</sup>  
 1. 【[肉头膏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_teu_go.md#肉头膏)】`roh8 teu go1` <sup>[如东]</sup> 比喻受罪：他在那许吃～。  
 1. 【[肉头话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_teu_hua.md#肉头话)】`roh8 teu hua6` <sup>[如皋]</sup> 愚笨而又不得体的话  
 1. 【[肉头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_teu.md#肉头)】`roh8 teu2` <sup>[兴化]</sup> ① 不明事理而又固执：当～｜这个老头儿～，你跟他客客气气，他反而冲你！ ② 小有钱财而悭吝的人：～户儿。  
@@ -602,7 +604,7 @@
 1. 【[褥疮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_chuan.md#褥疮)】`roh8 chuan1` <small>/ɻɔʔ8 t͡sʰuã1/<sup>如皋</sup></small> ① 见“印疮”。<sup>\[如皋\]</sup> ② 长时间躺在床上，血管受压，血液循环不好，发生溃烂，叫做生褥疮。也称印疮。<sup>\[如东\]</sup> ③ 常见于重病长期卧床者，多发于腰、臀、肩、肘和足跟。<sup>\[东台\]</sup>  
 1. 【[褥单](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_daen.md#褥单)】`roh8 daen1` ① 蒙在褥子上的布。<sup>\[东台\]</sup> ② 床单，覆盖在垫被上的织物<sup>\[泰州\]</sup>：你铺上的～要换下来洗唻。<sup>\[泰州\]</sup>  
 1. 【[褥子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_zz.md#褥子)】`roh8 zz` <small>/ɻɔʔ8 t͡sɿ/<sup>如皋</sup></small> ① 身下的被子。<sup>\[如皋\]</sup> ② 垫在床铺上的棉胎。<sup>\[如东\]</sup> ③ 坐卧的垫具，一般用棉花胎制成。<sup>\[东台\]</sup>  
-1. 【[辱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh.md#辱)】`roh8` <small>/lɔʔ8/<sup>兴化</sup>, /ɻɔʔ8/<sup>如皋</sup></small> ① 说反话、阴话以讽刺、挖苦<sup>\[如皋\]</sup>：我是～他的，不晓得他哿懂？<sup>\[如皋\]</sup> ② 假惺惺地说奉承话。<sup>\[如东\]</sup>：他这个是～我。<sup>\[如东\]</sup> ③ 讽刺、挖苦，使难堪<sup>\[兴化\]</sup>：我称他学者是～他的，他倒当吖真！<sup>\[兴化\]</sup>  
+1. 【[辱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh.md#辱)】`roh8` <small>/ɻɔʔ8/<sup>如皋</sup></small> ① 说反话、阴话以讽刺、挖苦<sup>\[如皋\]</sup>：我是～他的，不晓得他哿懂？<sup>\[如皋\]</sup> ② 假惺惺地说奉承话。<sup>\[如东\]</sup>：他这个是～我。<sup>\[如东\]</sup>  
 1. 【[辱句](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_jy.md#辱句)】`roh8 jy` <sup>[如皋]</sup> 说反话讽刺。  
 1. 【[辱谲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_jyeh.md#辱谲)】`roh8 jyeh7` 看似褒奖实为讥嘲（音不合）<sup>\[泰州\]</sup>：他不晓得人家喊他“大师”是～他的。<sup>\[泰州\]</sup>  
 1. 【[辱没](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/r/roh_meh.md#辱没)】`roh8 meh8` <sup>[东台]</sup> 侮辱埋没，有损声誉。  

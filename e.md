@@ -236,5 +236,5 @@
 1. 【[二照蛋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/e/er_zho_taen.md#二照蛋)】`er6 zho5 taen6` <sup>[如皋]</sup> 炕坊孵蛋，每7天照光检查一次，剔除死蛋。第二个7天照光剔出的蛋称～。蛋黄已变，尚可食用。  
 1. 【[二指大的条子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/e/er_zhr_da_dii.md#二指大的条子)】`er6 zhr3 da6 dii tio2 zz` <sup>[东台]</sup> 对介绍信的戏称或蔑称：只要～一到，他就可以调走。  
 1. 【[□](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/e/eu.md#□)】`eu2` <sup>[泰县]</sup> （语气词）不同意。  
-1. 【[𡂿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/e/eu.md#𡂿)】`eu5` <sup>[兴化]</sup> 语气词，表示知道或赞同。  
+1. 【[𫪘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/e/eu.md#𫪘)】`eu6` <small>/ɤ6/<sup>兴化</sup></small> 语气词，表示知道或赞同。<sup>\[兴化\]</sup>  
 **[▲](#音序检索)**  

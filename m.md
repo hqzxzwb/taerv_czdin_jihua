@@ -64,7 +64,7 @@
 1. 【[麻脚瘟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/ma_jiah_ven.md#麻脚瘟)】`ma2 jiah ven1` <small>/ma2 t͡ɕiaʔ uən1/<sup>兴化</sup></small> ① 霍乱的俗称。<sup>\[兴化\]</sup> ② 骂人的话，主要针对青少年。<sup>\[兴化\]</sup>  
 1. 【[麻脚小](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/ma_jiah_xio.md#麻脚小)】`ma2 jiah xio3` <small>/ma2 t͡ɕiaʔ ɕiɔ3/<sup>兴化</sup></small> ① 霍乱的俗称。<sup>\[兴化\]</sup> ② 骂人的话，主要针对青少年。<sup>\[兴化\]</sup>  
 1. 【[麻雀<sub>儿</sub>放屁，一阵风](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/ma_jiah_r_fan.md#麻雀<sub>儿</sub>放屁，一阵风)】`ma2 jiah r fan5 pi5 ieh7 chen6 fon1` <small>/mɑ2 t͡ɕiɑ˞ fɑŋ5 pʰʝ5 iʔ7 t͡sʰəŋ1 fɔŋ1/<sup>泰兴</sup></small> 喻一掸而过，不能形成气候。<sup>\[泰兴\]</sup>  
-1. 【[麻脚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/ma_jiah.md#麻脚)】`ma2 jiah7` <small>/ma2 t͡ɕiaʔ/<sup>兴化</sup></small> ① 脚肢麻木而行动迟缓。<sup>\[如东\]</sup> ② 比喻做事拖沓的人。<sup>\[如东\]</sup> ③ 霍乱的俗称。<sup>\[兴化\]</sup> ④ 骂人的话，主要针对青少年。<sup>\[兴化\]</sup>  
+1. 【[麻脚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/ma_jiah.md#麻脚)】`ma2 jiah7` <small>/ma2 t͡ɕiaʔ7/<sup>兴化</sup></small> ① 脚肢麻木而行动迟缓。<sup>\[如东\]</sup> ② 比喻做事拖沓的人。<sup>\[如东\]</sup> ③ 霍乱的俗称。<sup>\[兴化\]</sup> ④ 骂人的话，主要针对青少年。<sup>\[兴化\]</sup>  
 1. 【[麻脚侯](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/ma_jiah_heu.md#麻脚侯)】`ma2 jiah7 heu2` <sup>[如东]</sup> 做事拖沓的人。  
 1. 【[麻脚<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/ma_jiah_r.md#麻脚<sub>儿</sub>)】`ma2 jiah7 r` <small>/ma2 t͡ɕia˞7/<sup>如皋</sup></small> ① 霍乱。病者严重失水脚先干瘪麻木<sup>\[如皋\]</sup>：得～。<sup>\[如皋\]</sup> ② 詈语，咒骂别人害霍乱，速死。<sup>\[如皋\]</sup> ③ 见“瘪脶痧”。<sup>\[如皋\]</sup>  
 1. 【[麻雀](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/ma_jiah.md#麻雀)】`ma2 jiah7` <sup>[泰州]</sup> ① 麻雀，鸟名。 ② 比喻小男孩的生殖器。  
@@ -132,7 +132,7 @@
 1. 【[麻袋装钉子——个个想出头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/ma_tae_zhuan_dien.md#麻袋装钉子——个个想出头)】`ma2 tae6 zhuan1 dien1 zz gu5 gu5 xian3 chueh7 teu2` <sup>[东台]</sup>   
 1. 【[麻袋装菱角——冒尖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/ma_tae_zhuan_lien.md#麻袋装菱角——冒尖)】`ma2 tae6 zhuan1 lien2 gah7 mo6 jin1` <sup>[东台]</sup>   
 1. 【[麻繵子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/ma_taen_zz.md#麻繵子)】`ma2 taen2 zz` <sup>[泰县]</sup> 麻绳。  
-1. 【[麻天木地](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/ma_tin_moh_ti.md#麻天木地)】`ma2 tin1 moh8 ti6` <small>/ma2 tʰiɪ̃ mɔʔ8 tʰəi6/<sup>兴化</sup>, /mɑ2 tʰĩ1 mɔʔ8 t͡ɕʰʝ1/<sup>泰兴</sup></small> ① 比喻糊里糊涂。<sup>\[如东\]</sup>：一天到晚～的。<sup>\[如东\]</sup> ② 由于狂妄无知而忘乎所以<sup>\[兴化\]</sup>：呀！我太糊涂啦……我怎么不细细斟酌一下，就～的答应他？（《皮五辣子》四）<sup>\[兴化\]</sup> ③ 麻木。骂人语。<sup>\[泰兴\]</sup>  
+1. 【[麻天木地](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/ma_tin_moh_ti.md#麻天木地)】`ma2 tin1 moh8 ti6` <small>/ma2 tʰiɪ̃1 mɔʔ8 tʰəi6/<sup>兴化</sup>, /mɑ2 tʰĩ1 mɔʔ8 t͡ɕʰʝ1/<sup>泰兴</sup></small> ① 比喻糊里糊涂。<sup>\[如东\]</sup>：一天到晚～的。<sup>\[如东\]</sup> ② 由于狂妄无知而忘乎所以\[兴化：《兴化方言词典》“天”注轻声。\]：呀！我太糊涂啦……我怎么不细细斟酌一下，就～的答应他？（《皮五辣子》四）<sup>\[兴化\]</sup> ③ 麻木。骂人语。<sup>\[泰兴\]</sup>  
 1. 【[麻天目地](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/ma_tin_moh_ti.md#麻天目地)】`ma2 tin1 moh8 ti6` <sup>[如皋]</sup> 见“麻目”。  
 1. 【[麻田](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/ma_tin.md#麻田)】`ma2 tin2` <small>/mɑ2 tʰĩ2/<sup>泰兴</sup></small> 种苎麻的田园。<sup>\[泰兴\]</sup>：～里扯到菜田里<sup>\[泰兴\]</sup>  
 1. 【[麻田扯到菜田里](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/ma_tin_cha_do.md#麻田扯到菜田里)】`ma2 tin2 cha3 do5 cae5 tin2 lii` <sup>[东台]</sup> 形容说话乱扯，抓不住主题，漫无边际。  
@@ -1367,7 +1367,7 @@
 1. 【[苗条/媌䠷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mio_tio.md#苗条/媌䠷)】`mio2 tio2` <sup>[泰州]</sup> 女性身材细长，婀娜多姿。  
 1. 【[苗鱼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mio_y.md#苗鱼)】`mio2 y2` <sup>[如东]</sup> 乌贼科动物乌贼鱼，又名墨鱼、苗鱼龟儿。  
 1. 【[苗猪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mio_zhv.md#苗猪)】`mio2 zhv1` <sup>[如东]</sup> 小仔猪。  
-1. 【[苗子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mio_zz.md#苗子)】`mio2 zz` <small>/miɔ2 t͡sɿ/<sup>兴化</sup>, /miɔ2 t͡sɿ/<sup>如皋</sup>, /miɔ2 t͡sɿ/<sup>泰兴</sup></small> ① 指高粱、芦穄结穗的秆子。<sup>\[如东\]</sup>：芦穄～。<sup>\[如东\]</sup> ② 培养的对象。<sup>\[如东\]</sup> ③ 专指高粱、芦穄的最上段，脱粒后用作扎条帚、把儿及劈篾做工艺品。<sup>\[如皋\]</sup> ④ （喻）继承某种事业的年轻人<sup>\[兴化\]</sup>：他是个好～。<sup>\[兴化\]</sup> ⑤ 扎扫帚用的高梁秆<sup>\[兴化\]</sup>：芦秫～。<sup>\[兴化\]</sup> ⑥ （高粱/芦穄）已脱粒的穗子，多用于扎苕帚<sup>\[泰兴\]</sup>  
+1. 【[苗子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mio_zz.md#苗子)】`mio2 zz` <small>/miɔ2 t͡sɿ/<sup>兴化</sup>, /miɔ2 t͡sɿ/<sup>如皋</sup>, /miɔ2 t͡sɿ/<sup>泰兴</sup></small> ① 指高粱、芦穄结穗的秆子。<sup>\[如东\]</sup>：芦穄～。<sup>\[如东\]</sup> ② 培养的对象。<sup>\[如东\]</sup> ③ 专指高粱、芦穄的最上段，脱粒后用作扎条帚、把儿及劈篾做工艺品。<sup>\[如皋\]</sup> ④ （喻）继承某种事业的年轻人<sup>\[兴化\]</sup>：他是个好～。<sup>\[兴化\]</sup> ⑤ 扎扫帚用的高粱秆<sup>\[兴化\]</sup>：芦秫～。<sup>\[兴化\]</sup> ⑥ （高粱/芦穄）已脱粒的穗子，多用于扎苕帚<sup>\[泰兴\]</sup>  
 1. 【[秒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mio.md#秒)】`mio3` <sup>[如东]</sup> 计算时间的单位，等于一分种的六十分之一。  
 1. 【[妙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mio.md#妙)】`mio6` <sup>[如东]</sup> ① 巧：这件事做得～。 ② 形容好。  
 1. 【[庙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mio.md#庙)】`mio6` <small>/miɔ1/<sup>泰兴</sup></small> 供祭祀神、佛或前代贤哲的屋舍。如“城隍庙”、“东寺庙”等。<sup>\[泰兴\]</sup>  
@@ -1528,7 +1528,7 @@
 1. 【[冒红汤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mo_hon_tan.md#冒红汤)】`mo6 hon2 tan1` <sup>[如东]</sup> 身体上淌鲜血。比喻人受伤了，快要死亡了。这是骂人的话：他身上～。  
 1. 【[冒话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mo_hua.md#冒话)】`mo6 hua6` <small>/mɔ6 xua6/<sup>兴化</sup></small> ① 指婴儿口中偶尔出现的类似单词的音节<sup>\[兴化\]</sup>：咦，小家伙冒啊话！<sup>\[兴化\]</sup> ② 指半哑者口中简单模糊的语言。<sup>\[兴化\]</sup>  
 1. 【[冒汗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mo_hun.md#冒汗)】`mo6 hun6` <small>/mɔ1 xʊ̃1/<sup>如皋</sup></small> ① 出汗 ② 身体上出汗。<sup>\[如东\]</sup>：浑身～。<sup>\[如东\]</sup> ③ 出汗。同“淌汗”。<sup>\[如皋\]</sup>  
-1. 【[冒一冲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mo_ieh_chon.md#冒一冲)】`mo6 ieh chon1` <small>/mɔ6 iəʔ t͡sʰoŋ1/<sup>兴化</sup></small> 突然地、粗略地\[兴化：也说“猛一冲”。《武松》第四回有“猛一冲认不得”句。\]：几年不见，～倒认不出来啊。<sup>\[兴化\]</sup>｜这套沙发～望吖不丑，细望下来做工太粗。<sup>\[兴化\]</sup>  
+1. 【[冒一冲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mo_ieh_chon.md#冒一冲)】`mo6 ieh chon1` <small>/mɔ6 iəʔ t͡sʰoŋ1/<sup>兴化</sup></small> 突然地、粗略地\[兴化：也说“猛一冲”。\]：猛一冲认不得（《武松》第四回）<sup>\[兴化\]</sup>｜几年不见，～倒认不出来啊。<sup>\[兴化\]</sup>｜这套沙发～望吖不丑，细望下来做工太粗。<sup>\[兴化\]</sup>  
 1. 【[冒一充](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mo_ieh_chon.md#冒一充)】`mo6 ieh7 chon3` <small>/mɔ1 iɪʔ7 t͡sʰoŋ3/<sup>泰县</sup></small> ① 突然<sup>\[泰县\]</sup>：有些字～还就写不出来唻。<sup>\[泰县\]</sup> ② 粗看<sup>\[泰县\]</sup>：这人～一望还不丑。<sup>\[泰县\]</sup>  
 1. 【[冒尖<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mo_jin_r.md#冒尖<sub>儿</sub>)】`mo6 jin1 r` <sup>[如东]</sup> ① 植物的嫩芽刚刚出土。 ② 突出：李明的成绩在班上是～的。  
 1. 【[冒冷汗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mo_len_hun.md#冒冷汗)】`mo6 len3 hun6` <sup>[如东]</sup> 身体因为发烧而出汗。  
@@ -1791,17 +1791,17 @@
 1. 【[磨嘴皮子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_jy_pi_zz.md#磨嘴皮子)】`mu2 jy3 pi2 zz` <sup>[泰州]</sup> 无谓的长时间说话，未能说服对方：你同他说的这些话，他听就听，不听就拉倒，你不要再侭吖同他～唻。  
 1. 【[磨摸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_mah.md#磨摸)】`mu2 mah8` <sup>[东台]</sup> 做事手脚慢。  
 1. 【[磨难](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_naen.md#磨难)】`mu2 naen6` <sup>[如东]</sup> 在困境中遭受折磨：遭受～。  
-1. 【[磨牙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_nga.md#磨牙)】`mu2 nga2` <sup>[兴化]</sup> 费口舌、争辩：我俫是来开会的，不是听你～的。  
+1. 【[磨牙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_nga.md#磨牙)】`mu2 nga2` <small>/mo2 ia2/<sup>兴化</sup></small> 费口舌、争辩<sup>\[兴化\]</sup>：我俫是来开会的，不是听你～的。<sup>\[兴化\]</sup>  
 1. 【[磨牙齿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_nga_chr.md#磨牙齿)】`mu2 nga2 chr` <sup>[如东]</sup> 争执：他俫在下～，甚的作用也没得。  
 1. 【[磨盘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_pun.md#磨盘)】`mu2 pun2` <sup>[如东]</sup> 压棉胎的工具，木制，圆形，直径2尺，一面鼓状，一面有抓手。棉花蓬松后，做成棉胎，用磨盘来回磨压，使棉胎紧密。  
 1. 【[磨人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_ren.md#磨人)】`mu2 ren2` <small>/mʊ2 ɻəŋ2/<sup>如皋</sup></small> ① 过于使唤人，令人生厌。<sup>\[如皋\]</sup> ② 使人受到折磨（泰州词典读mun2 ren2）<sup>\[泰州\]</sup>：你蹾吖家里一刻儿要这样，一刻儿要那样，还不如出去好，省得～。<sup>\[泰州\]</sup>  
 1. 【[磨人精](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_ren_jien.md#磨人精)】`mu2 ren2 jien1` <sup>[如皋]</sup> 指专门磨人的人。  
-1. 【[磨头星](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_teu_xien.md#磨头星)】`mu2 teu2 xien1` <small>/mo2 tʰɤ2 ɕin1/<sup>兴化</sup>, /mʊ2 tʰei2 ɕiəŋ1/<sup>如皋</sup></small> ① 一种洗头工具，旧时用一小段带节的毛竹，四周锉齿，在头皮上磨和刳。<sup>\[如皋\]</sup> ② 昵、贬指会纠缠的人。<sup>\[如皋\]</sup> ③ （喻）折磨人的人。“磨”作“魔”。<sup>\[兴化\]</sup>：“哎唷！你遇见这两人，真是你的～……”（《广陵潮》八三）<sup>\[兴化\]</sup> ④ 用于洗头的环形梳子。<sup>\[兴化\]</sup> ⑤ 专门折磨某个特定对象的人<sup>\[泰州\]</sup>：这个细小伙一夜要吃几回奶，没得奶吃就哭，你说这小伙哿是他妈妈的～？<sup>\[泰州\]</sup>  
-1. 【[磨天削地](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_tin_xiah_ti.md#磨天削地)】`mu2 tin1 xiah7 ti6` <sup>[兴化]</sup> 心心念念，反复折腾：饭后，米人爷红光满面，屁股像坐在锥子上～想回家。（马春阳《访亲》）  
+1. 【[磨头星](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_teu_xien.md#磨头星)】`mu2 teu2 xien1` <small>/mo2 tʰɤ2 ɕin1/<sup>兴化</sup>, /mʊ2 tʰei2 ɕiəŋ1/<sup>如皋</sup></small> ① 一种洗头工具，旧时用一小段带节的毛竹，四周锉齿，在头皮上磨和刳。<sup>\[如皋\]</sup> ② 昵、贬指会纠缠的人。<sup>\[如皋\]</sup> ③ （喻）折磨人的人。\[兴化：也作“魔头星”。\]：“哎唷！你遇见这两人，真是你的～……”（《广陵潮》八三）<sup>\[兴化\]</sup> ④ 用于洗头的环形梳子。<sup>\[兴化\]</sup> ⑤ 专门折磨某个特定对象的人<sup>\[泰州\]</sup>：这个细小伙一夜要吃几回奶，没得奶吃就哭，你说这小伙哿是他妈妈的～？<sup>\[泰州\]</sup>  
+1. 【[磨天削地](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_tin_xiah_ti.md#磨天削地)】`mu2 tin1 xiah7 ti6` <small>/mo2 tʰiɪ̃1 ɕiaʔ7 tʰəi6/<sup>兴化</sup></small> 心心念念，反复折腾\[兴化：《兴化方言词典》“天”注轻声。\]：饭后，米大爷红光满面，屁股像坐在锥子上，～想回家。（马春阳：《访亲》）<sup>\[兴化\]</sup>  
 1. 【[磨削](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_xiah.md#磨削)】`mu2 xiah7` <small>/mo2 ɕiaʔ7/<sup>兴化</sup>, /mʊ2 ɕiaʔ7/<sup>如皋</sup></small> ① 慢慢地把物体切削成形。<sup>\[如东\]</sup> ② 比喻想方设法把对方的东西占为已有。<sup>\[如东\]</sup>：我～咖半天，才把那支毛笔弄到手。<sup>\[如东\]</sup> ③ 琢磨。喻反复盘问、支使。<sup>\[如皋\]</sup> ④ 过于精工细作<sup>\[如皋\]</sup>：这件衣裳有得～！<sup>\[如皋\]</sup> ⑤ 想各种办法把某物归为己有的行为<sup>\[东台\]</sup>：老父亲的车子交关宝贝，我～咖几回也不曾磨到。<sup>\[东台\]</sup> ⑥ 纠缠<sup>\[兴化\]</sup>：他想你的东西就不住～你。<sup>\[兴化\]</sup>  
 1. 【[磨正](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_zhen.md#磨正)】`mu2 zhen5` <sup>[泰州]</sup> 副职升为正职（泰州词典读mun2 zhen5）：他当啊十年副科，倒现在都不曾～。  
-1. 【[磨砖对缝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_zhun_duei_fon.md#磨砖对缝)】`mu2 zhun1 duei5 fon6` <sup>[兴化]</sup> 一种建筑工艺：用磨光的砖块横竖对着直线砌筑的墙体或铺设的地面｜这座古建筑～的墙，十分考究。｜堂屋的地面～。  
-1. 【[磨嘴费牙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_zuei_fei_nga.md#磨嘴费牙)】`mu2 zuei3 fei5 nga2` <sup>[兴化]</sup> 费口舌：你太不听话，为～点小让大人～的。  
+1. 【[磨砖对缝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_zhun_duei_fon.md#磨砖对缝)】`mu2 zhun1 duei5 fon6` <small>/mo2 t͡sũ1 təi5 foŋ6/<sup>兴化</sup></small> 一种建筑工艺：用磨光的砖块横竖对着直线砌筑的墙体或铺设的地面<sup>\[兴化\]</sup>：这座古建筑～的墙，十分考究。<sup>\[兴化\]</sup>｜堂屋的地面～。<sup>\[兴化\]</sup>  
+1. 【[磨嘴费牙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_zuei_fei_nga.md#磨嘴费牙)】`mu2 zuei3 fei5 nga2` <small>/mo2 t͡suəi3 fəi5 ia2/<sup>兴化</sup></small> 费口舌<sup>\[兴化\]</sup>：你真不听话，为一点小事让大人～的。<sup>\[兴化\]</sup>  
 1. 【[蘑菇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_gv.md#蘑菇)】`mu2 gv1` <sup>[如东]</sup> 黑伞科植物蘑菇，也叫蔨子。  
 1. 【[𣋟曪](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_lu.md#𣋟曪)】`mu2 lu1` <sup>[如皋]</sup> 视觉模糊，目生瞖。  
 1. 【[么<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_r.md#么<sub>儿</sub>)】`mu3 r` <sup>[如皋]</sup> 玩具。一般称杏核。也代指螺蛳壳、小沙袋、棋子儿。“么”字记音。  
@@ -1839,7 +1839,7 @@
 1. 【[磨脐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_qi.md#磨脐)】`mu6 qi2` <sup>[兴化]</sup> 磨子下扇中心的轴，上扇即以此为轴心旋转。  
 1. 【[磨脐<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_qi_r.md#磨脐<sub>儿</sub>)】`mu6 qi2 r` <sup>[如皋]</sup> 石磨上片内凹的铁圈，与下片的“磨屌儿”相配。  
 1. 【[磨绳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_shen.md#磨绳)】`mu6 shen2` <sup>[如东]</sup> 悬挂磨担的绳索。  
-1. 【[磨碎啊说](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_suei_a_shuh.md#磨碎啊说)】`mu6 suei5 a shuh7` <sup>[兴化]</sup> 详细地叙述：……我跟他磨碎了说，一句话磨开了当十句话说……（《武松》二）  
+1. 【[磨碎啊说](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_suei_a_shuh.md#磨碎啊说)】`mu6 suei5 a shuh7` <small>/mo6 suəi5 əʔ suʔ7/<sup>兴化</sup></small> 详细地叙述<sup>\[兴化\]</sup>：……我跟他磨碎了说，一句话磨开了当十句话说……（《武松》二）<sup>\[兴化\]</sup>  
 1. 【[磨榫](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_suen.md#磨榫)】`mu6 suen3` <sup>[如东]</sup> 骨关节错位：我的腰疼，脊柱骨～。  
 1. 【[磨塘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_tan.md#磨塘)】`mu6 tan2` <small>/mɤɯ1 tʰɑŋ2/<sup>泰兴</sup></small> 承担石磨的大圆木盘。<sup>\[泰兴\]</sup>  
 1. 【[磨膛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_tan.md#磨膛)】`mu6 tan2` <sup>[如皋]</sup> 上下磨片间，外圈为齿，内圈为磨膛。  
@@ -1849,7 +1849,7 @@
 1. 【[磨胸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_xion.md#磨胸)】`mu6 xion1` <sup>[如皋]</sup> 石磨上面，中间凹下的部分。  
 1. 【[磨糏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_xyeh.md#磨糏)】`mu6 xyeh7` <sup>[如东]</sup> 用石磨把小麦、糯米等谷物磨成面粉。  
 1. 【[磨云](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_yen.md#磨云)】`mu6 yen2` <small>/mʊ1 yəŋ2/<sup>如皋</sup></small> ① 鹞鹰在空中展翅旋转。<sup>\[如东\]</sup> ② 比喻行动缓慢，光转圈子，走不出去。<sup>\[如东\]</sup>：他在家里～，走不动。<sup>\[如东\]</sup> ③ 老鹰在云间滑翔盘旋。<sup>\[如皋\]</sup>  
-1. 【[磨正](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_zhen.md#磨正)】`mu6 zhen5` <sup>[兴化]</sup> ① 通过旋转、移动，使重物就位：来，几个人一齐用力把石墩子～。 ② 副职升正职：他的副局长几时～嗲？  
+1. 【[磨正](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_zhen.md#磨正)】`mu6 zhen5` <small>/mo6 t͡sən5/<sup>兴化</sup></small> ① 通过旋转、移动，使重物就位<sup>\[兴化\]</sup>：来，几个人一齐用力把石墩子～。<sup>\[兴化\]</sup> ② 副职升正职<sup>\[兴化\]</sup>：他的副局长几时～的啊？<sup>\[兴化\]</sup>  
 1. 【[磨子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_zz.md#磨子)】`mu6 zz` <small>/mʊ1 t͡sɿ/<sup>如皋</sup>, /mɤɯ1 t͡sɿ/<sup>泰兴</sup></small> ① 磨，粉碎粮食的工具<sup>\[如皋\]</sup><sup>\[泰兴\]</sup>\[东台：加工粮食的石器，分上下两扇，分别有公、母齿。\]\[如东：石制，圆形，上下两片，每片的一面有齿。通过旋转，把谷物磨碎。20世纪60年代后，开始使用钢磨。\] ② 喻臼齿<sup>\[如皋\]</sup><sup>\[如东\]</sup>：老人的～好，能吃炒蚕豆儿。<sup>\[如皋\]</sup>｜我的～还行，可以磨蚕豆。<sup>\[如东\]</sup>  
 1. 【[磨子小啊不撒麸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu_zz_xio_a.md#磨子小啊不撒麸)】`mu6 zz xio3 a beh7 saeh7 fv1` <sup>[东台]</sup> 喻指力度不大或来头不大难见效。  
 1. 【[耱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/m/mu.md#耱)】`mu6` <sup>[如东]</sup> 农具。木制，长一丈二尺，宽八寸，厚二寸半。背而有一耱把，供人站立；两头有环，供系牛笮。用以耱平水田。  

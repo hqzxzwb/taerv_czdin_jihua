@@ -326,7 +326,7 @@
 1. 【[机工](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_gon.md#机工)】`ji1 gon1` <sup>[如东]</sup> 工种的一种，以操纵内燃机为职业的工人。  
 1. 【[机米](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_mi.md#机米)】`ji1 mi3` ① 给稻谷脱壳以获得米。又言机稻。 ② 碾米。<sup>\[如东\]</sup>  
 1. 【[机面](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_min.md#机面)】`ji1 min6` <sup>[如东]</sup> 用轧面机生产出来的面条，称机面。有细条的，有粗条的，有方形的，有扁形的。  
-1. 【[机器脚踏车](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_qi_jiah_taeh.md#机器脚踏车)】`ji1 qi5 jiah7 taeh cha1` <small>/t͡ɕi1 t͡ɕʰi5 t͡ɕiaʔ7 tʰæʔ8 t͡sʰa1/<sup>兴化</sup></small> ① 带发动机的自行车。<sup>\[兴化\]</sup> ② 摩托车。<sup>\[兴化\]</sup>  
+1. 【[机器脚踏车](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_qi_jiah_taeh.md#机器脚踏车)】`ji1 qi5 jiah7 taeh8 cha1` <small>/t͡ɕi1 t͡ɕʰi5 t͡ɕiaʔ7 tʰæʔ8 t͡sʰa1/<sup>兴化</sup></small> ① 带发动机的自行车。<sup>\[兴化\]</sup> ② 摩托车。<sup>\[兴化\]</sup>  
 1. 【[机器快](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_qi_kuae.md#机器快)】`ji1 qi5 kuae5` <small>/t͡ɕʝ1 t͡ɕʰʝ5 kʰuɛ5/<sup>如皋</sup></small> ① 一种老式的内河机动船，吨位小，载客，也载物。<sup>\[如东\]</sup> ② 内河用机器推动的客船。<sup>\[如皋\]</sup>  
 1. 【[机匠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji_qian.md#机匠)】`ji1 qian6` <small>/t͡ɕʝ1 t͡ɕʰiɑŋ1/<sup>泰兴</sup></small> 旧时从事丝、棉织业工匠的通称。<sup>\[泰兴\]</sup>  
 1. 【[稽](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/j/ji.md#稽)】`ji1` <small>/t͡ɕʝ1/<sup>如皋</sup>, /t͡ɕʝ1/<sup>泰兴</sup></small> 耍赖皮<sup>\[如皋\]</sup><sup>\[泰兴\]</sup>：他来啊输掉啊就赌～（玩～）。<sup>\[如皋\]</sup>  
@@ -526,9 +526,9 @@
 1. 【[𤆵猪头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_zhv_teu.md#𤆵猪头)】`pa1 zhv1 teu2` <sup>[如皋]</sup> ① 大汤久煮整猪头至烂，择骨，加酱油、冰糖、五香及一应作料焖烂装盘。 ② 趣指打呼噜。  
 1. 【[妑妑角<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_pa_gah_r.md#妑妑角<sub>儿</sub>)】`pa2 pa2 gah7 r` <small>/pʰa2 pʰa2 ka˞7/<sup>如皋</sup></small> ① 见“梳角子”。<sup>\[如皋\]</sup> ② 女童发式。头顶两侧各梳一髻。见“梳角子”。<sup>\[如皋\]</sup>  
 1. 【[扒饭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_faen.md#扒饭)】`pa2 faen6` <small>/pʰa2 fɛ̃6/<sup>兴化</sup>, /pʰa2 fẽ1/<sup>如皋</sup></small> ① 吃饭的动作 ② 下唇贴碗，用筷子、勺儿等向自己口中拨饭。<sup>\[如皋\]</sup> ③ 用筷子把饭拨到嘴里<sup>\[兴化\]</sup>：他老～，也不吃菜。<sup>\[兴化\]</sup>  
-1. 【[扒灰公公](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_huei_gon_gon.md#扒灰公公)】`pa2 huei gon1 gon` <small>/pʰa2 xuəi koŋ1 koŋ/<sup>兴化</sup></small> 乡邻亲友对初为公公者戏称\[兴化：也称“扒灰老头”。\]：……看来乡人对～大有欢笑戏谑之意。提起这来，男女老少皆喜乐。（马春阳：《扬州水乡婚俗散记》）<sup>\[兴化\]</sup>  
-1. 【[扒灰老头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_huei_lo_teu.md#扒灰老头)】`pa2 huei lo3 teu2` <small>/pʰa2 xuəi lɔ3 tʰɤ2/<sup>兴化</sup></small> 乡邻亲友对初为公公者戏称\[兴化：同“扒灰公公”。\]  
+1. 【[扒灰公公](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_huei_gon_gon.md#扒灰公公)】`pa2 huei1 gon1 gon` <small>/pʰa2 xuəi1 koŋ1 koŋ/<sup>兴化</sup></small> 乡邻亲友对初为公公者戏称\[兴化：也称“扒灰老头”。《兴化方言词典》“灰”注轻声。\]：……看来乡人对～大有欢笑戏谑之意。提起这来，男女老少皆喜乐。（马春阳：《扬州水乡婚俗散记》）<sup>\[兴化\]</sup>  
 1. 【[扒灰佬<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_huei_lo_r.md#扒灰佬<sub>儿</sub>)】`pa2 huei1 lo3 r` <sup>[如东]</sup> 工具。一头为方形木块，有柄。用于搅扒炉膛里的灰烬。公公与媳妇有奸，称公公为扒灰佬儿。  
+1. 【[扒灰老头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_huei_lo_teu.md#扒灰老头)】`pa2 huei1 lo3 teu2` <small>/pʰa2 xuəi1 lɔ3 tʰɤ2/<sup>兴化</sup></small> 乡邻亲友对初为公公者戏称\[兴化：同“扒灰公公”。《兴化方言词典》“灰”注轻声。\]  
 1. 【[扒回头<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_huei_teu_r.md#扒回头<sub>儿</sub>)】`pa2 huei2 teu2 r` <sup>[兴化]</sup> 在盐水中加香料煮过的豆腐干，方寸许，厚约半寸。  
 1. 【[扒手](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_sheu.md#扒手)】`pa2 sheu3` <sup>[东台]</sup> 小偷。  
 1. 【[扒头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_teu.md#扒头)】`pa2 teu2` <sup>[兴化]</sup> 来头、靠山：他～硬，我俫惹不起。  
@@ -553,7 +553,7 @@
 1. 【[爬爬虾<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_pa_xia_r.md#爬爬虾<sub>儿</sub>)】`pa2 pa2 xia1 r` <sup>[如东]</sup> 虾的一种。体小，灰褐色。生活在淡水中。可食。  
 1. 【[爬墙虎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_qian_hv.md#爬墙虎)】`pa2 qian2 hv3` <small>/pʰa2 t͡ɕʰiaŋ2 xu3/<sup>兴化</sup></small> 即“爬山虎”，高攀的落叶藤木，攀缘茎，叶子椭圆形，绿色，攀缘在墙壁上或树上。<sup>\[兴化\]</sup>  
 1. 【[爬山虎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_shaen_hv.md#爬山虎)】`pa2 shaen1 hv3` <small>/pʰa2 sẽ1 fu3/<sup>如皋</sup>, /pʰɑ2 ɕiɛ̃1 fʋ3/<sup>泰兴</sup></small> ① 常春藤。又名地锦。<sup>\[如皋\]</sup> ② 葡萄科植物爬山虎，又名地锦，落叶藤本，卷须短，多分枝，先端具粘性吸盘。<sup>\[如东\]</sup> ③ 一种贴壁攀爬生长的多年生落叶藤本植物。<sup>\[泰兴\]</sup>  
-1. 【[爬上落下](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_shan_lah_ha.md#爬上落下)】`pa2 shan6 lah8 ha6` <small>/pʰa2 saŋ laʔ8 xa6/<sup>兴化</sup>, /pʰɑ2 sɑŋ1 lɑʔ8 xɑ1/<sup>泰兴</sup></small> ① 形容爬上爬下，不停折腾<sup>\[兴化\]</sup>：小双儿和小羊角不断在各自妈的膝头上～。（马春阳：《谁是妻子》）<sup>\[兴化\]</sup> ② 上去下来不停；疼痛难忍在床上翻来覆去。<sup>\[泰兴\]</sup>  
+1. 【[爬上落下](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_shan_lah_ha.md#爬上落下)】`pa2 shan6 lah8 ha6` <small>/pʰa2 saŋ6 laʔ8 xa6/<sup>兴化</sup>, /pʰɑ2 sɑŋ1 lɑʔ8 xɑ1/<sup>泰兴</sup></small> ① 形容爬上爬下，不停折腾\[兴化：《兴化方言词典》“上”注轻声。\]：小双儿和小羊角不断在各自妈的膝头上～。（马春阳：《谁是妻子》）<sup>\[兴化\]</sup> ② 上去下来不停；疼痛难忍在床上翻来覆去。<sup>\[泰兴\]</sup>  
 [更多...](./p.md)
 ## Q
 1. 【[㩻/攲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/q/qi.md#㩻/攲)】`qi1` <small>/t͡ɕʰi6/<sup>兴化</sup></small> ① 倾斜不正<sup>\[泰州\]</sup>：这张橱子～啊一边，要在东边垫块板子就平吖唻。<sup>\[泰州\]</sup> ② 身体和其他物体（如墙壁）挨得过近，受空间束缚，不便伸直<sup>\[兴化\]</sup><sup>\[泰州\]</sup>：～住身子，不便操作。<sup>\[兴化\]</sup>｜楼上这个斜阁子上又小又矮，他个子大，身子～住啊唻，不好动。<sup>\[泰州\]</sup>｜这个三门冰箱太大，你家楼梯太狭，～住啊，搬不上去。<sup>\[泰州\]</sup>  
@@ -720,15 +720,15 @@
 1. 【[倭子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_zz.md#倭子)】`u1 zz` <small>/ʊ1 t͡sɿ/<sup>如皋</sup></small> 旧称日本国为倭国。其海盗为～<sup>\[如皋\]</sup>：西场镇有～坟。<sup>\[如皋\]</sup>  
 1. 【[唩](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u.md#唩)】`u1` <small>/ʊ1/<sup>如皋</sup></small> ① 说话缠夹不清<sup>\[如皋\]</sup>：舌头打～、说话～七～八的、～里～咑的、～咑～咑的。<sup>\[如皋\]</sup> ② 舌头僵在口中，说话吐字不清的样子<sup>\[泰州\]</sup>：只听他嘴里～啊～的，不晓得他说的是甚的意思。<sup>\[泰州\]</sup>｜这小伙说话像舌头～啊嘴里，怕的是小时候惯吖狠吖。<sup>\[泰州\]</sup>  
 1. 【[唩子搭蛮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_zz_daeh_maen.md#唩子搭蛮)】`u1 zz daeh7 maen2` <sup>[东台]</sup> 讲话不清楚，别人无法理解：他～的说咖好早晚，旁人还是一头雾水。  
-1. 【[屙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u.md#屙)】`u1` <small>/o1/<sup>兴化</sup>, /ɤɯ1/<sup>泰兴</sup></small> 排泄（大小便）<sup>\[兴化\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>：～屎；～尿。<sup>\[兴化\]</sup>  
+1. 【[屙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u.md#屙)】`u1` <small>/o1/<sup>兴化</sup>, /ɤɯ1/<sup>泰兴</sup></small> 排泄（大小便）<sup>\[兴化\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>：～屎<sup>\[兴化\]</sup>｜～尿（东南乡语）。<sup>\[兴化\]</sup>  
 1. 【[屙啊一裤子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_a_ieh_kv.md#屙啊一裤子)】`u1 a ieh7 kv5 zz` <sup>[如皋]</sup> 状情况糟透了。  
-1. 【[屙㞎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_ba.md#屙㞎)】`u1 ba3` <sup>[东台]</sup> 解大便。多用于小孩。  
-1. 【[屙㞎㞎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_ba_ba.md#屙㞎㞎)】`u1 ba3 ba` <small>/o1 pa3 pa/<sup>兴化</sup>, /ʊ1 pa3 pa/<sup>如皋</sup></small> ① 解大便 ② 排泄粪便。<sup>\[如皋\]</sup> ③ 排泄大便。<sup>\[如东\]</sup> ④ （儿童语）排泄大便。也说“屙㞎”。<sup>\[兴化\]</sup>  
+1. 【[屙㞎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_ba.md#屙㞎)】`u1 ba3` <small>/o1 pa3/<sup>兴化</sup></small> ① 解大便。多用于小孩。<sup>\[东台\]</sup> ② （儿童语）排泄大便。\[兴化：东南乡语。同“屙㞎㞎”。\]  
+1. 【[屙㞎㞎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_ba_ba.md#屙㞎㞎)】`u1 ba3 ba` <small>/o1 pa3 pa/<sup>兴化</sup>, /ʊ1 pa3 pa/<sup>如皋</sup></small> ① 解大便 ② 排泄粪便。<sup>\[如皋\]</sup> ③ 排泄大便。<sup>\[如东\]</sup> ④ （儿童语）排泄大便。\[兴化：东南乡也说“屙㞎”。\]  
 1. 【[屙调](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_dio.md#屙调)】`u1 dio5` <sup>[如东]</sup> 不协调，不能办事。  
 1. 【[屙冻冻丁<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_don_don_dien.md#屙冻冻丁<sub>儿</sub>)】`u1 don5 don5 dien1 r` <small>/ʊ1 tɔŋ5 tɔŋ5 tiə˞1/<sup>如皋</sup></small> ① 大便中有胶状黏液，是菌痢症状。<sup>\[如皋\]</sup> ② 指小孩大便稀且有黏液。<sup>\[东台\]</sup>  
 1. 【[屙肚子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_dv_zz.md#屙肚子)】`u1 dv3 zz` <sup>[兴化]</sup> 腹泻。  
 1. 【[屙烂的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_laen_dii.md#屙烂的)】`u1 laen6 dii` <sup>[东台]</sup> ［喻］不讲信用，推卸责任：那家伙借钱时说得的的刮刮，哪晓得到期不还，还说咖多少可怜话，～，真拿他没办法。  
-1. 【[屙面筋屎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_min_jien_shr.md#屙面筋屎)】`u1 min6 jien1 shr3` <small>/o1 miɪ̃6 t͡ɕin1 sɿ3/<sup>兴化</sup>, /ɤɯ1 mĩ1 t͡ɕiŋ1 sɿ3/<sup>泰兴</sup>, /o1 miɪ̃1 t͡ɕiŋ1 sɿ3/<sup>泰县</sup></small> 指人说话、办事不干脆<sup>\[兴化\]</sup><sup>\[泰县\]</sup><sup>\[泰兴\]</sup>：你到底同意不同意，赶快说。覅～！<sup>\[兴化\]</sup>｜你去还是不去，赶快定下来，不要～。<sup>\[泰县\]</sup>  
+1. 【[屙面筋屎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_min_jien_shr.md#屙面筋屎)】`u1 min6 jien1 shr3` <small>/o1 miɪ̃6 t͡ɕin sɿ3/<sup>兴化</sup>, /ɤɯ1 mĩ1 t͡ɕiŋ1 sɿ3/<sup>泰兴</sup>, /o1 miɪ̃1 t͡ɕiŋ1 sɿ3/<sup>泰县</sup></small> 指人说话、办事不干脆<sup>\[泰县\]</sup><sup>\[泰兴\]</sup>\[兴化：东南乡语。\]：你究竟同意不同意，赶快说。覅～！<sup>\[兴化\]</sup>｜你去还是不去，赶快定下来，不要～。<sup>\[泰县\]</sup>  
 1. 【[屙硬屎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_ngen_shr.md#屙硬屎)】`u1 ngen6 shr3` <sup>[泰州]</sup> 比喻面对依靠自身力量已经很难解决的困境，为了面子仍然不愿意求人：你不去找人家，人家怎吖晓得你有是要找他，你就不要再～唻。  
 1. 【[屙脓沰血](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_non_dah_xiuh.md#屙脓沰血)】`u1 non2 dah7 xiuh7` <small>/o1 loŋ2 taʔ7 ɕyuʔ7/<sup>兴化</sup>, /ʊ1 nɔŋ2 taʔ7 ɕyʊʔ7/<sup>如皋</sup>, /ɤɯ1 nɔŋ2 tɑʔ7 ɕyʊʔ7/<sup>泰兴</sup>, /o1 noŋ2 tɑʔ7 ɕyʊʔ7/<sup>泰县</sup></small> ① 状人萎琐无能。民谚：宁养个扒墙上壁，不养个～。<sup>\[如皋\]</sup> ② 身体多病软弱。比喻没有出息。<sup>\[如东\]</sup>：这个人～的，有甚的用。比喻很不干净。<sup>\[如东\]</sup> ③ ［借］形容病情严重，借喻软弱无用的人<sup>\[东台\]</sup>：这个人～的，怎吖能放到这个重要岗位上？<sup>\[东台\]</sup> ④ 形容人个性窝囊，缺乏阳刚之气<sup>\[兴化\]</sup>：他这个人～的，一世狠不起来。<sup>\[兴化\]</sup> ⑤ 很不干净。<sup>\[泰县\]</sup> ⑥ 没出息、窝囊。<sup>\[泰县\]</sup> ⑦ 谓极为肮脏，极不整洁。<sup>\[泰兴\]</sup>  
 1. 【[屙屎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_shr.md#屙屎)】`u1 shr3` <small>/ʊ1 sɿ3/<sup>如皋</sup>, /ɤɯ1 sɿ3/<sup>泰兴</sup></small> 排泄大便。<sup>\[如皋\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>  
@@ -747,10 +747,15 @@
 1. 【[涴话](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_hua.md#涴话)】`u1 hua6` <small>/ʊ1 xua1/<sup>如皋</sup>, /o1 xua1/<sup>泰县</sup></small> ① 反悔、推辞、不负责任的话。<sup>\[如皋\]</sup> ② 抵赖的话。<sup>\[泰县\]</sup>  
 1. 【[窝啊嘴里](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_a_jy_lii.md#窝啊嘴里)】`u1 a jy3 lii` <sup>[东台]</sup> 形容某人说话支支吾吾，含混不清。  
 1. 【[窝啊尾子靠啊墙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_a_vei_zz.md#窝啊尾子靠啊墙)】`u1 a vei3 zz ko5 a qian2` <sup>[东台]</sup> 像一条温顺的狗一样躲到墙角。喻指夹着尾巴做人，不要张扬，免得自找麻烦。  
-1. 【[窝边秀](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_bin_xieu.md#窝边秀)】`u1 bin1 xieu5` <sup>[兴化]</sup> 腼腆，不善交际：“公关小姐难做。我是乡下人，～，很怕……”（马春阳《月朗和她的娘舅们》）也称“锅边秀”。  
-1. 【[窝巢](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_cho.md#窝巢)】`u1 cho2` <sup>[兴化]</sup> ① 鸟兽楼息的地方：这是狗的～。 ② 坏人聚集隐匿或藏污纳垢的地方：大盗有几处～，镖局也是知道的。（《老残游记》七）｜他在城郊租间房子做～，和个坐台小姐同居。  
+1. 【[窝边秀](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_bin_xieu.md#窝边秀)】`u1 bin xieu5` <small>/o1 piɪ̃ ɕiɤ5/<sup>兴化</sup></small> 腼腆，不善交际\[兴化：也称“锅边秀”。\]：“公关小姐难做。我是乡下人，～，很怕……”（马春阳：《月朗和她的娘舅们》）<sup>\[兴化\]</sup>  
+1. 【[窝巢](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_cho.md#窝巢)】`u1 cho2` <small>/o1 t͡sʰɔ2/<sup>兴化</sup></small> ① 鸟兽栖息的地方<sup>\[兴化\]</sup>：这是狗的～。<sup>\[兴化\]</sup> ② 坏人聚集隐匿或藏污纳垢的地方<sup>\[兴化\]</sup>：大盗有几处～，镖局也是知道的。（《老残游记》七）<sup>\[兴化\]</sup>｜他在城郊租间房子做～，和个坐台小姐同居。<sup>\[兴化\]</sup>  
 1. 【[窝风](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_fon.md#窝风)】`u1 fon1` <sup>[兴化]</sup> 避风：今天这个冷法……所以大店只拉半边门就行了，窝点风稍微暖和些。（《武松》九）  
 1. 【[窝家](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_jia.md#窝家)】`u1 jia1` ① 隐藏赃物的人家或地方。<sup>\[如东\]</sup> ② 帮偷盗者窝藏脏物的窝住。<sup>\[东台\]</sup>  
+1. 【[窝鬏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_jieu.md#窝鬏)】`u1 jieu1` <sup>[兴化]</sup> 头发在后脑勺部位盘成的结，有的还加网子罩住，谓之～。  
+1. 【[窝扣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_keu.md#窝扣)】`u1 keu` <small>/o1 kʰɤ/<sup>兴化</sup></small> ① 俗谓牛的肛门<sup>\[兴化\]</sup>：但见一人……扫帚眉，～眼，驴脸长腮……（《施公案》九五）<sup>\[兴化\]</sup> ② 也指雌牛的外阴。<sup>\[兴化\]</sup>  
+1. 【[窝拉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_la.md#窝拉)】`u1 la1` <sup>[东台]</sup> 很窝囊。也说“窝大”。  
+1. 【[窝里斗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_li_deu.md#窝里斗)】`u1 li3 deu5` <sup>[东台]</sup> ［喻］内讧：大家在一起工作，要团结协作，不能～。  
+1. 【[窝里鸡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/u/u_lii_ji.md#窝里鸡)】`u1 lii ji1` <small>/o1 ləi t͡ɕi1/<sup>兴化</sup>, /ʊ1 tei t͡ɕʝ1/<sup>如皋</sup>, /ɤɯ1 ləɪ t͡ɕʝ1/<sup>泰兴</sup>, /o1 nɿ t͡sɿ1/<sup>泰县</sup></small> ① 同伴、伙伴。俗云：“鸡生鸭熟”。生疏的鸡必相争斗，而同窝相熟之鸡必友好共处。<sup>\[如皋\]</sup> ② 同伴，伙伴。<sup>\[如东\]</sup>：都是～，还斗甚的？<sup>\[如东\]</sup> ③ 同“家里人窝的鸡”，也说“家里窝的鸡”。<sup>\[东台\]</sup> ④ （喻）一个小圈子里的人<sup>\[兴化\]</sup>：这件事不要紧，反正都是～。<sup>\[兴化\]</sup> ⑤ 自己人。<sup>\[泰县\]</sup> ⑥ 同伙；相互缠搭较深的几个人、一伙人。<sup>\[泰兴\]</sup>  
 [更多...](./u.md)
 ## V
 1. 【[捂嘴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/v/v_jy.md#捂嘴)】`v jy3` <sup>[如东]</sup> 用手把嘴遮住。  

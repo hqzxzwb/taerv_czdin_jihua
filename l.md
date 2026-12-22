@@ -194,8 +194,8 @@
 1. 【[来事](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lae_shr.md#来事)】`lae2 shr6-1` <sup>[如东]</sup> 好，棒。  
 1. 【[来事](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lae_shr.md#来事)】`lae2 shr6` <small>/lɛ2 sɿ6/<sup>兴化</sup>, /lɛ2 sɿ1/<sup>如皋</sup>, /lɛ2 sɿ1/<sup>泰兴</sup>, /ne2 sɿ1/<sup>泰县</sup></small> ① 满足<sup>\[如皋\]</sup>：这顿饭～。<sup>\[如皋\]</sup> ② 可羡<sup>\[如皋\]</sup>：真～！<sup>\[如皋\]</sup> ③ 另见“分门儿”。<sup>\[如皋\]</sup> ④ 好，能干，灵光。<sup>\[东台\]</sup> ⑤ 形容好、行<sup>\[兴化\]</sup>：春兰空调真～。<sup>\[兴化\]</sup> ⑥ 有本事<sup>\[泰县\]</sup>：这人家～。<sup>\[泰县\]</sup> ⑦ 很好<sup>\[泰州\]</sup>：这种事你都弄不好，不～。<sup>\[泰州\]</sup>｜这小伙～，这回考试又是全校第一。<sup>\[泰州\]</sup> ⑧ 行，好。<sup>\[泰兴\]</sup>：箇把刀用起来只叫个～<sup>\[泰兴\]</sup>  
 1. 【[来耍子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lae_shua_zz.md#来耍子)】`lae2 shua3 zz` <sup>[如皋]</sup> 礼貌语。临别约邀再来玩。  
-1. 【[来尿精](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lae_suei_jien.md#来尿精)】`lae2 suei jien1` <small>/lɛ2 suəi t͡ɕin1/<sup>兴化</sup></small> （讽）经常尿床的孩子。\[兴化：也说“来尿龙”。\]  
 1. 【[来尿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lae_suei.md#来尿)】`lae2 suei1` <small>/lɛ2 suəi1/<sup>兴化</sup>, /lɛ2 suəɪ1/<sup>泰兴</sup></small> 遗尿、尿床。<sup>\[兴化\]</sup><sup>\[泰兴\]</sup>：～宝，急急拱；箇头打，那头拱<sup>\[泰兴\]</sup>  
+1. 【[来尿精](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lae_suei_jien.md#来尿精)】`lae2 suei1 jien1` <small>/lɛ2 suəi1 t͡ɕin1/<sup>兴化</sup></small> （讽）经常尿床的孩子。\[兴化：也说“来尿龙”。《兴化方言词典》“尿”注轻声。\]  
 1. 【[来尿龙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lae_suei_lon.md#来尿龙)】`lae2 suei1 lon2` <small>/lɛ2 suəi1 loŋ2/<sup>兴化</sup></small> （讽）经常尿床的孩子。\[兴化：同“来尿精”。\]  
 1. 【[来头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lae_teu.md#来头)】`lae2 teu` <small>/lɛ2 tʰəɪ/<sup>泰兴</sup></small> ① 来历。<sup>\[如东\]</sup> ② 指人的身份、资历或背景；来由、原因。<sup>\[泰兴\]</sup>  
 1. 【[来头丑](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lae_teu_cheu.md#来头丑)】`lae2 teu cheu3` ① 形容人举止不好，作风不好 ② 出生根子不好，泛指行为不端。<sup>\[如东\]</sup>：这个人～。<sup>\[如东\]</sup>  
@@ -613,7 +613,7 @@
 1. 【[落忙时](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lah_man_shr.md#落忙时)】`lah8 man2 shr2` <sup>[兴化]</sup> 农闲时：等～上街逛逛去。  
 1. 【[落毛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lah_mo.md#落毛)】`lah8 mo2` <sup>[如东]</sup> 禽畜脱毛，称落毛。  
 1. 【[落眼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lah_ngaen.md#落眼)】`lah8 ngaen3` <small>/laʔ8 ŋẽ3/<sup>如皋</sup></small> ① 被人看见。<sup>\[如东\]</sup>：东西放吖那许，不能～。<sup>\[如东\]</sup> ② 贬指落入眼帘，被看见：你的钱捱他落咖眼，他就想偷。<sup>\[如皋\]</sup>  
-1. 【[落篷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lah_pon.md#落篷)】`lah8 pon2` <small>/laʔ8 pʰoŋ2/<sup>兴化</sup>, /laʔ8 pʰɔŋ2/<sup>如皋</sup></small> ① 风帆从桅樯上放下来，叫落篷。也叫小篷。<sup>\[如东\]</sup> ② 船家讳“降帆”而改说～。<sup>\[如皋\]</sup> ③ 把船帆降下<sup>\[兴化\]</sup>：水手丢了篇子，落了大篷……（《八窍珠》四九）<sup>\[兴化\]</sup> ④ （喻）收场<sup>\[兴化\]</sup>：昭容自想今天扯着顺风旗，但是扯的太足了也不好，正好借此～。（《四杰传》六）<sup>\[兴化\]</sup>｜也作“收篷”“小篷”。<sup>\[兴化\]</sup>  
+1. 【[落篷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lah_pon.md#落篷)】`lah8 pon2` <small>/laʔ8 pʰoŋ2/<sup>兴化</sup>, /laʔ8 pʰɔŋ2/<sup>如皋</sup></small> ① 风帆从桅樯上放下来，叫落篷。也叫小篷。<sup>\[如东\]</sup> ② 船家讳“降帆”而改说～。<sup>\[如皋\]</sup> ③ 把船帆降下<sup>\[兴化\]</sup>：水手丢了篇子，落了大篷……（《八窍珠》四九）<sup>\[兴化\]</sup> ④ （喻）收场<sup>\[兴化\]</sup>：昭容自想今天扯着顺风旗，但是扯的太足了也不好，正好借此～。（《四杰传》六）<sup>\[兴化\]</sup>  
 1. 【[落起来啊](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lah_qi_lae_a.md#落起来啊)】`lah8 qi lae2 a` <sup>[如皋]</sup> 开始下雨了、下雪了。  
 1. 【[落脐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lah_qi.md#落脐)】`lah8 qi2` <sup>[如皋]</sup> 新生儿七日左右脐带枯落。  
 1. 【[落气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lah_qi.md#落气)】`lah8 qi5` <sup>[如东]</sup> 人停止呼吸：甚的时间～的？  
@@ -873,17 +873,17 @@
 1. 【[论理](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/len_li.md#论理)】`len6 li3` <sup>[如皋]</sup> 按理而论。  
 1. 【[喽嗖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_seu.md#喽嗖)】`leu2 seu` 折磨，折腾<sup>\[泰州\]</sup>：脾家再好的人也吃不消他这吖～法子。<sup>\[泰州\]</sup>｜自从他当吖工会主席，就～啊不得命，一刻儿工夫一个主意。<sup>\[泰州\]</sup>  
 1. 【[楼房](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_fan.md#楼房)】`leu2 fan2` <sup>[如东]</sup> 两层以上的房屋。  
-1. 【[楼扶梯子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_fv_ti_zz.md#楼扶梯子)】`leu2 fv2 ti1 zz` <sup>[兴化]</sup> 楼梯。  
+1. 【[楼扶梯子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_fv_ti_zz.md#楼扶梯子)】`leu2 fv2 ti1 zz` <small>/lɤ2 fu2 tʰəi1 t͡sɿ/<sup>兴化</sup></small> 楼梯。\[兴化：“扶”常讹读成ku。\]  
 1. 【[蝼鸭<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_ngaeh_r.md#蝼鸭<sub>儿</sub>)】`leu2 ngaeh7 r` <sup>[如东]</sup> 蝼蛄科昆虫蝼蛄，也叫土狗儿。  
-1. 【[搂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu.md#搂)】`leu3` <small>/lɤ3/<sup>兴化</sup>, /lei3/<sup>如皋</sup>, /ləɪ3/<sup>泰兴</sup>, /nɤɯ3/<sup>泰县</sup></small> ① 搅动<sup>\[兴化\]</sup><sup>\[泰县\]</sup><sup>\[泰州\]</sup><sup>\[如皋\]</sup><sup>\[泰兴\]</sup>：～浆糊<sup>\[兴化\]</sup>｜～焦糏。<sup>\[兴化\]</sup>｜䜺儿下啊锅，你弄筷ㄦ在锅里～啊子。<sup>\[泰州\]</sup>｜～糊粉。～浆糊。<sup>\[如皋\]</sup> ② 玩耍、顽皮、嬉闹<sup>\[如皋\]</sup><sup>\[如东\]</sup>：这伢儿～得汗冒冒的<sup>\[如皋\]</sup>｜这伢儿死～！<sup>\[如皋\]</sup> ③ 炒<sup>\[兴化\]</sup>：～豆子；～花生。<sup>\[兴化\]</sup> ④ 揭露、捅出<sup>\[兴化\]</sup>：吵啊吵的，把家里的丑事全～出去啊。<sup>\[兴化\]</sup> ⑤ 闹腾，使人不安宁<sup>\[如皋\]</sup><sup>\[泰州\]</sup><sup>\[泰州\]</sup>：这个丫头不讲理，～得公婆家鸡飞狗跳的。<sup>\[如皋\]</sup>｜在家里～啊不曾歇。<sup>\[泰州\]</sup>｜你不借钱把他，他有得同你～唻。<sup>\[泰州\]</sup>｜这个伢儿～啊一夜，大家都不曾睡得好。<sup>\[泰州\]</sup>  
+1. 【[搂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu.md#搂)】`leu3` <small>/lɤ3/<sup>兴化</sup>, /lei3/<sup>如皋</sup>, /ləɪ3/<sup>泰兴</sup>, /nɤɯ3/<sup>泰县</sup></small> ① 搅动<sup>\[兴化\]</sup><sup>\[泰县\]</sup><sup>\[泰州\]</sup><sup>\[如皋\]</sup><sup>\[泰兴\]</sup>：～浆糊<sup>\[兴化\]</sup>｜～焦糏。<sup>\[兴化\]</sup>｜䜺儿下啊锅，你弄筷ㄦ在锅里～啊子。<sup>\[泰州\]</sup>｜～糊粉。～浆糊。<sup>\[如皋\]</sup> ② 玩耍、顽皮、嬉闹<sup>\[如皋\]</sup><sup>\[如东\]</sup>：这伢儿～得汗冒冒的<sup>\[如皋\]</sup>｜这伢儿死～！<sup>\[如皋\]</sup> ③ 炒<sup>\[兴化\]</sup>：～豆子<sup>\[兴化\]</sup>｜～花生。<sup>\[兴化\]</sup> ④ 揭露、捅出<sup>\[兴化\]</sup>：吵啊吵的，把家里的丑事全～出去啊。<sup>\[兴化\]</sup> ⑤ 闹腾，使人不安宁<sup>\[如皋\]</sup><sup>\[泰州\]</sup><sup>\[泰州\]</sup>：这个丫头不讲理，～得公婆家鸡飞狗跳的。<sup>\[如皋\]</sup>｜在家里～啊不曾歇。<sup>\[泰州\]</sup>｜你不借钱把他，他有得同你～唻。<sup>\[泰州\]</sup>｜这个伢儿～啊一夜，大家都不曾睡得好。<sup>\[泰州\]</sup>  
 1. 【[搂啊浑吖汤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_a_huen_nga.md#搂啊浑吖汤)】`leu3 a huen2 nga tan1` <sup>[东台]</sup> 形容被搅乱得一塌糊涂。  
-1. 【[搂陈屎缸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_chen_shr_gan.md#搂陈屎缸)】`leu3 chen2 shr3 gan1` <small>/lɤ3 t͡sʰən2 sɿ3 kaŋ1/<sup>兴化</sup>, /lei3 t͡sʰəŋ2 sɿ3 kã1/<sup>如皋</sup></small> ① 揭短、揭事、揭老底。<sup>\[如皋\]</sup> ② （喻）互相揭短<sup>\[兴化\]</sup>：他俫两个人～把丑事全抖出来啊。<sup>\[兴化\]</sup>  
+1. 【[搂陈屎缸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_chen_shr_gan.md#搂陈屎缸)】`leu3 chen2 shr3 gan1` <small>/lɤ3 t͡sʰən2 sɿ3 kaŋ1/<sup>兴化</sup>, /lei3 t͡sʰəŋ2 sɿ3 kã1/<sup>如皋</sup></small> ① 揭短、揭事、揭老底。<sup>\[如皋\]</sup> ② （喻）互相揭短<sup>\[兴化\]</sup>：他俫两个人～，把丑事全抖出来啊。<sup>\[兴化\]</sup>  
 1. 【[搂家窝子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_ga_u_zz.md#搂家窝子)】`leu3 ga1 u1 zz` <small>/lɤ3 ka1 o1 t͡sɿ/<sup>兴化</sup></small> 内部的人互相争斗。\[兴化：同“闹家窝子”。\]  
 1. 【[搂鬼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_guei.md#搂鬼)】`leu3 guei3` <sup>[如东]</sup> 调皮捣蛋：你不要～。  
 1. 【[搂糊粉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_hv_fen.md#搂糊粉)】`leu3 hv2 fen3` <sup>[东台]</sup> ［喻］搞得一塌糊涂。  
 1. 【[搂碌](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_loh.md#搂碌)】`leu3 loh` <sup>[泰县]</sup> 儿童调皮。  
 1. 【[搂马棒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_ma_pan.md#搂马棒)】`leu3 ma pan6` <small>/ləɪ3 mɑ pʰɑŋ1/<sup>泰兴</sup></small> 骂人语。谓人极不稳重。<sup>\[泰兴\]</sup>  
-1. 【[搂麻花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_ma_hua.md#搂麻花)】`leu3 ma2 hua1` <sup>[兴化]</sup> ① 炒玉米花。 ② （喻）形容人声嘈杂：覅吵覅吵！倒像～！  
+1. 【[搂麻花](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_ma_hua.md#搂麻花)】`leu3 ma2 hua1` <small>/lɤ3 ma2 xua1/<sup>兴化</sup></small> ① 炒玉米花。<sup>\[兴化\]</sup> ② （喻）形容人声嘈杂<sup>\[兴化\]</sup>：覅吵覅吵！倒像～唈！<sup>\[兴化\]</sup>  
 1. 【[搂莽](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_man.md#搂莽)】`leu3 man3` 稍微，不仔细的  
 1. 【[搂莽一相](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_man_ieh_xian.md#搂莽一相)】`leu3 man3 ieh7 xian5` 乍一看  
 1. 【[搂莽搂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_man_leu.md#搂莽搂)】`leu3 man3 leu3` <sup>[如东]</sup> 突然：他～的抓住啊我的手。  
@@ -897,15 +897,15 @@
 1. 【[篓<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_r.md#篓<sub>儿</sub>)】`leu3 r` <sup>[如东]</sup> 工具。柳条编成，一般圆形，有口，无盖．用以盛物。  
 1. 【[漏疮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_chuan.md#漏疮)】`leu6 chuan1` <sup>[如东]</sup> 肛漏的通称。  
 1. 【[漏春年](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_chuen_nin.md#漏春年)】`leu6 chuen1 nin2` <sup>[东台]</sup> 春节后才立春的年头。  
-1. 【[漏单](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_daen.md#漏单)】`leu6 daen1` <small>/lɤ6 tɛ̃1/<sup>兴化</sup></small> ① 落单，一人独处或单人行路<sup>\[兴化\]</sup>：你覅凶，等你哪天子～狠狠𢪎你一顿。<sup>\[兴化\]</sup> ② 个人离开群体。<sup>\[兴化\]</sup>  
+1. 【[漏单](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_daen.md#漏单)】`leu6 daen1` <small>/lɤ6 tɛ̃1/<sup>兴化</sup></small> 落单，一人独处或单人行路<sup>\[兴化\]</sup>：你覅凶，等你哪天子～狠狠𢪎你一顿。<sup>\[兴化\]</sup>  
 1. 【[漏斗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_deu.md#漏斗)】`leu6 deu3` <sup>[如东]</sup> 由一个锥形的斗和一根管子构成，能够把液体或颗粒、粉末灌进小口容器里。  
 1. 【[漏缝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_fon.md#漏缝)】`leu6 fon6` <sup>[兴化]</sup> 缝隙：板壁上有几处～，透过光来。  
 1. 【[漏红漏白](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_hon_leu_poh.md#漏红漏白)】`leu6 hon2 leu6 poh8` <small>/ləɪ1 xɔŋ2 ləɪ1 pʰɔʔ8/<sup>泰兴</sup></small> 谓皮肤白皙细嫩。<sup>\[泰兴\]</sup>：《玉如意》第9回：“漏红漏白瓜子脸，不肥不胖苗条身。”<sup>\[泰兴\]</sup>  
 1. 【[漏嘴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_jy.md#漏嘴)】`leu6 jy3` <sup>[东台]</sup> 不留神透露了秘密。  
-1. 【[漏口风](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_keu_fon.md#漏口风)】`leu6 keu3 fon1` <sup>[兴化]</sup> 出言不慎，走漏了消息：有人～，说我俫单位不久要撤并。  
+1. 【[漏口风](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_keu_fon.md#漏口风)】`leu6 keu3 fon1` <small>/lɤ6 kʰɤ3 foŋ1/<sup>兴化</sup></small> 出言不慎，走漏了消息<sup>\[兴化\]</sup>：有人～，说我俫单位不久要撤并吖。<sup>\[兴化\]</sup>  
 1. 【[漏落](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_lah.md#漏落)】`leu6 lah` <small>/ləɪ1 lɑʔ/<sup>泰兴</sup></small> 遗漏<sup>\[泰兴\]</sup>：再点一遍数，防备有～<sup>\[泰兴\]</sup>｜各事人我总想到啊，就把他～掉啊/别的人我都考虑到了，只把他遗漏了<sup>\[泰兴\]</sup>  
 1. 【[漏笿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_lah.md#漏笿)】`leu6 lah8` <small>/ləɪ1 lɑʔ8/<sup>泰兴</sup></small> 农具之一。打场后筛粮去杂的竹编圆形有眼用具。<sup>\[泰兴\]</sup>  
-1. 【[漏眼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_ngaen.md#漏眼)】`leu6 ngaen3` <sup>[兴化]</sup> 避人的事情或珍藏的钱物被别人发现：你的钱漏啊小偷的眼，不捱偷才怪唻！  
+1. 【[漏眼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_ngaen.md#漏眼)】`leu6 ngaen3` <small>/lɤ6 ɛ̃3/<sup>兴化</sup></small> 避人的事情或珍藏的钱物被别人发现<sup>\[兴化\]</sup>：你的钱漏啊小偷的眼，不被偷才怪唻！<sup>\[兴化\]</sup>  
 1. 【[漏筛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_shae.md#漏筛)】`leu6 shae1` <sup>[如皋]</sup> 一种农用大眼筛。  
 1. 【[漏尿疤<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_xy_ba_r.md#漏尿疤<sub>儿</sub>)】`leu6 xy1 ba1 r` 藤壶（学名Balanus），是一种附着于海边岩石上的有着石灰质外壳的节肢动物，常形成密集的群落。  
 1. 【[漏子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/leu_zz.md#漏子)】`leu6 zz` <small>/ləɪ1 t͡sɿ/<sup>泰兴</sup></small> ① ［喻］漏洞、存在问题。<sup>\[东台\]</sup> ② 毛病，事故；破绽，漏洞。<sup>\[泰兴\]</sup>：出～。<sup>\[泰兴\]</sup>  
@@ -1305,7 +1305,7 @@
 1. 【[流里流气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_lii_lieu_qi.md#流里流气)】`lieu2 lii lieu2 qi5` <sup>[如东]</sup> 作风散漫油滑。  
 1. 【[流里流气的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_lii_lieu_qi.md#流里流气的)】`lieu2 lii lieu2 qi5 dii` <sup>[如皋]</sup> 二流子习气。  
 1. 【[流录谈](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_loh_taen.md#流录谈)】`lieu2 loh8 taen2` <sup>[东台]</sup> 指捧不上台面，私下里互相交谈的一些闲言碎语、不见经传的里巷故事、见闻：他过去到啊哪许喜欢～，现在实干。  
-1. 【[流碌大谈](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_loh_da_taen.md#流碌大谈)】`lieu2 loh8 da6 taen2` <sup>[兴化]</sup> 胡言乱语：请你少～，把人家说得五点六点的。  
+1. 【[流碌大谈](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_loh_da_taen.md#流碌大谈)】`lieu2 loh8 da6 taen2` <small>/liɤ2 lɔʔ8 ta6 tʰɛ̃2/<sup>兴化</sup></small> 胡言乱语<sup>\[兴化\]</sup>：请你少～，把人家说得五点六点的。<sup>\[兴化\]</sup>  
 1. 【[流氓](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_man.md#流氓)】`lieu2 man2` <sup>[如东]</sup> ① 原指无业游民，后来指不务正业、为非作歹的人。 ② 施行下流手段放刁、耍赖等恶劣行为：耍～。  
 1. 【[流鼻子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_pieh_zz.md#流鼻子)】`lieu2 pieh8 zz` <sup>[兴化]</sup> 流鼻涕：他一受凉就～。  
 1. 【[流泼大雨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_puh_da_y.md#流泼大雨)】`lieu2 puh7 da6 y3` <sup>[如东]</sup> 暴雨。  
@@ -1315,8 +1315,8 @@
 1. 【[流尸走](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_shr_zeu.md#流尸走)】`lieu2 shr1 zeu3` <sup>[如东]</sup> 民间的一种迷信传说。人死后，死尸在夜间会复活行走。  
 1. 【[流谈](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_taen.md#流谈)】`lieu2 taen2` <sup>[兴化]</sup> 不负责任的背后议论：他这些～你俫都不要听。  
 1. 【[流头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_teu.md#流头)】`lieu2 teu` <sup>[如东]</sup> 水的流量：沟里的～不小。  
+1. 【[琉球货](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_qieu_hu.md#琉球货)】`lieu2 qieu hu5` <small>/liɤ2 t͡ɕʰiɤ xo5/<sup>兴化</sup></small> 原指日本货，借指装潢或外观漂亮，但用料单薄，不经久耐用的商品。<sup>\[兴化\]</sup>  
 1. 【[琉球](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_qieu.md#琉球)】`lieu2 qieu2` <sup>[兴化]</sup> （借）形容物品样式小巧、美观，但不牢固耐用：这种美人肩的椅子～得凶哎！  
-1. 【[琉球货](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_qieu_hu.md#琉球货)】`lieu2 qieu2 hu5` <sup>[兴化]</sup> 原指日本货，借指装潢或外观漂亮，但用料单薄，不经久耐用的商品。  
 1. 【[留](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu.md#留)】`lieu2` <sup>[泰州]</sup> 任凭：伢儿大啊，有自己的想法，想管也管不了，你就～他去把。｜从今朝起，我不问你俫的事，～你俫去。  
 1. 【[留才](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_cae.md#留才)】`lieu2 cae2` <sup>[东台]</sup> 先天性的智力。这孩子～好，又勤奋，将来有出息！  
 1. 【[留茶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_cha.md#留茶)】`lieu2 cha2` <sup>[如皋]</sup> 出殡道中，亲友路祭。  
@@ -1344,9 +1344,9 @@
 1. 【[柳敬亭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_jien_tien.md#柳敬亭)】`lieu3 jien5 tien2` <sup>[东台]</sup> 东台人，明末清初我国一代评话宗师。本姓曹，原居南通余西场，后迁东台鹤落瑜曹家庄，取名永昌，字葵宇。擅长说楚汉、隋唐、水浒故事，说书技艺精湛。  
 1. 【[柳杉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_shaen.md#柳杉)】`lieu3 shaen1` <sup>[如东]</sup> 柳科植物柳杉，常绿大乔木。  
 1. 【[柳藤箱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_ten_xian.md#柳藤箱)】`lieu3 ten2 xian1` <sup>[东台]</sup> 用杞柳条编织的箱子。  
-1. 【[溜急](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_jieh.md#溜急)】`lieu6 jieh7` <sup>[兴化]</sup> 形容水流溢急：江水～，𠫓下去难生还。  
-1. 【[溜头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_teu.md#溜头)】`lieu6 teu2` <sup>[兴化]</sup> ① 急流的最前峰：那佛祖轻轻用力撑开，只见上～泱下一个死尸。（《西游记》九八） ② （借）指以往某些政治运动最激烈的时候：运动在～上，硬项就要吃亏。  
-1. 【[遛雀<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_jiah_r.md#遛雀<sub>儿</sub>)】`lieu6-5 jiah7 r` <sup>[兴化]</sup> 提着鸟笼到幽静的地方去散步。  
+1. 【[溜急](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_jieh.md#溜急)】`lieu6 jieh7` <small>/liɤ6 t͡ɕiəʔ7/<sup>兴化</sup></small> 形容水流湍急<sup>\[兴化\]</sup>：江水～，𠫓下去难生还。<sup>\[兴化\]</sup>  
+1. 【[溜头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_teu.md#溜头)】`lieu6 teu2` <small>/liɤ6 tʰɤ2/<sup>兴化</sup></small> ① 急流的最前峰<sup>\[兴化\]</sup>：那佛祖轻轻用力撑开，只见上～泱下一个死尸。（《西游记》九八）<sup>\[兴化\]</sup> ② （借）指以往某些政治运动最激烈的时候<sup>\[兴化\]</sup>：运动在～上，硬顶就要吃亏。<sup>\[兴化\]</sup>  
+1. 【[遛雀<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lieu_jiah_r.md#遛雀<sub>儿</sub>)】`lieu6 jiah7 r` <small>/liɤ5 t͡ɕʰiaʔ7 ɚ/<sup>兴化</sup></small> 提着鸟笼到幽静的地方去散步。<sup>\[兴化\]</sup>  
 1. 【[列祖列宗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lih_zv_lih_zon.md#列祖列宗)】`lih8 zv3 lih8 zon1` <sup>[东台]</sup> 历代的祖先。  
 1. 【[劣迹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lih_jieh.md#劣迹)】`lih8 jieh7` <sup>[东台]</sup> 恶劣的行迹。  
 1. 【[劣种](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lih_zhon.md#劣种)】`lih8 zhon3` <sup>[东台]</sup> （詈词）品质恶劣的人。  
@@ -1508,30 +1508,30 @@
 1. 【[楝树](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lin_shv.md#楝树)】`lin6 shv6` <small>/lĩ1 su1/<sup>泰兴</sup></small> ① 楝科植物苦楝，落叶乔木。<sup>\[如东\]</sup> ② 本地常见落叶乔木的一种。<sup>\[泰州\]</sup> ③ 多年生木本植物。乡间颇多，其叶、果皆苦不可尝，故有“苦楝”之说。<sup>\[泰兴\]</sup>  
 1. 【[楝树牛<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lin_shv_ngeu_r.md#楝树牛<sub>儿</sub>)】`lin6 shv6 ngeu2 r` <sup>[如东]</sup> 天牛科昆虫星天牛。  
 1. 【[敹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio.md#敹)】`lio1` <sup>[泰州]</sup> 大针粗缝：被单𠫓咖来啊，你同他～两针。｜你去拿个针把麻袋口～起来。  
-1. 【[㞠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio.md#㞠)】`lio2` <sup>[兴化]</sup> ① 男子的外生殖器。 ② 雄性驴、马等的外生殖器。原文作“屪”，《字汇·尸部》力宵切，“～，男阴名”：谚曰驴～子向东，马～子向西。  
-1. 【[㞠礓<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_jian_r.md#㞠礓<sub>儿</sub>)】`lio2 jian3 r` <sup>[兴化]</sup> 小便的贬义说法：射～。  
+1. 【[㞠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio.md#㞠)】`lio2` <small>/liɔ2/<sup>兴化</sup></small> ① 男子的外生殖器。\[兴化：《字汇·尸部》力宵切，“～，男阴名”。\] ② 雄性驴、马等的外生殖器。<sup>\[兴化\]</sup>：谚曰：驴～子向东，马～子向西。<sup>\[兴化\]</sup>  
+1. 【[㞠礓<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_jian_r.md#㞠礓<sub>儿</sub>)】`lio2 jian3 r` <small>/liɔ2 t͡ɕiaŋ3 ɚ/<sup>兴化</sup></small> 小便的贬义说法\[兴化：《兴化方言词典》作“尿礓儿”。\]：射～。<sup>\[兴化\]</sup>  
 1. 【[僚气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_qi.md#僚气)】`lio2 qi5` <sup>[兴化]</sup> （戏）官僚作风、官气：别看他官不大，～十足。  
 1. 【[嫽](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio.md#嫽)】`lio2` <sup>[泰州]</sup> 相互戏弄嬉闹：几个细小伙一蹾做块ㄦ，不是你～他，就是他～你，～得不好就哭，中觉都捱他俫吵掉啊。  
 1. 【[嫽嫽搭搭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_lio_daeh_daeh.md#嫽嫽搭搭)】`lio2 lio2 daeh7 daeh7` <sup>[泰州]</sup> 儿童之间相互戏弄嬉闹而斗殴的行为：你俫这些伢儿要玩就在做块儿好好的玩，不要～的，弄吖哭起来！  
 1. 【[嫽人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_ren.md#嫽人)】`lio2 ren2` <sup>[如皋]</sup> 见“嫽骚”。  
 1. 【[嫽人眼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_ren_ngaen.md#嫽人眼)】`lio2 ren2 ngaen3` <sup>[如皋]</sup> 能挑逗的眼睛。  
 1. 【[嫽骚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_so.md#嫽骚)】`lio2 so1` <sup>[如皋]</sup> 卖弄风情、挑逗异性。  
-1. 【[撩](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio.md#撩)】`lio2` <small>/liɔ2/<sup>兴化</sup>, /niɔ2/<sup>泰县</sup></small> ① 挑逗、戏弄<sup>\[兴化\]</sup>：他容易当真，覅～他。兴化词典作“嫽”，《广韵·萧韵》落萧切“～，相～戏也”。<sup>\[兴化\]</sup> ② 勾引。<sup>\[泰县\]</sup> ③ 通过言行挑逗以引发对方愤怒<sup>\[泰州\]</sup>：他这一刻ㄦ才稍微消啊点气，你不要再去～他发火。<sup>\[泰州\]</sup> ④ 挑逗以引发对方欲望<sup>\[泰州\]</sup>：他说戒烟就戒烟，几个吃烟的人天天～他，他也不睬。<sup>\[泰州\]</sup> ⑤ 通过暧昧言行勾引人<sup>\[泰州\]</sup>：外头谣言讲吖翻掉啊，说这个马马儿不一当，老是～你家先生。<sup>\[泰州\]</sup>  
+1. 【[撩](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio.md#撩)】`lio2` <small>/liɔ2/<sup>兴化</sup>, /niɔ2/<sup>泰县</sup></small> ① 挑逗、戏弄\[兴化：《兴化方言词典》作“嫽”。\]：他容易当真，覅～他。<sup>\[兴化\]</sup> ② 勾引。<sup>\[泰县\]</sup> ③ 通过言行挑逗以引发对方愤怒<sup>\[泰州\]</sup>：他这一刻ㄦ才稍微消啊点气，你不要再去～他发火。<sup>\[泰州\]</sup> ④ 挑逗以引发对方欲望<sup>\[泰州\]</sup>：他说戒烟就戒烟，几个吃烟的人天天～他，他也不睬。<sup>\[泰州\]</sup> ⑤ 通过暧昧言行勾引人<sup>\[泰州\]</sup>：外头谣言讲吖翻掉啊，说这个马马儿不一当，老是～你家先生。<sup>\[泰州\]</sup>  
 1. 【[撩拨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_buh.md#撩拨)】`lio2 buh7` <small>/liɔ2 pʊʔ7/<sup>如皋</sup>, /liɔ2 pʊʔ7/<sup>泰兴</sup></small> 撩拨。<sup>\[如皋\]</sup>\[泰兴：引逗，挑动；招惹；挑唆。\]：“老和尚还皮着脸～她几句，杜氏一句话也不来招揽。”（《初刻拍案惊奇》卷26）<sup>\[泰兴\]</sup>  
 1. 【[撩的搏狗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_dii_bah_geu.md#撩的搏狗)】`lio2 dii bah7 geu3` <small>/niɔ2 tiɪʔ pɑʔ7 kɤɯ3/<sup>泰县</sup></small> 勾引、引诱<sup>\[泰县\]</sup>：你又～的，把伢儿弄哭起来啊。<sup>\[泰县\]</sup>  
+1. 【[撩闲事](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_haen_shr.md#撩闲事)】`lio2 haen2 shr` <small>/liɔ2 xɛ̃2 sɿ/<sup>兴化</sup></small> 引起麻烦招来祸害\[兴化：《兴化方言词典》作“嫽闲事”，“闲”注xɛ˧˦-˦˦。\]：他甚的都好，就是喝咖酒容易～。<sup>\[兴化\]</sup>  
 1. 【[撩金（筋）](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_jien.md#撩金（筋）)】`lio2 jien1` <sup>[如皋]</sup> 猪舌。  
-1. 【[撩金](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_jien.md#撩金)】`lio2 jien1` <small>/liɔ2 t͡ɕin1/<sup>兴化</sup>, /liɔ2 t͡ɕiəŋ1/<sup>如皋</sup></small> ① 猪舌。本作“筋”，改为“金”吉语。<sup>\[如皋\]</sup> ② 猪舌。也称“口条”。<sup>\[兴化\]</sup>  
-1. 【[撩轻摸重](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_qien_mah_chon.md#撩轻摸重)】`lio2 qien1 mah8 chon6` <sup>[兴化]</sup> ① 因挑逗而受到还击。 ② 因惹哭了孩子，自觉难堪：你覅～的，把他惹哭咖难为情吖！  
+1. 【[撩金](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_jien.md#撩金)】`lio2 jien1` <small>/liɔ2 t͡ɕin1/<sup>兴化</sup>, /liɔ2 t͡ɕiəŋ1/<sup>如皋</sup></small> ① 猪舌。本作“筋”，改为“金”吉语。<sup>\[如皋\]</sup> ② 猪舌。\[兴化：东南部分村镇语。也称“口条”。\]  
+1. 【[撩轻摸重](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_qien_mah_chon.md#撩轻摸重)】`lio2 qien1 mah8 chon6` <small>/liɔ2 t͡ɕʰin1 maʔ8 t͡sʰoŋ6/<sup>兴化</sup></small> ① 因挑逗而受到还击。<sup>\[兴化\]</sup> ② 因惹哭了孩子，自觉难堪<sup>\[兴化\]</sup>：你覅～的，把他惹哭咖难为情吖！<sup>\[兴化\]</sup>  
 1. 【[撩浅](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_qin.md#撩浅)】`lio2 qin3` <sup>[东台]</sup> 在老河道清除淤泥，使河水由浅变深，流得更畅通：这条河～后，老百姓都说好。  
 1. 【[撩人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_ren.md#撩人)】`lio2 ren2` 以色诱人，勾引人<sup>\[泰州\]</sup>：这马马儿随她怎吖～，你不睬她就是唻。<sup>\[泰州\]</sup>  
 1. 【[撩事](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_shr.md#撩事)】`lio2 shr6` <small>/niɔ2 sɿ1/<sup>泰县</sup></small> ① 惹事<sup>\[泰县\]</sup>：请你不要到这块来～。<sup>\[泰县\]</sup> ② 挑起争执<sup>\[泰州\]</sup>：这家伙以后肯定还要～，你不睬他，时间一长，他就无趣唻。<sup>\[泰州\]</sup>｜你在这块看书看得好好的，你不要去～。<sup>\[泰州\]</sup>  
 1. 【[撩事拰口](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_shr_nien_keu.md#撩事拰口)】`lio2 shr6 nien3 keu3` <sup>[泰州]</sup> 故意挑衅、惹出事端而引发起争执，多被用于形容儿童间的相互争执：你这个做哥哥的是怎吖做的啊，不带住几个小的做块儿好好的玩，反而在家里～，吵得大人不得一刻儿安逸。  
 1. 【[撩骚眼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_so_ngaen.md#撩骚眼)】`lio2 so ngaen3` <sup>[东台]</sup> 引逗的眼神；媚眼。  
-1. 【[撩骚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_so.md#撩骚)】`lio2 so1` <sup>[兴化]</sup> 勾引、调戏：对小伙子的挑逗和～，她毫不动心。  
+1. 【[撩骚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_so.md#撩骚)】`lio2 so1` <small>/liɔ2 sɔ1/<sup>兴化</sup></small> 勾引、调戏\[兴化：《兴化方言词典》作“嫽骚”。\]：对小伙子的挑逗和～，她毫不动心。<sup>\[兴化\]</sup>  
 1. 【[撩他说](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_ta_shuh.md#撩他说)】`lio2 ta1 shuh7` <sup>[东台]</sup> 挑逗别人说某种话。  
-1. 【[撩闲事](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_xiaen_shr.md#撩闲事)】`lio2 xiaen2 shr6` <sup>[兴化]</sup> 引起麻烦招来祸害：他甚的都好，就是喝咖酒容易～。  
 1. 【[敹裁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_cae.md#敹裁)】`lio2-1 cae` <sup>[东台]</sup> 缝补鞋子等衣物。  
-1. 【[橑檐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_in.md#橑檐)】`lio2 in2` <small>/liɔ2 iɪ̃2/<sup>兴化</sup>, /liɔ2 ĩ2/<sup>如皋</sup></small> ① 榛，橡。<sup>\[如皋\]</sup> ② 屋檐。<sup>\[如皋\]</sup> ③ 伸出檐墙的椽子<sup>\[兴化\]</sup>：～条子（横钉在檐口椽下的木条）。橑，《集韵·萧韵》怜萧切<sup>\[兴化\]</sup>｜椽也。<sup>\[兴化\]</sup>  
+1. 【[橑檐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_in.md#橑檐)】`lio2 in2` <small>/liɔ2 iɪ̃2/<sup>兴化</sup>, /liɔ2 ĩ2/<sup>如皋</sup></small> ① 榛，橡。<sup>\[如皋\]</sup> ② 屋檐。<sup>\[如皋\]</sup> ③ 伸出檐墙的椽子\[兴化：橑，《集韵·萧韵》怜萧切：椽也。\]：～条子（横钉在檐口椽下的木条）。<sup>\[兴化\]</sup>  
 1. 【[燎浆大泡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_jian_da_po.md#燎浆大泡)】`lio2 jian1 da6 po5` <small>/liɔ2 t͡ɕiaŋ1 ta6 pʰɔ5/<sup>兴化</sup></small> ① 皮肤由于受灼、烫而起的水泡。<sup>\[兴化\]</sup> ② 因为火伤或者烫伤而在皮肤表面形成的较大水泡<sup>\[泰州\]</sup>：她传水的时候，茶瓶胆陡然的炸掉啊，膀子上捱透水烫吖几个～。<sup>\[泰州\]</sup>  
 1. 【[聊表](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_bio.md#聊表)】`lio2 bio3` <small>/liɔ2 piɔ3/<sup>如皋</sup></small> 大体、稍微、粗略<sup>\[如皋\]</sup><sup>\[泰州\]</sup>：我把书～翻吖下子，写得不错。<sup>\[如皋\]</sup>｜他在会上～说咖几句。<sup>\[泰州\]</sup>｜来不洎啊，你把衣裳～烫啊子。<sup>\[泰州\]</sup>  
 1. 【[聊表<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_bio_r.md#聊表<sub>儿</sub>)】`lio2 bio3 r` <sup>[兴化]</sup> 约略地：我跟他～说咖几句，不曾深谈。  
@@ -1547,12 +1547,12 @@
 1. 【[了牌](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_pae.md#了牌)】`lio3 pae2` <sup>[如东]</sup> 最后一副牌：输家成～。  
 1. 【[了败星](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_pae_xien.md#了败星)】`lio3 pae6 xien1` <sup>[如东]</sup> 挥霍无度、不聚钱财的人。  
 1. 【[了薄小](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_pah_xio.md#了薄小)】`lio3 pah8 xio3` <sup>[泰县]</sup> 最后一名。  
-1. 【[了期](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_qi.md#了期)】`lio3 qi1` <sup>[兴化]</sup> 事情完结的日子：“……我才说是这一案欠命的案定了，还有别的案子呢！我知道哪天是～……”（《老残游记》二·七）  
+1. 【[了期](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_qi.md#了期)】`lio3 qi1` <small>/liɔ3 t͡ɕʰi1/<sup>兴化</sup></small> 事情完结的日子<sup>\[兴化\]</sup>：“……我才说是这一案欠命的案定了，还有别的案子呢！我知道哪一天是～……”（《老残游记》二·七）<sup>\[兴化\]</sup>  
 1. 【[了手](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_sheu.md#了手)】`lio3 sheu3` <small>/liɔ3 sɤ3/<sup>兴化</sup>, /liɔ3 ɕiɤɯ3/<sup>泰兴</sup></small> 办完；了结。<sup>\[东台\]</sup><sup>\[泰兴\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup>：如果不快刀斩乱麻，箇桩事没得～。<sup>\[泰兴\]</sup>｜张家的活计还有三天～。<sup>\[兴化\]</sup>｜“……我又不是个丫头，把我关在家里，何日是个～……”（《红楼梦》四八）<sup>\[兴化\]</sup>｜等我把这桩事了啊手，就陪你出去玩。<sup>\[泰州\]</sup>  
-1. 【[了首尾](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_sheu_vei.md#了首尾)】`lio3 sheu3 vei3` <small>/liɔ3 sɤ3 uəi3/<sup>兴化</sup>, /niɔ3 sɤɯ3 ʋəɪ3/<sup>泰县</sup></small> ① 指完成对子女的责任。<sup>\[东台\]</sup> ② 给儿女办完婚事<sup>\[兴化\]</sup>：我还有小儿子结婚一桩大事，就全部～啊。<sup>\[兴化\]</sup> ③ 完成了培育子女的事。<sup>\[泰县\]</sup> ④ 做好最后的事，特指完成为父母送终、替儿子娶亲、送女儿出嫁三大任务。<sup>\[泰州\]</sup>  
+1. 【[了首尾](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_sheu_vei.md#了首尾)】`lio3 sheu3 vei3` <small>/liɔ3 sɤ3 uəi3/<sup>兴化</sup>, /niɔ3 sɤɯ3 ʋəɪ3/<sup>泰县</sup></small> ① 指完成对子女的责任。<sup>\[东台\]</sup> ② 给儿女办完婚事\[兴化：《兴化方言词典》“尾”注轻声。\]：我还有小儿子结婚一桩大事，就全部～啊。<sup>\[兴化\]</sup> ③ 完成了培育子女的事。<sup>\[泰县\]</sup> ④ 做好最后的事，特指完成为父母送终、替儿子娶亲、送女儿出嫁三大任务。<sup>\[泰州\]</sup>  
 1. 【[了微<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_vei_r.md#了微<sub>儿</sub>)】`lio3 vei2 r` <sup>[如东]</sup> 稍微：～晚点。  
-1. 【[了戏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_xi.md#了戏)】`lio3 xi5` <small>/liɔ3 ɕi5/<sup>兴化</sup></small> ① 完了<sup>\[兴化\]</sup>：～！皮五辣子今日是非打肉不可了……（扬说《皮五辣子打肉》三）<sup>\[兴化\]</sup> ② “死”的隐语<sup>\[兴化\]</sup>：老王三～啊。<sup>\[兴化\]</sup> ③ 事情已经结束，再努力已经没有意义了<sup>\[泰州\]</sup>：他俫过啊今朝晚上还不交钱的话，他看中的这个房子也就～唻。<sup>\[泰州\]</sup>｜李校长调啊走啊，他加伢儿上泰中的事怕的要～唻。<sup>\[泰州\]</sup>  
-1. 【[尥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio.md#尥)】`lio6` <small>/liɔ6/<sup>兴化</sup>, /liɔ1/<sup>泰兴</sup></small> ① 以足钩人使跌。《吴下方言考》“案～，斜舒足钩倒人也。吴中谓舒足钩人曰～。”<sup>\[兴化\]</sup> ② 互相打斗<sup>\[兴化\]</sup>：有种过来～一交。<sup>\[兴化\]</sup> ③ 大步走<sup>\[兴化\]</sup>：他走起路来两条长腿直～。<sup>\[兴化\]</sup> ④ 大步迅速走路<sup>\[泰州\]</sup>：他俫少年人～起来快得狠。<sup>\[泰州\]</sup>｜大个子在前头直～，一刻ㄦ工夫就望不到他人唻。<sup>\[泰州\]</sup> ⑤ 指牲口用后腿向后踢<sup>\[泰兴\]</sup>  
+1. 【[了戏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_xi.md#了戏)】`lio3 xi5` <small>/liɔ3 ɕi5/<sup>兴化</sup></small> ① 完了<sup>\[兴化\]</sup>：～！皮五辣子今日是非打肉不可了……（扬说：《皮五辣子打肉》三）<sup>\[兴化\]</sup> ② “死”的隐语<sup>\[兴化\]</sup>：老王三～啊。<sup>\[兴化\]</sup> ③ 事情已经结束，再努力已经没有意义了<sup>\[泰州\]</sup>：他俫过啊今朝晚上还不交钱的话，他看中的这个房子也就～唻。<sup>\[泰州\]</sup>｜李校长调啊走啊，他加伢儿上泰中的事怕的要～唻。<sup>\[泰州\]</sup>  
+1. 【[尥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio.md#尥)】`lio6` <small>/liɔ6/<sup>兴化</sup>, /liɔ1/<sup>泰兴</sup></small> ① 以足钩人使跌\[兴化：《吴下方言考》：“案～，斜舒足钩倒人也。吴中谓舒足钩人曰～。”\] ② 互相打斗<sup>\[兴化\]</sup>：有种过来～一交。<sup>\[兴化\]</sup> ③ 大步走\[兴化：《兴化方言词典》作“蹽”。\]：他走起路来两条长腿直～。<sup>\[兴化\]</sup> ④ 大步迅速走路<sup>\[泰州\]</sup>：他俫少年人～起来快得狠。<sup>\[泰州\]</sup>｜大个子在前头直～，一刻ㄦ工夫就望不到他人唻。<sup>\[泰州\]</sup> ⑤ 指牲口用后腿向后踢<sup>\[泰兴\]</sup>  
 1. 【[尥脚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_jiah.md#尥脚)】`lio6 jiah7` <sup>[如皋]</sup> 腿脚不住的踢动。  
 1. 【[尥脚<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_jiah_r.md#尥脚<sub>儿</sub>)】`lio6 jiah7 r` <small>/liɔ1 t͡ɕia˞7/<sup>如皋</sup></small> ① 走路时，脚腿向前一甩一甩的样子。<sup>\[如东\]</sup> ② 走路时脚腿甩动的人。<sup>\[如东\]</sup> ③ 走路时腿脚向前时好像踢动，或指这种人。<sup>\[如皋\]</sup> ④ 小儿麻痹症患者。<sup>\[如皋\]</sup>  
 1. 【[尥脚子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_jiah_zz.md#尥脚子)】`lio6 jiah7 zz` <small>/liɔ1 t͡ɕiɑʔ7 t͡sɿ/<sup>泰兴</sup></small> 因腿疾而致走路不稳的样子。<sup>\[泰兴\]</sup>  
@@ -1565,7 +1565,7 @@
 1. 【[撂潮头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_cho_teu.md#撂潮头)】`lio6 cho2 teu2` <sup>[如东]</sup> 利用潮水涨落时间下海捕捞鱼虾，叫撂潮头。  
 1. 【[撂担子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_daen_zz.md#撂担子)】`lio6 daen5 zz` ① 甩手不干。<sup>\[东台\]</sup> ② 比喻因某种原因放弃自己应负的职责<sup>\[泰州\]</sup>：你说你俫科长最近同上头不泻意，～不搝啊。<sup>\[泰州\]</sup>  
 1. 【[撂𬙙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_fan.md#撂𬙙)】`lio6 fan1` <sup>[如东]</sup> 渔民下海去把𬙙（上罒下方，渔网）中的鱼虾取回来。  
-1. 【[撂风汛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_fon_xien.md#撂风汛)】`lio6 fon1 xien5` <sup>[兴化]</sup> 深秋以来因冷空气入侵带来的大风。也说“掼风汛”：马上～，外出要多带衣装  
+1. 【[撂风汛](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_fon_xien.md#撂风汛)】`lio6 fon1 xien5` <small>/liɔ6 foŋ1 ɕin5/<sup>兴化</sup></small> 深秋以来因冷空气入侵带来的大风。\[兴化：也说“掼风汛”。\]：马上～，外出要多带衣裳。<sup>\[兴化\]</sup>  
 1. 【[撂跟头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_gen_teu.md#撂跟头)】`lio6 gen1 teu` <sup>[如皋]</sup> 摔跟头。  
 1. 【[撂糕](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_go.md#撂糕)】`lio6 go1` <sup>[如东]</sup> 一种民间风俗。建造新屋上正梁时，木匠和瓦匠踩着放在中柱梁上的梯子向上爬，一面说富贵，一面撂糕，表示全家和美发达。  
 1. 【[撂下脸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_ha_lin.md#撂下脸)】`lio6 ha6 lin3` <sup>[泰州]</sup> 因生气或不满而突现冷峻或冷漠脸色：今朝子不晓得他～来是同哪一个？  
@@ -1585,16 +1585,15 @@
 1. 【[撂掉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_tio.md#撂掉)】`lio6 tio6` ① 抛弃，丢掉。<sup>\[如东\]</sup>：把它～啊吧。<sup>\[如东\]</sup> ② 丢掉、甩掉、抛弃。<sup>\[东台\]</sup>  
 1. 【[撂桶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_ton.md#撂桶)】`lio6 ton3` <sup>[如东]</sup> 工具。木桶两边的耳子和底部各系两根绳索，两人抓着绳索，向后晃动，兜水后，向前泼出。这种桶，叫撂桶。  
 1. 【[撂转<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_zhun_r.md#撂转<sub>儿</sub>)】`lio6 zhun5 r` <sup>[如东]</sup> 转儿是一种筹码，表示一圈。打牌时，撂一个转儿表示打了一圈，计算进程。  
-1. 【[撂嘴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_zuei.md#撂嘴)】`lio6 zuei3` <sup>[兴化]</sup> ① 逗嘴。 ② 饶舌：打话～；抢话～。  
+1. 【[撂嘴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_zuei.md#撂嘴)】`lio6 zuei3` <small>/liɔ6 t͡suəi3/<sup>兴化</sup></small> ① 逗嘴。<sup>\[兴化\]</sup> ② 饶舌<sup>\[兴化\]</sup>：打话～<sup>\[兴化\]</sup>｜抢话～。<sup>\[兴化\]</sup>  
 1. 【[撂子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_zz.md#撂子)】`lio6 zz` <sup>[东台]</sup> 有长柄的木质或塑料舀子，通常用于舀粪浇粪。  
-1. 【[料](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio.md#料)】`lio6` <small>/liɔ6/<sup>兴化</sup>, /niɔ1/<sup>泰县</sup></small> ① 为人处世的心机<sup>\[兴化\]</sup>：这个婆娘没得～，家里的事在外乱说。<sup>\[兴化\]</sup> ② 锯齿左右做斜的程度称～，它的大小决定解缝的大小。<sup>\[兴化\]</sup> ③ 粗粗地缝纫<sup>\[泰县\]</sup>：把麻袋～缝好。<sup>\[泰县\]</sup> ④ 可预测的不好结果<sup>\[泰州\]</sup>：人家不曾打借条，他就把钱借出去啊，你说他哿有～唻。<sup>\[泰州\]</sup>｜这种不得～东西，把伢儿的学费都赌啊输掉啊。<sup>\[泰州\]</sup>  
+1. 【[料](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio.md#料)】`lio6` <small>/liɔ6/<sup>兴化</sup>, /niɔ1/<sup>泰县</sup></small> ① 为人处世的心机<sup>\[兴化\]</sup>：这个婆娘没得～，家里的事在外乱说。<sup>\[兴化\]</sup> ② 锯齿左右微斜的程度称～，它的大小决定锯缝的大小。<sup>\[兴化\]</sup> ③ 粗粗地缝纫<sup>\[泰县\]</sup>：把麻袋～缝好。<sup>\[泰县\]</sup> ④ 可预测的不好结果<sup>\[泰州\]</sup>：人家不曾打借条，他就把钱借出去啊，你说他哿有～唻。<sup>\[泰州\]</sup>｜这种不得～东西，把伢儿的学费都赌啊输掉啊。<sup>\[泰州\]</sup>  
 1. 【[料酒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_jieu.md#料酒)】`lio6 jieu3` <sup>[如东]</sup> 在劳动过程中，上午10时和下午3时，吃一餐酒菜，叫料酒。  
 1. 【[料摸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_mah.md#料摸)】`lio6 mah8` 预测<sup>\[泰州\]</sup>：你说他哿有点儿～，出差不把钱带啊足咖，弄吖天天吃方便面。<sup>\[泰州\]</sup>｜你怎吖也没得～的，这种大事就敢交把小年轻去弄。<sup>\[泰州\]</sup>  
 1. 【[料峭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_qio.md#料峭)】`lio6 qio` <small>/niɔ1 t͡ɕʰiɔ/<sup>泰县</sup></small> 身材瘦而高<sup>\[泰县\]</sup>：这个人长得～唻。<sup>\[泰县\]</sup>  
 1. 【[料勺](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_shah.md#料勺)】`lio6 shah8` <small>/liɔ1 saʔ8/<sup>如皋</sup>, /niɔ1 sɑʔ8/<sup>泰县</sup></small> ① 农具。圆桶形，木制，高12厘米，口径26厘米，底径24厘米，柄长160厘米。主要用来舀粪、舀水。<sup>\[如东\]</sup> ② 舀粪的有长柄的木勺。<sup>\[如皋\]</sup> ③ 舀粪的木勺。<sup>\[泰县\]</sup>  
-1. 【[料作](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_zah.md#料作)】`lio6 zah` <small>/liɔ6 t͡saʔ/<sup>兴化</sup></small> ① 材料<sup>\[兴化\]</sup>：你要我替你打家具，自己把～拿过来。<sup>\[兴化\]</sup> ② 建房、制作家具等所用的大小原木、木方等原料。<sup>\[泰州\]</sup>  
-1. 【[料张](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_zhan.md#料张)】`lio6 zhan1` <small>/liɔ1 t͡sɑŋ1/<sup>泰兴</sup></small> 准备采用的材料，多指半成品的木料。<sup>\[泰兴\]</sup>  
-1. 【[料子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_zz.md#料子)】`lio6 zz` <small>/liɔ6 t͡sɿ/<sup>兴化</sup>, /liɔ1 t͡sɿ/<sup>泰兴</sup>, /niɔ1 t͡se/<sup>泰县</sup></small> ① 材料。<sup>\[如东\]</sup> ② ［喻］材料，人才。<sup>\[东台\]</sup> ③ 特指毛料<sup>\[兴化\]</sup>：～西装；～大衣。<sup>\[兴化\]</sup> ④ 舀粪便的勺子。<sup>\[泰县\]</sup> ⑤ 做衣服的材料。<sup>\[泰州\]</sup> ⑥ 特指毛纺布料。<sup>\[泰州\]</sup> ⑦ 布料或其它准备制作成品的材料。<sup>\[泰兴\]</sup>  
+1. 【[料张](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_zhan.md#料张)】`lio6 zhan` <small>/liɔ6 t͡saŋ/<sup>兴化</sup>, /liɔ1 t͡sɑŋ/<sup>泰兴</sup></small> ① 准备采用的材料，多指半成品的木料。<sup>\[泰兴\]</sup> ② 材料<sup>\[兴化\]</sup>：你要我替你打家具，自己把～拿过来。<sup>\[兴化\]</sup> ③ 建房、制作家具等所用的大小原木、木方等原料。<sup>\[泰州\]</sup>  
+1. 【[料子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio_zz.md#料子)】`lio6 zz` <small>/liɔ6 t͡sɿ/<sup>兴化</sup>, /liɔ1 t͡sɿ/<sup>泰兴</sup>, /niɔ1 t͡se/<sup>泰县</sup></small> ① 材料。<sup>\[如东\]</sup> ② ［喻］材料，人才。<sup>\[东台\]</sup> ③ 特指毛料<sup>\[兴化\]</sup>：～西装<sup>\[兴化\]</sup>｜～大衣。<sup>\[兴化\]</sup> ④ 舀粪便的勺子。<sup>\[泰县\]</sup> ⑤ 做衣服的材料。<sup>\[泰州\]</sup> ⑥ 特指毛纺布料。<sup>\[泰州\]</sup> ⑦ 布料或其它准备制作成品的材料。<sup>\[泰兴\]</sup>  
 1. 【[𩻻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lio.md#𩻻)】`lio6` <sup>[东台]</sup> 䱗鱼：白～。  
 1. 【[了](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo.md#了)】`lo, ngo, go` <small>/lɔ/<sup>泰兴</sup></small> 助词，相当于现代汉语“了2”。读音因前字韵尾而不同。<sup>\[泰兴\]</sup>：“吃咖啦？”“吃咖～（lo）”<sup>\[泰兴\]</sup>  
 1. 【[恅愺](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_co.md#恅愺)】`lo1 co` <sup>[如皋]</sup> 物品脏而混杂。  
@@ -1693,15 +1692,15 @@
 1. 【[老把师](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_ba_shr.md#老把师)】`lo3 ba5 shr1` <sup>[东台]</sup> 指某种行业里实践经验丰富的老把式。  
 1. 【[老八十](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_baeh_sheh.md#老八十)】`lo3 baeh7 sheh8` <small>/lɔ3 peʔ7 səʔ8/<sup>如皋</sup>, /lɔ3 pæʔ7 səʔ8/<sup>泰兴</sup></small> ① 贬指的老年女性。有蛮缠的含义。<sup>\[如皋\]</sup> ② 泛指年龄大的女人。<sup>\[泰兴\]</sup>  
 1. 【[老八太](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_baeh_tae.md#老八太)】`lo3 baeh7 tae5` <sup>[东台]</sup> 老年女子。  
-1. 【[老板姑娘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_baen_gv_nian.md#老板姑娘)】`lo3 baen gv1 nian` <small>/lɔ3 pɛ̃ ku1 liaŋ/<sup>兴化</sup></small> 老板的女儿<sup>\[兴化\]</sup>：“有家小哩，连家店，有老板奶奶，有～，你问做啥？”（《武松》八）<sup>\[兴化\]</sup>  
 1. 【[老班](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_baen.md#老班)】`lo3 baen1` <small>/lɔ3 pẽ1/<sup>如皋</sup></small> ① 长辈。<sup>\[如东\]</sup> ② 前辈。<sup>\[如东\]</sup> ③ 长辈、前辈。<sup>\[如皋\]</sup>  
 1. 【[老班的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_baen_dii.md#老班的)】`lo3 baen1 dii` 长辈们  
 1. 【[老班老腔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_baen_lo_qian.md#老班老腔)】`lo3 baen1 lo3 qian1` <small>/lɔ3 pɛ̃1 lɔ3 t͡ɕʰiɑŋ1/<sup>泰兴</sup></small> 老三老四的样子。<sup>\[泰兴\]</sup>  
 1. 【[老板](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_baen.md#老板)】`lo3 baen3` <small>/lɔ3 pɛ̃3/<sup>兴化</sup>, /lɔ3 pẽ3/<sup>如皋</sup></small> ① 自己拥有资本的人。<sup>\[如东\]</sup> ② 企业单位的主管。<sup>\[如东\]</sup> ③ 妻子对丈夫的称呼。<sup>\[如东\]</sup> ④ 家长、丈夫。<sup>\[如皋\]</sup> ⑤ 职业尊称。<sup>\[如皋\]</sup> ⑥ 业主；<sup>\[东台\]</sup> ⑦ 也指丈夫。<sup>\[东台\]</sup> ⑧ 旧时长工称自己服役的家主<sup>\[兴化\]</sup>：～家。<sup>\[兴化\]</sup> ⑨ 而今某些部门、单位的员工背称领导人<sup>\[兴化\]</sup>：大～；二～。<sup>\[兴化\]</sup> ⑩ 丈夫<sup>\[兴化\]</sup>：……有个人家姓李，～在外做官，原配妻子得病死了……（兴文：《石头星与灯草屋》）<sup>\[兴化\]</sup>  
 1. 【[老板板](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_baen_baen.md#老板板)】`lo3 baen3 baen3` <small>/nɔ3 pɛ̃3 pɛ̃3/<sup>泰县</sup></small> ① 不随和，不灵活。<sup>\[如东\]</sup>：见到客人，不要～的。<sup>\[如东\]</sup> ② 不活络，不随和：小杨天天天一，没得一点儿笑。<sup>\[泰县\]</sup>  
 1. 【[老板板的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_baen_baen_dii.md#老板板的)】`lo3 baen3 baen3 dii` <sup>[如皋]</sup> 责语。指毫不谦让、固执古板的样子。  
+1. 【[老板姑娘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_baen_gv_nian.md#老板姑娘)】`lo3 baen3 gv1 nian` <small>/lɔ3 pɛ̃3 ku1 liaŋ/<sup>兴化</sup></small> 老板的女儿\[兴化：《兴化方言词典》“板”注轻声。\]：“有家小哩，连家店，有老板奶奶，有～，你问做啥？”（《武松》八）<sup>\[兴化\]</sup>  
 1. 【[老板老腔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_baen_lo_qian.md#老板老腔)】`lo3 baen3 lo3 qian1` <sup>[如东]</sup> 装着很有架势地跟人说话：这个人一的，不好说话。  
-1. 【[老板奶奶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_baen_nae_nae.md#老板奶奶)】`lo3 baen3 nae3 nae` <small>/lɔ3 pɛ̃ lɛ3 lɛ/<sup>兴化</sup></small> ① 老板的妻子。\[兴化：也称“老板娘子”。\] ② 雇主之妻，老板娘<sup>\[泰州\]</sup>：你家～拟作才三十多岁的人。<sup>\[泰州\]</sup>  
+1. 【[老板奶奶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_baen_nae_nae.md#老板奶奶)】`lo3 baen3 nae3 nae` <small>/lɔ3 pɛ̃3 lɛ3 lɛ/<sup>兴化</sup></small> ① 老板的妻子。\[兴化：也称“老板娘子”。《兴化方言词典》“板”注轻声。\] ② 雇主之妻，老板娘<sup>\[泰州\]</sup>：你家～拟作才三十多岁的人。<sup>\[泰州\]</sup>  
 1. 【[老板娘子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_baen_nian_zz.md#老板娘子)】`lo3 baen3 nian2 zz` <small>/lɔ3 pɛ̃3 liaŋ2 t͡sɿ/<sup>兴化</sup></small> 老板的妻子。\[兴化：同“老板奶奶”。\]  
 1. 【[老剥皮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_bah_pi.md#老剥皮)】`lo3 bah7 pi2` <sup>[兴化]</sup> ① 骂牲畜的话。 ② （戏）骂老而油滑的男子。  
 1. 【[老驳酒](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lo_bah_jieu.md#老驳酒)】`lo3 bah7 jieu3` <sup>[如东]</sup> 一种米酒，淡白色，浓度较低。  
@@ -2274,7 +2273,7 @@
 1. 【[啰唣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_zo.md#啰唣)】`lu2 zo5` ① 吵闹骚扰<sup>\[泰州\]</sup>：妈妈岁数大啊，吃不消你俫～唻。<sup>\[泰州\]</sup> ② 内心烦躁不安的状态<sup>\[泰州\]</sup>：他这两天心里～得很，做事𠫓头落尾的。<sup>\[泰州\]</sup>  
 1. 【[箩](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu.md#箩)】`lu2` <small>/lɤɯ2/<sup>泰兴</sup></small> ① 容器。竹篾或柳条编成，圆口方底，无盖，无环。体积较大。可盛谷物或其他物资。<sup>\[如东\]</sup> ② 竹器。大多方底圆口，常用来装米谷之类。<sup>\[泰兴\]</sup>  
 1. 【[箩座](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_cu.md#箩座)】`lu2 cu6` <sup>[如东]</sup> 一种筛小麦屑的工具。木制，长方形，似柜。柜中搁置一张长方形的箩筛，将磨过的小麦放在里面，通过人工踩动踏板，拍打木桩，将小麦糏筛下来。  
-1. 【[箩底砖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_di_zhun.md#箩底砖)】`lu2 di3 zhun1` <small>/lo2 təi3 t͡sũ1/<sup>兴化</sup>, /lʊ2 tʝ3 t͡sʊ̃1/<sup>如皋</sup>, /lɤɯ2 t͡ɕʝ3 t͡sʊ̃1/<sup>泰兴</sup></small> ① 正方形的黏土砖。<sup>\[兴化\]</sup> ② 铺地大方砖，形如箩底。<sup>\[如皋\]</sup> ③ 一种专门用于铺地的正方形砖头，边长30厘米左右，厚度小于墙砖，类似今日地面砖，大小似箩底，故名。<sup>\[泰州\]</sup> ④ 一种正方形的大砖块，多用于铺地，等同于今地面砖。<sup>\[泰兴\]</sup>  
+1. 【[箩底砖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_di_zhun.md#箩底砖)】`lu2 di3 zhun1` <small>/lo2 təi3 t͡sũ1/<sup>兴化</sup>, /lʊ2 tʝ3 t͡sʊ̃1/<sup>如皋</sup>, /lɤɯ2 t͡ɕʝ3 t͡sʊ̃1/<sup>泰兴</sup></small> ① 正方形的黏土砖。\[兴化：《兴化方言词典》作“罗底砖”。\] ② 铺地大方砖，形如箩底。<sup>\[如皋\]</sup> ③ 一种专门用于铺地的正方形砖头，边长30厘米左右，厚度小于墙砖，类似今日地面砖，大小似箩底，故名。<sup>\[泰州\]</sup> ④ 一种正方形的大砖块，多用于铺地，等同于今地面砖。<sup>\[泰兴\]</sup>  
 1. 【[箩方](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_fan.md#箩方)】`lu2 fan1` <sup>[如东]</sup> 一种方砖，形似箩底，一般用于铺设地面。  
 1. 【[箩脚行](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_jiah_han.md#箩脚行)】`lu2 jiah7 han2` <sup>[如皋]</sup> 旧时的搬运业，主营挑担、抬杠、推车，兼收殡葬。  
 1. 【[箩筐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_kuan.md#箩筐)】`lu2 kuan1` <sup>[如东]</sup> 用柳条编成的筐。  
@@ -2304,8 +2303,8 @@
 1. 【[罗躁](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_zo.md#罗躁)】`lu2 zo5` <small>/no2 t͡sɔ5/<sup>泰县</sup></small> 找麻烦<sup>\[泰县\]</sup>：你不要～人。<sup>\[泰县\]</sup>  
 1. 【[罗躁人](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_zo_ren.md#罗躁人)】`lu2 zo5 ren2` <sup>[东台]</sup> 提出很多麻烦事，令人烦躁。  
 1. 【[脶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu.md#脶)】`lu2` <small>/lo2/<sup>兴化</sup></small> 手指纹，特指螺旋形手指纹。<sup>\[兴化\]</sup><sup>\[泰州\]</sup>\[如东：或脚趾、脚掌上的圆形纹路。脶歌：“一脶巧，二脶拙，三脶骑马看田案，四脶中，五脶空，六脶帮人做长工，七脶会烧盐，八脶会种田，九脶捏金锁，十脶十𡊄箕，到老不正气。”\]：儿歌：一～巧，二～拙，三～四～扒笔算……<sup>\[兴化\]</sup>｜两个手上八个～。<sup>\[泰州\]</sup>  
-1. 【[脶印](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_ien.md#脶印)】`lu2 ien5` <small>/lo2 in5/<sup>兴化</sup>, /lɤɯ2 iŋ5/<sup>泰兴</sup>, /no2 iŋ5/<sup>泰县</sup></small> ① 手指纹留在纸面上的痕迹。也叫手印。<sup>\[如东\]</sup>：合同上有～。<sup>\[如东\]</sup> ② 用手指头上脶纹沾印泥盖的印，有时可代私章用。<sup>\[东台\]</sup> ③ 手印。<sup>\[兴化\]</sup> ④ 手指印。<sup>\[泰县\]</sup><sup>\[泰兴\]</sup> ⑤ 指纹印记，画押时常用拇指或食指蘸印油在文件上按下，以代替本人印章<sup>\[泰州\]</sup>：捺～。<sup>\[泰州\]</sup>  
-1. 【[脶记](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_ji.md#脶记)】`lu2 ji5` <sup>[兴化]</sup> 即手印。  
+1. 【[脶印](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_ien.md#脶印)】`lu2 ien5` <small>/lo2 in5/<sup>兴化</sup>, /lɤɯ2 iŋ5/<sup>泰兴</sup>, /no2 iŋ5/<sup>泰县</sup></small> ① 手指纹留在纸面上的痕迹。也叫手印。<sup>\[如东\]</sup>：合同上有～。<sup>\[如东\]</sup> ② 用手指头上脶纹沾印泥盖的印，有时可代私章用。<sup>\[东台\]</sup> ③ 手印。\[兴化：《兴化方言词典》作“罗印”。同“脶记”。\] ④ 手指印。<sup>\[泰县\]</sup><sup>\[泰兴\]</sup> ⑤ 指纹印记，画押时常用拇指或食指蘸印油在文件上按下，以代替本人印章<sup>\[泰州\]</sup>：捺～。<sup>\[泰州\]</sup>  
+1. 【[脶记](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_ji.md#脶记)】`lu2 ji5` <small>/lo2 t͡ɕi5/<sup>兴化</sup></small> 即手印。\[兴化：《兴化方言词典》作“罗记”。也称“脶印”。\]  
 1. 【[脶心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_xien.md#脶心)】`lu2 xien1` <small>/lɤɯ2 ɕiŋ1/<sup>泰兴</sup></small> 手指头指纹的中心。<sup>\[泰兴\]</sup>  
 1. 【[萝藦](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_mu.md#萝藦)】`lu2 mu2` <sup>[如东]</sup> 萝藦科植物萝藦，多年生蔓性草本。  
 1. 【[萝卜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_poh.md#萝卜)】`lu2 poh` <sup>[如东]</sup> 十字花科植物莱菔，一年生或二年生草本。  
@@ -2315,10 +2314,10 @@
 1. 【[萝卜干子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_poh_gun_zz.md#萝卜干子)】`lu2 poh gun1 zz` <small>/lɤɯ2 pʰɔʔ kʊ̃1 t͡sɿ/<sup>泰兴</sup></small> 用萝卜加工成的咸菜。<sup>\[泰兴\]</sup>  
 1. 【[萝卜花眼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_poh_hua_ngaen.md#萝卜花眼)】`lu2 poh hua1 ngaen3` <sup>[泰县]</sup> 白内障。  
 1. 【[萝卜缨子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_poh_ien_zz.md#萝卜缨子)】`lu2 poh ien1 zz` <small>/lɤɯ2 pʰɔʔ iŋ1 t͡sɿ/<sup>泰兴</sup></small> 萝卜叶子。<sup>\[东台\]</sup><sup>\[泰兴\]</sup>  
-1. 【[萝卜丝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_poh_sz.md#萝卜丝)】`lu2 poh sz1` <sup>[兴化]</sup> 用萝卜切成或刨成的细条，可以凉拌，也可作烧饼等的馅。  
+1. 【[萝卜丝](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_poh_sz.md#萝卜丝)】`lu2 poh sz1` <small>/lo2 pʰɔʔ sɿ1/<sup>兴化</sup></small> 用萝卜切成或刨成的细条，可以凉拌，也可作烧饼等的馅。<sup>\[兴化\]</sup>  
 1. 【[萝卜丝<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_poh_sz_r.md#萝卜丝<sub>儿</sub>)】`lu2 poh sz1 r` <sup>[如东]</sup> 将萝卜刨或切成丝儿，晒干，或作点心馅儿，或炒蔬菜，均为好配料。  
 1. 【[萝卜头<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_poh_teu_r.md#萝卜头<sub>儿</sub>)】`lu2 poh teu2 r` <sup>[如东]</sup> 个体小的萝卜，进行腌制，为普通蔬菜。  
-1. 【[萝卜鲞](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_poh_xian.md#萝卜鲞)】`lu2 poh xian3` <sup>[兴化]</sup> 腌萝卜干：这薄粥、这～，在此时此境下，玫琇吃得特别香。（艾煊《乡关何处》）  
+1. 【[萝卜鲞](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_poh_xian.md#萝卜鲞)】`lu2 poh xian3` <small>/lo2 pʰɔʔ ɕiaŋ3/<sup>兴化</sup></small> 腌萝卜干<sup>\[兴化\]</sup>：这薄粥、这～，在此时此境下，玫琇吃得特别香。（艾煊：《乡关何处》）<sup>\[兴化\]</sup>  
 1. 【[萝卜干](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_poh_gun.md#萝卜干)】`lu2 poh8 gun1` <sup>[泰州]</sup> 萝卜切成条状腌制成的咸菜，百姓家庭早饭、晚饭主要佐粥小菜之一。制法：将萝卜切成斜角状，用盐酸制出卤，晒到半干，拌以芝麻屑、辣椒末、五香粉等装坛。  
 1. 【[萝卜干<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_poh_gun_r.md#萝卜干<sub>儿</sub>)】`lu2 poh8 gun1 r` <sup>[如皋]</sup> 用秋萝卜切成橘子丫儿状，晒半干（风干脱水），浸栀子花水后加花椒盐腌，下缸压紧封存，泥灰封口，数日成熟。  
 1. 【[萝卜缨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_poh_ien.md#萝卜缨)】`lu2 poh8 ien1` <sup>[泰州]</sup> 萝卜上的叶柄、叶子。  
@@ -2335,7 +2334,7 @@
 1. 【[螺蛳壳内做道场——摆不开](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_shr_kah_nuei.md#螺蛳壳内做道场——摆不开)】`lu2 shr1 kah7 nuei6 zu5 to6 chan2 bae3 beh7 kae1` <sup>[东台]</sup>   
 1. 【[螺蛳青](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_shr_qien.md#螺蛳青)】`lu2 shr1 qien1` <sup>[如皋]</sup> 青鯶。以螺蛳为主食。  
 1. 【[螺丝菜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_sz_cae.md#螺丝菜)】`lu2 sz1 cae5` <small>/lo2 sɿ1 t͡sʰɛ5/<sup>兴化</sup></small> ① 草石蚕，唇形科，多年生草本。<sup>\[兴化\]</sup> ② 特指用这种植物的块茎腌制的酱菜。<sup>\[兴化\]</sup>  
-1. 【[螺丝转](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_sz_zhun.md#螺丝转)】`lu2 sz1 zhun5` <sup>[兴化]</sup> 指圆柱体或圆锥体上螺旋状纹路。  
+1. 【[螺丝转](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_sz_zhun.md#螺丝转)】`lu2 sz1 zhun5` <small>/lo2 sɿ1 t͡sũ5/<sup>兴化</sup></small> 指圆柱体或圆锥体上螺旋状纹路。\[兴化：《兴化方言词典》作“螺蛳转”。“蛳”注轻声。\]  
 1. 【[螺蛳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_sz.md#螺蛳)】`lu2 sz1` <sup>[如东]</sup> 田螺科动物方形环棱螺，又名方田螺。  
 1. 【[锣](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu.md#锣)】`lu2` <sup>[如东]</sup> 打击乐器，用铜制成，形状像盘子，用锣槌敲打，能发出响声：敲～打鼓。  
 1. 【[锣鼓担子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_gv_daen_zz.md#锣鼓担子)】`lu2 gv3 daen5 zz` <sup>[兴化]</sup> 迎神赛会队伍中的锣鼓棚，四面围着绣花檐彩，由人用扁担挑着行进。担子一头悬挂大锣，一头支着鼓，其他打击乐、管弦乐演奏者紧随其后，边走边奏。  
@@ -2344,10 +2343,10 @@
 1. 【[骡子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_zz.md#骡子)】`lu2 zz` <small>/lɤɯ2 t͡sɿ/<sup>泰兴</sup></small> ① 马科动物骡，是驴和马交配所生的杂种，比驴子大，毛多为黑色。寿命长，体力大。多用做力畜。一般不能生育。<sup>\[如东\]</sup> ② 骡的俗称。<sup>\[泰兴\]</sup>  
 1. 【[□□](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_tu.md#□□)】`lu3 tu` <small>/lɤɯ3 tʰɤɯ/<sup>泰兴</sup></small> 笨拙，能力低下，无法做好事情<sup>\[泰兴\]</sup>  
 1. 【[倮佗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_tu.md#倮佗)】`lu3 tu` <sup>[如皋]</sup> 衣饰不整状。倮，通“裸”；佗，《集韻》徒可切，音沱。被髮也。《史記·龜筴傳》醮酒佗髮。  
-1. 【[剆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu.md#剆)】`lu3` <small>/lo3/<sup>兴化</sup>, /lʊ3/<sup>如皋</sup>, /lɤɯ3/<sup>泰兴</sup>, /no3/<sup>泰县</sup></small> ① 划，割 ② 用刀刃拉，锯切<sup>\[如东\]</sup><sup>\[如皋\]</sup><sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>：钝刀切肉一一慢慢儿～。<sup>\[如皋\]</sup>｜他从挂啊下的猪肉上～啊二斤忙中饭菜。<sup>\[东台\]</sup>｜～一块肉不小心把手～开啊。《广韵·哿韵》来可切<sup>\[兴化\]</sup>｜“～，相击也，亦斫也。”<sup>\[兴化\]</sup>｜结巴太紧解不下来，拿个刀来～啊子。<sup>\[泰州\]</sup> ③ 纠缠。<sup>\[泰县\]</sup>  
+1. 【[剆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu.md#剆)】`lu3` <small>/lo3/<sup>兴化</sup>, /lʊ3/<sup>如皋</sup>, /lɤɯ3/<sup>泰兴</sup>, /no3/<sup>泰县</sup></small> ① 划，割 ② 用刀刃拉，锯切<sup>\[如东\]</sup><sup>\[如皋\]</sup><sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>：钝刀切肉一一慢慢儿～。<sup>\[如皋\]</sup>｜他从挂啊下的猪肉上～啊二斤忙中饭菜。<sup>\[东台\]</sup>｜～一块肉。<sup>\[兴化\]</sup>｜不小心把手～开啊。<sup>\[兴化\]</sup>｜结巴太紧解不下来，拿个刀来～啊子。<sup>\[泰州\]</sup> ③ 纠缠。<sup>\[泰县\]</sup>  
 1. 【[剆劲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_jien.md#剆劲)】`lu3 jien5` <small>/no3 t͡ɕiŋ5/<sup>泰县</sup></small> 磨工<sup>\[泰县\]</sup>：～大<sup>\[泰县\]</sup>  
 1. 【[剆剆<sub>儿</sub>藤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_lu_r_ten.md#剆剆<sub>儿</sub>藤)】`lu3 lu3 r ten2` <small>/lʊ3 lʊ˞3 tʰəŋ2/<sup>如皋</sup></small> ① 葎草，也叫“割人藤”、“拉拉藤”。 ② 一种长刺的藤。葎草。<sup>\[如东\]</sup> ③ 比喻喜欢纠缠的人。<sup>\[如东\]</sup>：她像～一样。<sup>\[如东\]</sup> ④ 葎草、拉拉草。桑科，多年生草本植物。<sup>\[如皋\]</sup> ⑤ 喻会胡搅蛮缠的人。<sup>\[如皋\]</sup>  
-1. 【[剆剆藤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_lu_ten.md#剆剆藤)】`lu3 lu3 ten2` <small>/lo3 lo3 tʰən2/<sup>兴化</sup>, /lɤɯ3 lɤɯ3 tʰəŋ2/<sup>泰兴</sup>, /no3 no3 tʰəŋ2/<sup>泰县</sup></small> ① 本指一种缠绕攀援的藤蔓。<sup>\[东台\]</sup> ② ［喻］纠缠不休的人<sup>\[东台\]</sup>：那人蛮不讲理，像～一样缠吖他。<sup>\[东台\]</sup> ③ 一种茎上布满小刺的蔓生植物，即葎草。<sup>\[兴化\]</sup> ④ （喻）能长时间纠缠的人<sup>\[兴化\]</sup>：她是有名的～，捱她沾上难脱身！<sup>\[兴化\]</sup> ⑤ 惯于纠缠人的人。<sup>\[泰县\]</sup> ⑥ 葎草长满倒刺的藤。<sup>\[泰州\]</sup> ⑦ 比喻一旦惹上以后就会死命纠缠、不依不饶的人<sup>\[泰州\]</sup>：这户儿是个～，你不要惹他，最好让他远点儿。<sup>\[泰州\]</sup> ⑧ 喻反复纠缠不清，不讲道理。<sup>\[泰兴\]</sup>  
+1. 【[剆剆藤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_lu_ten.md#剆剆藤)】`lu3 lu3 ten2` <small>/lo3 lo tʰən2/<sup>兴化</sup>, /lɤɯ3 lɤɯ3 tʰəŋ2/<sup>泰兴</sup>, /no3 no3 tʰəŋ2/<sup>泰县</sup></small> ① 本指一种缠绕攀援的藤蔓。<sup>\[东台\]</sup> ② ［喻］纠缠不休的人<sup>\[东台\]</sup>：那人蛮不讲理，像～一样缠吖他。<sup>\[东台\]</sup> ③ 一种茎上布满小刺的蔓生植物，即葎草。<sup>\[兴化\]</sup> ④ （喻）能长时间纠缠的人<sup>\[兴化\]</sup>：她是有名的～，捱她沾上难脱身！<sup>\[兴化\]</sup> ⑤ 惯于纠缠人的人。<sup>\[泰县\]</sup> ⑥ 葎草长满倒刺的藤。<sup>\[泰州\]</sup> ⑦ 比喻一旦惹上以后就会死命纠缠、不依不饶的人<sup>\[泰州\]</sup>：这户儿是个～，你不要惹他，最好让他远点儿。<sup>\[泰州\]</sup> ⑧ 喻反复纠缠不清，不讲道理。<sup>\[泰兴\]</sup>  
 1. 【[剆嗓子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_san_zz.md#剆嗓子)】`lu3 san3 zz` <sup>[如皋]</sup> 刀割喉部。  
 1. 【[剆手](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_sheu.md#剆手)】`lu3 sheu3` <sup>[如东]</sup> 割手。  
 1. 【[那](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu.md#那)】`lu5` 远指代词  
@@ -2372,10 +2371,10 @@
 1. 【[那歇个](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_xih_gu.md#那歇个)】`lu5 xih7 gu` <small>/lʊ5 ɕiʔ7 kʊ/<sup>如皋</sup>, /lɤɯ1 ɕiʔ1 kɤɯ/<sup>泰兴</sup></small> 那时、那会儿。<sup>\[如皋\]</sup><sup>\[泰兴\]</sup>  
 1. 【[那早晚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_zo_vaen.md#那早晚)】`lu5 zo3 vaen3` <sup>[如皋]</sup> 那时，那会儿。  
 1. 【[摞](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu.md#摞)】`lu6` <small>/lo6/<sup>兴化</sup>, /lʊ1/<sup>如皋</sup></small> ① 量词，用于叠放的东西<sup>\[如皋\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup>：一～糕（年糕，两块相迭）。<sup>\[如皋\]</sup>｜一～十个钞。<sup>\[如皋\]</sup>｜一～子碗<sup>\[兴化\]</sup>｜一～子书。<sup>\[兴化\]</sup>｜两～作业本子<sup>\[泰州\]</sup> ② 叠放<sup>\[如皋\]</sup><sup>\[兴化\]</sup><sup>\[泰州\]</sup>：把碗～起来。<sup>\[如皋\]</sup>｜补丁～补丁<sup>\[兴化\]</sup>｜把板凳～起来。<sup>\[兴化\]</sup>｜把脏碗～起来<sup>\[泰州\]</sup>  
-1. 【[摞宝塔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_bo_taeh.md#摞宝塔)】`lu6 bo3 taeh` <sup>[兴化]</sup> 一种珠算的练习式，从一至一百依次相加，最后得数为5050。  
+1. 【[摞宝塔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_bo_taeh.md#摞宝塔)】`lu6 bo3 taeh` <small>/lo6 pɔ3 tʰæʔ/<sup>兴化</sup></small> 一种珠算的练习式，从一至一百依次相加，最后得数为5050。<sup>\[兴化\]</sup>  
 1. 【[摞宝塔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_bo_taeh.md#摞宝塔)】`lu6 bo3 taeh7` <sup>[如皋]</sup> ① 集体体育运动之一：叠罗汉。 ② 珠算练习法，即“百子图”：1＋2＋……＋100=5050。  
 1. 【[摞橱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_chv.md#摞橱)】`lu6 chv2` <small>/lo6 t͡sʰu2/<sup>兴化</sup>, /lʊ1 t͡sʰu2/<sup>如皋</sup></small> ① 指旧式上下分节的衣橱。<sup>\[如皋\]</sup> ② 一种由二层或三层相叠的橱柜，对开橱门。门膛有雕花木板或玻璃镜面。<sup>\[兴化\]</sup> ③ 一种家具，两张或者三张矮橱叠成一张大橱。<sup>\[泰州\]</sup>  
-1. 【[摞摞扎扎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_lu_zhaeh_zhaeh.md#摞摞扎扎)】`lu6 lu6 zhaeh7 zhaeh7` <sup>[兴化]</sup> 把东西聚扰一起、拾掇整齐：把文件、书籍和笔记本～，准备家去度假。  
+1. 【[摞摞扎扎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/lu_lu_zhaeh_zhaeh.md#摞摞扎扎)】`lu6 lu6 zhaeh7 zhaeh7` <small>/lo6 lo6 t͡sæʔ7 t͡sæʔ7/<sup>兴化</sup></small> 把东西聚拢一起、拾掇整齐<sup>\[兴化\]</sup>：把文件、书籍和笔记本～，准备家去度假。<sup>\[兴化\]</sup>  
 1. 【[擂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/luei.md#擂)】`luei2` <sup>[如东]</sup> 磨擦：用绳子来回～，把木槽磨光滑。  
 1. 【[累堆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/luei_duei.md#累堆)】`luei2 duei` ① 人的体型臃肿粗笨的样子<sup>\[泰州\]</sup>：你望你～得这样子噢。<sup>\[泰州\]</sup> ② 物体臃肿笨重的样子<sup>\[泰州\]</sup>：这个沙发太～啊唻。<sup>\[泰州\]</sup> ③ 非常糟糕<sup>\[泰州\]</sup>：这件事捱你弄吖～啊唻。<sup>\[泰州\]</sup>  
 1. 【[累堆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/l/luei_duei.md#累堆)】`luei2 duei1` 累赘的，麻烦的，事物很费时间或者占据很大空间的。  

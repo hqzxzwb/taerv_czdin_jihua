@@ -151,7 +151,7 @@
 1. 【[翻把](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faen_ba.md#翻把)】`faen1 ba3` <sup>[兴化]</sup> ① 被打败的一方重占上风：鬼子上次扫荡吃咖亏，心里老想下来～。 ② 对所作承诺或说过的话不认账：他前朝才打的保证，今朝就～。  
 1. 【[翻边子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faen_bin_zz.md#翻边子)】`faen1 bin1 zz` <sup>[如皋]</sup> 见“反沿子”。  
 1. 【[翻场](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faen_chan.md#翻场)】`faen1 chan2` <sup>[如皋]</sup> 将晒场上铺开的暴晒物翻动，以利晒透。  
-1. 【[翻窗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faen_chuan.md#翻窗)】`faen1 chuan1` <sup>[兴化]</sup> 窗户的轴在两侧，开关时上下翻转。见“摇头窗”。  
+1. 【[翻窗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faen_chuan.md#翻窗)】`faen1 chuan1` <small>/fɛ̃1 t͡sʰuaŋ1/<sup>兴化</sup></small> 窗户的轴在两侧，开关时上下翻转。\[兴化：同“摇头窗”。\]  
 1. 【[翻倒跟头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faen_do_gen_teu.md#翻倒跟头)】`faen1 do5 gen1 teu` <sup>[如皋]</sup> 后滚翻。  
 1. 【[翻缸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faen_gan.md#翻缸)】`faen1 gan1` <sup>[如皋]</sup> 制酱或酱菜的一项生产程序。  
 1. 【[翻跟头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/faen_gen_teu.md#翻跟头)】`faen1 gen1 teu` <small>/fẽ1 kəŋ1 tʰei/<sup>如皋</sup>, /fɛ̃1 kəŋ1 tʰəɪ/<sup>泰兴</sup></small> ① 前滚翻。<sup>\[如皋\]</sup> ② 身体上下旋翻的一种动作。<sup>\[泰兴\]</sup> ③ 反复思考<sup>\[如皋\]</sup>：我肚里～不曾歇。<sup>\[如皋\]</sup>  
@@ -555,7 +555,7 @@
 1. 【[飞天过海](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fei_tin_gu_hae.md#飞天过海)】`fei1 tin1 gu5 hae3` <sup>[兴化]</sup> 见“飞过海”。  
 1. 【[飞象](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fei_xian.md#飞象)】`fei1 xian6` <sup>[兴化]</sup> 象棋术语，指“象”向上角走。  
 1. 【[飞鱼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fei_y.md#飞鱼)】`fei1 y2` <sup>[如东]</sup> 飞鱼科动物燕鳐鱼，体长而扁圆，略呈梭形。  
-1. 【[飞子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fei_zz.md#飞子)】`fei1 zz` <small>/fəi1 t͡sɿ/<sup>兴化</sup></small> ① 以纸条（古代以竹签）为据领取钱物的券、筹、符、发票等。（《汉典》释为一种以窄纸条做成，凭以领钱的筹码。）<sup>\[东台\]</sup>：借书人把书单叫做～。（汪曾祺《翠湖心影》）<sup>\[东台\]</sup> ② 商店收款后，发的顾客的简易取货凭证<sup>\[兴化\]</sup><sup>\[泰州\]</sup>：服务员凭～上菜。<sup>\[兴化\]</sup>  
+1. 【[飞子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fei_zz.md#飞子)】`fei1 zz` <small>/fəi1 t͡sɿ/<sup>兴化</sup></small> ① 以纸条（古代以竹签）为据领取钱物的券、筹、符、发票等。（《汉典》释为一种以窄纸条做成，凭以领钱的筹码。）<sup>\[东台\]</sup>：借书人把书单叫做～。（汪曾祺《翠湖心影》）<sup>\[东台\]</sup> ② 商店收款后，发给顾客的简易取货凭证<sup>\[泰州\]</sup>\[兴化：同“漂子”。\]：服务员凭～上菜。<sup>\[兴化\]</sup>  
 1. 【[肥](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fei.md#肥)】`fei2` <small>/fəɪ2/<sup>泰县</sup></small> ① 菜肴中肥肉多，肥味浓厚。<sup>\[如东\]</sup>：肥肉多，太～。<sup>\[如东\]</sup> ② 宽大。<sup>\[如东\]</sup>：这件衣裳～。<sup>\[如东\]</sup> ③ 粗。<sup>\[泰县\]</sup><sup>\[泰州\]</sup>：这根竹子太～，不好用。<sup>\[泰州\]</sup> ④ 胖<sup>\[泰州\]</sup>：人长得太～，不好看。<sup>\[泰州\]</sup>  
 1. 【[肥膘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fei_bio.md#肥膘)】`fei2 bio1` <small>/fəi2 piɔ1/<sup>兴化</sup>, /fei2 piɔ1/<sup>如皋</sup>, /fəɪ2 piɔ1/<sup>泰兴</sup></small> ① 含脂肪多的肉，与“实膘”（瘦肉）相对。<sup>\[兴化\]</sup> ② 也指人虚胖，身上肌肉少。<sup>\[兴化\]</sup> ③ 肥肉的膘情，即肥肉的厚薄虚实。<sup>\[如皋\]</sup> ④ 肥肉。<sup>\[泰兴\]</sup>  
 1. 【[肥差事](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fei_chae_shr.md#肥差事)】`fei2 chae1 shr6` <sup>[如皋]</sup> 轻松、赚钱多的交易。  
@@ -657,6 +657,7 @@
 1. 【[粉巴<sub>儿</sub>汤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fen_ba_r_tan.md#粉巴<sub>儿</sub>汤)】`fen3 ba1 r tan1` <sup>[泰县]</sup> 淀粉制成的汤。  
 1. 【[粉板](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fen_baen.md#粉板)】`fen3 baen3` <sup>[如皋]</sup> 旧时用毛笔作临时记录的小块白漆板。又称粉牌。  
 1. 【[粉笔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fen_bieh.md#粉笔)】`fen3 bieh7` <sup>[如东]</sup> 熟石膏加水搅拌、灌入模型后凝固而成的条状物，用来在黑板上写字。  
+1. 【[粉刺](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fen_cz.md#粉刺)】`fen3 cz5` <small>/fən3 t͡sʰɿ5/<sup>兴化</sup></small> 生在面部的痤疮。\[兴化：同“酒刺”。\]  
 1. 【[粉兜兜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fen_deu_deu.md#粉兜兜)】`fen3 deu1 deu1` <sup>[兴化]</sup> 形容婴幼儿面部饱满、白净：这个小把戏生得～的，真讨喜。  
 1. 【[粉㾑㾑的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fen_duh_duh_dii.md#粉㾑㾑的)】`fen3 duh7 duh7 dii` <sup>[东台]</sup> 形容粉嫩，而且花、叶的肉质肥硕丰满。  
 1. 【[粉粉瓤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fen_fen_ran.md#粉粉瓤)】`fen3 fen3 ran2` <sup>[如皋]</sup> 极碎：他运起硬气功，把一块瓦瓷捏得～。  
@@ -909,13 +910,13 @@
 1. 【[奉重](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fon_chon.md#奉重)】`fon6 chon6` <sup>[东台]</sup> 有求于人的意思。奉，尊重；重，借重：人总有～别人的时候，要互相帮助。  
 1. 【[奉仗](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fon_zhan.md#奉仗)】`fon6 zhan5-1` <sup>[东台]</sup> 同“奉重”。（仗，指依仗）  
 1. 【[缝<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fon_r.md#缝<sub>儿</sub>)】`fon6 r` <sup>[如东]</sup> 裂口：桌面上有一条～。  
-1. 【[呋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fu.md#呋)】`fu` <sup>[兴化]</sup> 叹词（不是fv）：被烫时惊呼。  
+1. 【[□](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fu.md#□)】`fu` <small>/fo/<sup>兴化</sup></small> 叹词：被烫时惊呼。\[兴化：《兴化方言词典》注fo˥˧。\]  
 1. 【[夫妇](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_fv.md#夫妇)】`fv1 fv6` <sup>[如东]</sup> 夫妻。  
 1. 【[夫口](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_keu.md#夫口)】`fv1 keu` <sup>[东台]</sup> 讨厌的、不好相处的人（这里“夫”是匹夫意，“口”为轻声）：这个～犯嫌哎！  
 1. 【[夫妻](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_qi.md#夫妻)】`fv1 qi1` <sup>[如东]</sup> 通过法律程序结婚的男女称夫妻。  
 1. 【[夫妻店](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_qi_din.md#夫妻店)】`fv1 qi1 din5` <small>/fʋ1 t͡ɕʰʝ1 tĩ5/<sup>泰兴</sup></small> 夫妻一起经营的商店。有时也指夫妻做官“一唱一和”的家天下，含贬义。<sup>\[泰兴\]</sup>  
 1. 【[夫妻两个佮的一副脸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_qi_laen_gu.md#夫妻两个佮的一副脸)】`fv1 qi1 laen3 gu guh7 dii ieh7 fv5 lin3` <sup>[东台]</sup> 指夫妻要团结和睦，荣辱与共。  
-1. 【[夫妻老小店](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_qi_lo_xio.md#夫妻老小店)】`fv1 qi1 lo3 xio din5` <small>/fu1 t͡ɕʰi1 lɔ3 ɕiɔ tiɪ̃5/<sup>兴化</sup></small> 由家庭经营，一般不雇用员工的小店。<sup>\[兴化\]</sup>  
+1. 【[夫妻老小店](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_qi_lo_xio.md#夫妻老小店)】`fv1 qi1 lo3 xio3 din5` <small>/fu1 t͡ɕʰi1 lɔ3 ɕiɔ3 tiɪ̃5/<sup>兴化</sup></small> 由家庭经营，一般不雇用员工的小店。\[兴化：《兴化方言词典》“小”注轻声。\]  
 1. 【[夫妻相](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_qi_xian.md#夫妻相)】`fv1 qi1 xian5` <sup>[东台]</sup> 夫妻之间面容相似的现象：他俫越来越有～。  
 1. 【[妋𪙍](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_bah.md#妋𪙍)】`fv1 bah7` <sup>[泰州]</sup> ① （泰县作 呼剥） ② 詈词，贪婪吃的样子，形容看到食物以后迫不及待、不顾一切狼吞虎咽的样子：这小伙～咖，就像八年不曾吃过。  
 1. 【[敷心](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/f/fv_xien.md#敷心)】`fv1 xien1` <sup>[东台]</sup> 极其用心、认真（“敷”有“足、够”之义，故“敷心”可理解为“尽心”“全心”）：多亏你～，这件事才办成功吖。  

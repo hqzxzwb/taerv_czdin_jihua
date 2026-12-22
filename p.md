@@ -13,9 +13,9 @@
 1. 【[𤆵猪头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_zhv_teu.md#𤆵猪头)】`pa1 zhv1 teu2` <sup>[如皋]</sup> ① 大汤久煮整猪头至烂，择骨，加酱油、冰糖、五香及一应作料焖烂装盘。 ② 趣指打呼噜。  
 1. 【[妑妑角<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_pa_gah_r.md#妑妑角<sub>儿</sub>)】`pa2 pa2 gah7 r` <small>/pʰa2 pʰa2 ka˞7/<sup>如皋</sup></small> ① 见“梳角子”。<sup>\[如皋\]</sup> ② 女童发式。头顶两侧各梳一髻。见“梳角子”。<sup>\[如皋\]</sup>  
 1. 【[扒饭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_faen.md#扒饭)】`pa2 faen6` <small>/pʰa2 fɛ̃6/<sup>兴化</sup>, /pʰa2 fẽ1/<sup>如皋</sup></small> ① 吃饭的动作 ② 下唇贴碗，用筷子、勺儿等向自己口中拨饭。<sup>\[如皋\]</sup> ③ 用筷子把饭拨到嘴里<sup>\[兴化\]</sup>：他老～，也不吃菜。<sup>\[兴化\]</sup>  
-1. 【[扒灰公公](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_huei_gon_gon.md#扒灰公公)】`pa2 huei gon1 gon` <small>/pʰa2 xuəi koŋ1 koŋ/<sup>兴化</sup></small> 乡邻亲友对初为公公者戏称\[兴化：也称“扒灰老头”。\]：……看来乡人对～大有欢笑戏谑之意。提起这来，男女老少皆喜乐。（马春阳：《扬州水乡婚俗散记》）<sup>\[兴化\]</sup>  
-1. 【[扒灰老头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_huei_lo_teu.md#扒灰老头)】`pa2 huei lo3 teu2` <small>/pʰa2 xuəi lɔ3 tʰɤ2/<sup>兴化</sup></small> 乡邻亲友对初为公公者戏称\[兴化：同“扒灰公公”。\]  
+1. 【[扒灰公公](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_huei_gon_gon.md#扒灰公公)】`pa2 huei1 gon1 gon` <small>/pʰa2 xuəi1 koŋ1 koŋ/<sup>兴化</sup></small> 乡邻亲友对初为公公者戏称\[兴化：也称“扒灰老头”。《兴化方言词典》“灰”注轻声。\]：……看来乡人对～大有欢笑戏谑之意。提起这来，男女老少皆喜乐。（马春阳：《扬州水乡婚俗散记》）<sup>\[兴化\]</sup>  
 1. 【[扒灰佬<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_huei_lo_r.md#扒灰佬<sub>儿</sub>)】`pa2 huei1 lo3 r` <sup>[如东]</sup> 工具。一头为方形木块，有柄。用于搅扒炉膛里的灰烬。公公与媳妇有奸，称公公为扒灰佬儿。  
+1. 【[扒灰老头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_huei_lo_teu.md#扒灰老头)】`pa2 huei1 lo3 teu2` <small>/pʰa2 xuəi1 lɔ3 tʰɤ2/<sup>兴化</sup></small> 乡邻亲友对初为公公者戏称\[兴化：同“扒灰公公”。《兴化方言词典》“灰”注轻声。\]  
 1. 【[扒回头<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_huei_teu_r.md#扒回头<sub>儿</sub>)】`pa2 huei2 teu2 r` <sup>[兴化]</sup> 在盐水中加香料煮过的豆腐干，方寸许，厚约半寸。  
 1. 【[扒手](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_sheu.md#扒手)】`pa2 sheu3` <sup>[东台]</sup> 小偷。  
 1. 【[扒头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_teu.md#扒头)】`pa2 teu2` <sup>[兴化]</sup> 来头、靠山：他～硬，我俫惹不起。  
@@ -40,7 +40,7 @@
 1. 【[爬爬虾<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_pa_xia_r.md#爬爬虾<sub>儿</sub>)】`pa2 pa2 xia1 r` <sup>[如东]</sup> 虾的一种。体小，灰褐色。生活在淡水中。可食。  
 1. 【[爬墙虎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_qian_hv.md#爬墙虎)】`pa2 qian2 hv3` <small>/pʰa2 t͡ɕʰiaŋ2 xu3/<sup>兴化</sup></small> 即“爬山虎”，高攀的落叶藤木，攀缘茎，叶子椭圆形，绿色，攀缘在墙壁上或树上。<sup>\[兴化\]</sup>  
 1. 【[爬山虎](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_shaen_hv.md#爬山虎)】`pa2 shaen1 hv3` <small>/pʰa2 sẽ1 fu3/<sup>如皋</sup>, /pʰɑ2 ɕiɛ̃1 fʋ3/<sup>泰兴</sup></small> ① 常春藤。又名地锦。<sup>\[如皋\]</sup> ② 葡萄科植物爬山虎，又名地锦，落叶藤本，卷须短，多分枝，先端具粘性吸盘。<sup>\[如东\]</sup> ③ 一种贴壁攀爬生长的多年生落叶藤本植物。<sup>\[泰兴\]</sup>  
-1. 【[爬上落下](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_shan_lah_ha.md#爬上落下)】`pa2 shan6 lah8 ha6` <small>/pʰa2 saŋ laʔ8 xa6/<sup>兴化</sup>, /pʰɑ2 sɑŋ1 lɑʔ8 xɑ1/<sup>泰兴</sup></small> ① 形容爬上爬下，不停折腾<sup>\[兴化\]</sup>：小双儿和小羊角不断在各自妈的膝头上～。（马春阳：《谁是妻子》）<sup>\[兴化\]</sup> ② 上去下来不停；疼痛难忍在床上翻来覆去。<sup>\[泰兴\]</sup>  
+1. 【[爬上落下](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_shan_lah_ha.md#爬上落下)】`pa2 shan6 lah8 ha6` <small>/pʰa2 saŋ6 laʔ8 xa6/<sup>兴化</sup>, /pʰɑ2 sɑŋ1 lɑʔ8 xɑ1/<sup>泰兴</sup></small> ① 形容爬上爬下，不停折腾\[兴化：《兴化方言词典》“上”注轻声。\]：小双儿和小羊角不断在各自妈的膝头上～。（马春阳：《谁是妻子》）<sup>\[兴化\]</sup> ② 上去下来不停；疼痛难忍在床上翻来覆去。<sup>\[泰兴\]</sup>  
 1. 【[爬上落下](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_shan_lah_xia.md#爬上落下)】`pa2 shan6 lah8 xia6` <sup>[泰州]</sup> 攀到高处后又降到低处，多指儿童手足不停地忽至高处忽至低处的顽皮行为：你看住你家孙子，～的，跌咖来不得了。  
 1. 【[爬塘<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_tan_r.md#爬塘<sub>儿</sub>)】`pa2 tan2 r` <sup>[如皋]</sup> 芋头分蘖，长出新的鳞茎。  
 1. 【[爬藤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pa_ten.md#爬藤)】`pa2 ten2` <small>/pʰa2 tʰəŋ2/<sup>如皋</sup></small> 藤蔓生长铺展。<sup>\[如皋\]</sup><sup>\[如东\]</sup>  
@@ -743,9 +743,9 @@
 1. 【[嘌](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio.md#嘌)】`pio1` <small>/pʰiɔ1/<sup>如皋</sup></small> ① 信口乱说<sup>\[如皋\]</sup>：他说话信口～。<sup>\[如皋\]</sup> ② 话不可信<sup>\[如皋\]</sup>：他说话是～的，能信的没得二成账。<sup>\[如皋\]</sup>  
 1. 【[嘌薄汤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_pah_tan.md#嘌薄汤)】`pio1 pah8 tan1` <sup>[如皋]</sup> 见“嘌”。  
 1. 【[漂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio.md#漂)】`pio1` <small>/pʰiɔ1/<sup>如皋</sup></small> 见“袒”。即秤杆的尾部偏低，表示称量不足。<sup>\[如皋\]</sup>  
-1. 【[漂逸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_ieh.md#漂逸)】`pio1 ieh` <sup>[兴化]</sup> 单薄而匀称。也说“漂漂逸逸”。  
+1. 【[漂逸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_ieh.md#漂逸)】`pio1 ieh` <small>/pʰiɔ1 iəʔ/<sup>兴化</sup></small> 单薄而匀称。\[兴化：《兴化方言词典》“逸”注[·iɪʔ]。也说“漂漂逸逸”。\]  
 1. 【[漂账](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_zhan.md#漂账)】`pio1 zhan5` <sup>[兴化]</sup> 赖账或躲账不还：这笔吃喝账几年不还，大概想玩～吧？｜“……这位王大少来往的很有几个大人老爷，谅非安心～的人……”（《官场现形记》三四）  
-1. 【[漂子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_zz.md#漂子)】`pio1 zz` <sup>[兴化]</sup> ① 渔漂。 ② 小的取货凭证。 ③ 又称“飞子”。  
+1. 【[漂子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_zz.md#漂子)】`pio1 zz` <small>/pʰiɔ1 t͡sɿ/<sup>兴化</sup></small> ① 鱼漂。<sup>\[兴化\]</sup> ② 小的取货凭证。\[兴化：又称“飞子”。\]  
 1. 【[飘啊下子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_a_ha_zz.md#飘啊下子)】`pio1 a ha zz` <sup>[东台]</sup> ① 不经意地，随意说一下。 ② 好像听到某种信息：这消息哿准？只是听人家～。  
 1. 【[飘逸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_ieh.md#飘逸)】`pio1 ieh` <sup>[东台]</sup> ① 举止潇洒，动作轻快：他身材苗条，走起路来蛮～的。 ② 神态超凡脱俗：这尊塑像情致～，栩栩如生。  
 1. 【[飘檐](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_in.md#飘檐)】`pio1 in2` <sup>[如东]</sup> 建筑材料，泥制，似瓦，头部翘起，呈弧形，覆盖在瓦棱下端上部，起镇压作用。  
@@ -764,13 +764,13 @@
 1. 【[嫖嫲嫲<sub>儿</sub>精](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_ma_ma_r.md#嫖嫲嫲<sub>儿</sub>精)】`pio2 ma3 ma3 r jien1` <sup>[如皋]</sup> 好嫖而且有本事嫖的人。  
 1. 【[嫖婆娘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_pu_nian.md#嫖婆娘)】`pio2 pu2 nian` <sup>[兴化]</sup> ① 嫖妓：余二虎有两个坏脾气，一是迷恋麻将，二是到处～。 ② 男人搞婚外两性关系。  
 1. 【[瓢](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio.md#瓢)】`pio2` <sup>[如皋]</sup> 见“瓢嘴”。  
-1. 【[瓢不动，水不响](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_beh_ton_shuei.md#瓢不动，水不响)】`pio2 beh7 ton6 shuei3 beh7 xian3` <sup>[兴化]</sup> 形容毫无动静：（米大爹）走到大门口一看，大门关着，窗户门着，屋子里～。（马春阳《访亲》）  
+1. 【[瓢不动，水不响](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_beh_ton_shuei.md#瓢不动，水不响)】`pio2 beh7 ton6 shuei3 beh7 xian3` <small>/pʰiɔ2 pəʔ7 tʰoŋ6 suəi3 pəʔ7 ɕiaŋ3/<sup>兴化</sup></small> 形容毫无动静\[兴化：也说“虾不动，水不响”。\]：（米大爹）走到大门口一看，大门关着，窗户闩着，屋子里～。（马春阳：《访亲》）<sup>\[兴化\]</sup>  
 1. 【[瓢粉](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_fen.md#瓢粉)】`pio2 fen3` <sup>[兴化]</sup> 扁粉条，制成后泡在水中。  
 1. 【[瓢嘴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_jy.md#瓢嘴)】`pio2 jy3` <small>/pʰiɔ2 t͡ɕy3/<sup>如皋</sup>, /pʰiɔ2 t͡ɕy3/<sup>泰兴</sup>, /pʰiɔ2 t͡ɕy3/<sup>泰县</sup></small> ① 欲哭貌<sup>\[如皋\]</sup>：伢儿捱骂啊，只将～。<sup>\[如皋\]</sup> ② 小儿将要哭泣之前嘴唇的状态。<sup>\[如东\]</sup> ③ 双唇紧闭向上翘起；鼓唇。多指孩童不满的表情或欲哭状。<sup>\[泰兴\]</sup> ④ 嘴撅起，嘴角抽搐，露出要哭的样子<sup>\[东台\]</sup>：这个小伢子，才说他两句，他就～。<sup>\[东台\]</sup> ⑤ 婴儿要哭前的姿态<sup>\[泰县\]</sup>：这伢儿要～。<sup>\[泰县\]</sup> ⑥ 不愿意<sup>\[泰县\]</sup>：这个事她有点儿～。<sup>\[泰县\]</sup>  
 1. 【[瓢泼大雨](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_puh_da_y.md#瓢泼大雨)】`pio2 puh7 da6 y3` <sup>[如皋]</sup> 雨特别大。  
 1. 【[瓢<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_r.md#瓢<sub>儿</sub>)】`pio2 r` <small>/pʰiɔ˞2/<sup>泰兴</sup></small> 葫芦剖半制成的盛物、舀水器具。\[泰兴：以老熟的葫芦对半剖开制成的舀水器具。\]\[如东：容器。葫芦剖开制成椭圆形，可以盛物，也可以舀水。\]  
 1. 【[瓢<sub>儿</sub>嘴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_r_jy.md#瓢<sub>儿</sub>嘴)】`pio2 r jy3` <small>/pʰiɔ˞2 t͡ɕy3/<sup>如皋</sup></small> ① 嘴大、嘴唇常扭动的样子。<sup>\[如皋\]</sup> ② 嘴大，嘴唇前伸。<sup>\[如东\]</sup>  
-1. 【[瓢嘴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_zuei.md#瓢嘴)】`pio2 zuei3` <sup>[兴化]</sup> ① 撅着嘴并微微颤动的样子：……宜荣夫妇瓢着嘴儿唠叨地走了。（马春阳《月朗和她的娘舅们》） ② 两唇颤动，将要啼哭的样子：他被骂得直～，又不敢哭出声来。  
+1. 【[瓢嘴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_zuei.md#瓢嘴)】`pio2 zuei3` <small>/pʰiɔ2 t͡suəi3/<sup>兴化</sup></small> ① 撅着嘴并微微颤动的样子<sup>\[兴化\]</sup>：……宜荣夫妇瓢着嘴儿唠叨地走了。（马春阳：《月朗和她的娘舅们》）<sup>\[兴化\]</sup> ② 两唇颤动，将要啼哭的样子<sup>\[兴化\]</sup>：他被骂得直～，又不敢哭出声来。<sup>\[兴化\]</sup>  
 1. 【[□孙<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_suen_r.md#□孙<sub>儿</sub>)】`pio3 suen1 r` <sup>[如皋]</sup> 长房长孙，刚生时称。  
 1. 【[嘌嘴㗘](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio_jy_pah.md#嘌嘴㗘)】`pio3 jy3 pah7` <sup>[东台]</sup> 形容喜欢吹牛说大话，办事不牢靠的人：那是个～，不要听他的。  
 1. 【[嘌ʲ](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pio.md#嘌ʲ)】`pio3` <small>/pʰiɔ3/<sup>如皋</sup></small> ① 吃相粗鄙。<sup>\[如皋\]</sup> ② 人的牙齿突露唇外<sup>\[泰州\]</sup>：他的门牙有点ㄦ～。<sup>\[泰州\]</sup>｜他是个～牙齿。<sup>\[泰州\]</sup>  
@@ -1180,7 +1180,7 @@
 1. 【[婆爹爹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_dia_dia.md#婆爹爹)】`pu2 dia1 dia1` <small>/pʰʊ2 tia1 tia1/<sup>如皋</sup></small> ① 称母亲的父亲，外祖父。<sup>\[如皋\]</sup> ② 外祖父，也叫外公。<sup>\[东台\]</sup>  
 1. 【[婆家](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_ga.md#婆家)】`pu2 ga1` <small>/pʰɤɯ2 kɑ1/<sup>泰兴</sup></small> 丈夫的家。<sup>\[泰兴\]</sup>  
 1. 【[婆里婆气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_lii_pu_qi.md#婆里婆气)】`pu2 lii pu2 qi5` <sup>[东台]</sup> 同“婆婆腔”。  
-1. 【[婆老太](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_lo_tae.md#婆老太)】`pu2 lo tae5` <sup>[兴化]</sup> 父亲或母亲的外祖母。也称“婆太太”。  
+1. 【[婆老太](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_lo_tae.md#婆老太)】`pu2 lo tae5` <small>/pʰo2 lɔ tʰɛ5/<sup>兴化</sup></small> 父亲或母亲的外祖母。\[兴化：也称“婆太太”。\]  
 1. 【[婆老太](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_lo_tae.md#婆老太)】`pu2 lo3 tae5` <small>/pʰʊ2 lɔ3 tʰɛ5/<sup>如皋</sup></small> 丈夫的母亲。<sup>\[如皋\]</sup><sup>\[如东\]</sup>  
 1. 【[婆奶奶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_nae_nae.md#婆奶奶)】`pu2 nae3 nae, pu2 nae0 nae` <sup>[如皋]</sup> 丈夫的母亲。  
 1. 【[婆奶奶](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_nae_nae.md#婆奶奶)】`pu2 nae3 nae` <small>/pʰo2 lɛ3 lɛ/<sup>兴化</sup>, /pʰʊ2 nɛ3 nɛ/<sup>如皋</sup>, /pʰɤɯ2 nɛ3 nɛ/<sup>泰兴</sup>, /pʰo2 ne3 ne/<sup>泰县</sup></small> 外祖母。<sup>\[如皋\]</sup><sup>\[东台\]</sup><sup>\[兴化\]</sup><sup>\[泰县\]</sup><sup>\[泰州\]</sup><sup>\[泰兴\]</sup>  
@@ -1191,7 +1191,7 @@
 1. 【[婆婆妈妈](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_pu_ma_ma.md#婆婆妈妈)】`pu2 pu ma1 ma` <sup>[东台]</sup> 戏称男人言谈举止扭扭捏捏，感情脆弱，性格像女人。  
 1. 【[婆婆妈妈](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_pu_ma_ma.md#婆婆妈妈)】`pu2 pu ma1 ma1` <small>/pʰɤɯ2 pʰɤɯ mɑ1 mɑ1/<sup>泰兴</sup></small> ① 比喻说话啰唆，办事拖拉。<sup>\[如东\]</sup>：不要～的。<sup>\[如东\]</sup> ② 指拘泥旧俗而缺乏知识的老年妇女。比喻啰啰嗦嗦。<sup>\[泰兴\]</sup>  
 1. 【[婆婆妈妈](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_pu_ma_ma.md#婆婆妈妈)】`pu2 pu ma3 ma` <sup>[泰州]</sup> ① 贬称未读过书而特别关心琐事的中老年女性：这些～没得事就在做块儿𠹥淡话。 ② 讥称男性言行就像未读过书而特别关心琐事的中、老年女性一样：你这小伙就不要再～的吧，不同意你就说，哭咖做甚的唦？  
-1. 【[婆婆腔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_pu_qian.md#婆婆腔)】`pu2 pu qian1` <sup>[兴化]</sup> （讽）男人而似女人般的腔调：他一个大男人家，说话尖声细气、扭头刮颈的，一副～。也作“婆子气”。  
+1. 【[婆婆腔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_pu_qian.md#婆婆腔)】`pu2 pu qian1` <small>/pʰo2 pʰo t͡ɕʰiaŋ1/<sup>兴化</sup></small> （讽）男人而似女人般的腔调\[兴化：也说“婆子气”。\]：他一个大男人家，说话尖声细气、扭头刮颈的，一副～。<sup>\[兴化\]</sup>  
 1. 【[婆婆](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_pu.md#婆婆)】`pu2 pu2` <sup>[如皋]</sup> 母亲的母亲，外祖母。  
 1. 【[婆婆嘴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_pu_jy.md#婆婆嘴)】`pu2 pu2 jy3` <sup>[东台]</sup> ［喻］说话絮叨。又作“婆子嘴”。  
 1. 【[婆婆纳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_pu_nuh.md#婆婆纳)】`pu2 pu2 nuh8` <small>/pʰʊ2 pʰʊ2 nʊʔ8/<sup>如皋</sup></small> ① 玄参科。野草，可喂猪。<sup>\[如皋\]</sup> ② 玄参科植物婆婆纳，又名婆布纳，一年生草本。茎自基部分枝成丛，下部偃伏地面，斜上，高约20厘米。单叶，茎下部对生，茎上部互生，叶片卵圆形，边缘具圆齿。花单生于叶腋，淡红紫色。蒴果圆球形。种子长圆形。生长在路边田间。<sup>\[如东\]</sup>  
@@ -1199,16 +1199,17 @@
 1. 【[婆婆香](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_pu_xian.md#婆婆香)】`pu2 pu2 xian1` <sup>[东台]</sup> 一种绿色的下肢可屈可伸的昆虫：（童谣）～，～，你磕头，我烧香。  
 1. 【[婆婆指甲](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_pu_zheh_kaeh.md#婆婆指甲)】`pu2 pu2 zheh7 kaeh7` <sup>[东台]</sup> 一种可以染（包）红指甲的花朵。（指甲读阴入）  
 1. 【[婆孙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_suen.md#婆孙)】`pu2 suen1` <sup>[如皋]</sup> 外婆与外孙辈间的关系称谓。  
-1. 【[婆太爷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_tae_i.md#婆太爷)】`pu2 tae5 i` <sup>[兴化]</sup> 父亲或母亲的外祖父。  
+1. 【[婆太爷](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_tae_i.md#婆太爷)】`pu2 tae5 i2` <small>/pʰo2 tʰɛ5 i2/<sup>兴化</sup></small> 父亲或母亲的外祖父。<sup>\[兴化\]</sup>  
+1. 【[婆太太](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_tae_tae.md#婆太太)】`pu2 tae5 tae5` <small>/pʰo2 tʰɛ5 tʰɛ5/<sup>兴化</sup></small> 父亲或母亲的外祖母。\[兴化：同“婆老太”。\]  
 1. 【[婆媳亲，家业兴](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_xieh_qien_jia.md#婆媳亲，家业兴)】`pu2 xieh qien1 jia1 ih8 xien1` <small>/pʰɤɯ2 ɕiʔ t͡ɕʰiŋ1 t͡ɕiɑ1 iʔ8 ɕiŋ1/<sup>泰兴</sup></small> 谓婆媳之间关系和谐，家业就会兴旺。<sup>\[泰兴\]</sup>  
 1. 【[婆媳睡一床——没公夫（功夫）](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_xieh_shuei_ieh.md#婆媳睡一床——没公夫（功夫）)】`pu2 xieh7 shuei5 ieh7 chuan2 meh8 gon1 fv1` <sup>[东台]</sup>   
-1. 【[婆子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_zz.md#婆子)】`pu2 zz` <sup>[兴化]</sup> 中老年妇女，且常指仆妇：就是王纪先有两个待妾，在后面居住，有几个丫头～。（《续小五义》）  
-1. 【[婆子气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_zz_qi.md#婆子气)】`pu2 zz qi5` <sup>[兴化]</sup> 见“婆婆腔”。  
+1. 【[婆子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_zz.md#婆子)】`pu2 zz` <small>/pʰo2 t͡sɿ/<sup>兴化</sup></small> 中老年妇女，且常指仆妇<sup>\[兴化\]</sup>：就是王纪先有两个侍妾，在后面居住，有几个丫头～。（《续小五义》一一一）<sup>\[兴化\]</sup>  
+1. 【[婆子气](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_zz_qi.md#婆子气)】`pu2 zz qi5` <small>/pʰo2 t͡sɿ t͡ɕʰi5/<sup>兴化</sup></small> （讽）男人而似女人般的腔调\[兴化：同“婆婆腔”。\]  
 1. 【[剖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu.md#剖)】`pu5` <sup>[如东]</sup> 用刀刃切开。训读。  
 1. 【[剖解](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_gae.md#剖解)】`pu5 gae3` <sup>[如东]</sup> 剖析解释：他的脑筋不分清，你～给他听。  
 1. 【[剖解/破解](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_gae.md#剖解/破解)】`pu5 gae3` <small>/pʰo5 ke3/<sup>泰县</sup></small> ① 解剖。<sup>\[泰县\]</sup> ② 剖析<sup>\[泰县\]</sup>：这事我～啊你听。<sup>\[泰县\]</sup>  
 1. 【[剖鱼肚子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_y_dv_zz.md#剖鱼肚子)】`pu5 y2 dv3 zz` <sup>[如东]</sup> 用刀将鱼肚子剖开来。切开大腿或小腿。比喻剖开物体。  
-1. 【[破](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu.md#破)】`pu5` <small>/pʰo5/<sup>兴化</sup>, /pʰʊ5/<sup>如皋</sup></small> ① 量词<sup>\[如皋\]</sup>：淘米要淘两～。如皋词典写“番”。<sup>\[如皋\]</sup> ② 分析和解释，也说“破解”<sup>\[兴化\]</sup>：覅急，我慢慢～把你听。<sup>\[兴化\]</sup> ③ 大钞换小钞<sup>\[兴化\]</sup>：跟你～一百块钱单票子。<sup>\[兴化\]</sup>  
+1. 【[破](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu.md#破)】`pu5` <small>/pʰo5/<sup>兴化</sup>, /pʰʊ5/<sup>如皋</sup></small> ① 量词<sup>\[如皋\]</sup>：淘米要淘两～。如皋词典写“番”。<sup>\[如皋\]</sup> ② 分析和解释\[兴化：也说“破解”。\]：覅急，我慢慢～把你听。<sup>\[兴化\]</sup> ③ 大钞换小钞<sup>\[兴化\]</sup>：跟你～一百块钱单票子。<sup>\[兴化\]</sup>  
 1. 【[破啊相](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_a_xian.md#破啊相)】`pu5 a xian5` <sup>[如皋]</sup> 五官面貌被破坏了。  
 1. 【[破布底](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_bv_di.md#破布底)】`pu5 bv5 di3` <sup>[兴化]</sup> 用破布叠成的毛边鞋底。  
 1. 【[破布𧚅𧚅](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_bv_lan_lan.md#破布𧚅𧚅)】`pu5 bv5 lan3 lan` <small>/pʰɤɯ5 pu5 lɑŋ3 lɑŋ/<sup>泰兴</sup></small> 破布，破皮条。<sup>\[泰兴\]</sup>  
@@ -1218,21 +1219,21 @@
 1. 【[破布<sub>儿</sub>𧚅裆<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_bv_r_lan.md#破布<sub>儿</sub>𧚅裆<sub>儿</sub>)】`pu5 bv5 r lan3 dan5 r` <sup>[如皋]</sup> 破碎的布片，布条儿。  
 1. 【[破布<sub>儿</sub>蛋](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_bv_r_taen.md#破布<sub>儿</sub>蛋)】`pu5 bv5 r taen6` <sup>[如皋]</sup> 炒鸡蛋时炒得很碎，入味，可口。  
 1. 【[破财](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_cae.md#破财)】`pu5 cae2` <sup>[如东]</sup> 财产遭受损失。比喻额外支出资金：侄女儿结婚，你又要～啦。  
-1. 【[破楚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_chv.md#破楚)】`pu5 chv3` <sup>[兴化]</sup> 私弊被揭穿：他今吖拿、明吖拿，年终一盘查——～啊！此词源于《吴越春秋，阖闾内传》｜阖闾欲西～，楚在西北，故立阊门以通天气，因复名之～门。  
+1. 【[破楚](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_chv.md#破楚)】`pu5 chv3` <small>/pʰo5 t͡sʰu3/<sup>兴化</sup></small> 私弊被揭穿\[兴化：此词源于《吴越春秋·阖闾内传》：阖闾欲西～，楚在西北，故立阊门以通天气，因复名之～门。\]：他今吖拿、明吖拿，年终一盘查——～啊！<sup>\[兴化\]</sup>  
 1. 【[破点](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_din.md#破点)】`pu5 din3` <small>/pʰʊ5 tĩ3/<sup>如皋</sup></small> ① 开始下雨。<sup>\[如皋\]</sup> ② 开始下雨了。见“丢点”。<sup>\[如皋\]</sup>  
 1. 【[破垡](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_faeh.md#破垡)】`pu5 faeh8` <sup>[兴化]</sup> 把翻耕过的大土块或成块的干泥渣用木锤打碎，在田里布匀。  
 1. 【[破仿](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_fan.md#破仿)】`pu5 fan3` <sup>[如皋]</sup> 私塾先生看学生的毛笔习字作业，用红笔作记号。  
 1. 【[破费](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_fei.md#破费)】`pu5 fei5` ① 花费。<sup>\[如东\]</sup> ② 花了钱<sup>\[东台\]</sup>：这次叫你～啊。<sup>\[东台\]</sup> ③ 称别人为自己花钱的客套话<sup>\[泰州\]</sup>：不好意思，今朝让你～唻。<sup>\[泰州\]</sup>  
-1. 【[破解](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_gae.md#破解)】`pu5 gae3` <small>/pʰo5 kɛ3/<sup>兴化</sup></small> ① 分析<sup>\[东台\]</sup>：这件事我～把你听。<sup>\[东台\]</sup> ② 分析、解释<sup>\[兴化\]</sup>：他是晓得周瑜并不是真病，只要自己～于他，病也就会好了。（《火烧赤壁》八）<sup>\[兴化\]</sup> ③ 用法术破除灾厄。<sup>\[泰州\]</sup> ④ 详细分析解释以消除误会或加深理解<sup>\[泰州\]</sup>：你把这里头的道理～啊把她听。<sup>\[泰州\]</sup>  
+1. 【[破解](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_gae.md#破解)】`pu5 gae3` <small>/pʰo5 kɛ3/<sup>兴化</sup></small> ① 分析<sup>\[东台\]</sup>：这件事我～把你听。<sup>\[东台\]</sup> ② 分析、解释\[兴化：同“破”。\]：他是晓得周瑜并不是真病，只要自己～于他，病也就会好了。（《火烧赤壁》八）<sup>\[兴化\]</sup> ③ 用法术破除灾厄。<sup>\[泰州\]</sup> ④ 详细分析解释以消除误会或加深理解<sup>\[泰州\]</sup>：你把这里头的道理～啊把她听。<sup>\[泰州\]</sup>  
 1. 【[破锅子对个𫜰锅盖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_gu_zz_dy.md#破锅子对个𫜰锅盖)】`pu5 gu1 zz dy5 gu ngaeh8 gu1 gae5` <sup>[东台]</sup> 讽喻素质差的碰到一起了。  
 1. 【[破瓜](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_gua.md#破瓜)】`pu5 gua1` <sup>[如东]</sup> 香瓜破了露出了内囊。比喻内部情况或隐蔽情况暴露出来了：这件事终于破啊瓜。  
-1. 【[破罐子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_gun_zz.md#破罐子)】`pu5 gun5 zz` <small>/pʰo5 kũ5 t͡sɿ/<sup>兴化</sup></small> ① （讽）坏了贞操的女人<sup>\[兴化\]</sup>：“他拐了我女孩儿，左右弄做～。”（杂剧《李遂负荆》）<sup>\[兴化\]</sup> ② 也指有劣迹，名声不好的人<sup>\[兴化\]</sup>：～破甩。<sup>\[兴化\]</sup> ③ 比喻有过性生活的未婚女性。<sup>\[泰州\]</sup>  
+1. 【[破罐子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_gun_zz.md#破罐子)】`pu5 gun5 zz` <small>/pʰo5 kũ5 t͡sɿ/<sup>兴化</sup></small> ① （讽）坏了贞操的女人<sup>\[兴化\]</sup>：“他拐了我女孩儿，左右弄做～。”（杂剧：《李逵负荆》）<sup>\[兴化\]</sup> ② 也指有劣迹，名声不好的人<sup>\[兴化\]</sup>：～破甩。<sup>\[兴化\]</sup> ③ 比喻有过性生活的未婚女性。<sup>\[泰州\]</sup>  
 1. 【[破罐子破摔](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_gun_zz_pu.md#破罐子破摔)】`pu5 gun5 zz pu5 shuae1` <sup>[东台]</sup> ［喻］自暴自弃：走过弯路的人要悔过自新，不能～。  
 1. 【[破货](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_hu.md#破货)】`pu5 hu5` <small>/pʰo5 xo5/<sup>兴化</sup>, /pʰʊ5 xʊ5/<sup>如皋</sup></small> ① 詈语。指性关系紊乱的女人。<sup>\[如皋\]</sup> ② 指生活作风不好的女人<sup>\[兴化\]</sup>：她是个～，才因为卖淫抓进去的。<sup>\[兴化\]</sup> ③ 荡妇，非处女的女性。<sup>\[泰州\]</sup>  
 1. 【[破坏](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_huae.md#破坏)】`pu5 huae6` <sup>[如东]</sup> 使物体损坏；使物体受到损害：～桥梁｜～名誉。  
 1. 【[破灰](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_huei.md#破灰)】`pu5 huei1` <sup>[如皋]</sup> 石灰加泥调和。  
 1. 【[破灰墙](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_huei_qian.md#破灰墙)】`pu5 huei1 qian2` <sup>[如皋]</sup> 用石灰加泥调和砌成的墙，缝口满涂。与纯灰墙相对。  
-1. 【[破衣落㧟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_i_lah_kuae.md#破衣落㧟)】`pu5 i lah8 kuae3` <sup>[兴化]</sup> 形容衣裳又脏又破：你这几天在哪许的，把身上弄得～的。  
+1. 【[破衣落㧟](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_i_lah_kuae.md#破衣落㧟)】`pu5 i lah8 kuae3` <small>/pʰo5 i laʔ8 kʰuɛ3/<sup>兴化</sup></small> 形容衣裳又脏又破<sup>\[兴化\]</sup>：你这几天在哪块的，把身上弄得～的。<sup>\[兴化\]</sup>  
 1. 【[破衣落挂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_i_lah_gua.md#破衣落挂)】`pu5 i1 lah8 gua5` <sup>[东台]</sup> 衣服破烂。也作破衣落花。  
 1. 【[破言](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_in.md#破言)】`pu5 in2` <sup>[如皋]</sup> 骂的文称。  
 1. 【[破狱](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_ioh.md#破狱)】`pu5 ioh8` <sup>[如皋]</sup> 超度亡人的一种法事程式。  
@@ -1240,15 +1241,15 @@
 1. 【[破壳壳<sub>儿</sub>](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_kah_kah_r.md#破壳壳<sub>儿</sub>)】`pu5 kah7 kah7 r` <sup>[东台]</sup> 形容车辆等物破得七零八落：那时候我骑～上班。  
 1. 【[破口](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_keu.md#破口)】`pu5 keu3` <small>/pʰo5 kʰɤ3/<sup>兴化</sup>, /pʰʊ5 kʰei3/<sup>如皋</sup>, /pʰɤɯ5 kʰəɪ3/<sup>泰兴</sup></small> ① 骂。<sup>\[如皋\]</sup> ② 用恶语伤人<sup>\[兴化\]</sup>：有话说话，不要～骂人。<sup>\[兴化\]</sup> ③ 首次向对方口出恶言而使双方翻脸<sup>\[泰州\]</sup>：婆媳之间有点儿矛盾不奇怪，无论如何，大家千万不能～。<sup>\[泰州\]</sup>｜他俫两个人已经破啊口唻，好不了唻。<sup>\[泰州\]</sup> ④ 争吵；用恶语大声叫骂。<sup>\[泰兴\]</sup>  
 1. 【[破口大骂](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_keu_da_ma.md#破口大骂)】`pu5 keu3 da6 ma6` <sup>[如东]</sup> 愤怒地骂人：她气得～。  
-1. 【[破门](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_men.md#破门)】`pu5 men2` <sup>[兴化]</sup> 家禽初次产卵：……新鸡生蛋还不知什么时候～……（钱国怀《儿子中专毕业》）  
+1. 【[破门](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_men.md#破门)】`pu5 men2` <small>/pʰo5 mən2/<sup>兴化</sup></small> 家禽初次产卵<sup>\[兴化\]</sup>：……新鸡生蛋还不知什么时候～……（钱国怀：《儿子中专毕业》）<sup>\[兴化\]</sup>  
 1. 【[破皮](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_pi.md#破皮)】`pu5 pi2` <sup>[如东]</sup> 皮肤溃烂：冻疮～。  
 1. 【[破皮烂肉的](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_pi_laen_roh.md#破皮烂肉的)】`pu5 pi2 laen6 roh8 dii` <sup>[如皋]</sup> 状表皮上多处破裂、溃烂。  
-1. 【[破身](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_shen.md#破身)】`pu5 shen1` <small>/pʰo5 sən1/<sup>兴化</sup>, /pʰʊ5 səŋ1/<sup>如皋</sup></small> ① 女子第一次性交。处女膜破裂。<sup>\[如皋\]</sup> ② 女子第一次性交，处女膜破裂，称破身。<sup>\[如东\]</sup> ③ 俗谓第一次性交<sup>\[兴化\]</sup>：巧云破了身子，她没有淌眼泪……人生在世，总有这么一遭！（汪曾祺《大淖记事》）<sup>\[兴化\]</sup> ④ 女子首次性交。<sup>\[泰州\]</sup>  
+1. 【[破身](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_shen.md#破身)】`pu5 shen1` <small>/pʰo5 sən1/<sup>兴化</sup>, /pʰʊ5 səŋ1/<sup>如皋</sup></small> ① 女子第一次性交。处女膜破裂。<sup>\[如皋\]</sup> ② 女子第一次性交，处女膜破裂，称破身。<sup>\[如东\]</sup> ③ 俗谓第一次性交<sup>\[兴化\]</sup>：巧云破了身子，她没有淌眼泪……人生在世，总有这么一遭！（汪曾祺：《大淖记事》）<sup>\[兴化\]</sup> ④ 女子首次性交。<sup>\[泰州\]</sup>  
 1. 【[破势头](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_shr_teu.md#破势头)】`pu5 shr5 teu2` <sup>[东台]</sup> 也称“破脚头”，形容家什凌乱，一片破败象。  
 1. 【[破水](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_shuei.md#破水)】`pu5 shuei3` <small>/pʰʊ5 suei3/<sup>如皋</sup></small> ① 加水稀释<sup>\[如皋\]</sup><sup>\[如东\]</sup>：面糊太厚，要～。<sup>\[如皋\]</sup>｜原浆太浓，要～。<sup>\[如东\]</sup> ② 加水滋润<sup>\[如皋\]</sup>：热饭（给冷饭加热）要～，防止烧焦。<sup>\[如皋\]</sup>  
 1. 【[破土](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_tv.md#破土)】`pu5 tv3` <sup>[如东]</sup> 建筑开工挖地动土，叫做破土。  
 1. 【[破五](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_v.md#破五)】`pu5 v3` <small>/pʰɤɯ5 ʋ3/<sup>泰兴</sup></small> 农历正月初五。《燕京岁时记•破五》：“初五日谓之破五，破五之内不得以生米为炊，妇女不得出门。”<sup>\[泰兴\]</sup>  
-1. 【[破相](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_xian.md#破相)】`pu5 xian5` <small>/pʰo5 ɕiaŋ5/<sup>兴化</sup>, /pʰʊ5 ɕiã5/<sup>如皋</sup>, /pʰɤɯ5 ɕiɑŋ5/<sup>泰兴</sup></small> ① 五官面貌有了破损痕迹<sup>\[如皋\]</sup>：她额头上有块～。<sup>\[如皋\]</sup> ② 家具用物上有了伤痕。<sup>\[如皋\]</sup> ③ 使他人五官面貌破损<sup>\[如皋\]</sup>：故意使他人～是犯罪行为。<sup>\[如皋\]</sup> ④ 因脸部受伤使容貌受损。<sup>\[东台\]</sup> ⑤ 面部受伤留下疤痕<sup>\[兴化\]</sup>：小苏脸部烧伤，好虽好了，但是破啊相。<sup>\[兴化\]</sup> ⑥ 暴露真面目<sup>\[兴化\]</sup>：“……万家走了出来，就由不得自己跪着……才餬的去了，不曾～。”（《儒林外史》二三）<sup>\[兴化\]</sup> ⑦ 由于受伤或其他原因，相貌遭到破坏<sup>\[泰州\]</sup>：你打他旁的地方，人家还望不出来，打吖脸上就破相唻，想帮你，话也不好说吤。<sup>\[泰州\]</sup> ⑧ 暴露真相，借佛教“破相”引申而来<sup>\[泰州\]</sup>：你俫做的这种事想瞒也是瞒不住的，到啊时候，她的肚子一大就要～唻。<sup>\[泰州\]</sup> ⑨ 损坏面相。多指扭打或跌倒时流了血。<sup>\[泰兴\]</sup>  
+1. 【[破相](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_xian.md#破相)】`pu5 xian5` <small>/pʰo5 ɕiaŋ5/<sup>兴化</sup>, /pʰʊ5 ɕiã5/<sup>如皋</sup>, /pʰɤɯ5 ɕiɑŋ5/<sup>泰兴</sup></small> ① 五官面貌有了破损痕迹<sup>\[如皋\]</sup>：她额头上有块～。<sup>\[如皋\]</sup> ② 家具用物上有了伤痕。<sup>\[如皋\]</sup> ③ 使他人五官面貌破损<sup>\[如皋\]</sup>：故意使他人～是犯罪行为。<sup>\[如皋\]</sup> ④ 因脸部受伤使容貌受损。<sup>\[东台\]</sup> ⑤ 面部受伤留下疤痕<sup>\[兴化\]</sup>：小苏脸部烧伤，好虽好了，但是破啊相。<sup>\[兴化\]</sup> ⑥ 暴露真面目<sup>\[兴化\]</sup>：“……万家走了出来，就由不的自己跪着……才餬的去了，不曾～。”（《儒林外史》二三）<sup>\[兴化\]</sup> ⑦ 由于受伤或其他原因，相貌遭到破坏<sup>\[泰州\]</sup>：你打他旁的地方，人家还望不出来，打吖脸上就破相唻，想帮你，话也不好说吤。<sup>\[泰州\]</sup> ⑧ 暴露真相，借佛教“破相”引申而来<sup>\[泰州\]</sup>：你俫做的这种事想瞒也是瞒不住的，到啊时候，她的肚子一大就要～唻。<sup>\[泰州\]</sup> ⑨ 损坏面相。多指扭打或跌倒时流了血。<sup>\[泰兴\]</sup>  
 1. 【[破晓](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_xio.md#破晓)】`pu5 xio3` <sup>[如东]</sup> 天刚亮：天刚～，我俫就来啊。  
 1. 【[破竹子搂屎缸](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/pu_zhoh_zz_leu.md#破竹子搂屎缸)】`pu5 zhoh7 zz leu3 shr3 gan` <small>/pʰɤɯ5 t͡sɔʔ7 t͡sɿ ləɪ3 sɿ3 kɑŋ/<sup>泰兴</sup></small> 比喻声音极为难听，让人不能接受。<sup>\[泰兴\]</sup>  
 1. 【[泼](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/p/puh.md#泼)】`puh7` <small>/pʰuʔ7/<sup>兴化</sup>, /pʰʊʔ7/<sup>如皋</sup></small> ① 用沸水泼浇的加工食品方法<sup>\[如皋\]</sup>：～菜、～圆子糏。<sup>\[如皋\]</sup> ② 液体或颗粒物从容器中撒出<sup>\[兴化\]</sup>：水～出来啊。<sup>\[兴化\]</sup> ③ 有活力、有生气<sup>\[兴化\]</sup>：她不怕苦、不怕累，～唃！<sup>\[兴化\]</sup>  
