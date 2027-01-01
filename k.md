@@ -477,6 +477,7 @@
 1. 【[敲天鼓](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/ko_tin_gv.md#敲天鼓)】`ko1 tin1 gv3` <sup>[如皋]</sup> 闷雷声三响，并且“落将星”。传为某伟人“归天”了。  
 1. 【[敲斫糖](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/ko_zhah_tan.md#敲斫糖)】`ko1 zhah7 tan2` <small>/kʰɔ1 t͡saʔ7 tʰã2/<sup>如皋</sup></small> ① 一种带有韧性的麦芽糖饼，出卖时需要用刀一条一条的敲下来。<sup>\[如东\]</sup> ② 比喻一点一点地索取。<sup>\[如东\]</sup>：我的这点儿钱，全捱他～敲掉啊。<sup>\[如东\]</sup> ③ 比喻一点一点在消耗，如斫糖一点点被敲出。<sup>\[如皋\]</sup> ④ ［喻］本指过去一些走街串巷的小贩，叫卖麦芽糖。喻指办事零打碎敲。<sup>\[东台\]</sup>  
 1. 【[敲竹杠](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/ko_zhoh_gan.md#敲竹杠)】`ko1 zhoh7 gan5` <small>/kʰɔ1 t͡sɔʔ7 kɑŋ5/<sup>泰兴</sup></small> 讹诈，勒索\[如东：借故讹诈钱财。\]\[泰兴：利用别人的弱点或某种把柄索取财物，或抬高价格。\]\[泰州：抓住他人把柄或者利用别人难处讹诈钱财。\]\[东台：［喻］抓住别人的口实或弱点，抬高价格、索取钱财或勒索对方。\]  
+1. 【[缲ʲ边](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/ko_bin.md#缲ʲ边)】`ko1 bin1` <small>/kʰɔ1 pĩ1/<sup>如皋</sup>, /kʰɔ1 pĩ1/<sup>泰兴</sup></small> ① 锁边机给布料锁边。<sup>\[如皋\]</sup> ② 用～机将织物裁剪过的边缘部分缝合起来，不使松散。<sup>\[泰兴\]</sup>  
 1. 【[烤](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/ko.md#烤)】`ko3` 靠近火使干或使熟\[如东：一种烹调方法。把饼、肉等食物放在锅、炉中或火头上，用文火烘烤。\]\[东台：靠近烈火烧烤食物或取暖。也指太阳暴晒。\]  
 1. 【[烤太阳](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/ko_tae_ian.md#烤太阳)】`ko3 tae5 ian` <sup>[如皋]</sup> 被暴晒。  
 1. 【[考点子](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/ko_din_zz.md#考点子)】`ko3 din3 zz` <sup>[东台]</sup> 夏天考试挥汗如雨的样子。  
@@ -517,7 +518,6 @@
 1. 【[靠张](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/ko_zhan.md#靠张)】`ko5 zhan1` <sup>[泰州]</sup> 麻将术语，某一张牌与其上下的牌可以靠在以其，诸如五饼与四饼、六饼靠，六条与五条、七条靠，等等：他抓的牌都不～，只好打掉它。  
 1. 【[靠资](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/ko_zz.md#靠资)】`ko5 zz1` <small>/kʰɔ5 t͡sɿ1/<sup>如皋</sup>, /kʰɔ5 t͡sɿ1/<sup>泰县</sup></small> 沾光。<sup>\[如皋\]</sup><sup>\[东台\]</sup><sup>\[泰县\]</sup>\[东台：吃白食\]：这两天家属外出，我就到姐姐家～。<sup>\[东台\]</sup>｜要自力更生，不要老想吖去别人那块～。<sup>\[东台\]</sup>｜今朝他又来～。<sup>\[泰县\]</sup>  
 1. 【[㩭](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/ko.md#㩭)】`ko6` <small>/kʰɔ6/<sup>兴化</sup>, /kʰɔ1/<sup>如皋</sup></small> 缠绕、交叉<sup>\[兴化\]</sup>\[东台：两条小腿相交。\]\[如皋：纠缠，言、行、理、形皆有之\]：说～～儿理、同你～、～事。<sup>\[如皋\]</sup>｜坐要有坐相，不要两个腿～啊一起。<sup>\[东台\]</sup>｜～住头。<sup>\[兴化\]</sup>｜十字～儿。<sup>\[兴化\]</sup>  
-1. 【[㩭边](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/ko_bin.md#㩭边)】`ko6 bin1` <small>/kʰɔ1 pĩ1/<sup>如皋</sup>, /kʰɔ1 pĩ1/<sup>泰兴</sup></small> ① 锁边机给布料锁边。<sup>\[如皋\]</sup> ② 用～机将织物裁剪过的边缘部分缝合起来，不使松散。<sup>\[泰兴\]</sup>  
 1. 【[㩭夹](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/ko_gaeh.md#㩭夹)】`ko6 gaeh7` <sup>[东台]</sup> 相互之间纠缠在一起，理事不清楚：这里头有～，不能随便说是说非。  
 1. 【[㩭梗<sub>儿</sub>白](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/ko_gen_r_poh.md#㩭梗<sub>儿</sub>白)】`ko6 gen3 r poh8` <sup>[如皋]</sup> 初冬上市供腌咸菜用的青菜，白梗多而高，且互相交叉，故名。  
 1. 【[㩭㩭<sub>儿</sub>理](https://github.com/hqzxzwb/taerv_czdin_jihua/blob/master/k/ko_ko_r_li.md#㩭㩭<sub>儿</sub>理)】`ko6 ko6 r li3` <sup>[如皋]</sup> 不正当的理由、或故意胡蛮缠的歪理。  
